@@ -699,7 +699,14 @@
     rows += drugRow("brands", "Piyasa adları / muadiller", "dp-brands-row");
     rows += drugRow("routes", "Kullanım yolu", "dp-route-row");
     rows += drugRow("forms", "Doz formları", "dp-forms-row");
-    if (info.choice) rows += drugRow("choice", "Hangi durumda hangi ilaç?", "dp-choice-row");
+    rows += drugRow("choice", "Hangi durumda hangi ilaç?", "dp-choice-row");
+    rows += drugRow("adult", "Yetişkin doz", "dp-adult-row");
+    rows += drugRow("perKg", "Kilo başına doz", "dp-perkg-row");
+    rows += drugRow("child", "Çocuk / yaş sınırı", "dp-child-row");
+    rows += drugRow("preg", "Gebelik / emzirme", "dp-preg-row");
+    rows += drugRow("avoid", "Kaçın / kontrendikasyon", "dp-avoid-row");
+    rows += drugRow("side", "Yan etkiler", "dp-side-row");
+    rows += drugRow("monitor", "İzlem / etkileşim", "dp-monitor-row");
     if (info.note) rows += drugRow("note", "Not", "dp-note-row");
     if (ctxEl) {
       var ctx = ctxFor(ctxEl);

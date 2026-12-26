@@ -755,6 +755,19 @@
         "</div>";
       }).join("");
       card.innerHTML = '<div class="dose-card-head"><div><span class="dose-group">' + esc(drug.group) + '</span><h2>' + esc(drug.name) + '</h2><p class="dose-aliases">' + esc((drug.aliases || []).join(", ")) + "</p></div>" + formSelect + "</div>" + doseHtml;
+      var sf = drug.safety || {};
+      var sfRows = [
+        ["Kaçın / kontrendikasyon", sf.avoid, "avoid"],
+        ["Yan etkiler", sf.side, "side"],
+        ["Gebelik / emzirme", sf.preg, "preg"],
+        ["Çocuk / yaş sınırı", sf.child, "child"],
+        ["İzlem / etkileşim", sf.monitor, "monitor"]
+      ].filter(function (x) { return x[1]; }).map(function (x) {
+        return '<p class="dose-safety-row dose-safety-' + x[2] + '"><strong>' + x[0] + ':</strong> ' + esc(x[1]) + "</p>";
+      }).join("");
+      if (sfRows) {
+        card.insertAdjacentHTML("beforeend", '<div class="dose-safety"><h3>Güvenlik: kontrendikasyonlar ve yan etkiler</h3>' + sfRows + (sf.src ? '<p class="dose-safety-src"><strong>Kaynak:</strong> ' + esc(sf.src) + "</p>" : "") + "</div>");
+      }
       cardsWrap.appendChild(card);
       cards.push({ drug: drug, el: card });
     });
