@@ -497,7 +497,6 @@
       if (!terms.length) terms = [rawQ];
       var hasRev = rev.drugs.length || rev.terms.length || rev.doses.length;
       var html = "";
-      if (hasRev) html += reverseHTML(rev);
       if (ds.full.length) {
         html += '<div class="sr-group-head">Tam eşleşen hastalıklar <span class="sr-count">' + ds.full.length + "</span></div>";
         html += '<div class="sr-list">' + ds.full.map(function (item) { return resultHTML(item, terms); }).join("") + "</div>";
@@ -507,6 +506,8 @@
           '<p class="sr-group-note">Yazdığınız belirtilerin tamamı bu hastalıkta görülmüyor olabilir. <strong>Eksik</strong> etiketli belirti(ler) yoksa bile bu tanı düşünülebilir; klinikle doğrulayın.</p>' +
           '<div class="sr-list">' + ds.partial.map(function (item) { return resultHTML(item, terms); }).join("") + "</div>";
       }
+      // ilaç / terim / doz karşılıkları her zaman hastalık sonuçlarının altında gösterilir
+      if (hasRev) html += reverseHTML(rev);
       if (!ds.full.length && !ds.partial.length && !hasRev) {
         html = '<div class="search-empty">“' + escHtml(rawQ) + '” için sonuç bulunamadı.<br><span style="font-size:.82rem">Farklı bir kelime dene: belirti, ilaç, kısaltma veya hastalık adı. Birden fazla belirtiyi boşlukla yazabilirsin (ör. ateş karın ağrısı kusma).</span></div>';
       }
