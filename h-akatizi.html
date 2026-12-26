@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Akatizi • Acil Hekimliği</title>
+<meta name="description" content="Akatizi: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#334155">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-psikiyatri.html">Psikiyatrik Aciller</a><span>/</span><span>Akatizi</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-psikiyatri.html" style="--cat:#334155"><span>🧩</span>Psikiyatrik Aciller</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Akatizi</h1>
+      <p class="d-aka">Akut akatizi; nöroleptik kaynaklı huzursuzluk</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">İç</span> huzursuzluk ve oturamama <span class="hl hl-term" data-term="akatizi">akatizi</span> olabilir; <span class="hl hl-drug" data-drug="antipsikotik">antipsikotik</span> dozunu artırmak aksine şiddetlendirir, <span class="hl hl-term" data-term="ajitasyon">ajitasyonla</span> karıştırma.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-drug" data-drug="antipsikotik">Antipsikotik</span> ve bazı antidopaminerjik ilaçlarla ilişkili; içsel huzursuzluk, oturamama ve istemsiz hareket ihtiyacıyla seyreden ekstrapiramidal sendrom.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İçsel huzursuzluk, sürekli kıpırdanma, yer değiştirme, ayakta duramama.</li>
+<li>Genellikle ilaç başlanması/doz artışından günler içinde; <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, uykusuzluk ve <span class="hl hl-term" data-term="anksiyete">anksiyete</span> eşlik eder.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-drug" data-drug="antipsikotik">Antipsikotik</span> başlanması/doz artışı veya ilaç kesilmesi; başlangıç zamanı ve şiddet.</li>
+<li>Parkinson hastalığı, demans, önceki <span class="hl hl-term" data-term="eps" data-abbr="EPS = Extrapyramidal Symptoms (Ekstrapiramidal Semptomlar)">EPS</span>; depresyon/<span class="hl hl-term" data-term="anksiyete">anksiyete</span> ayırımı; madde/yoksunluk öyküsü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Vital normal, <span class="hl hl-term" data-term="ates">ateş</span> yok; nörolojik muayenede parkinsonizm veya <span class="hl hl-term" data-term="tremor">tremor</span> eşlik edebilir.</li>
+<li>Ayakta/hareket halinde rahatlama, oturmada artan huzursuzluk; diskinezi veya distoni ara.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ajitasyon">Ajitasyon</span>/<span class="hl hl-term" data-term="psikoz">psikoz</span>: öfke, <span class="hl hl-term" data-term="saldirganlik">saldırganlık</span>; artan antipsikotikle düzelmez.</li>
+<li><span class="hl hl-term" data-term="anksiyete">Anksiyete</span>: düşüncelerle ilişkili; içsel hareket ihtiyacı yok.</li>
+<li>Huzursuz bacak sendromu: istirahatte <span class="hl hl-term" data-term="parestezi">parestezi</span>, hareketle rahatlama.</li>
+<li>Distoni/diskinezi: istemsiz <span class="hl hl-term" data-term="kasilma">kasılma</span>; <span class="hl hl-term" data-term="akatizi">akatizide</span> hareket ihtiyacı var.</li>
+<li><span class="hl hl-term" data-term="nms" data-abbr="NMS = Neuroleptic Malignant Syndrome (Nöroleptik Malign Sendrom)">NMS</span>/<span class="hl hl-term" data-term="serotonin sendromu">serotonin sendromu</span>: <span class="hl hl-term" data-term="ates">ateş</span>, rijidite, otonomik bulgular.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: rutin gerekmez; ayırıcı için glukoz, elektrolit, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> düşünülebilir.</li>
+<li>Beklenen: sıklıkla normaldir; <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekse <span class="hl hl-term" data-term="nms" data-abbr="NMS = Neuroleptic Malignant Syndrome (Nöroleptik Malign Sendrom)">NMS</span>, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> anormalse tiroid bozukluğu ara.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Glukoz ve elektrolit:</strong> <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span> ve elektrolit bozuklukları huzursuzluk/<span class="hl hl-term" data-term="ajitasyon">ajitasyon</span> yapabilir; rutin gerekmez, ayırıcı tanıda düşünülür. Normal değerler ilaç ilişkili <span class="hl hl-term" data-term="akatizi">akatiziyi</span> dışlamaz.</li>
+<li><strong><span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>:</strong> Hipertiroidi <span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">iç</span> huzursuzluk ve <span class="hl hl-term" data-term="akatizi">akatiziyi</span> taklit edebilir; anormal <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> tiroid bozukluğu araştırmasını gerektirir, normal <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> <span class="hl hl-term" data-term="akatizi">akatizi</span> tanısını destekler.</li>
+<li><strong><span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>:</strong> Saf <span class="hl hl-term" data-term="akatizi">akatizide</span> normaldir; belirgin yükselme (&gt;1000 U/L) <span class="hl hl-term" data-term="nms" data-abbr="NMS = Neuroleptic Malignant Syndrome (Nöroleptik Malign Sendrom)">NMS</span> veya <span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyoliz</span> lehine acil değerlendirme gerektirir.</li>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>:</strong> <span class="hl hl-term" data-term="qt uzamasi" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi; uzaması sıklıkla &gt;440-460 ms)">QT uzaması</span> ve aritmi riski açısından temel değerlendirme; <span class="hl hl-term" data-term="qtc" data-abbr="QTc = Kalp hızına göre düzeltilmiş QT aralığı">QTc</span> &gt;500 <span class="hl hl-term" data-term="ms" data-abbr="MS = Multiple Sclerosis (Multipl Skleroz)">ms</span> yüksek risklidir. Normal <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> <span class="hl hl-term" data-term="akatizi">akatizi</span> dışlamaz.</li>
+<li><strong>Klinik karar:</strong> Tanı kliniktir; tetkikler normal olsa da antidopaminerjik ilacın dozunun artırılması aksine tabloyu şiddetlendirir. Doz azaltma/kesme, <span class="hl hl-drug" data-drug="propranolol">propranolol</span> veya <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span> yanıtı destekler.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik tanı: antidopaminerjik tedavi sonrası içsel huzursuzluk ve hareket ihtiyacı; doz azaltma/kesmeyle düzelme veya <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span>/<span class="hl hl-drug" data-drug="propranolol">propranolol</span> yanıtı destekler.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / şiddet ayrımı:</strong> <span class="hl hl-term" data-term="akatizi">Akatizi</span> yaşamı tehdit eden bir durum değildir ama şiddetli <span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">iç</span> huzursuzluk, uykusuzluk, işlev kaybı ve <span class="hl hl-term" data-term="intihar riski">intihar riskinde</span> artış yapabilir; şiddetli <span class="hl hl-term" data-term="akatizi">akatizi</span>, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>/<span class="hl hl-term" data-term="psikoz">psikoz</span> alevlenmesiyle karıştırılıp <span class="hl hl-drug" data-drug="antipsikotik">antipsikotik</span> dozu artırılırsa belirgin kötüleşir. <span class="hl hl-term" data-term="ajitasyon">Ajitasyon</span>/<span class="hl hl-term" data-term="psikoz">psikozda</span> öfke, <span class="hl hl-term" data-term="saldirganlik">saldırganlık</span> ve <span class="hl hl-term" data-term="sanri">sanrı</span> ön plandadır; <span class="hl hl-term" data-term="akatizi">akatizide</span> içsel hareket ihtiyacı ve oturamama vardır. <span class="hl hl-term" data-term="akatizi">Akatizi</span> ilaç başlanması/doz artışından saatler-günler içinde veya <span class="hl hl-drug" data-drug="antipsikotik">antipsikotik</span> kesilmesinden sonra gelişebilir; tardif <span class="hl hl-term" data-term="akatizi">akatizi</span> aylar sonra görülür ve farklı seyreder. <span class="hl hl-term" data-term="ates">Ateş</span>, rijidite ve otonomik bulgular <span class="hl hl-term" data-term="nms" data-abbr="NMS = Neuroleptic Malignant Syndrome (Nöroleptik Malign Sendrom)">NMS</span>/<span class="hl hl-term" data-term="serotonin sendromu">serotonin sendromunu</span> gösterir.</li>
+<li><strong>Kriter / ayırıcı tuzaklar:</strong> Tanı kliniktir: antidopaminerjik tedavi sonrası içsel huzursuzluk, sürekli kıpırdanma, yer değiştirme, ayakta duramama; oturmada artar, hareketle rahatlar. Barnes <span class="hl hl-term" data-term="akatizi">Akatizi</span> Ölçeği şiddeti izler. Huzursuz bacak sendromu istirahatte <span class="hl hl-term" data-term="parestezi">parestezi</span> ile gelir, akşam kötüleşir; <span class="hl hl-term" data-term="anksiyete">anksiyete</span> düşüncelerle ilişkilidir; distoni/diskinezi istemsiz <span class="hl hl-term" data-term="kasilma">kasılma</span> ve hareketlerdir; <span class="hl hl-term" data-term="nms" data-abbr="NMS = Neuroleptic Malignant Syndrome (Nöroleptik Malign Sendrom)">NMS</span>/<span class="hl hl-term" data-term="serotonin sendromu">serotonin sendromunda</span> <span class="hl hl-term" data-term="ates">ateş</span>, rijidite ve <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliği vardır. Tiroid hastalığı, madde yoksunluğu ve demans <span class="hl hl-term" data-term="ajitasyon">ajitasyonu</span> dışlanır.</li>
+<li><strong>Tedavi ayrıntıları:</strong> <span class="hl hl-drug" data-drug="antipsikotik">Antipsikotik</span> dozu azaltılır veya düşük <span class="hl hl-term" data-term="eps" data-abbr="EPS = Extrapyramidal Symptoms (Ekstrapiramidal Semptomlar)">EPS</span> riskli ilaca (<span class="hl hl-drug" data-drug="ketiapin">ketiapin</span>, <span class="hl hl-drug" data-drug="klozapin">klozapin</span>) psikiyatri planıyla geçilir; ani kesme yapılmaz. <span class="hl hl-drug" data-drug="propranolol">Propranolol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20–40 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> (gerekirse günde 2–3 kez; <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, astım ve <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliğinde</span> dikkatli) veya <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg</span> <span class="hl hl-route" data-abbr="PO/IV = ağız yoluyla veya damar içi">PO/IV</span> düşünülür. Dirençli olguda <span class="hl hl-drug" data-drug="biperiden">biperiden</span> <span class="hl hl-dose" data-abbr="mg = miligram">2–5 mg</span> <span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span> veya <span class="hl hl-drug" data-drug="benztropin">benztropin</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg</span> <span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span>; <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span> yan etkiler ve özellikle yaşlıda <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>/<span class="hl hl-term" data-term="idrar retansiyonu">idrar retansiyonu</span> izlenir. Ek ilaç, madde ve kafein kullanımı gözden geçirilir; altta yatan <span class="hl hl-term" data-term="akatizi">akatiziyi</span> tetikleyen doz artışına geri dönülmez.</li>
+<li><strong>İzlem:</strong> Huzursuzluk şiddeti, uyku, vital (propranololde <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span>/<span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>), <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span> yan etkiler ve <span class="hl hl-term" data-term="intihar dusuncesi">intihar düşüncesi</span> izlenir; semptomlar genellikle doz düzenlemesiyle günler içinde geriler. Şiddetli <span class="hl hl-term" data-term="akatizi">akatizi</span>, <span class="hl hl-term" data-term="intihar riski">intihar riski</span>, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>/<span class="hl hl-term" data-term="psikoz">psikoz</span> alevlenmesi veya yanıtsızlıkta yatış; taburculukta ilaç düzenlemesi, psikiyatri takibi ve güvenlik planı yapılmış olmalı, 24–48 saatte kontrol önerilir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ol>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, vital, monitör; <span class="hl hl-term" data-term="akatizi">akatiziyi</span> <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>/<span class="hl hl-term" data-term="psikoz">psikozdan</span> ayır, <span class="hl hl-term" data-term="intihar riski">intihar riskini</span> değerlendir.</li>
+<li><span class="hl hl-drug" data-drug="antipsikotik">Antipsikotik</span> dozunu azalt veya düşük <span class="hl hl-term" data-term="eps" data-abbr="EPS = Extrapyramidal Symptoms (Ekstrapiramidal Semptomlar)">EPS</span> riskli ilaca (<span class="hl hl-drug" data-drug="ketiapin">ketiapin</span>, <span class="hl hl-drug" data-drug="klozapin">klozapin</span>) geç; ani kesme yapma.</li>
+<li><span class="hl hl-drug" data-drug="propranolol">Propranolol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20–40 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> (gerekirse 2–3 kez/gün, <span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">TA</span>/<span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> takibi) veya <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg</span> <span class="hl hl-route" data-abbr="PO/IV = ağız yoluyla veya damar içi">PO/IV</span>; dirençli olguda <span class="hl hl-drug" data-drug="biperiden">biperiden</span> <span class="hl hl-dose" data-abbr="mg = miligram">2–5 mg</span> <span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span> veya <span class="hl hl-drug" data-drug="benztropin">benztropin</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg</span> <span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span>.</li>
+<li><span class="hl hl-term" data-term="bradikardi">Bradikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> ve <span class="hl hl-term" data-term="agiz kurulugu">ağız kuruluğu</span> yan etkilerini izle; ek ilaç/madde kullanımını gözden geçir.<br><strong>Acilde izlem:</strong> <span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">İç</span> huzursuzluk, hareket ihtiyacı, uyku, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span>, <span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">TA</span> ve yan etkileri 4–8 saatte bir izle; <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;50/dk, <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90 mmHg</span>, <span class="hl hl-term" data-term="ates">ateş</span> + rijidite + <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yükselmesi, <span class="hl hl-crit">bilinç değişikliği</span>, intihar girişimi veya refrakter <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span> artışında <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/yatışa yükselt. Sevk/taburcu: şiddetli <span class="hl hl-term" data-term="akatizi">akatizi</span> (uyuyamama, belirgin <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>), <span class="hl hl-term" data-term="intihar riski">intihar riski</span>, <span class="hl hl-term" data-term="psikoz">psikoz</span>/mani alevlenmesi veya yanıtsızlıkta yatış; <span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">iç</span> huzursuzluk belirgin azalmış, uyku düzenli, vital normal, ilaç düzenlemesi yapılmış, risk düşük ve güvenli refakatçi varsa taburcu.</li>
+</ol>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Değerlendirme:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, vital, monitör; içsel huzursuzluk, oturamama ve hareket ihtiyacını <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>/<span class="hl hl-term" data-term="psikoz">psikoz</span>/<span class="hl hl-term" data-term="anksiyete">anksiyete</span>/huzursuz bacak sendromundan ayır; <span class="hl hl-term" data-term="intihar riski">intihar riskini</span> ve uyku durumunu değerlendir. <span class="hl hl-term" data-term="ates">Ateş</span>, rijidite, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliği <span class="hl hl-term" data-term="nms" data-abbr="NMS = Neuroleptic Malignant Syndrome (Nöroleptik Malign Sendrom)">NMS</span> lehine; rutin tetkik gerekmez, ayırıcı için glukoz, elektrolit, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> al.</li>
+<li><strong>İlaç düzenlemesi:</strong> <span class="hl hl-drug" data-drug="antipsikotik">Antipsikotik</span> dozunu azalt veya <span class="hl hl-term" data-term="eps" data-abbr="EPS = Extrapyramidal Symptoms (Ekstrapiramidal Semptomlar)">EPS</span> riski düşük ajana (<span class="hl hl-drug" data-drug="ketiapin">ketiapin</span>, <span class="hl hl-drug" data-drug="klozapin">klozapin</span>) geç; ani kesme yapma. Ek <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span>/serotonerjik ilaçları ve madde kullanımını gözden geçir.</li>
+<li><strong>Semptomatik tedavi:</strong> <span class="hl hl-drug" data-drug="propranolol">Propranolol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20–40 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>, gerekirse günde 2–3 kez (<span class="hl hl-term" data-term="bradikardi">bradikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, astımda dikkat) veya <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg</span> <span class="hl hl-route" data-abbr="PO/IV = ağız yoluyla veya damar içi">PO/IV</span>/<span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span>. 30–60 dk&#39;da yanıtı ve <span class="hl hl-term" data-term="vital bulgular">vital bulguları</span> değerlendir.</li>
+<li><strong>Dirençli <span class="hl hl-term" data-term="akatizi">akatizi</span>:</strong> <span class="hl hl-drug" data-drug="biperiden">Biperiden</span> <span class="hl hl-dose" data-abbr="mg = miligram">2–5 mg</span> <span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span> veya <span class="hl hl-drug" data-drug="benztropin">benztropin</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg</span> <span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span>; yan etkiler (<span class="hl hl-term" data-term="agiz kurulugu">ağız kuruluğu</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-term" data-term="idrar retansiyonu">idrar retansiyonu</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>) açısından izle.</li>
+<li><strong>Takip:</strong> Şiddetli huzursuzluk, <span class="hl hl-term" data-term="intihar riski">intihar riski</span>, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>/<span class="hl hl-term" data-term="psikoz">psikoz</span> alevlenmesi veya yanıtsızlıkta yatış; psikiyatri takibi ve doz ayarı planla.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Şiddetli huzursuzluk, uykusuzluk, <span class="hl hl-term" data-term="intihar riski">intihar riskinde</span> artış, tedavi uyumsuzluğu; nadiren tardif diskinezi.</li>
+<li>Prognoz: doz ayarı ve tedaviyle iyi; tanınmazsa <span class="hl hl-drug" data-drug="antipsikotik">antipsikotik</span> dozu artırılır ve tablo ağırlaşır.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Huzursuzluk şiddeti, uyku, vital ve ilaç yan etkileri (<span class="hl hl-term" data-term="bradikardi">bradikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="agiz kurulugu">ağız kuruluğu</span>) izlenir.</li>
+<li>Yatış: şiddetli <span class="hl hl-term" data-term="akatizi">akatizi</span>, <span class="hl hl-term" data-term="intihar riski">intihar riski</span>, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>/<span class="hl hl-term" data-term="psikoz">psikoz</span> alevlenmesi veya tedaviye yanıtsızlık.</li>
+<li>Taburcu: semptomlar kontrol altında, ilaç düzenlemesi yapıldı, psikiyatri takibi planlı.</li>
+<li>Konsültasyon: psikiyatri; nöroloji (hareket bozukluğu ayırımı).</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acil: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, vital, monitör; <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>/<span class="hl hl-term" data-term="psikoz">psikoz</span> ayrımı ve <span class="hl hl-term" data-term="intihar riski">intihar riski</span> değerlendirmesi; <span class="hl hl-drug" data-drug="antipsikotik">antipsikotik</span> dozu azaltılır veya düşük <span class="hl hl-term" data-term="eps" data-abbr="EPS = Extrapyramidal Symptoms (Ekstrapiramidal Semptomlar)">EPS</span> riskli ilaca (<span class="hl hl-drug" data-drug="ketiapin">ketiapin</span>/<span class="hl hl-drug" data-drug="klozapin">klozapin</span>) geçilir, ani kesme yapılmaz; <span class="hl hl-drug" data-drug="propranolol">propranolol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20–40 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> (gerekirse günde 2–3 kez) veya <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg</span> <span class="hl hl-route" data-abbr="PO/IV = ağız yoluyla veya damar içi">PO/IV</span>; dirençli olguda <span class="hl hl-drug" data-drug="biperiden">biperiden</span> <span class="hl hl-dose" data-abbr="mg = miligram">2–5 mg</span> <span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span> veya <span class="hl hl-drug" data-drug="benztropin">benztropin</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg</span> <span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span>; <span class="hl hl-term" data-term="bradikardi">bradikardi</span>/<span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>/<span class="hl hl-term" data-term="agiz kurulugu">ağız kuruluğu</span> izlenir.</li>
+<li>Yatış: şiddetli <span class="hl hl-term" data-term="akatizi">akatizi</span> (uyuyamama, belirgin <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>), <span class="hl hl-term" data-term="intihar riski">intihar riski</span>, <span class="hl hl-term" data-term="psikoz">psikoz</span>/mani alevlenmesi, tedaviye yanıtsızlık veya güvenli ortam yokluğu.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-term" data-term="nms" data-abbr="NMS = Neuroleptic Malignant Syndrome (Nöroleptik Malign Sendrom)">NMS</span>/<span class="hl hl-term" data-term="serotonin sendromu">serotonin sendromu</span> (<span class="hl hl-term" data-term="ates">ateş</span>, rijidite, otonomik instabilite), şiddetli <span class="hl hl-term" data-term="ajitasyon">ajitasyonla</span> aspirasyon/<span class="hl hl-term" data-term="bilinc">bilinç</span> bozulması, propranolole bağlı ciddi <span class="hl hl-term" data-term="bradikardi">bradikardi</span>/<span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> veya intoksikasyon.</li>
+<li>İzlem/hedef: hareket ihtiyacı/<span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">iç</span> huzursuzluk şiddeti ve uyku 4–8 saatte bir; hedef <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> 60–100/dk, <span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">TA</span> stabil, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥94, <span class="hl hl-term" data-term="ajitasyon">ajitasyonun</span> gerilemesi; <span class="hl hl-drug" data-drug="propranolol">propranolol</span> sonrası 1–2 saat vital.</li>
+<li>Kritik: <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;50/dk, sistolik <span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">TA</span> &lt;90 mmHg, <span class="hl hl-term" data-term="ates">ateş</span> + rijidite + <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yükselmesi, <span class="hl hl-crit">bilinç değişikliği</span>, intihar girişimi veya refrakter <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span> artışı → acil değerlendirme.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: <span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">iç</span> huzursuzluk ve hareket ihtiyacı belirgin azalmış, uyku düzeni sağlanmış, vital normal, ilaç düzenlemesi yapılmış, <span class="hl hl-term" data-term="intihar riski">intihar riski</span> düşük, güvenli refakatçi ve psikiyatri takibi planlı.</li>
+<li>Reçete: düzenlenmiş <span class="hl hl-drug" data-drug="antipsikotik">antipsikotik</span> (azaltılmış doz veya düşük <span class="hl hl-term" data-term="eps" data-abbr="EPS = Extrapyramidal Symptoms (Ekstrapiramidal Semptomlar)">EPS</span> riskli); <span class="hl hl-drug" data-drug="propranolol">propranolol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20–40 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 2–3×/gün (<span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">TA</span>/<span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> takibi, astımda dikkat); <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg</span> gerekirse kısa süreli; <span class="hl hl-drug" data-drug="biperiden">biperiden</span> gerekirse; kafein/uyarıcı azaltılır.</li>
+<li>Kontrol: 3–7 gün içinde psikiyatri; uyarı: huzursuzluk artışı, uyuyamama, <span class="hl hl-term" data-term="intihar dusuncesi">intihar düşüncesi</span>, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>/<span class="hl hl-term" data-term="psikoz">psikoz</span>, <span class="hl hl-term" data-term="ates">ateş</span>/rijidite veya yavaş <span class="hl hl-term" data-term="nabiz">nabız</span>/<span class="hl hl-term" data-term="bas donmesi">baş dönmesinde</span> acil.</li>
+<li>Aile eğitimi: belirtinin ilaç yan etkisi olabileceği, <span class="hl hl-drug" data-drug="antipsikotik">antipsikotik</span> dozunun artırılmaması ve ilaç uyumu.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-akut_distoni.html"><small>← Önceki</small><span>Akut Distoni</span></a><a class="pg next" href="kat-psikiyatri.html"><small>Kategori →</small><span>Psikiyatrik Aciller</span></a></nav>
+  <p class="back-cat"><a href="kat-psikiyatri.html">← Psikiyatrik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

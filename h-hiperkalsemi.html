@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hiperkalsemi • Acil Hekimliği</title>
+<meta name="description" content="Hiperkalsemi: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#0f766e">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-endokrin.html">Endokrin ve Metabolik Aciller</a><span>/</span><span>Hiperkalsemi</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-endokrin.html" style="--cat:#0f766e"><span>🧬</span>Endokrin ve Metabolik Aciller</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Hiperkalsemi</h1>
+      <p class="d-aka">Kalsiyum yüksekliği; hiperkalsemi; hiperkalsemik kriz</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Düzeltilmiş <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> &gt;14 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL veya <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>/ <span class="hl hl-crit" data-term="koma">koma</span>/ aritmi/ <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>: agresif <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı, kalsitonin + bifosfonat; hızla değerlendir, diyaliz/ malignite ara.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-drug" data-drug="albumin">Albumin</span> düzeltilmiş <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> &gt;10.5 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL; en sık nedenler primer hiperparatiroidi ve malignitedir. <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> &gt;14 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL hayatı tehdit eder.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Hafif-orta: <span class="hl hl-term" data-term="halsizlik">halsizlik</span>, <span class="hl hl-term" data-term="kabizlik">kabızlık</span>, <span class="hl hl-term" data-term="bulanti">bulantı</span>, <span class="hl hl-term" data-term="poliuri">poliüri</span>, depresyon, kemik <span class="hl hl-term" data-term="agri">ağrısı</span>, böbrek taşı.</li>
+<li>Ciddi: <span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-crit" data-term="koma">koma</span>, aritmi (kısa <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span>), <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span>, pankreatit.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Malignite (akciğer, meme, böbrek, miyelom, lenfoma; PTHrP/ kemik metastazı), primer hiperparatiroidi, D vitamini fazlalığı.</li>
+<li>Tiyazid, <span class="hl hl-drug" data-drug="lityum">lityum</span>, immobilizasyon, süt-alkali; aile öyküsü (<span class="hl hl-term" data-term="men" data-abbr="MEN = Multiple Endocrine Neoplasia (multipl endokrin neoplazi)">MEN</span>); taş, kemik <span class="hl hl-term" data-term="agri">ağrısı</span>, son <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="dehidratasyon">Dehidratasyon</span> (<span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>), <span class="hl hl-term" data-term="ates">ateş</span> (malignite), aritmi/ <span class="hl hl-term" data-term="bradikardi">bradikardi</span>.</li>
+<li><span class="hl hl-crit" data-term="konfuzyon">Konfüzyon</span>, <span class="hl hl-term" data-term="letarji">letarji</span>/ <span class="hl hl-crit" data-term="koma">koma</span>, kas güçsüzlüğü/ <span class="hl hl-term" data-term="hiporefleksi">hiporefleksi</span>.</li>
+<li><span class="hl hl-term" data-term="kabizlik">Kabızlık</span>/ <span class="hl hl-term" data-term="ileus">ileus</span>, epigastrik <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>; patolojik <span class="hl hl-term" data-term="kirik">kırık</span>; <span class="hl hl-term" data-term="kitle">kitle</span>/ <span class="hl hl-term" data-term="lenfadenopati">lenfadenopati</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Primer hiperparatiroidi: <span class="hl hl-term" data-term="pth" data-abbr="PTH = Parathyroid Hormone (Paratiroid Hormon)">PTH</span> yüksek/ normal, fosfat düşük.</li>
+<li>Malignite: <span class="hl hl-term" data-term="pth" data-abbr="PTH = Parathyroid Hormone (Paratiroid Hormon)">PTH</span> düşük, PTHrP yüksek.</li>
+<li>D vitamini/ granülomatöz: D vitamini yüksek, <span class="hl hl-term" data-term="pth" data-abbr="PTH = Parathyroid Hormone (Paratiroid Hormon)">PTH</span> düşük.</li>
+<li>Tiyazid/ <span class="hl hl-drug" data-drug="lityum">lityum</span>/ immobilizasyon: öykü.</li>
+<li>Süt-alkali: aşırı antasit.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> (<span class="hl hl-drug" data-drug="albumin">albumin</span> düzeltilmiş), <span class="hl hl-term" data-term="pth" data-abbr="PTH = Parathyroid Hormone (Paratiroid Hormon)">PTH</span>, fosfat, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, <span class="hl hl-term" data-term="alp" data-abbr="ALP = Alkaline Phosphatase (alkalen fosfataz)">ALP</span>, 25-<span class="hl hl-term" data-term="oh" data-abbr="OH = Hydroxy (25-OH D; 25-hidroksivitamin D)">OH</span> D, PTHrP, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>.</li>
+<li>Beklenen: <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de kısa <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span>; <span class="hl hl-term" data-term="pth" data-abbr="PTH = Parathyroid Hormone (Paratiroid Hormon)">PTH</span> yüksek/ normal (hPT) veya düşük (malignite); fosfat düşük/ yüksek.</li>
+<li>Malignitede PTHrP yüksekliği.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Düzeltilmiş <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>:</strong> <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> + 0.8×(4−<span class="hl hl-drug" data-drug="albumin">albümin</span>); 10.5–11.9 hafif, 12–13.9 orta, ≥14 veya semptomlu ciddi. &gt;14, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, aritmi veya <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>&#39;de <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> %0.9 NaCl 200–500 mL/saat, kalsitonin + zoledronik <span class="hl hl-term" data-term="asit">asit</span>, gerekirse diyaliz.</li>
+<li><strong><span class="hl hl-term" data-term="pth" data-abbr="PTH = Parathyroid Hormone (Paratiroid Hormon)">PTH</span>, PTHrP, fosfat, 25-<span class="hl hl-term" data-term="oh" data-abbr="OH = Hydroxy (25-OH D; 25-hidroksivitamin D)">OH</span> D:</strong> <span class="hl hl-term" data-term="pth" data-abbr="PTH = Parathyroid Hormone (Paratiroid Hormon)">PTH</span> yüksek/normal + fosfat düşük → primer hiperparatiroidi; <span class="hl hl-term" data-term="pth" data-abbr="PTH = Parathyroid Hormone (Paratiroid Hormon)">PTH</span> düşük + PTHrP yüksek → malignite; D vitamini yüksek → intoksikasyon/granülomatöz, <span class="hl hl-drug" data-drug="prednizon">prednizon</span>.</li>
+<li><strong><span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="alp" data-abbr="ALP = Alkaline Phosphatase (alkalen fosfataz)">ALP</span>:</strong> <span class="hl hl-term" data-term="hipomagnezemi">Hipomagnezemi</span> düzeltilmeden <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> düşmez; <span class="hl hl-term" data-term="alp" data-abbr="ALP = Alkaline Phosphatase (alkalen fosfataz)">ALP</span> yüksekliği kemik metastazı/Paget hastalığı.</li>
+<li><strong><span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>:</strong> <span class="hl hl-term" data-term="dehidratasyon">Dehidratasyon</span> ve <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> derecesi; böbrek yetmezliğinde <span class="hl hl-term" data-term="sivi yuklenmesi">sıvı yüklenmesine</span> dikkat.</li>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>:</strong> Kısa <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span>, aritmi, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>; monitörizasyon. <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> 6–12 saatte bir izlenir, zoledronat sonrası 3–7 gün <span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span> takibi yapılır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-drug" data-drug="albumin">Albumin</span> düzeltilmiş <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> &gt;10.5 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL. Şiddet: hafif 10.5–11.9, orta 12–13.9, ciddi ≥14 veya semptomlu; kriz: <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> &gt;14 + <span class="hl hl-term" data-term="bilinc">bilinç</span>/ böbrek/ kalp bozukluğu.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> Düzeltilmiş <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> ≥14 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL veya <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-crit" data-term="koma">koma</span>, aritmi (kısa <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span>), <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-term" data-term="kusma">kusma</span>/pankreatit ve <span class="hl hl-term" data-term="akut bobrek hasari">akut böbrek hasarı</span> olan hasta kararsız <span class="hl hl-term" data-term="hiperkalsemi">hiperkalsemik</span> krizdir; agresif <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı, kalsitonin + bifosfonat ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> değerlendirmesi gerekir. <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> 10,5–11,9, asemptomatik ve vital stabil hasta kararlıdır; ayaktan neden araştırması planlanır.</li>
+<li><strong>Kriter / lab ayrıntısı:</strong> <span class="hl hl-drug" data-drug="albumin">Albümin</span> düzeltilmiş <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> &gt;10,5 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL tanıdır; hafif 10,5–11,9, orta 12–13,9, ciddi ≥14 veya semptomlu. <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de kısa <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span> beklenir. <span class="hl hl-term" data-term="pth" data-abbr="PTH = Parathyroid Hormone (Paratiroid Hormon)">PTH</span> yüksek/normal ise primer hiperparatiroidi, <span class="hl hl-term" data-term="pth" data-abbr="PTH = Parathyroid Hormone (Paratiroid Hormon)">PTH</span> düşükse malignite (PTHrP yüksek), D vitamini yüksekliği/granülomatöz hastalık veya süt-alkali düşünülür; fosfat düzeyi de ayırıma yardım eder.</li>
+<li><strong>Ayırıcı tanı tuzakları:</strong> <span class="hl hl-drug" data-drug="albumin">Albümin</span> düşükse total <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> yalancı normal olabilir, düzeltilmiş <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> ve iyonize <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> değerlendirilir. Malignitede <span class="hl hl-term" data-term="pth" data-abbr="PTH = Parathyroid Hormone (Paratiroid Hormon)">PTH</span> düşük ve PTHrP yüksektir; miyelomda böbrek yetmezliği eşlik edebilir. Granülomatöz hastalıkta 25-<span class="hl hl-term" data-term="oh" data-abbr="OH = Hydroxy (25-OH D; 25-hidroksivitamin D)">OH</span> D ve 1,25-D yüksekliği, sarkoidoz bulguları aranır. Tiyazid, <span class="hl hl-drug" data-drug="lityum">lityum</span>, immobilizasyon ve aşırı D vitamini alımı ilaç öyküsüyle ayrılır.</li>
+<li><strong>Tedavi ayrıntıları / özel durumlar:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; <span class="hl hl-term" data-term="dehidratasyon">dehidratasyonda</span> %0,9 NaCl 200–500 mL/saat, <span class="hl hl-drug" data-drug="furosemid">furosemid</span> yalnız sıvı sonrası düşünülür. Kalsitonin <span class="hl hl-dose" data-abbr="IU = Uluslararası Ünite (International Unit)">4 IU/kg</span> <span class="hl hl-route" data-term="sc" data-abbr="SC = subkutan (deri altı)">SC</span>/<span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 12 saatte bir (etki hızlı, 48 saatte taşiflaksi). Zoledronik <span class="hl hl-term" data-term="asit">asit</span> <span class="hl hl-dose" data-abbr="mg = miligram">4 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 15 dk, etki 24–72 saatte; dirençli/ciddi (<span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> &gt;14, <span class="hl hl-crit" data-term="koma">koma</span>, böbrek yetmezliği) olguda hemodiyaliz düşünülür. Granülomatöz/lenfoma/D vitamini kaynaklı <span class="hl hl-term" data-term="hiperkalsemi">hiperkalsemide</span> <span class="hl hl-drug" data-drug="prednizon">prednizon</span> 20–40 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün verilir; tiyazid/<span class="hl hl-drug" data-drug="lityum">lityum</span>/D vitamini kesilir.</li>
+<li><strong>İzlem / kötüleşme işaretleri:</strong> Düzeltilmiş <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> 6–12 saatte bir, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>/fosfat, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span> ve <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> izlenir; zoledronat sonrası 3–7 gün <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> takibi yapılır (<span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span> riski). <span class="hl hl-term" data-term="konfuzyon">Konfüzyonun</span> derinleşmesi, aritmi, <span class="hl hl-term" data-term="oliguri">oligüri</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> veya <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>&#39;nın &gt;14 seyretmesi kötüleşmedir; semptomatik <span class="hl hl-term" data-term="hiperkalsemi">hiperkalsemi</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> ≥13–14, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>/<span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> olan hasta yatırılır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; monitör, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; <span class="hl hl-term" data-term="dehidratasyon">dehidratasyonda</span> %0.9 NaCl 200–500 mL/saat <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> başlat, idrar çıkışı ve <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>/<span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span> takibi yap. <span class="hl hl-drug" data-drug="furosemid">Furosemid</span> <span class="hl hl-dose" data-abbr="mg = miligram">20–40 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yalnızca sıvı yüklendikten sonra düşün.</li>
+<li>Kalsitonin <span class="hl hl-dose" data-abbr="IU = Uluslararası Ünite (International Unit)">4 IU/kg</span> <span class="hl hl-route" data-term="sc" data-abbr="SC = subkutan (deri altı)">SC</span>/<span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 12 saatte bir (etki 1–4 saatte başlar, 48 saatte taşiflaksi).</li>
+<li>Zoledronik <span class="hl hl-term" data-term="asit">asit</span> <span class="hl hl-dose" data-abbr="mg = miligram">4 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-dose" data-abbr="mL = mililitre">50–100 mL</span> <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span> içinde 15 dakikada; kreatinin klirensine dikkat et.</li>
+<li>Granülomatöz/lenfoma/D vitamini kaynaklıysa <span class="hl hl-drug" data-drug="prednizon">prednizon</span> 20–40 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün; tiyazid, <span class="hl hl-drug" data-drug="lityum">lityum</span> ve D vitaminini kes.</li>
+<li>Acilde izlem: düzeltilmiş <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> 6–12 saatte bir, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>/fosfat, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>/<span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span> ve <span class="hl hl-term" data-term="bilinc">bilinç</span>. <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> &gt;14, <span class="hl hl-crit" data-term="koma">koma</span>/<span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, aritmi/kısa <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span>, <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span>/<span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> veya refrakter <span class="hl hl-term" data-term="hiperkalsemi">hiperkalsemide</span> <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> ve hemodiyaliz düşün. Sevk/taburcu: semptomatik, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> ≥12–13, dehidrasyon veya <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> varsa yatış; hafif asemptomatik <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> &lt;12 hastada <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> hidrasyon, neden araştırması ve 48–72 saatte <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> kontrolüyle taburcu.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Genel:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; <span class="hl hl-term" data-term="dehidratasyon">dehidratasyonda</span> %0.9 NaCl 200–500 mL/saat <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span> başlat, idrar çıkışını ve <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>/<span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>&#39;yi izle. <span class="hl hl-drug" data-drug="furosemid">Furosemid</span> <span class="hl hl-dose" data-abbr="mg = miligram">20–40 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yalnızca volüm yüklendikten sonra; sıvı dengesini ve idrar çıkışını sık izle.</li>
+<li><strong>Kalsitonin:</strong> <span class="hl hl-dose" data-abbr="IU = Uluslararası Ünite (International Unit)">4 IU/kg</span> <span class="hl hl-route" data-term="sc" data-abbr="SC = subkutan (deri altı)">SC</span> veya <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 12 saatte bir; etki 1–4 saatte başlar, 48 saatte taşiflaksi gelişir; <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>&#39;yı 6–12 saatte bir ölç.</li>
+<li><strong>Zoledronik <span class="hl hl-term" data-term="asit">asit</span>:</strong> <span class="hl hl-dose" data-abbr="mg = miligram">4 mg</span>&#39;ı <span class="hl hl-dose" data-abbr="mL = mililitre">50–100 mL</span> %0.9 NaCl veya %5 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> içinde 15 dakikada <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>; kreatinin klirensine göre doz ayarla, <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span> sonrası 3–7 gün <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> takibi yap.</li>
+<li><strong>Dirençli/ciddi:</strong> <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> &gt;14, <span class="hl hl-crit" data-term="koma">koma</span> veya böbrek yetmezliğinde düşük kalsiyumlu hemodiyaliz ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li><strong>Neden:</strong> Granülomatöz/lenfoma/D vitamini kaynaklıysa <span class="hl hl-drug" data-drug="prednizon">prednizon</span> 20–40 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün; primer hiperparatiroidide paratiroidektomi; tiyazid/<span class="hl hl-drug" data-drug="lityum">lityum</span>/D vitaminini kes.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="dehidratasyon">Dehidratasyon</span>, <span class="hl hl-term" data-term="akut bobrek hasari">akut böbrek hasarı</span>, pankreatit, aritmi, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>/ <span class="hl hl-crit" data-term="koma">koma</span>, ölüm.</li>
+<li>Tedavi: volüm yüklenmesi, <span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span>, böbrek yetmezliği.</li>
+<li>Prognoz: primer hPT&#39;de iyi; malignitede mortalite yüksek; <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> &gt;14 ve <span class="hl hl-term" data-term="bilinc">bilinç</span> bozukluğunda kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> (düzeltilmiş) 6–12 saatte bir, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>/ fosfat, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; zoledronat sonrası 3–7 gün <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> takibi.</li>
+<li>Yatış: semptomatik <span class="hl hl-term" data-term="hiperkalsemi">hiperkalsemi</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> ≥13–14, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>/ <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>.</li>
+<li>Taburcu: hafif, asemptomatik, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> &lt;12, ayaktan neden araştırması.</li>
+<li>Konsültasyon: endokrinoloji, onkoloji, nefroloji.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; dehidrasyonda %0.9 NaCl 200–500 mL/saat; <span class="hl hl-drug" data-drug="furosemid">furosemid</span> yalnız sıvı yüklemesi sonrası; kalsitonin <span class="hl hl-dose" data-abbr="IU = Uluslararası Ünite (International Unit)">4 IU/kg</span> <span class="hl hl-route" data-term="sc" data-abbr="SC = subkutan (deri altı)">SC</span>/<span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 12 saatte bir; zoledronik <span class="hl hl-term" data-term="asit">asit</span> <span class="hl hl-dose" data-abbr="mg = miligram">4 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 15 dakikada; dirençli/ciddi (<span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> &gt;14 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, <span class="hl hl-crit" data-term="koma">koma</span>, böbrek yetmezliği) hemodiyaliz; granülomatöz/lenfoma/D vitamini fazlalığında <span class="hl hl-drug" data-drug="prednizon">prednizon</span> 20–40 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün; tiyazid/<span class="hl hl-drug" data-drug="lityum">lityum</span>/D vitamini kesilir.</li>
+<li>Yatış: semptomatik <span class="hl hl-term" data-term="hiperkalsemi">hiperkalsemi</span>, düzeltilmiş <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> ≥12–13 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL veya &gt;14 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, dehidrasyon/<span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>/<span class="hl hl-crit" data-term="koma">koma</span>, aritmi/kısa <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span>, <span class="hl hl-term" data-term="kusma">kusma</span> veya <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama, malignite, kalsitonin/bifosfonat ihtiyacı.</li>
+<li>Hedefler: 24–48 saatte <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> düşüşü 1–2 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> &lt;12 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL (tercihen 10,5–11), idrar çıkışı &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">1–2 mL/kg/saat</span>, <span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span> ≥65, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>/<span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span> normal, <span class="hl hl-term" data-term="bilinc">bilinç</span> açık, kreatinin stabil; <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> 6–12 saatte bir, zoledronat sonrası 3–7 gün <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> takibi (<span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span> riski).</li>
+<li>Kritik: <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> &gt;14 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> &gt;16 veya hızla yükselen değer, <span class="hl hl-crit" data-term="koma">koma</span>/<span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, aritmi/kısa <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span>/arrest, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>/<span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span>/<span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, refrakter <span class="hl hl-term" data-term="hiperkalsemi">hiperkalsemi</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, agresif <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı, hemodiyaliz.</li>
+<li>Konsültasyon: endokrinoloji, onkoloji, nefroloji.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: hafif, asemptomatik, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> &lt;12 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL stabil, oral alım iyi, sıvı tüketimi yeterli, neden/ayaktan araştırma planı yapılmış, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> normal.</li>
+<li>Reçete: <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> hidrasyon ve sıvı hedefi, tiyazid/<span class="hl hl-drug" data-drug="lityum">lityum</span>/D vitamini kesilmesi, kalsitonin/bifosfonat ayaktan planı (onkoloji/endokrin), <span class="hl hl-term" data-term="kabizlik">kabızlık</span>/<span class="hl hl-term" data-term="bulanti">bulantı</span> desteği; kalsiyum/D vitamini takviyesi verilmez.</li>
+<li>Kontrol: 48–72 saatte <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> (bifosfonat sonrası 3–7 gün), 1–2 hafta içinde endokrinoloji; <span class="hl hl-term" data-term="halsizlik">halsizlik</span>, <span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="poliuri">poliüri</span>, <span class="hl hl-term" data-term="kabizlik">kabızlık</span>, <span class="hl hl-term" data-term="carpinti">çarpıntıda</span> acil; paratiroid cerrahisi/onkoloji planı; immobilizasyondan kaçınma.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-hipokalemi.html"><small>← Önceki</small><span>Hipokalemi</span></a><a class="pg next" href="h-hipokalsemi.html"><small>Sonraki →</small><span>Hipokalsemi</span></a></nav>
+  <p class="back-cat"><a href="kat-endokrin.html">← Endokrin ve Metabolik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

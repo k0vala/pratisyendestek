@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Deliryum • Acil Hekimliği</title>
+<meta name="description" content="Deliryum: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#334155">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-psikiyatri.html">Psikiyatrik Aciller</a><span>/</span><span>Deliryum</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-psikiyatri.html" style="--cat:#334155"><span>🧩</span>Psikiyatrik Aciller</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Deliryum</h1>
+      <p class="d-aka">Akut konfüzyonel sendrom; toksik-metabolik ensefalopati</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Akut başlangıçlı <span class="hl hl-term" data-term="bilinc">bilinçte</span> dalgalanma + dikkat bozukluğu <span class="hl hl-term" data-term="deliryum">deliryumdur</span>: <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>, inme ve ilaç gibi hayatı tehdit eden nedeni ara.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Tıbbi nedenle akut başlayan; dalgalanan <span class="hl hl-term" data-term="bilinc">bilinç</span> ve dikkat bozukluğu, dezorganize düşünceyle seyreden geri dönüşümlü organik beyin sendromu.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Dikkat dağınıklığı, <span class="hl hl-term" data-term="oryantasyon bozuklugu">oryantasyon bozukluğu</span>, dağınık konuşma, uyku-uyanıklık döngüsünde bozulma.</li>
+<li>Hiperaktif (<span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, <span class="hl hl-term" data-term="halusinasyon">halüsinasyon</span>), hipoaktif (<span class="hl hl-term" data-term="stupor">stupor</span>, <span class="hl hl-term" data-term="letarji">letarji</span>) veya karışık; <span class="hl hl-term" data-term="terleme">terleme</span>, <span class="hl hl-term" data-term="tremor">tremor</span>, otonomik değişkenlik.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Başlangıç ve seyir, dalgalanma; son günlerde ilaç değişikliği (<span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span>, sedatif, <span class="hl hl-drug" data-drug="opioid">opioid</span>), alkol kesilmesi.</li>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, idrar yolu/akciğer enfeksiyonu, kafa travması, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-term" data-term="kabizlik">kabızlık</span>, <span class="hl hl-term" data-term="agri">ağrı</span>, demans.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="bilinc">Bilinç</span>/mental durum: dikkat, <span class="hl hl-term" data-term="oryantasyon">oryantasyon</span>, uyku-uyanıklık, psikomotor; <span class="hl hl-term" data-term="tremor">tremor</span>, asteriks.</li>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, üriner retansiyon, enfeksiyon odağı; <span class="hl hl-term" data-term="fokal norolojik defisit">fokal nörolojik defisit</span> ara.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Demans: kronik, dikkat korunmuş, başlangıç yavaş.</li>
+<li><span class="hl hl-term" data-term="psikoz">Psikoz</span>: <span class="hl hl-term" data-term="bilinc">bilinç</span> açık, dikkat normal, <span class="hl hl-term" data-term="sanri">sanrı</span>/<span class="hl hl-term" data-term="halusinasyon">halüsinasyon</span> belirgin.</li>
+<li>Hipoaktif <span class="hl hl-crit" data-term="deliryum">deliryum</span>/depresyon: psikomotor yavaşlık; dikkat testi ve dalgalanma ayırır.</li>
+<li>Zehirlenme/yoksunluk: toksikoloji ve öykü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: glukoz, tam kan, elektrolit, böbrek/karaciğer, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>/<span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, kan gazı, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, ilaç düzeyleri, toksikoloji, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; <span class="hl hl-term" data-term="ates">ateş</span>/yeni nörolojide <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> ve <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>.</li>
+<li>Beklenen: <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-term" data-term="hiperkalsemi">hiperkalsemi</span>, <span class="hl hl-term" data-term="uremi">üremi</span>, enfeksiyon veya toksik ilaç düzeyi.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Glukoz, elektrolit, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>/<span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, tam kan:</strong> <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> (&lt;125), <span class="hl hl-term" data-term="hiperkalsemi">hiperkalsemi</span>, magnezyum bozukluğu, <span class="hl hl-term" data-term="uremi">üremi</span> ve <span class="hl hl-term" data-term="sepsis">sepsis</span> en sık geri dönüşümlü nedenlerdir; düzeltilmesi <span class="hl hl-term" data-term="deliryum">deliryumu</span> hızla geri çevirebilir. Normal değerler <span class="hl hl-term" data-term="deliryum">deliryumu</span> dışlamaz.</li>
+<li><strong>Kan gazı:</strong> <span class="hl hl-crit" data-term="hipoksi">Hipoksi</span>, <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span> ve asidoz <span class="hl hl-crit" data-term="deliryum">deliryum</span> yapar; <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ve <span class="hl hl-term" data-term="paco2" data-abbr="PaCO2 = Arteriyel Karbondioksit Parsiyel Basıncı (kandaki CO2 basıncı)">PaCO2</span> değerlendirilir. <span class="hl hl-crit">Solunum yetmezliği</span> bulunursa hemen <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>/ventilasyon desteği gerekir.</li>
+<li><strong><span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> ve toksikoloji/ilaç düzeyleri:</strong> <span class="hl hl-term" data-term="tiroid firtinasi">Tiroid fırtınası</span> veya miksödem, <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span>/sedatif ilaçlar, <span class="hl hl-drug" data-drug="lityum">lityum</span>, <span class="hl hl-drug" data-drug="valproat">valproat</span> ve <span class="hl hl-drug" data-drug="digoksin">digoksin</span> toksisitesi araştırılır; pozitiflik nedeni tanımlar. Negatif tarama ilaç etkisini dışlamaz.</li>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>:</strong> <span class="hl hl-term" data-term="qtc" data-abbr="QTc = Kalp hızına göre düzeltilmiş QT aralığı">QTc</span> uzaması, aritmi, iskemi ve <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span> bulguları aranır; ilaçların aritmojenik etkisini belirler.</li>
+<li><strong><span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>, <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>:</strong> <span class="hl hl-term" data-term="ates">Ateş</span>, yeni <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisit</span> veya kafa travmasında endikedir; fokal bulgu varsa <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> öncesi <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> gerekir. Normal <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> enfeksiyöz/metabolik <span class="hl hl-term" data-term="deliryum">deliryumu</span> dışlamaz; tanı kliniktir (<span class="hl hl-term" data-term="cam" data-abbr="CAM = Confusion Assessment Method (Konfüzyon Değerlendirme Yöntemi)">CAM</span>).</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik tanı: akut başlangıç + dalgalanan seyir + dikkat bozukluğu + biliş/algı değişikliği; başka nörobilişsel bozuklukla açıklanamaz. <span class="hl hl-term" data-term="cam" data-abbr="CAM = Confusion Assessment Method (Konfüzyon Değerlendirme Yöntemi)">CAM</span> destekler.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / aciliyet ayrımı:</strong> Akut başlangıç + <span class="hl hl-term" data-term="bilinc">bilinçte</span> dalgalanma + dikkat bozukluğu <span class="hl hl-term" data-term="deliryum">deliryumdur</span> ve geri dönüşümlü organik beyin sendromudur. Hipoaktif <span class="hl hl-crit" data-term="deliryum">deliryum</span> (<span class="hl hl-term" data-term="letarji">letarji</span>, az hareket, yavaş konuşma) sık atlanır; <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span> yokluğu güven vermez. <span class="hl hl-crit" data-term="hipoksi">Hipoksi</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>, inme, status, Wernicke veya yoksunluk gibi hayatı tehdit eden nedenler acil; ilaç/sedasyon, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-term" data-term="kabizlik">kabızlık</span>, <span class="hl hl-term" data-term="idrar retansiyonu">idrar retansiyonu</span>, <span class="hl hl-term" data-term="agri">ağrı</span> ve uyku yoksunluğu yönetilebilir sorunlardır. Yaşlı, demans, <span class="hl hl-term" data-term="gorme">görme</span>-<span class="hl hl-term" data-term="isitme kaybi">işitme kaybı</span> ve çoklu ilaç kullanan hastalar yüksek risklidir.</li>
+<li><strong>Kriter / ayırıcı tuzaklar:</strong> <span class="hl hl-term" data-term="cam" data-abbr="CAM = Confusion Assessment Method (Konfüzyon Değerlendirme Yöntemi)">CAM</span>/4AT ile dikkat testi ve akut/<span class="hl hl-term" data-term="fluktuasyon">fluktuasyon</span> yapılandırılır. Demansta yavaş başlangıç, dikkat korunmuş; <span class="hl hl-term" data-term="psikoz">psikozda</span> <span class="hl hl-term" data-term="bilinc">bilinç</span> açık ve dikkat normal; depresyonda psikomotor yavaşlık ama dalgalanma yok; <span class="hl hl-term" data-term="nonkonvulzif status">nonkonvülzif status</span> <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span> ile; ensefalit <span class="hl hl-term" data-term="ates">ateş</span> + <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> pleositozuyla ayrılır. Yoksunluk <span class="hl hl-term" data-term="deliryum">deliryumunda</span> <span class="hl hl-term" data-term="tremor">tremor</span>, otonomik belirti ve ilaç öyküsü vardır; <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span> ilaçlar, opioidler, sedatifler, steroidler ve yeni eklenen ilaçlar gözden geçirilir.</li>
+<li><strong>Tetkik / tedavi ayrıntıları:</strong> Glukoz, kan sayımı, elektrolit (<span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>), böbrek/karaciğer, kan gazı, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, toksikoloji, ilaç düzeyleri ve <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; <span class="hl hl-term" data-term="ates">ateş</span> veya fokal nörolojik bulguda <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> ve <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>. Öncelik nedeni düzeltmek: <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemiye</span> %10 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span>, <span class="hl hl-term" data-term="hipoksi">hipoksiye</span> <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, <span class="hl hl-term" data-term="hipotansiyon">hipotansiyona</span> sıvı, yoksunluğa <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span>, enfeksiyona <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>, Wernicke’ye tiamin. Nonfarmakolojik önlemler (<span class="hl hl-term" data-term="oryantasyon">oryantasyon</span>, gözlük/işitme cihazı, uyku düzeni, mobilizasyon, aile, kısıtlamadan kaçınma) ilk seçenektir. <span class="hl hl-term" data-term="ajitasyon">Ajitasyon</span>/<span class="hl hl-term" data-term="psikoz">psikozda</span> <span class="hl hl-term" data-term="haloperidol">haloperidol</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,5–1 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>/<span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span> (yaşlıda <span class="hl hl-dose" data-abbr="mg = miligram">0,25–0,5 mg</span>, <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span> takibi) veya <span class="hl hl-drug" data-drug="ketiapin">ketiapin</span> <span class="hl hl-dose" data-abbr="mg = miligram">12,5–25 mg</span>; <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span> yalnız yoksunlukta; antikolinerjiklerden kaçınılır.</li>
+<li><strong>İzlem:</strong> <span class="hl hl-term" data-term="bilinc">Bilinç</span>/dikkat (<span class="hl hl-term" data-term="cam" data-abbr="CAM = Confusion Assessment Method (Konfüzyon Değerlendirme Yöntemi)">CAM</span>), vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, glukoz, sıvı dengesi, idrar çıkışı ve bağırsak hareketleri 4–8 saatte bir; <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, düşme riski ve aspirasyon izlenir. Neden düzeltildiğinde günler-haftalar içinde düzelme beklenir; <span class="hl hl-term" data-term="bilinc">bilinçte</span> derinleşme, yeni fokal bulgu veya oksijen ihtiyacının artması kötüleşmedir. Tüm <span class="hl hl-crit" data-term="deliryum">deliryum</span> hastaları yatırılır; neden düzelmiş, <span class="hl hl-term" data-term="bilinc">bilinç</span>/dikkat bazale dönmüş ve güvenli ortam/takip planı varsa taburculuk.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ol>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukoz</span>; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> ve elektrolit bozukluğunu hemen düzelt.</li>
+<li>Nedeni ara/tedavi et: enfeksiyon, <span class="hl hl-term" data-term="idrar retansiyonu">idrar retansiyonu</span>, <span class="hl hl-term" data-term="kabizlik">kabızlık</span>, <span class="hl hl-term" data-term="agri">ağrı</span>, ilaçlar, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>; yoksunlukta <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span> ver.</li>
+<li>Nonfarmakolojik: <span class="hl hl-term" data-term="oryantasyon">oryantasyon</span>, gözlük/işitme cihazı, aile, uyku düzeni, mobilizasyon; kısıtlamadan kaçın.</li>
+<li><span class="hl hl-term" data-term="ajitasyon">Ajitasyon</span>/<span class="hl hl-term" data-term="psikoz">psikozda</span> <span class="hl hl-term" data-term="haloperidol">haloperidol</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,5–1 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>/<span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span> (yaşlıda <span class="hl hl-dose" data-abbr="mg = miligram">0,25–0,5 mg</span>, <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span> takibi) veya <span class="hl hl-drug" data-drug="ketiapin">ketiapin</span> <span class="hl hl-dose" data-abbr="mg = miligram">12,5–25 mg</span>; <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span> yalnız yoksunlukta.<br><strong>Acilde izlem:</strong> <span class="hl hl-term" data-term="bilinc">Bilinç</span>/dikkat (<span class="hl hl-term" data-term="cam" data-abbr="CAM = Confusion Assessment Method (Konfüzyon Değerlendirme Yöntemi)">CAM</span>), vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, glukoz ve sıvı dengesini 4–8 saatte bir izle; <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span>, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, <span class="hl hl-term" data-term="ph" data-abbr="pH = Potential of Hydrogen (asitlik-bazlık göstergesi)">pH</span> &lt;7,2, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &lt;120 veya &gt;155 mmol/L, glukoz &lt;3,0 mmol/L, <span class="hl hl-term" data-term="ates">ateş</span> + <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>, <span class="hl hl-term" data-term="fokal norolojik defisit">fokal nörolojik defisit</span> veya refrakter <span class="hl hl-term" data-term="ajitasyon">ajitasyonda</span> <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye yükselt. Sevk/taburcu: tüm <span class="hl hl-crit" data-term="deliryum">deliryum</span> hastaları yatırılır; neden düzeldi, <span class="hl hl-term" data-term="bilinc">bilinç</span> bazale döndü, oral alım ve güvenli ortam varsa taburculuk başlık 10&#39;da değerlendirilir; acilden taburcu yok.</li>
+</ol>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Tıbbi stabilizasyon:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukoz</span>, laktat, elektrolit, böbrek/karaciğer, kan gazı, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, ilaç düzeyi ve toksikoloji al. <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> ve elektrolit bozukluğunu hemen düzelt.</li>
+<li><strong>Nedeni ara/tedavi et:</strong> Enfeksiyon (idrar yolu, akciğer), <span class="hl hl-term" data-term="sepsis">sepsis</span>, inme, kafa travması, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="kabizlik">kabızlık</span>, <span class="hl hl-term" data-term="idrar retansiyonu">idrar retansiyonu</span>, <span class="hl hl-term" data-term="agri">ağrı</span>, uykusuzluk, ilaç yan etkisi/kesilmesi; yoksunlukta <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span>, <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span>/<span class="hl hl-drug" data-drug="opioid">opioid</span> yükünde azaltma, yeni <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisitte</span> <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> ve <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>.</li>
+<li><strong>Nonfarmakolojik bakım:</strong> Sakin, iyi aydınlatılmış ortam; sık <span class="hl hl-term" data-term="oryantasyon">oryantasyon</span> (saat, takvim, kişi), gözlük/işitme cihazı, aile varlığı, uyku düzeni, erken mobilizasyon; kısıtlamadan kaçın, gerekiyorsa en kısa süre ve izlemle.</li>
+<li><strong><span class="hl hl-term" data-term="ajitasyon">Ajitasyon</span>/<span class="hl hl-term" data-term="psikoz">psikoz</span>:</strong> <span class="hl hl-term" data-term="haloperidol">Haloperidol</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,5–1 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>/<span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span> (yaşlıda <span class="hl hl-dose" data-abbr="mg = miligram">0,25–0,5 mg</span>) veya <span class="hl hl-drug" data-drug="ketiapin">ketiapin</span> <span class="hl hl-dose" data-abbr="mg = miligram">12,5–25 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>; <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>/<span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span> ve <span class="hl hl-term" data-term="eps" data-abbr="EPS = Extrapyramidal Symptoms (Ekstrapiramidal Semptomlar)">EPS</span> takibi. <span class="hl hl-drug" data-drug="benzodiazepin">Benzodiazepin</span> yalnızca alkol/sedatif yoksunluğunda; <span class="hl hl-term" data-term="deliryum">deliryumda</span> <span class="hl hl-term" data-term="ajitasyon">ajitasyonu</span> artırabilir. Refrakterde psikiyatri/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Düşme/travma, aspirasyon, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, uzamış yatış, bilişsel bozulma; hipoaktif <span class="hl hl-crit" data-term="deliryum">deliryum</span> geç tanınır.</li>
+<li>Prognoz: neden düzeltilirse günler-haftalar içinde düzelir; yaşlılık, demans, <span class="hl hl-term" data-term="sepsis">sepsis</span> ve geç tanı olumsuz.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="bilinc">Bilinç</span>/dikkat (<span class="hl hl-term" data-term="cam" data-abbr="CAM = Confusion Assessment Method (Konfüzyon Değerlendirme Yöntemi)">CAM</span>), vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, glukoz ve sıvı dengesi 4-8 saatte bir izlenir.</li>
+<li>Yatış: tüm <span class="hl hl-crit" data-term="deliryum">deliryum</span> hastaları; yaşlı, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>, inme veya yoksunluk şüphesi.</li>
+<li>Taburcu: neden düzeldi, <span class="hl hl-term" data-term="bilinc">bilinç</span>/dikkat bazale döndü, güvenli ortam ve takip planı var.</li>
+<li>Konsültasyon: psikiyatri, nöroloji (fokal bulgu), <span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">iç</span> hastalıkları; gerekirse <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acil: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, glukoz, sıvı; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> ve elektrolit bozukluğunu düzelt; nedeni ara/tedavi et (enfeksiyon, üriner retansiyon, <span class="hl hl-term" data-term="kabizlik">kabızlık</span>, <span class="hl hl-term" data-term="agri">ağrı</span>, ilaç, <span class="hl hl-term" data-term="alkol yoksunlugu">alkol yoksunluğu</span>); <span class="hl hl-term" data-term="oryantasyon">oryantasyon</span>, gözlük/işitme cihazı, aile, uyku düzeni; kısıtlamadan kaçın; <span class="hl hl-term" data-term="ajitasyon">ajitasyonda</span> <span class="hl hl-term" data-term="haloperidol">haloperidol</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,5–1 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>/<span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span> (yaşlıda <span class="hl hl-dose" data-abbr="mg = miligram">0,25–0,5 mg</span>, <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span> takibi) veya <span class="hl hl-drug" data-drug="ketiapin">ketiapin</span> <span class="hl hl-dose" data-abbr="mg = miligram">12,5–25 mg</span>; <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span> yalnız yoksunlukta.</li>
+<li>Yatış: tüm <span class="hl hl-crit" data-term="deliryum">deliryum</span> hastaları; yaşlı, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>, inme, yoksunluk, düşme riski veya güvenli ortam yokluğu.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-term" data-term="hipoksemi">hipoksemik</span> <span class="hl hl-crit">solunum yetmezliği</span>, <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-crit" data-term="status epileptikus">status epileptikus</span>, inme/kanama, <span class="hl hl-term" data-term="sepsis">sepsis</span>, aspirasyon veya refrakter <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>.</li>
+<li>İzlem/hedef: <span class="hl hl-term" data-term="cam" data-abbr="CAM = Confusion Assessment Method (Konfüzyon Değerlendirme Yöntemi)">CAM</span> negatif, dikkat/<span class="hl hl-term" data-term="oryantasyon">oryantasyon</span> bazale dönüşü, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥94, glukoz 5–10 mmol/L, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> 135–145, <span class="hl hl-term" data-term="ates">ateşsiz</span>, idrar &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5–1 mL/kg/saat</span>; vital ve <span class="hl hl-term" data-term="cam" data-abbr="CAM = Confusion Assessment Method (Konfüzyon Değerlendirme Yöntemi)">CAM</span> 4–8 saatte bir, <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span>/<span class="hl hl-term" data-term="eps" data-abbr="EPS = Extrapyramidal Symptoms (Ekstrapiramidal Semptomlar)">EPS</span> takibi.</li>
+<li>Kritik: <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span>, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, <span class="hl hl-term" data-term="ph" data-abbr="pH = Potential of Hydrogen (asitlik-bazlık göstergesi)">pH</span> &lt;7,2, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &lt;120 veya &gt;155 mmol/L, glukoz &lt;3,0 mmol/L, <span class="hl hl-term" data-term="ates">ateş</span> + <span class="hl hl-term" data-term="meningismus">meningismus</span>, <span class="hl hl-term" data-term="fokal norolojik defisit">fokal nörolojik defisit</span> veya <span class="hl hl-term" data-term="ajitasyon">ajitasyonla</span> zarar → acil <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; nöroloji/psikiyatri konsültasyonu.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: neden düzeldi, <span class="hl hl-term" data-term="bilinc">bilinç</span> ve dikkat bazale döndü (<span class="hl hl-term" data-term="cam" data-abbr="CAM = Confusion Assessment Method (Konfüzyon Değerlendirme Yöntemi)">CAM</span> negatif), oral alım iyi, güvenli ortam/refakatçi var, düşme önlemleri alındı, takip planı yapıldı.</li>
+<li>Reçete: mümkünse yeni <span class="hl hl-drug" data-drug="antipsikotik">antipsikotik</span> başlanmaz, gerekiyorsa <span class="hl hl-term" data-term="haloperidol">haloperidol</span>/<span class="hl hl-drug" data-drug="ketiapin">ketiapin</span> kısa süreli düşük doz; <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span> ve sedatif ilaçlar gözden geçirilip kesilir; <span class="hl hl-term" data-term="alkol yoksunlugu">alkol yoksunluğunda</span> tiamin + <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span> azaltma; ilaç kutusu/hatırlatıcı.</li>
+<li>Kontrol: 48–72 saat içinde geriatri/<span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">iç</span> hastalıkları/nöroloji; uyarı: <span class="hl hl-term" data-term="bilinc">bilinç</span> dalgalanması, dalgınlık, <span class="hl hl-term" data-term="halusinasyon">halüsinasyon</span>, düşme, <span class="hl hl-term" data-term="ates">ateş</span> veya idrar azalmasında acil.</li>
+<li>Bakıcı eğitimi: tarih/saat <span class="hl hl-term" data-term="oryantasyon">oryantasyonu</span>, gece ışığı, gözlük/işitme cihazı kullanımı, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> ve <span class="hl hl-term" data-term="kabizlik">kabızlık</span> önleme, ilaç uyumu.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-noroleptik_malign_sendrom.html"><small>← Önceki</small><span>Nöroleptik Malign Sendrom</span></a><a class="pg next" href="h-katatoni.html"><small>Sonraki →</small><span>Katatoni</span></a></nav>
+  <p class="back-cat"><a href="kat-psikiyatri.html">← Psikiyatrik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

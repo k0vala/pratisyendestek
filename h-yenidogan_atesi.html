@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Yenidoğan Ateşi • Acil Hekimliği</title>
+<meta name="description" content="Yenidoğan Ateşi: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#be185d">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-pediatri.html">Pediatrik Aciller</a><span>/</span><span>Yenidoğan Ateşi</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-pediatri.html" style="--cat:#be185d"><span>🧸</span>Pediatrik Aciller</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Yenidoğan Ateşi</h1>
+      <p class="d-aka">Neonatal ateş; yenidoğan sepsis riski</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> ≤28 gün bebekte <span class="hl hl-term" data-term="ates">ateş</span> ≥38,0°C veya <span class="hl hl-term" data-term="hipotermi">hipotermi</span> + emmeme/<span class="hl hl-term" data-term="letarji">letarji</span> <span class="hl hl-term" data-term="sepsis">sepsis</span> demektir; <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> ve ampirik <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> geciktirilmez.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>İlk 28 günde <span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span> <span class="hl hl-term" data-term="ates">ateş</span> ≥38,0°C veya <span class="hl hl-term" data-term="hipotermi">hipotermi</span> (&lt;36,5°C); ciddi bakteriyel enfeksiyon, menenjit ve <span class="hl hl-term" data-term="hsv" data-abbr="HSV = Herpes Simplex Virus (Herpes Simpleks Virüsü)">HSV</span> riski nedeniyle acildir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>/<span class="hl hl-term" data-term="hipotermi">hipotermi</span>, emmeme, <span class="hl hl-term" data-term="letarji">letarji</span>, <span class="hl hl-term" data-term="takipne">takipne</span>, <span class="hl hl-crit" data-term="apne">apne</span>, <span class="hl hl-crit" data-term="siyanoz">siyanoz</span>, <span class="hl hl-term" data-term="sarilik">sarılık</span>, <span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-crit" data-term="konvulziyon">konvülziyon</span>.</li>
+<li>Erken <span class="hl hl-term" data-term="sepsis">sepsis</span> silik olabilir; beslenme azalması <span class="hl hl-term" data-term="ates">ateşten</span> daha önemli olabilir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Doğum haftası/kilosu, <span class="hl hl-term" data-term="prom" data-abbr="PROM = Premature Rupture of Membranes (Membranların Erken Rüptürü; erken su gelişi)">PROM</span> &gt;18 sa, maternal <span class="hl hl-term" data-term="ates">ateş</span>/koryoamniyonit, <span class="hl hl-term" data-term="gbs" data-abbr="GBS = Guillain-Barré Syndrome (Guillain-Barré Sendromu)">GBS</span>, doğum travması.</li>
+<li>Beslenme/idrar, <span class="hl hl-crit" data-term="apne">apne</span>, <span class="hl hl-crit" data-term="konvulziyon">konvülziyon</span>; <span class="hl hl-term" data-term="hsv" data-abbr="HSV = Herpes Simplex Virus (Herpes Simpleks Virüsü)">HSV</span> için maternal genital lezyon/vezikül.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-route" data-abbr="Rektal = makattan">Rektal</span> <span class="hl hl-term" data-term="sicaklik">sıcaklık</span>, vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, <span class="hl hl-term" data-term="pat" data-abbr="PAT = Pediatric Assessment Triangle (Çocuk Değerlendirme Üçgeni)">PAT</span>, <span class="hl hl-term" data-term="fontanel">fontanel</span>, ense, solunum işi, batın, <span class="hl hl-term" data-term="cilt">cilt</span> (<span class="hl hl-term" data-term="petesi">peteşi</span>/vezikül/<span class="hl hl-term" data-term="sarilik">sarılık</span>).</li>
+<li><span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span> ve <span class="hl hl-term" data-term="kapiller dolum">kapiller dolum</span> gecikmesi geç bulgudur.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Viral <span class="hl hl-term" data-term="usye" data-abbr="ÜSYE = Üst Solunum Yolu Enfeksiyonu (upper respiratory tract infection)">ÜSYE</span>: iyi görünüm, <span class="hl hl-route" data-abbr="Nazal = burun içine">nazal</span> <span class="hl hl-term" data-term="akinti">akıntı</span>.</li>
+<li>ÜSE: <span class="hl hl-term" data-term="ates">ateş</span>, idrar kokusu; kültür pozitif.</li>
+<li>Menenjit/<span class="hl hl-term" data-term="sepsis">sepsis</span>/<span class="hl hl-term" data-term="hsv" data-abbr="HSV = Herpes Simplex Virus (Herpes Simpleks Virüsü)">HSV</span>: toksik, <span class="hl hl-crit" data-term="apne">apne</span>, <span class="hl hl-term" data-term="fontanel">fontanel</span> bombeliği, <span class="hl hl-crit" data-term="konvulziyon">konvülziyon</span>, vezikül.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: kan kültürü ×2, idrar tetkiki+kültürü (kateter/<span class="hl hl-term" data-term="spa" data-abbr="SPA = Suprapubic Aspiration (Suprapubik Mesane Aspirasyonu)">SPA</span>), <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="prokalsitonin" data-abbr="PCT = Prokalsitonin">prokalsitonin</span>, glukoz, laktat, elektrolit, akciğer grafisi (endikasyon), <span class="hl hl-term" data-term="hsv" data-abbr="HSV = Herpes Simplex Virus (Herpes Simpleks Virüsü)">HSV</span> <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span>.<br>Beklenen: <span class="hl hl-term" data-term="lokositoz">lökositoz</span>/<span class="hl hl-term" data-term="lokopeni">lökopeni</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>↑, <span class="hl hl-term" data-term="csy" data-abbr="CSY = Cerebrospinal Sıvı (beyin omurilik sıvısı; BOS/CSF eşdeğeri)">CSY</span> pleositozu, kültür/<span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span> pozitifliği; normal değerler <span class="hl hl-term" data-term="sepsis">sepsis</span> dışlamaz.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Kan kültürü ×2:</strong> <span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span> öncesi iki farklı bölgeden alınır; ikisinde aynı etken ürerse gerçek bakteriyemi, tek şişede üreme sıklıkla kontaminasyondur. Kültür negatifliği <span class="hl hl-term" data-term="sepsis">sepsis</span>/menenjiti dışlamaz.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span> ve <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="prokalsitonin" data-abbr="PCT = Prokalsitonin">prokalsitonin</span>:</strong> Lökosit &lt;5.000 veya &gt;20.000/mm³, I/T oranı &gt;0,2, trombosit &lt;150.000/mm³ ve <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> &gt;10 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/L bakteriyel enfeksiyonu destekler; <span class="hl hl-term" data-term="prokalsitonin" data-abbr="PCT = Prokalsitonin">prokalsitonin</span> ≥0,5 <span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">ng</span>/mL anlamlıdır. Erken dönemde normal olabilir; 24–48. saatteki seri <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> değer taşır ama ≤28 günde <span class="hl hl-term" data-term="sepsis">sepsis</span> dışlanmaz.</li>
+<li><strong>İdrar tetkiki ve kültürü:</strong> Torba örneği yalnızca taramadır; kateter/<span class="hl hl-term" data-term="spa" data-abbr="SPA = Suprapubic Aspiration (Suprapubik Mesane Aspirasyonu)">SPA</span> zorunludur. Lökositüri/nitrit pozitifliği veya kateter kültüründe ≥50.000 <span class="hl hl-term" data-term="cfu" data-abbr="CFU = Colony-Forming Unit (Koloni Oluşturan Birim)">CFU</span>/mL (<span class="hl hl-term" data-term="spa" data-abbr="SPA = Suprapubic Aspiration (Suprapubik Mesane Aspirasyonu)">SPA</span>’da ≥10.000) ÜSE lehinedir.</li>
+<li><strong><span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> (<span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>):</strong> <span class="hl hl-term" data-term="pmnl" data-abbr="PMNL = Polymorphonuclear Leukocytes (polimorfonükleer lökositler; nötrofiller)">PMNL</span> &gt;20–30/mm³, protein &gt;150 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span>/kan glukozu &lt;0,6 veya &lt;40 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL menenjiti destekler; travmatik girişte düzeltme yapılır. <span class="hl hl-term" data-term="hsv" data-abbr="HSV = Herpes Simplex Virus (Herpes Simpleks Virüsü)">HSV</span> <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span> gönderilir; erken <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> tanıyı dışlamaz.</li>
+<li><strong>Glukoz, elektrolit, laktat:</strong> <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span> (&lt;45 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL) ve <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> düzeltilir; <span class="hl hl-crit" data-term="laktat yuksekligi">laktat &gt;2</span> mmol/L <span class="hl hl-term" data-term="hipoperfuzyon">hipoperfüzyon</span>, ≥4 mmol/L ciddi <span class="hl hl-term" data-term="sepsis">sepsis</span>/<span class="hl hl-crit" data-term="sok">şok</span> işaretidir. Retikülogranüler grafi <span class="hl hl-term" data-term="pnomoni">pnömoniyi</span> destekler; normal grafi dışlamaz.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik tanı: ≤28 gün + <span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span> ≥38,0°C veya <span class="hl hl-term" data-term="hipotermi">hipotermi</span> &lt;36,5°C. Normal <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> ve iyi görünüm <span class="hl hl-term" data-term="sepsis">sepsis</span>/menenjiti dışlamaz; kesin etiyoloji kültür/<span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span> ile.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / ağırlık ayrımı:</strong> ≤28 gün + <span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span> ≥38,0°C veya &lt;36,5°C her bebek <span class="hl hl-term" data-term="sepsis">sepsis</span>/menenjit açısından acildir; iyi görünüm güven vermez. <span class="hl hl-term" data-term="toksik gorunum">Toksik görünüm</span>, emmeme, <span class="hl hl-term" data-term="letarji">letarji</span>, <span class="hl hl-crit" data-term="apne">apne</span>, <span class="hl hl-term" data-term="takipne">takipne</span>, <span class="hl hl-crit" data-term="siyanoz">siyanoz</span>, <span class="hl hl-term" data-term="kapiller dolum">kapiller dolum</span> &gt;3 sn, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> veya <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> ağır hastalığı gösterir; bu bulgular yoksa bile kültür ve ampirik tedavi geciktirilmez.</li>
+<li><strong>Kriter / laboratuvar tuzağı:</strong> <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, <span class="hl hl-term" data-term="prokalsitonin" data-abbr="PCT = Prokalsitonin">prokalsitonin</span> ve normal lökosit sayısı <span class="hl hl-term" data-term="sepsis">sepsis</span>/menenjiti dışlamaz; bandemi, <span class="hl hl-term" data-term="notropeni">nötropeni</span>, <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat yüksekliği</span> veya yüksek <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> riski artırır. <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>; klinik olarak stabil bebekte, kültür alındıktan sonra ve antibiyotikten önce yapılmalı; instabil bebekte erken <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> ertelenir, <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> yine gecikmez. İdrar kateterle alınmalı, torba örneği yanıltıcıdır.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Maternal genital lezyon, vezikül, yükselen transaminaz, <span class="hl hl-crit" data-term="nobet">nöbet</span> veya <span class="hl hl-crit" data-term="apne">apne</span> varsa <span class="hl hl-term" data-term="hsv" data-abbr="HSV = Herpes Simplex Virus (Herpes Simpleks Virüsü)">HSV</span> düşün ve <span class="hl hl-drug" data-drug="asiklovir">asiklovir</span> ekle. <span class="hl hl-term" data-term="gbs" data-abbr="GBS = Guillain-Barré Syndrome (Guillain-Barré Sendromu)">GBS</span> geç başlangıç <span class="hl hl-term" data-term="sepsis">sepsisinde</span> maternal <span class="hl hl-term" data-term="gbs" data-abbr="GBS = Guillain-Barré Syndrome (Guillain-Barré Sendromu)">GBS</span> öyküsü olmayabilir. Doğum travması/sefalohematom <span class="hl hl-term" data-term="ates">ateşi</span> açıklayabilir ama <span class="hl hl-term" data-term="sepsis">sepsis</span> dışlamaz. Beslenme azlığı <span class="hl hl-term" data-term="ates">ateşsiz</span> <span class="hl hl-term" data-term="sepsis">sepsis</span> veya metabolik hastalığın (galaktozemi, <span class="hl hl-term" data-term="kah" data-abbr="KAH = Congenital Adrenal Hyperplasia (Konjenital Adrenal Hiperplazi)">KAH</span>) tek bulgusu olabilir.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Kültür (kan ×2, idrar, <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> öncesi) sonrası <span class="hl hl-drug" data-drug="ampisilin">ampisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">50 mg/kg</span> (menenjitte <span class="hl hl-dose" data-abbr="mg = miligram">100 mg/kg</span>) + <span class="hl hl-drug" data-drug="gentamisin">gentamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">4–5 mg/kg</span>; menenjit şüphesinde <span class="hl hl-drug" data-drug="sefotaksim">sefotaksim</span> <span class="hl hl-dose" data-abbr="mg = miligram">50 mg/kg</span> 8–12 saatte bir eklenir. <span class="hl hl-term" data-term="hsv" data-abbr="HSV = Herpes Simplex Virus (Herpes Simpleks Virüsü)">HSV</span> riskinde <span class="hl hl-drug" data-drug="asiklovir">asiklovir</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg/kg</span> 8 saatte bir. <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemide</span> %10 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> <span class="hl hl-dose" data-abbr="mL = mililitre">2 mL/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; <span class="hl hl-term" data-term="hipoperfuzyon">hipoperfüzyonda</span> %0,9 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">10–20 mL/kg</span>. <span class="hl hl-term" data-term="ates">Ateşe</span> <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">10–15 mg/kg</span>; <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> kontrendike.</li>
+<li><strong>İzlem / kötüleşme:</strong> Vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, perfüzyon, idrar çıkışı ve beslenme 1–2 saatte bir; glukoz, laktat, lökosit/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> ve kültür takip edilir. <span class="hl hl-crit" data-term="apne">Apne</span>, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, dolaşım bozukluğu, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="fontanel">fontanelde</span> bombeleşme veya beslenmenin bozulması <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> ve tekrar değerlendirme gerektirir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ol>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, <span class="hl hl-route" data-abbr="IV/IO = damar içi veya kemik içi">IV/IO</span>; <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukozu</span> bak, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemide</span> %10 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> <span class="hl hl-dose" data-abbr="mL = mililitre">2 mL/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> ver.</li>
+<li>Kan kültürü×2, idrar ve stabilse <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> al; ilk 1 saatte <span class="hl hl-drug" data-drug="ampisilin">ampisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">50 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (menenjit <span class="hl hl-dose" data-abbr="mg = miligram">100 mg/kg</span>) + <span class="hl hl-drug" data-drug="gentamisin">gentamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">4–5 mg/kg</span> <span class="hl hl-route" data-abbr="IV/IM = damar içi veya kas içi">IV/IM</span> başla; menenjit şüphesinde <span class="hl hl-drug" data-drug="sefotaksim">sefotaksim</span> <span class="hl hl-dose" data-abbr="mg = miligram">50 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8–12 saatte bir ekle.</li>
+<li><span class="hl hl-term" data-term="hsv" data-abbr="HSV = Herpes Simplex Virus (Herpes Simpleks Virüsü)">HSV</span> riski (maternal lezyon, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="apne">apne</span>, yükselen transaminaz) varsa <span class="hl hl-drug" data-drug="asiklovir">asiklovir</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir.</li>
+<li><span class="hl hl-term" data-term="hipoperfuzyon">Hipoperfüzyonda</span> %0,9 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">10–20 mL/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; dirençli şokta vazopressör ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li><span class="hl hl-term" data-term="ates">Ateşe</span> <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">10–15 mg/kg</span> <span class="hl hl-route" data-abbr="PO/IV = ağız yoluyla veya damar içi">PO/IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">60 mg/kg/gün</span>); <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> verme.<br><strong>Acilde izlem:</strong> <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, vital, perfüzyon, glukoz, beslenme ve idrar çıkışını 1–2 saatte bir izle; <span class="hl hl-crit" data-term="apne">apne</span>, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span> veya glukoz &lt;2,6 mmol/L&#39;de <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye yükselt. Sevk/taburcu: acilden taburcu yok; tüm yenidoğanlar pediatri/yenidoğan servisine, <span class="hl hl-crit" data-term="sok">şok</span>/<span class="hl hl-crit" data-term="apne">apne</span>/menenjitte <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye yatırılır.</li>
+</ol>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Genel stabilizasyon ve glukoz:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; monitör, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukoz</span> al, <span class="hl hl-route" data-abbr="IV/IO = damar içi veya kemik içi">IV/IO</span> yol <span class="hl hl-term" data-term="ac" data-abbr="AC = Alternating Current (Alternatif akım); AC grafi = Akciğer grafisi (Chest X-ray)">aç</span>. <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemide</span> (glukoz &lt;40–45 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL) %10 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> <span class="hl hl-dose" data-abbr="mL = mililitre">2 mL/kg</span> <span class="hl hl-route" data-abbr="IV/IO = damar içi veya kemik içi">IV/IO</span> yavaş it; 15–30 dk&#39;da glukozu tekrar ölç. Perfüzyon bozuksa %0,9 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">10–20 mL/kg</span> <span class="hl hl-route" data-abbr="IV/IO = damar içi veya kemik içi">IV/IO</span> 15–30 dk&#39;da; yanıt yoksa tekrarla, vazopressör ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye danış.</li>
+<li><strong>Kültür ve <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>:</strong> Kan kültürü ×2 ve idrar kültürünü antibiyotikten önce al. <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>; bebek oturur veya fetal pozisyonda, aseptik <span class="hl hl-term" data-term="cilt">cilt</span> hazırlığı, lokal anestezi, <span class="hl hl-term" data-term="l3" data-abbr="L3 = Third Lumbar Vertebra (Üçüncü Lomber Vertebra; bel omuru L3)">L3</span>–<span class="hl hl-term" data-term="l4" data-abbr="L4 = Fourth Lumbar Nerve Root (4. Lomber Sinir Kökü)">L4</span> veya <span class="hl hl-term" data-term="l4" data-abbr="L4 = Fourth Lumbar Nerve Root (4. Lomber Sinir Kökü)">L4</span>–<span class="hl hl-term" data-term="l5" data-abbr="L5 = Fifth Lumbar Nerve Root (5. Lomber Sinir Kökü)">L5</span> aralığı, dikkatli iğne girişi; <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> glukoz/protein/hücre/kültür/<span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span> gönder. Klinik stabil değilse <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>&#39;yi geciktirip antibiyotiği başla.</li>
+<li><strong>Ampirik <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>:</strong> <span class="hl hl-drug" data-drug="ampisilin">Ampisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">50 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (menenjitte <span class="hl hl-dose" data-abbr="mg = miligram">100 mg/kg</span>) + <span class="hl hl-drug" data-drug="gentamisin">gentamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">4–5 mg/kg</span> <span class="hl hl-route" data-abbr="IV/IM = damar içi veya kas içi">IV/IM</span> (yaşa göre aralık); menenjitte <span class="hl hl-drug" data-drug="sefotaksim">sefotaksim</span> <span class="hl hl-dose" data-abbr="mg = miligram">50 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8–12 saatte bir. İlk dozu kültürlerden hemen sonra, ilk 1 saat içinde ver.</li>
+<li><strong><span class="hl hl-term" data-term="hsv" data-abbr="HSV = Herpes Simplex Virus (Herpes Simpleks Virüsü)">HSV</span> tedavisi:</strong> Şüphede <span class="hl hl-drug" data-drug="asiklovir">asiklovir</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir; hidrasyon ve böbrek fonksiyonunu izle.</li>
+<li><strong><span class="hl hl-term" data-term="ates">Ateş</span> kontrolü:</strong> <span class="hl hl-drug" data-drug="parasetamol">Parasetamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">10–15 mg/kg</span> <span class="hl hl-route" data-abbr="PO/IV = ağız yoluyla veya damar içi">PO/IV</span> 4–6 saatte bir (max <span class="hl hl-dose" data-abbr="mg = miligram">60 mg/kg/gün</span>); <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> kullanma. Vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, glukoz, laktat ve idrar çıkışını izle.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="sepsis">Sepsis</span>/<span class="hl hl-crit" data-term="sok">şok</span>, menenjit, ventrikülit, <span class="hl hl-term" data-term="hsv" data-abbr="HSV = Herpes Simplex Virus (Herpes Simpleks Virüsü)">HSV</span> disseminasyonu, <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, <span class="hl hl-crit" data-term="apne">apne</span>, ölüm.</li>
+<li>Prognoz: erken antibiyotikle iyi; prematürite, <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-crit" data-term="apne">apne</span> ve menenjit kötüdür.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, perfüzyon, beslenme, idrar; glukoz, laktat, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, kültür takibi.</li>
+<li>Yatış: tüm yenidoğanlar.</li>
+<li>Taburcu: 24–48 sa <span class="hl hl-term" data-term="ates">ateşsiz</span>, iyi beslenen, kültürleri negatif ve stabilse.</li>
+<li>Konsültasyon: pediatri/yenidoğan,enfeksiyon; <span class="hl hl-crit" data-term="sok">şok</span>/<span class="hl hl-crit" data-term="apne">apne</span>/menenjitte <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acil/servis: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, <span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span> <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukoz</span>; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemide</span> %10 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> <span class="hl hl-dose" data-abbr="mL = mililitre">2 mL/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; kan kültürü×2, idrar tetkiki ve <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> ardından <span class="hl hl-drug" data-drug="ampisilin">ampisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">50 mg/kg</span> (menenjit <span class="hl hl-dose" data-abbr="mg = miligram">100 mg/kg</span>) + <span class="hl hl-drug" data-drug="gentamisin">gentamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">4–5 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; <span class="hl hl-term" data-term="hsv" data-abbr="HSV = Herpes Simplex Virus (Herpes Simpleks Virüsü)">HSV</span> riskinde <span class="hl hl-drug" data-drug="asiklovir">asiklovir</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg/kg</span> 8 saatte bir; <span class="hl hl-term" data-term="hipoperfuzyon">hipoperfüzyonda</span> %0,9 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">10–20 mL/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>.</li>
+<li>Yatış: ≤28 gün bebekte <span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span> <span class="hl hl-term" data-term="ates">ateş</span> ≥38,0°C veya <span class="hl hl-term" data-term="hipotermi">hipotermi</span> &lt;36,5°C; <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>, <span class="hl hl-crit" data-term="apne">apne</span>, emmeme, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, <span class="hl hl-term" data-term="kapiller dolum">kapiller dolum</span> &gt;3 sn, <span class="hl hl-term" data-term="fontanel">fontanel</span> bombeliği, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="lokopeni">lökopeni</span> veya <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="prokalsitonin" data-abbr="PCT = Prokalsitonin">prokalsitonin</span> yüksekliği.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-crit" data-term="apne">apne</span>, <span class="hl hl-dose" data-abbr="mL = mililitre">20 mL/kg</span> ×2 sıvıya rağmen <span class="hl hl-term" data-term="hipoperfuzyon">hipoperfüzyon</span>/<span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat &gt;4</span> mmol/L, mekanik ventilasyon ihtiyacı, status, <span class="hl hl-term" data-term="bilinc">bilinç</span> depresyonu, <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> %92–95, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> 100–160/dk, <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> 40–60/dk, <span class="hl hl-term" data-term="kapiller dolum">kapiller dolum</span> &lt;2 sn, glukoz &gt;2,6 mmol/L, idrar çıkışı &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">1 mL/kg/saat</span>, laktat &lt;2 mmol/L; vital ve glukoz 1–2 saatte bir.</li>
+<li>Kritik değerler: <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, <span class="hl hl-crit" data-term="apne">apne</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, glukoz &lt;2,6 mmol/L, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat &gt;4</span> mmol/L, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span> &gt;2 veya trombosit &lt;50.000 → acil müdahale/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; pediatri/yenidoğan ve enfeksiyon konsültasyonu.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: en az 24–48 saat <span class="hl hl-term" data-term="ates">ateşsiz</span> (&lt;37,5°C), iyi beslenen, vital stabil, 48–72 saatte kültür negatifliği ve güvenilir refakatçi; kültür beklenirken taburcu etme.</li>
+<li>Reçete: <span class="hl hl-term" data-term="ates">ateşe</span> <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">10–15 mg/kg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 6–8 saatte bir (max <span class="hl hl-dose" data-abbr="mg = miligram">60 mg/kg/gün</span>); <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> verme; <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> süresi kültür ve odak sonucuna göre belirlenir.</li>
+<li>Kontrol: 24 saat içinde yenidoğan/pediatri muayenesi.</li>
+<li>Ebeveyn eğitimi: <span class="hl hl-term" data-term="ates">ateş</span> ≥38,0°C, emmeme, uykuya eğilim, <span class="hl hl-crit" data-term="apne">apne</span>/morarma, <span class="hl hl-term" data-term="sarilik">sarılık</span> artışı veya <span class="hl hl-term" data-term="nobet">nöbette</span> acile başvurma; ilaç dozunu kilo ile hesaplama, gereksiz ilaçtan kaçınma.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="kat-pediatri.html"><small>← Kategori</small><span>Pediatrik Aciller</span></a><a class="pg next" href="h-atesli_cocuk.html"><small>Sonraki →</small><span>Ateşli Çocuk (3-36 Ay)</span></a></nav>
+  <p class="back-cat"><a href="kat-pediatri.html">← Pediatrik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

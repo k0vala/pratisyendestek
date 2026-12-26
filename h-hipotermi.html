@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hipotermi • Acil Hekimliği</title>
+<meta name="description" content="Hipotermi: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#15803d">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-cevresel.html">Çevresel Aciller</a><span>/</span><span>Hipotermi</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-cevresel.html" style="--cat:#15803d"><span>🌡️</span>Çevresel Aciller</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Hipotermi</h1>
+      <p class="d-aka">Vücut sıcaklığı &lt;35°C; kazara hipotermi; soğuk çarpması</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Titreme kaybı, <span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>/aritmi ve &lt;28°C: ısıtılana kadar ölü sayma, nazik hareket, <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span> + aktif <span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">iç</span> ısıtma.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Merkezî vücut sıcaklığı &lt;35°C; hafif 32–35°C, orta 28–32°C, ağır &lt;28°C. Soğuk maruziyeti, hipotiroidi, <span class="hl hl-term" data-term="sepsis">sepsis</span>, ilaç/alkol ve yaşlı/evsiz hasta risklidir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Hafif: titreme, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="hipertansiyon">hipertansiyon</span>, apati, <span class="hl hl-term" data-term="ataksi">ataksi</span>.</li>
+<li>Orta: titreme kaybı, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, hipoventilasyon, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>.</li>
+<li>Ağır: <span class="hl hl-crit" data-term="koma">koma</span>, <span class="hl hl-crit" data-term="apne">apne</span>, <span class="hl hl-term" data-term="arefleksi">arefleksi</span>, <span class="hl hl-term" data-term="vf" data-abbr="VF = Ventriküler Fibrilasyon (düzensiz ölümcül ritim)">VF</span>/asyistol; ölü görünüm.</li>
+<li><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>: Osborn dalgası, uzun <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span>, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>; <span class="hl hl-term" data-term="ileus">ileus</span>, pankreatit olabilir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Soğukta kalma süresi, ıslak giysi, rüzgar, suya düşme; alkol/uyuşturucu, sedatif.</li>
+<li>Yaşlı/yenidoğan/evsiz, yetersiz ısınma, hipotiroidi, adrenal yetmezlik, <span class="hl hl-term" data-term="sepsis">sepsis</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>.</li>
+<li><span class="hl hl-drug" data-drug="beta blokor">Beta blokör</span>, <span class="hl hl-drug" data-drug="antipsikotik">antipsikotik</span>, <span class="hl hl-drug" data-drug="opioid">opioid</span>; diabetes, malnütrisyon.</li>
+<li><span class="hl hl-term" data-term="bilinc">Bilinç</span> durumu, eşlik eden travma/<span class="hl hl-term" data-term="bogulma">boğulma</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="bilinc">Bilinç</span>, titreme; <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="bradipne">bradipne</span>; merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> (özofageal/<span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span>).</li>
+<li>Soğuk, soluk/siyanotik <span class="hl hl-term" data-term="cilt">cilt</span>; eşlik eden <span class="hl hl-term" data-term="donma">donma</span>; kornea refleksi, <span class="hl hl-term" data-term="pupiller">pupiller</span>.</li>
+<li>Aritmi, hipoventilasyon, <span class="hl hl-term" data-term="raller">raller</span>.</li>
+<li><span class="hl hl-term" data-term="ileus">İleus</span>, pankreatit; refleksler, <span class="hl hl-term" data-term="ataksi">ataksi</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="sepsis">Sepsis</span>/hipotiroidi <span class="hl hl-term" data-term="koma">koması</span>/adrenal yetmezlik: <span class="hl hl-term" data-term="hipotermi">hipotermi</span> + <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="ates">ateş</span> yok; <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>/kortizol.</li>
+<li><span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span>: glukoz düşük, düzelir.</li>
+<li>İlaç/alkol intoksikasyonu: toksikoloji, <span class="hl hl-crit">solunum depresyonu</span>.</li>
+<li>Kafa travması/inme: fokal bulgu, <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>.</li>
+<li>Ölü görünen <span class="hl hl-term" data-term="hipotermi">hipotermik</span> hasta: ölüm kararı için ısıtma gerekir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: kan gazı (<span class="hl hl-term" data-term="sicaklik">sıcaklık</span> düzeltmeli), elektrolit (<span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>), glukoz, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/kreatinin, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, amilaz/lipaz, koagülasyon, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, kortizol, toksikoloji, laktat; <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, göğüs grafisi.<br>Beklenen: <span class="hl hl-term" data-term="metabolik asidoz">metabolik asidoz</span>, <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-term" data-term="koagulopati">koagülopati</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliği; <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, Osborn dalgası, uzun <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span>.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Kan gazı (sıcaklığa göre düzeltilmiş):</strong> <span class="hl hl-term" data-term="metabolik asidoz">Metabolik asidoz</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span> ve <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span> değerlendirilir; <span class="hl hl-crit" data-term="laktat yuksekligi">laktat yüksekliği</span> <span class="hl hl-term" data-term="hipoperfuzyon">hipoperfüzyon</span>/titreme kaybını gösterir ve resüsitasyon yanıtı izlenir.</li>
+<li><strong>Elektrolit (<span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>), glukoz, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/kreatinin:</strong> <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span> ve <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> düzeltilir; <span class="hl hl-crit">K &gt;6,5</span> mEq/L veya <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliğinde acil tedavi (kalsiyum, <span class="hl hl-drug" data-drug="insulin">insülin</span>-glikoz) yapılır; <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> ve kreatinin <span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyoliz</span>/<span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> açısından izlenir.</li>
+<li><strong><span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, kortizol:</strong> <span class="hl hl-term" data-term="hipotermi">Hipotermiye</span> eşlik eden hipotiroidi <span class="hl hl-term" data-term="koma">koması</span> ve adrenal yetmezliği araştırılır; <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> + <span class="hl hl-term" data-term="ates">ateşsizlikte</span> istenir ve tedaviyi değiştirir.</li>
+<li><strong>Koagülasyon, amilaz/lipaz, toksikoloji:</strong> Soğukta <span class="hl hl-term" data-term="koagulopati">koagülopati</span> (enzim yavaşlaması), pankreatit ve alkol/ilaç intoksikasyonu değerlendirilir.</li>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve göğüs grafisi:</strong> <span class="hl hl-term" data-term="bradikardi">Bradikardi</span>, uzun <span class="hl hl-term" data-term="pr" data-abbr="PR = PR aralığı (EKG'de P dalgası başından QRS başına kadar süre)">PR</span>/<span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span> ve Osborn (J) dalgası görülür; <span class="hl hl-term" data-term="vf" data-abbr="VF = Ventriküler Fibrilasyon (düzensiz ölümcül ritim)">VF</span> riski nedeniyle monitör. &lt;28°C veya arrestte ısıtılarak <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span>/<span class="hl hl-term" data-term="ecmo" data-abbr="ECMO = Extracorporeal Membrane Oxygenation (Ekstrakorporeal Membran Oksijenasyonu)">ECMO</span> değerlendirilir; mutlak ölüm kararı ısıtma öncesi verilmez.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik: merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> &lt;35°C (özofageal/<span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span>; timpanik yaklaşık). Ağır: &lt;28°C veya <span class="hl hl-crit" data-term="kardiyak arrest" data-abbr="Arrest = Kardiyak arrest (kalbin durması)">kardiyak arrest</span>/refrakter aritmi. Evreleme <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> ile nörolojik ve kardiyak bulgulara göre.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> Merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> &lt;35°C; hafif 32–35°C (titreme, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, hafif <span class="hl hl-crit" data-term="bilinc bulanikligi">bilinç bulanıklığı</span>), orta 28–32°C (titreme kaybı, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, hipoventilasyon, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>), ağır &lt;28°C (<span class="hl hl-crit" data-term="koma">koma</span>, <span class="hl hl-crit" data-term="apne">apne</span>, <span class="hl hl-term" data-term="arefleksi">arefleksi</span>, <span class="hl hl-term" data-term="vf" data-abbr="VF = Ventriküler Fibrilasyon (düzensiz ölümcül ritim)">VF</span>/asyistol). <span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>, refrakter aritmi, <span class="hl hl-crit" data-term="apne">apne</span>, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüşü</span> ve &lt;28°C ağır/kritiktir. Hafif <span class="hl hl-term" data-term="hipotermi">hipotermide</span> <span class="hl hl-term" data-term="bilinc">bilinci</span> açık ve yutabilen hasta kararlıdır.</li>
+<li><strong>Kriter / skor ayrıntısı:</strong> Merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> özofageal/<span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span> ölçülür; timpanik yaklaşıktır, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span>/aksiller güvenilmez. <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de Osborn (J) dalgası, uzun <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span>, <span class="hl hl-term" data-term="pr uzamasi" data-abbr="PR = P dalgası başından QRS başına kadar süre (&gt;200 ms uzamış)">PR uzaması</span> ve <span class="hl hl-term" data-term="bradikardi">bradikardi</span> görülür; <span class="hl hl-term" data-term="vf" data-abbr="VF = Ventriküler Fibrilasyon (düzensiz ölümcül ritim)">VF</span> riski girişim ve taşıma ile artar. Kan gazı <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> düzeltmeli yorumlanır. Ayırıcıda hipotiroidi <span class="hl hl-term" data-term="koma">koması</span> (<span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>), adrenal yetmezlik (kortizol), <span class="hl hl-term" data-term="sepsis">sepsis</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> ve ilaç intoksikasyonu araştırılır.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span> (glukoz düşük, düzelir), kafa travması/inme (fokal bulgu, <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>), <span class="hl hl-term" data-term="sepsis">sepsis</span>/hipotiroidi (<span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="ates">ateş</span> yok) ve alkol/<span class="hl hl-drug" data-drug="opioid">opioid</span>/sedatif intoksikasyonu (<span class="hl hl-crit">solunum depresyonu</span>, toksikoloji). Ölü görünen <span class="hl hl-term" data-term="hipotermi">hipotermik</span> hasta ısıtılmadan ölü sayılmaz; kornea refleksi ve <span class="hl hl-term" data-term="pupiller">pupiller</span> yanıltıcı olabilir.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Nazik taşıma (<span class="hl hl-term" data-term="vf" data-abbr="VF = Ventriküler Fibrilasyon (düzensiz ölümcül ritim)">VF</span> riski), monitör, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>. Arrestte <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span> + <span class="hl hl-term" data-term="aktif isitma">aktif ısıtma</span>; <span class="hl hl-term" data-term="defibrilasyon">defibrilasyonu</span> bir kez dene, soğukta ilaçlar etkisiz olabilir; <span class="hl hl-term" data-term="ecmo" data-abbr="ECMO = Extracorporeal Membrane Oxygenation (Ekstrakorporeal Membran Oksijenasyonu)">ECMO</span>/bypass değerlendirilir. Hafif: pasif dış ısıtma ve sıcak içecek (<span class="hl hl-term" data-term="bilinc">bilinç</span> açık ve yutabiliyorsa), alkol verilmez. Orta/ağır: ısıtıcı battaniye, 40–42°C <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı, ısıtılmış nemli <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, mesane/göğüs lavajı; <span class="hl hl-term" data-term="bradikardi">bradikardiye</span> atropinin etkisi değişkendir. <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span> ve hipotiroidi düzeltilir.</li>
+<li><strong>İzlem / kötüleşme:</strong> Merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> seri (dış ısıtma 0,5–1°C/saat, hedef 36–37°C), vital, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, kan gazı, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, glukoz ve idrar izlenir. Yeniden ısıtma sırasında <span class="hl hl-term" data-term="vf" data-abbr="VF = Ventriküler Fibrilasyon (düzensiz ölümcül ritim)">VF</span> veya <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> (rewarming shock) gelişebilir; monitörde tutulur. Orta/ağır <span class="hl hl-term" data-term="hipotermi">hipotermi</span>, <span class="hl hl-crit">bilinç değişikliği</span>, aritmi ve <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> gerektirir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; nazik taşı (<span class="hl hl-term" data-term="vf" data-abbr="VF = Ventriküler Fibrilasyon (düzensiz ölümcül ritim)">VF</span> riski), monitör, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; gerekiyorsa <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span>. Merkezî sıcaklığı özofageal/<span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span> ölç.</li>
+<li><span class="hl hl-term" data-term="hipotermi">Hipotermik</span> arrestte ısıtılmadan ölü sayma: <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span> + <span class="hl hl-term" data-term="aktif isitma">aktif ısıtma</span>, <span class="hl hl-term" data-term="defibrilasyon">defibrilasyonu</span> bir kez dene, ilaçlar etkisiz olabilir; <span class="hl hl-term" data-term="ecmo" data-abbr="ECMO = Extracorporeal Membrane Oxygenation (Ekstrakorporeal Membran Oksijenasyonu)">ECMO</span>/bypass merkezini değerlendir.</li>
+<li>Hafif (32–35°C): pasif dış ısıtma, sıcak ortam, battaniye; <span class="hl hl-term" data-term="bilinc">bilinç</span> açık ve yutabiliyorsa sıcak içecek, alkol yok.</li>
+<li>Orta/ağır (&lt;32°C): ısıtıcı battaniye, 40–42°C <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı, ısıtılmış nemli <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, mesane/göğüs lavajı. <span class="hl hl-term" data-term="bradikardi">Bradikardide</span> <span class="hl hl-drug" data-drug="atropin">atropin</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,5–1 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (etki değişken), vazopresör; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>/hipotiroidiyi düzelt.</li>
+<li><strong>Acilde izlem:</strong> Merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> sürekli (hedef 36–37°C), vital, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, kan gazı, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, glukoz ve idrar; yeniden ısıtma sırasında <span class="hl hl-term" data-term="vf" data-abbr="VF = Ventriküler Fibrilasyon (düzensiz ölümcül ritim)">VF</span>/<span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> gelişebilir. <span class="hl hl-term" data-term="sicaklik">Sıcaklık</span>&lt;28°C, <span class="hl hl-crit">K&gt;7</span>, <span class="hl hl-term" data-term="vf" data-abbr="VF = Ventriküler Fibrilasyon (düzensiz ölümcül ritim)">VF</span>/asistol, <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP&lt;90</span>, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS≤8</span> → aktif <span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">iç</span> ısıtma/<span class="hl hl-term" data-term="ecmo" data-abbr="ECMO = Extracorporeal Membrane Oxygenation (Ekstrakorporeal Membran Oksijenasyonu)">ECMO</span>/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Sevk/taburcu: hafif <span class="hl hl-term" data-term="hipotermi">hipotermi</span>, <span class="hl hl-term" data-term="sicaklik">sıcaklık</span>&gt;35°C ve vital/mental normal ise taburcu; orta/ağır veya <span class="hl hl-crit">bilinç değişikliği</span>, aritmi, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> → yatış/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>İlk yaklaşım:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; nazik taşıma (<span class="hl hl-term" data-term="vf" data-abbr="VF = Ventriküler Fibrilasyon (düzensiz ölümcül ritim)">VF</span> riski), monitör, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; gerekiyorsa <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span>. Merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> özofageal/<span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span> ölçülür.</li>
+<li><strong><span class="hl hl-term" data-term="hipotermi">Hipotermik</span> arrest:</strong> Isıtılmadan ölü sayılmaz; <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span> + aktif <span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">iç</span>/dış ısıtma başlanır, <span class="hl hl-term" data-term="defibrilasyon">defibrilasyon</span> bir kez denenir, ilaç etkisi azdır; <span class="hl hl-term" data-term="ecmo" data-abbr="ECMO = Extracorporeal Membrane Oxygenation (Ekstrakorporeal Membran Oksijenasyonu)">ECMO</span>/bypass merkezi değerlendirilir.</li>
+<li><strong>Hafif (32–35°C):</strong> Pasif dış ısıtma, sıcak ortam, battaniye; <span class="hl hl-term" data-term="bilinc">bilinç</span> açık ve yutabiliyorsa sıcak içecek; alkol verilmez.</li>
+<li><strong>Orta/ağır:</strong> Isıtıcı battaniye, 40–42°C <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı, ısıtılmış nemli <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, mesane/göğüs lavajı; derin <span class="hl hl-term" data-term="hipotermi">hipotermide</span> <span class="hl hl-term" data-term="ecmo" data-abbr="ECMO = Extracorporeal Membrane Oxygenation (Ekstrakorporeal Membran Oksijenasyonu)">ECMO</span>. Isıtma sırasında <span class="hl hl-term" data-term="vf" data-abbr="VF = Ventriküler Fibrilasyon (düzensiz ölümcül ritim)">VF</span> gelişebilir, monitörde izlenir.</li>
+<li><strong>İlaç ve ek:</strong> <span class="hl hl-term" data-term="bradikardi">Bradikardide</span> <span class="hl hl-drug" data-drug="atropin">atropin</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,5–1 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (etki değişken), vazopresör; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, hipotiroidi ve adrenal yetmezlik düzeltilir; eşlik eden travma/<span class="hl hl-term" data-term="bogulma">boğulma</span> tedavi edilir.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-crit" data-term="kardiyak arrest" data-abbr="Arrest = Kardiyak arrest (kalbin durması)">Kardiyak arrest</span>/<span class="hl hl-term" data-term="vf" data-abbr="VF = Ventriküler Fibrilasyon (düzensiz ölümcül ritim)">VF</span>, aritmi, <span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyoliz</span>, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, pankreatit, <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, aspirasyon, <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>; <span class="hl hl-term" data-term="donma">donma</span>; yeniden ısıtma <span class="hl hl-term" data-term="hipotansiyon">hipotansiyonu</span>.<br>Prognoz: <span class="hl hl-term" data-term="sicaklik">sıcaklık</span>, arrest süresi ve altta yatan hastalık belirleyici; <span class="hl hl-term" data-term="hipotermi">hipotermik</span> arrestte <span class="hl hl-term" data-term="ecmo" data-abbr="ECMO = Extracorporeal Membrane Oxygenation (Ekstrakorporeal Membran Oksijenasyonu)">ECMO</span> ile şans var, normotermik arrest kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> seri (dış ısıtma 0,5–1°C/saat; hedef 36–37°C), vital, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, kan gazı, elektrolit, glukoz, idrar.</li>
+<li>Isıtma sırasında <span class="hl hl-term" data-term="vf" data-abbr="VF = Ventriküler Fibrilasyon (düzensiz ölümcül ritim)">VF</span> gelişebilir; monitörde tut.</li>
+<li>Yatış: orta/ağır <span class="hl hl-term" data-term="hipotermi">hipotermi</span>, <span class="hl hl-crit">bilinç değişikliği</span>, aritmi, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, ciddi ek hastalık.</li>
+<li>Taburcu: hafif, vital ve mental durum normal; ısınma ve risk eğitimi.</li>
+<li>Konsültasyon: <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, kardiyoloji/<span class="hl hl-term" data-term="ecmo" data-abbr="ECMO = Extracorporeal Membrane Oxygenation (Ekstrakorporeal Membran Oksijenasyonu)">ECMO</span> merkezi (ağır/arrest), endokrinoloji.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, nazik taşıma, monitör, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>; merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> (özofageal/<span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span>) sürekli; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, adrenal yetmezlik, hipotiroidi ve <span class="hl hl-term" data-term="sepsis">sepsis</span> araştır.</li>
+<li>Evre: hafif 32–35°C, orta 28–32°C, ağır &lt;28°C; arrest veya refrakter aritmi ağır kabul edilir.</li>
+<li>Isıtma: hafif pasif dış; orta/ağırda aktif <span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">iç</span> ısıtma (40–42°C <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı, ısıtılmış nemli <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, mesane/göğüs lavajı); hedef 36–37°C, dış ısıtma hızı 0,5–1°C/saat; aşırı hızlı yeniden ısıtma aritmi riski taşır.</li>
+<li>Arrest: ısıtılana kadar ölü sayma; <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span> + <span class="hl hl-term" data-term="aktif isitma">aktif ısıtma</span>, <span class="hl hl-term" data-term="defibrilasyon">defibrilasyonu</span> bir kez dene, <span class="hl hl-term" data-term="ecmo" data-abbr="ECMO = Extracorporeal Membrane Oxygenation (Ekstrakorporeal Membran Oksijenasyonu)">ECMO</span>/bypass merkezine değerlendir; &lt;28°C&#39;de ilaçlar etkisiz olabilir.</li>
+<li>Yatış/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: orta/ağır <span class="hl hl-term" data-term="hipotermi">hipotermi</span>, <span class="hl hl-crit">bilinç değişikliği</span>, aritmi, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-crit">K &gt;6</span>–7 mEq/L, ciddi komorbidite; <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: &lt;28°C, arrest, kardiyak instabilite, <span class="hl hl-term" data-term="ecmo" data-abbr="ECMO = Extracorporeal Membrane Oxygenation (Ekstrakorporeal Membran Oksijenasyonu)">ECMO</span> endikasyonu, refrakter <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>.</li>
+<li>Kritik: <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> &lt;28°C, <span class="hl hl-crit">K &gt;7</span> mEq/L, <span class="hl hl-term" data-term="vf" data-abbr="VF = Ventriküler Fibrilasyon (düzensiz ölümcül ritim)">VF</span>/asyistol, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span>, <span class="hl hl-term" data-term="ph" data-abbr="pH = Potential of Hydrogen (asitlik-bazlık göstergesi)">pH</span> &lt;7,1 → aktif <span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">iç</span> ısıtma/<span class="hl hl-term" data-term="ecmo" data-abbr="ECMO = Extracorporeal Membrane Oxygenation (Ekstrakorporeal Membran Oksijenasyonu)">ECMO</span>.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> 36–37°C, <span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span> ≥65, idrar &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> 3,5–5,0, glukoz 100–180, laktat düşüşü. Konsültasyon: <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, kardiyoloji/<span class="hl hl-term" data-term="ecmo" data-abbr="ECMO = Extracorporeal Membrane Oxygenation (Ekstrakorporeal Membran Oksijenasyonu)">ECMO</span> merkezi, endokrinoloji.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: hafif <span class="hl hl-term" data-term="hipotermi">hipotermi</span> (≥32°C), <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> &gt;35°C ve 24 saat stabil, vital ve mental durum normal, oral alım iyi, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> yok, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> normal, sosyal destek mevcut.</li>
+<li>Reçete: özel reçete gerekmez; hipotiroidi veya sedatif/alkol kullanımı varsa düzenle; tetikleyici ilaçları gözden geçir.</li>
+<li>Isınma/eğitim: sıcak giysi, ıslak giysiyi değiştirme, sıcak içecek, güvenli ev ısınması, karbonmonoksit riski; evsiz/yaşlı hasta için sosyal yönlendirme.</li>
+<li>Kontrol: 24–48 saatte; hipotiroidi, <span class="hl hl-term" data-term="sepsis">sepsis</span>, ilaç ve beslenme açısından tetkik tekrarı.</li>
+<li>Geri dönüş: titreme kaybı, <span class="hl hl-crit" data-term="bilinc bulanikligi">bilinç bulanıklığı</span>, <span class="hl hl-term" data-term="carpinti">çarpıntı</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, uyuşma, idrar azalması → acil.</li>
+<li>Kısıt: alkol yok, soğukta uzun süre kalmama; yaşlı/çocuk/evsiz hastada sosyal değerlendirme.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="kat-cevresel.html"><small>← Kategori</small><span>Çevresel Aciller</span></a><a class="pg next" href="h-donma.html"><small>Sonraki →</small><span>Donma</span></a></nav>
+  <p class="back-cat"><a href="kat-cevresel.html">← Çevresel Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hematüri • Acil Hekimliği</title>
+<meta name="description" content="Hematüri: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#0e7490">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-renal.html">Renal ve Ürolojik Aciller</a><span>/</span><span>Hematüri</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-renal.html" style="--cat:#0e7490"><span>💧</span>Renal ve Ürolojik Aciller</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Hematüri</h1>
+      <p class="d-aka">İdrarda kan; gros hematüri; mikroskobik hematüri</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Pıhtıya bağlı retansiyon, hemodinamik bozulma veya <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> kaynaklı <span class="hl hl-crit">masif kanama</span>: büyük kateter + sürekli irrigasyon, resüsitasyon, acil üroloji.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>İdrarda eritrosit: gros veya mikroskobik (&gt;3 eritrosit/<span class="hl hl-term" data-term="bhp" data-abbr="BHP = High-Power Field (büyük büyütme alanı; HPF)">BHP</span>). Erişkinde gros <span class="hl hl-term" data-term="hematuri">hematüri</span> ürolojik malignite açısından araştırılır.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Pembe, kırmızı veya koyu renkli idrar; pıhtı, <span class="hl hl-term" data-term="dizuri">dizüri</span>, yan/<span class="hl hl-term" data-term="bel agrisi">bel ağrısı</span>.</li>
+<li>Masif kanamada <span class="hl hl-term" data-term="anemi">anemi</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, pıhtı retansiyonu.</li>
+<li>Glomerüler kaynakta çay renkli idrar, <span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="hipertansiyon">hipertansiyon</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Sigara, mesleki maruziyet, yaş &gt;40, önceki ürolojik kanser.</li>
+<li><span class="hl hl-drug" data-drug="antikoagulan">Antikoagülan</span>/<span class="hl hl-drug" data-drug="antiplatelet">antiplatelet</span>, <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>; travma, kateter, girişim; taş, İYE.</li>
+<li>Nefrit: yakın boğaz/deri enfeksiyonu, <span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="ht" data-abbr="HT = Hypertension (Hipertansiyon / Yüksek Kan Basıncı)">HT</span>; kilo kaybı, gece <span class="hl hl-term" data-term="terleme">terlemesi</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Vital: <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>; <span class="hl hl-term" data-term="ates">ateş</span> (İYE).</li>
+<li>Suprapubik <span class="hl hl-term" data-term="glob">glob</span> (pıhtı retansiyonu), <span class="hl hl-term" data-term="cva hassasiyeti" data-abbr="CVA = Kostovertebral açı hassasiyeti (böbrek) / serebrovasküler olay">CVA hassasiyeti</span>, <span class="hl hl-term" data-term="kitle">kitle</span>; genital muayene.</li>
+<li><span class="hl hl-term" data-term="odem">Ödem</span>, <span class="hl hl-term" data-term="ht" data-abbr="HT = Hypertension (Hipertansiyon / Yüksek Kan Basıncı)">HT</span>, <span class="hl hl-term" data-term="dokuntu">döküntü</span>, eklem bulgusu (glomerüler/vaskülit).</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İYE: <span class="hl hl-term" data-term="dizuri">dizüri</span>, sıkışma, piyüri.</li>
+<li>Taş: kolik <span class="hl hl-term" data-term="agri">ağrı</span>, görüntülemede taş.</li>
+<li>Ürolojik malignite: sigara, yaş &gt;40, <span class="hl hl-term" data-term="agri">ağrısız</span> gros <span class="hl hl-term" data-term="hematuri">hematüri</span>.</li>
+<li><span class="hl hl-term" data-term="bph" data-abbr="BPH = Benign Prostatic Hyperplasia (İyi Huylu Prostat Büyümesi)">BPH</span>: obstrüktif semptomlar, prostat büyüklüğü.</li>
+<li>Glomerülonefrit: çay renkli idrar, eritrosit silendiri, <span class="hl hl-term" data-term="proteinuri">proteinüri</span>, <span class="hl hl-term" data-term="odem">ödem</span>/<span class="hl hl-term" data-term="ht" data-abbr="HT = Hypertension (Hipertansiyon / Yüksek Kan Basıncı)">HT</span>.</li>
+<li>Pigmentüri (<span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyoliz</span>, hemoliz, <span class="hl hl-drug" data-drug="rifampisin">rifampisin</span>, pancar): eritrosit yok.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: tam idrar (mikroskopi, silendir, protein), idrar kültürü, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>, koagülasyon; renal/mesane <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>, kontrastsız <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>; gros <span class="hl hl-term" data-term="hematuri">hematüride</span> sistoskopi.</li>
+<li>Beklenen: <span class="hl hl-term" data-term="hematuri">hematüri</span>; glomerüler şüphede protein, <span class="hl hl-term" data-term="c3" data-abbr="C3 = Complement Component 3 (Kompleman Bileşeni 3)">C3</span>/<span class="hl hl-term" data-term="c4" data-abbr="C4 = Complement Component 4 (Kompleman 4)">C4</span>, <span class="hl hl-term" data-term="aso" data-abbr="ASO = Antistreptolysin O (Anti-Streptolizin O)">ASO</span>, <span class="hl hl-term" data-term="ana" data-abbr="ANA = Antinuclear Antibody (Antinükleer Antikor)">ANA</span>; görüntülemede taş/<span class="hl hl-term" data-term="kitle">kitle</span>.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Tam idrar ve mikroskopi:</strong> &gt;3 eritrosit/<span class="hl hl-term" data-term="bhp" data-abbr="BHP = High-Power Field (büyük büyütme alanı; HPF)">BHP</span> mikroskobik <span class="hl hl-term" data-term="hematuri">hematüridir</span>; eritrosit silendiri ve <span class="hl hl-term" data-term="proteinuri">proteinüri</span> glomerülonefriti, piyüri/nitrit İYE&#39;yi gösterir; pigmentüri (<span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyoliz</span>/hemoliz) eritrositsizdir.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span> ve koagülasyon:</strong> <span class="hl hl-term" data-term="anemi">Anemi</span> ve hemodinamik etkilenmeyi, böbrek yetmezliğini ortaya koyar; <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>/<span class="hl hl-term" data-term="aptt uzamasi">aPTT uzaması</span> <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> kaynaklı kanamayı ve düzeltme gereğini gösterir.</li>
+<li><strong>İdrar kültürü:</strong> Üreme varlığı <span class="hl hl-term" data-term="hematuri">hematüri</span> etyolojisini yönlendirir; üreme varsa tedavi sonrası <span class="hl hl-term" data-term="hematuri">hematüri</span> tekrar değerlendirilir.</li>
+<li><strong>Görüntüleme (<span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>, kontrastsız <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>):</strong> Taş, <span class="hl hl-term" data-term="kitle">kitle</span> veya hidronefrozu araştırır; gros <span class="hl hl-term" data-term="hematuri">hematüri</span>, &gt;40 yaş veya sigara öyküsünde sistoskopi zorunludur.</li>
+<li><strong>Glomerüler testler (protein, <span class="hl hl-term" data-term="c3" data-abbr="C3 = Complement Component 3 (Kompleman Bileşeni 3)">C3</span>/<span class="hl hl-term" data-term="c4" data-abbr="C4 = Complement Component 4 (Kompleman 4)">C4</span>, <span class="hl hl-term" data-term="aso" data-abbr="ASO = Antistreptolysin O (Anti-Streptolizin O)">ASO</span>, <span class="hl hl-term" data-term="ana" data-abbr="ANA = Antinuclear Antibody (Antinükleer Antikor)">ANA</span>):</strong> Eritrosit silendiri veya çay renkli idrarda nefritik sendromu araştırır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik: idrarda &gt;3 eritrosit/<span class="hl hl-term" data-term="bhp" data-abbr="BHP = High-Power Field (büyük büyütme alanı; HPF)">BHP</span> veya gros <span class="hl hl-term" data-term="hematuri">hematüri</span>. Masif/instabil hastada tedavi önceliklidir; neden görüntüleme + sistoskopiyle araştırılır.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> <span class="hl hl-crit">Masif kanama</span>, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> düşüşü, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, pıhtıya bağlı retansiyon (<span class="hl hl-term" data-term="glob">glob</span>, <span class="hl hl-term" data-term="agri">ağrı</span>) veya <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> doz aşımı kararsızdır; 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, kan grubu/çapraz, resüsitasyon ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> değerlendirmesi gerekir. Hafif/orta gros veya mikroskobik <span class="hl hl-term" data-term="hematuri">hematüri</span>, vital stabil, pıhtı yok ve idrar çıkışı korunmuşsa kararlı kabul edilir; ayaktan üroloji değerlendirmesi planlanır.</li>
+<li><strong>Kriter / laboratuvar ayrıntısı:</strong> Mikroskobik <span class="hl hl-term" data-term="hematuri">hematüri</span> &gt;3 eritrosit/<span class="hl hl-term" data-term="bhp" data-abbr="BHP = High-Power Field (büyük büyütme alanı; HPF)">BHP</span>&#39;dir. Mikroskopide eritrosit silendiri glomerüler kaynağı gösterir; <span class="hl hl-term" data-term="proteinuri">proteinüri</span>, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> ve diferansiyel idrar değerlendirilir. Gros <span class="hl hl-term" data-term="hematuri">hematüri</span> her yaşta, özellikle &gt;40 yaş ve sigara içenlerde ürolojik malignite açısından sistoskopi ve görüntüleme gerektirir. Kontrastsız <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> taş/tümör arar; <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> böbrek/mesane değerlendirir. <span class="hl hl-drug" data-drug="antikoagulan">Antikoagülan</span> kullanan hastada <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>/<span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span> bakılır. Pigmentüri (<span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyoliz</span>, hemoliz, <span class="hl hl-drug" data-drug="rifampisin">rifampisin</span>, pancar) idrar dipstickinde yalancı pozitif olabilir; mikroskopide eritrosit yoktur.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Glomerüler kaynakta çay renkli idrar, eritrosit silendiri, <span class="hl hl-term" data-term="proteinuri">proteinüri</span>, <span class="hl hl-term" data-term="odem">ödem</span> ve <span class="hl hl-term" data-term="hipertansiyon">hipertansiyon</span> vardır. İYE <span class="hl hl-term" data-term="dizuri">dizüri</span>, sıklık ve piyüri verir; taş kolik <span class="hl hl-term" data-term="agri">ağrı</span> ve görüntüleme bulgusuyla gelir; <span class="hl hl-term" data-term="bph" data-abbr="BPH = Benign Prostatic Hyperplasia (İyi Huylu Prostat Büyümesi)">BPH</span> obstrüktif semptomlarla birliktedir. <span class="hl hl-term" data-term="agri">Ağrısız</span> gros <span class="hl hl-term" data-term="hematuri">hematüri</span> maligniteyi güçlü düşündürür. Travma, kateter ve girişim öyküsü ara; kadında <span class="hl hl-term" data-term="vajinal kanama">vajinal kanamayı</span> dışla.</li>
+<li><strong>Tedavi ayrıntıları:</strong> <span class="hl hl-drug" data-drug="antikoagulan">Antikoagülan</span>/antiplateleti kes; ciddi kanamada protamin, 4-faktör protrombin kompleksi veya vitamin <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> ver. Pıhtı retansiyonunda 22-24 F kateter, manuel aspirasyon ve üç yollu sürekli irrigasyon; başarısızsa sistoskopik evakuasyon. Masif <span class="hl hl-term" data-term="hematuri">hematüride</span> üroloji çağır, anjiyoembolizasyon veya cerrahi gerekebilir; gerekirse <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Hidrasyon ve analjezi sağla; <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>&#39;den kaçın. Ayaktan gros <span class="hl hl-term" data-term="hematuri">hematüride</span> sigaranın bırakılması ve üroloji polikliniği planlanır.</li>
+<li><strong>İzlem / kötüleşme:</strong> Vital, idrar rengi/pıhtı, idrar çıkışı, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span>/<span class="hl hl-term" data-term="hct" data-abbr="Hct = Hematocrit (eritrosit hacim oranı)">Hct</span> ve koagülasyon izlenir. Yanıt berrak idrar, stabil vital ve <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> düşmemesidir. Yeniden pıhtı oluşması, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span>&#39;de belirgin düşüş, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>/<span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> veya <span class="hl hl-term" data-term="anuri">anüri</span> kötüleşmedir; tekrarlayan kanamada anjiyoembolizasyon/cerrahi düşün. Hemodinamik bozulma, pıhtı retansiyonu, <span class="hl hl-crit">masif kanama</span>, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> doz aşımı veya <span class="hl hl-term" data-term="anuri">anüride</span> yatır; diğerlerini 2 hafta içinde üroloji randevusuyla taburcu et.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; iki geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, monitör; <span class="hl hl-term" data-term="hipotansiyon">hipotansiyonda</span> kristalloid, kan grubu/çapraz hazırlat, eritrosit süspansiyonu iste.</li>
+<li><span class="hl hl-drug" data-drug="antikoagulan">Antikoagülan</span>/antiplateleti kes; ciddi kanamada protamin (1 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/<span class="hl hl-dose" data-abbr="IU = Uluslararası Ünite (International Unit)">100 IU</span> <span class="hl hl-term" data-term="hepa" data-abbr="HEPA = High-Efficiency Particulate Air (Yüksek Etkili Partikül Hava Filtresi)">heparin</span>, en çok <span class="hl hl-dose" data-abbr="mg = miligram">50 mg</span> yavaş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>) veya 4 faktör protrombin kompleksi + vitamin <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> ver, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span> izle.</li>
+<li>Pıhtı retansiyonu: 22–24 F üç yollu kateter, <span class="hl hl-dose" data-abbr="mL = mililitre">50 mL</span> enjektörle manuel aspirasyon, <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span> ile sürekli irrigasyon; başarısızsa üroloji ile sistoskopik evakuasyon.</li>
+<li>Masif/refrakter <span class="hl hl-term" data-term="hematuri">hematüri</span>: üroloji, anjiyoembolizasyon veya cerrahi, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> desteği. Yatak istirahati, hidrasyon ve analjezi uygula.</li>
+<li>Acilde izlem: vital, idrar rengi/pıhtı, saatlik çıkış, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span>/<span class="hl hl-term" data-term="hct" data-abbr="Hct = Hematocrit (eritrosit hacim oranı)">Hct</span> 6–12 saatte bir ve koagülasyon. <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> düşüşü/transfüzyon ihtiyacı, <span class="hl hl-term" data-term="anuri">anüri</span>, pıhtı retansiyonu veya şokta yatış/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Sevk/taburcu: kanaması duran, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> stabil, idrarı berrak/pembe, oral alım ve çıkışı olan hasta taburcu; sıvı, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> planı ve üroloji randevusu başlık 10&#39;da; masif veya tekrarlayan kanamada sevk.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Stabilizasyon:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, iki geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, sıvı; <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> düşüşü/şokta kan grubu-çapraz, eritrosit süspansiyonu hazırlat ve transfüze et. <span class="hl hl-drug" data-drug="antikoagulan">Antikoagülan</span>/antiplateleti kes.</li>
+<li><strong><span class="hl hl-term" data-term="koagulopati">Koagülopati</span>:</strong> Ciddi kanamada protamin sülfatı yavaş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (1 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/<span class="hl hl-dose" data-abbr="IU = Uluslararası Ünite (International Unit)">100 IU</span> <span class="hl hl-term" data-term="hepa" data-abbr="HEPA = High-Efficiency Particulate Air (Yüksek Etkili Partikül Hava Filtresi)">heparin</span>, en çok <span class="hl hl-dose" data-abbr="mg = miligram">50 mg</span>) veya 4-faktör protrombin kompleksi + vitamin <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>&#39;yı <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> ver; <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span> takibi.</li>
+<li><strong>Pıhtı retansiyonu:</strong> 22-24 F üç yollu kateteri asepsiyle tak; <span class="hl hl-dose" data-abbr="mL = mililitre">50 mL</span> enjektörle manuel aspire et, sonra <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span> ile sürekli irrigasyonu ayarla; tıkanırsa yıka.</li>
+<li><strong>Refrakter kanama:</strong> İrrigasyona yanıt yoksa ürolojiyle sistoskopik pıhtı evakuasyonu; masif kanamada anjiyoembolizasyon veya cerrahi, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> desteği.</li>
+<li><strong>İzlem:</strong> İdrar rengi, pıhtı, saatlik çıkış, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span>/<span class="hl hl-term" data-term="hct" data-abbr="Hct = Hematocrit (eritrosit hacim oranı)">Hct</span> ve koagülasyon; idrar berraklaşınca irrigasyonu azalt.</li>
+<li><strong>Ayaktan:</strong> <span class="hl hl-term" data-term="agri">Ağrısız</span> gros <span class="hl hl-term" data-term="hematuri">hematüride</span> sigara bırakma ve üroloji sistoskopi randevusu düzenle.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Pıhtı retansiyonu, <span class="hl hl-term" data-term="agri">ağrı</span>, İYE, <span class="hl hl-term" data-term="anemi">anemi</span>, <span class="hl hl-term" data-term="hipovolemik sok">hipovolemik şok</span>; malignite tanısında gecikme.</li>
+<li>Prognoz: nedene bağlı; <span class="hl hl-term" data-term="agri">ağrısız</span> gros <span class="hl hl-term" data-term="hematuri">hematüride</span> malignite oranı yüksek.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Vital, idrar rengi/pıhtı, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span>/<span class="hl hl-term" data-term="hct" data-abbr="Hct = Hematocrit (eritrosit hacim oranı)">Hct</span>, koagülasyon, idrar çıkışı.</li>
+<li>Yanıt: berrak idrar, stabil vital, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> düşmemesi; tekrarlayan kanamada anjiyoembolizasyon/cerrahi.</li>
+<li>Yatış: hemodinamik bozulma, pıhtı retansiyonu, <span class="hl hl-crit">masif kanama</span>, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> doz aşımı, <span class="hl hl-term" data-term="anuri">anüri</span>.</li>
+<li>Taburcu: stabil, hafif/orta <span class="hl hl-term" data-term="hematuri">hematüri</span>; üroloji randevusu (2 hafta içinde), geri dönüş uyarıları.</li>
+<li>Konsültasyon: üroloji (gros <span class="hl hl-term" data-term="hematuri">hematüri</span>, pıhtı), nefroloji (glomerüler), hematoloji (<span class="hl hl-term" data-term="koagulopati">koagülopati</span>).</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; hemodinamik bozulmada kristalloid + eritrosit süspansiyonu; <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span>/antiplateleti kes, ciddi kanamada protamin/4F-<span class="hl hl-term" data-term="pcc" data-abbr="PCC = Prothrombin Complex Concentrate (Protrombin Kompleks Konsantresi)">PCC</span> + vitamin <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>.</li>
+<li>Yatış: pıhtı retansiyonu (mesane <span class="hl hl-term" data-term="glob">globu</span>), <span class="hl hl-term" data-term="anuri">anüri</span>, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> düşüşü/transfüzyon ihtiyacı, masif gros <span class="hl hl-term" data-term="hematuri">hematüri</span>, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> doz aşımı, hemodinamik bozulma; 22–24 F üç yollu kateter, manuel aspirasyon, sürekli irrigasyon, başarısızsa sistoskopik evakuasyon.</li>
+<li>Hedefler: berrak idrar, idrar çıkışı &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> stabil, koagülasyon normalizasyonu; <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span>/<span class="hl hl-term" data-term="hct" data-abbr="Hct = Hematocrit (eritrosit hacim oranı)">Hct</span> 6–12 saatte bir.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: hipovolojik <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-crit">masif kanama</span>, transfüzyon gerektiren instabilite, <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>; üroloji acil, girişimsel radyoloji embolizasyonu.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: vital stabil, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> stabil, idrar berrak/pembe, pıhtı yok, oral alım ve idrar çıkışı var, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> yönetimi planlanmış.</li>
+<li>Plan: bol sıvı; <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span>/<span class="hl hl-drug" data-drug="antiplatelet">antiplatelet</span> yeniden başlama kararı; <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>&#39;den kaçın; demir replasmanı gerekebilir; özel reçete gerekmez.</li>
+<li>Kontrol: 48–72 saatte ve 2 hafta içinde üroloji polikliniği (sistoskopi ± <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ürografi); sigara bırakma.</li>
+<li>Uyarılar: <span class="hl hl-term" data-term="idrar yapamama">idrar yapamama</span>, pıhtı, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="bas donmesi">baş dönmesi</span>/<span class="hl hl-term" data-term="senkop">senkop</span>, kanama artışı → acil; &lt;40 yaş izole mikroskobik <span class="hl hl-term" data-term="hematuri">hematüride</span> nefroloji.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-akut_idrar_retansiyonu.html"><small>← Önceki</small><span>Akut İdrar Retansiyonu</span></a><a class="pg next" href="h-epididimit.html"><small>Sonraki →</small><span>Akut Epididimit</span></a></nav>
+  <p class="back-cat"><a href="kat-renal.html">← Renal ve Ürolojik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

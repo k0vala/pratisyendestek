@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Gebelikte Travma • Acil Hekimliği</title>
+<meta name="description" content="Gebelikte Travma: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#7e22ce">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-kadin_dogum.html">Kadın Doğum Acilleri</a><span>/</span><span>Gebelikte Travma</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-kadin_dogum.html" style="--cat:#7e22ce"><span>🤰</span>Kadın Doğum Acilleri</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Gebelikte Travma</h1>
+      <p class="d-aka">Travma + gebelik; maternal travma; gebelikte künt/penetran travma</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Gebede travmada öncelik annenin <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>&#39;si ve sol lateral pozisyonudur; <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="uterus hassasiyeti">uterus hassasiyeti</span>, kanama, su gelişi veya fetal distres plasental ablasyon/<span class="hl hl-crit">rüptür</span> işaretidir.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Gebelikte künt/penetran travma; maternal <span class="hl hl-term" data-term="yara">yaralanma</span> fetal riski belirler; plasental ablasyon, uterin <span class="hl hl-crit">rüptür</span> ve preterm eylem açısından değerlendirilir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Travma öyküsü (araç kazası, düşme, şiddet, penetran); <span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span>, <span class="hl hl-term" data-term="uterus hassasiyeti">uterus hassasiyeti</span>/kontraksiyon, <span class="hl hl-term" data-term="vajinal kanama">vajinal kanama</span>, su gelişi, <span class="hl hl-term" data-term="fetal hareket">fetal hareket</span> azalması.</li>
+<li>Maternal <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, omuz <span class="hl hl-term" data-term="agri">ağrısı</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Mekanizma (hız, emniyet kemeri, yükseklik, penetran cisim), zaman; gebelik haftası.</li>
+<li><span class="hl hl-term" data-term="fetal hareket">Fetal hareketler</span>, kanama/su, kontraksiyon; <span class="hl hl-term" data-term="rh" data-abbr="Rh = Rhesus (Rh Kan Grubu)">Rh</span>, kronik hastalık, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span>, önceki sezaryen.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Önce maternal <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>: <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>; sol lateral pozisyon.</li>
+<li>Batın: <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, <span class="hl hl-term" data-term="defans">defans</span>, uterus tonusu/<span class="hl hl-term" data-term="hassasiyet">hassasiyeti</span>, fundus; <span class="hl hl-term" data-term="vajinal kanama">vajinal kanama</span>.</li>
+<li>Fetal kalp takibi (≥20-24 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span>); sistemik travma muayenesi.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Plasental ablasyon: <span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span>, uterus sert/hassas, kanama, fetal distres.</li>
+<li><span class="hl hl-term" data-term="plasenta previa">Plasenta previa</span>: <span class="hl hl-term" data-term="agri">ağrısız</span> kanama, <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>&#39;de plasenta os&#39;u kapatıyor.</li>
+<li>Uterin <span class="hl hl-crit">rüptür</span>: önceki sezaryen, şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-crit" data-term="sok">şok</span>, fetal distres.</li>
+<li>Solid organ <span class="hl hl-term" data-term="yara">yaralanması</span>: <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span>&#39;te serbest sıvı; mesane <span class="hl hl-term" data-term="yara">yaralanması</span>: <span class="hl hl-term" data-term="hematuri">hematüri</span>.</li>
+<li>Travma dışı acil: ektopik, <span class="hl hl-term" data-term="preeklampsi">preeklampsi</span>, ablasyon.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, grup/çapraz, koagülasyon/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>, üre/kreatinin, elektrolit, karaciğer enzimleri, amilaz/lipaz, kan gazı/laktat, Kleihauer-Betke; <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span>, endikasyona göre grafi/<span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>, fetal <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>/<span class="hl hl-term" data-term="nst" data-abbr="NST = Nonstress Test (Stres Olmayan Test)">NST</span>.<br>Beklenen: <span class="hl hl-term" data-term="anemi">anemi</span>, <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span>&#39;te serbest sıvı, karaciğer enzimi yüksekliği, fetal distres.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, grup/çapraz, koagülasyon/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>:</strong> Maternal kan kaybını ve kan hazırlığını değerlendirir; erken <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> normal olabilir. <span class="hl hl-term" data-term="fibrinojen dusuklugu">Fibrinojen düşüklüğü</span> plasental ablasyon/<span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> lehinedir.</li>
+<li><strong>Kan gazı/laktat, elektrolit, üre/kreatinin, karaciğer enzimleri, amilaz/lipaz:</strong> <span class="hl hl-crit" data-term="sok">Şok</span>/<span class="hl hl-term" data-term="hipoperfuzyon">hipoperfüzyon</span> (<span class="hl hl-crit" data-term="laktat yuksekligi">laktat ≥4</span> mmol/L) ve solid organ <span class="hl hl-term" data-term="yara">yaralanması</span> araştırılır.</li>
+<li><strong>Kleihauer-Betke:</strong> Fetomaternal <span class="hl hl-term" data-term="kanama miktari">kanama miktarını</span> ölçer; <span class="hl hl-term" data-term="rh" data-abbr="Rh = Rhesus (Rh Kan Grubu)">Rh</span> negatif annede anti-D dozunu belirler (rutin <span class="hl hl-dose" data-abbr="mcg = mikrogram">300 mcg</span> 72 saat içinde, ilk trimesterde <span class="hl hl-dose" data-abbr="mcg = mikrogram">50 mcg</span>).</li>
+<li><strong><span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span>:</strong> Maternal önceliklidir; Morison/splenorenal/retzius&#39;<span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">ta</span> serbest sıvı solid organ <span class="hl hl-term" data-term="yara">yaralanması</span>/hemoperitonu gösterir. Fetal <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> plasenta, amniyon ve fetal iyiliği değerlendirir; ablasyonda <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> tanıyı dışlatmaz.</li>
+<li><strong>Fetal <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>/<span class="hl hl-term" data-term="nst" data-abbr="NST = Nonstress Test (Stres Olmayan Test)">NST</span> (≥20–24 hafta):</strong> Fetal kalp takibi ve biyofizik yapılır; 4 saatte ≥3 kontraksiyon, fetal distres, kanama veya <span class="hl hl-term" data-term="uterus hassasiyeti">uterus hassasiyeti</span> plasental ablasyon lehine doğum değerlendirmesi gerektirir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Maternal <span class="hl hl-term" data-term="atls" data-abbr="ATLS = Advanced Trauma Life Support (İleri Travma Yaşam Desteği)">ATLS</span>/<span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span> öncelikli. Plasental ablasyon şüphesi: travma + batın <span class="hl hl-term" data-term="hassasiyet">hassasiyeti</span> + uterus kontraksiyonu/kanama + fetal distres. ≥20-24 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span> hafif künt travmada 4-6 saat fetal takip; 4 saatte ≥3 kontraksiyon, kanama, <span class="hl hl-term" data-term="uterus hassasiyeti">uterus hassasiyeti</span>, fetal distres veya maternal <span class="hl hl-term" data-term="yara">yaralanmada</span> yatış.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Anne öncelikli / ağırlık ayrımı:</strong> Önce maternal <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span> ve sol lateral 15-30° pozisyon. <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90 mmHg</span>, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &gt;110/dk, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span> (<span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;94</span>%), <span class="hl hl-crit" data-term="laktat yuksekligi">laktat yüksekliği</span>, batında <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>/<span class="hl hl-term" data-term="defans">defans</span>, <span class="hl hl-term" data-term="uterus hassasiyeti">uterus hassasiyeti</span>, <span class="hl hl-term" data-term="vajinal kanama">vajinal kanama</span>, su gelişi, 4 saatte ≥3 kontraksiyon veya fetal <span class="hl hl-term" data-term="bradikardi">bradikardi</span>/deselarasyon ağır travma/plasental ablasyon/uterin <span class="hl hl-crit">rüptür</span> işaretidir → travma ekibi, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, acil doğum değerlendirmesi. Maternal vital stabil ve fetus iyiyse hafif künt travmada 4-6 saat fetal takip yeterlidir.</li>
+<li><strong>Kriter / lab-görüntüleme ayrıntısı:</strong> Plasental ablasyon şüphesi: travma + batın <span class="hl hl-term" data-term="hassasiyet">hassasiyeti</span> + uterus kontraksiyonu/kanama + fetal distres. ≥20-24 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span> hafif künt travmada 4-6 saat fetal monitor; 4 saatte ≥3 kontraksiyon, kanama, <span class="hl hl-term" data-term="uterus hassasiyeti">uterus hassasiyeti</span>, fetal distres veya maternal <span class="hl hl-term" data-term="yara">yaralanma</span> varsa yatış. <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, grup/çapraz, koagülasyon/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>, karaciğer/böbrek enzimleri, amilaz/lipaz, kan gazı/laktat, Kleihauer-Betke; <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span>, endikasyona göre grafi/<span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>, fetal <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>/<span class="hl hl-term" data-term="nst" data-abbr="NST = Nonstress Test (Stres Olmayan Test)">NST</span>.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> <span class="hl hl-term" data-term="plasenta previa">Plasenta previa</span> <span class="hl hl-term" data-term="agri">ağrısız</span> kanama ve <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>&#39;de os&#39;u kapatan plasentadır; uterin <span class="hl hl-crit">rüptür</span> önceki sezaryen öyküsü, şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-crit" data-term="sok">şok</span> ve fetal <span class="hl hl-term" data-term="bradikardi">bradikardiyle</span> gelir; solid organ <span class="hl hl-term" data-term="yara">yaralanması</span> <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span>&#39;te serbest sıvı, mesane <span class="hl hl-term" data-term="yara">yaralanması</span> <span class="hl hl-term" data-term="hematuri">hematüriyle</span>; amniyon embolisi ani kollaps ve <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> ile; <span class="hl hl-term" data-term="es" data-abbr="ES = Eritrosit Süspansiyonu (kan ürünü; eritrosit konsantresi)">eş</span> şiddeti açıklamayla uyumsuz <span class="hl hl-term" data-term="yara">yaralanma</span>, gecikmiş başvuru ve damgalı izlerle düşünülür.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Maternal <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, sıvı/kan, monitör. Uterin <span class="hl hl-crit">rüptür</span>/ablasyon/fetal distres → acil sezaryen. Plasental ablasyon şüphesinde 4-6 saat fetal monitor ve koagülasyon takibi; fetal distres/kanamada doğum. Preterm eylemde tokoliz, 24-34 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span> <span class="hl hl-drug" data-drug="betametazon">betametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">12 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 24 saatte bir 2 doz, &lt;32 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span> <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> <span class="hl hl-dose" data-abbr="g = gram">4 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> + 1 g/saat, <span class="hl hl-term" data-term="gbs" data-abbr="GBS = Guillain-Barré Syndrome (Guillain-Barré Sendromu)">GBS</span> profilaksisi. <span class="hl hl-term" data-term="rh" data-abbr="Rh = Rhesus (Rh Kan Grubu)">Rh</span> negatifse anti-D <span class="hl hl-dose" data-abbr="mcg = mikrogram">300 mcg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 72 saat içinde (ilk trimester <span class="hl hl-dose" data-abbr="mcg = mikrogram">50 mcg</span>). Tetanoz profilaksisi; analjezide <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>, gerekirse <span class="hl hl-drug" data-drug="opioid">opioid</span>, <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>&#39;den kaçın. Maternal arrest ≥20 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span>&#39;de <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span>&#39;nin 4. dakikasında perimortem sezaryen.</li>
+<li><strong>İzlem:</strong> Maternal vital, idrar çıkışı, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span>/koagülasyon, laktat; fetal kalp 4-6 saat (yüksek riskte 24 saat), kontraksiyon, kanama/su ve <span class="hl hl-term" data-term="nst" data-abbr="NST = Nonstress Test (Stres Olmayan Test)">NST</span> takibi. 4-6 saat sonra maternal/fetal stabil, kontraksiyon ve kanama yoksa taburcu; kanama, <span class="hl hl-term" data-term="agri">ağrı</span>, su gelişi veya <span class="hl hl-term" data-term="fetal hareket">fetal hareket</span> azalmasında acil dönüş yazılı verilir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ol>
+<li>Maternal <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span> öncelikli; sol lateral 15–30°, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, monitör, ısı koruma; <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span>, grup/çapraz, koagülasyon, laktat.</li>
+<li>Uterin <span class="hl hl-crit">rüptür</span>, ablasyon veya fetal distresde acil sezaryen; plasenta ablasyon şüphesinde 4–6 saat fetal monitor ve koagülasyon takibi, fetal distres/kanamada doğum.</li>
+<li>Preterm eylemde tokoliz; 24–34 hafta <span class="hl hl-drug" data-drug="betametazon">betametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">12 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 24 saatte bir 2 doz; &lt;32 hafta <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> <span class="hl hl-dose" data-abbr="g = gram">4 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> + 1 g/saat; <span class="hl hl-term" data-term="gbs" data-abbr="GBS = Guillain-Barré Syndrome (Guillain-Barré Sendromu)">GBS</span> profilaksisi; <span class="hl hl-term" data-term="rh" data-abbr="Rh = Rhesus (Rh Kan Grubu)">Rh</span> negatifse anti-D <span class="hl hl-dose" data-abbr="mcg = mikrogram">300 mcg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 72 saat içinde.</li>
+<li>Tetanoz profilaksisi, <span class="hl hl-term" data-term="yara">yara</span>/<span class="hl hl-term" data-term="kirik">kırık</span> bakımı; <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>, gerekirse <span class="hl hl-drug" data-drug="opioid">opioid</span> (<span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>&#39;den kaçın); maternal arrest ≥20 haftada <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span>&#39;nin 4. dakikasında perimortem sezaryen.<br><strong>Acilde izlem:</strong> Maternal vital, idrar, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span>/koagülasyon, laktat; fetal kalp ve kontraksiyonları 4–6 saat (yüksek riskte 24 saat) izle; <span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">TA</span> &lt;90/60, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> düşüşü, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat &gt;2</span>, <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span> pozitifliği veya fetal <span class="hl hl-term" data-term="bradikardi">bradikardide</span> travma/obstetrik <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye yükselt. Sevk/taburcu: instabilite, ablasyon, fetal distres, ≥20 hafta önemli travma yatış; hafif travma, 4–6 saat normal, kontraksiyon/kanama/su yok ve fetus iyiyse taburcu (başlık 10).</li>
+</ol>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Maternal <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>:</strong> Gebe travmada önce annenin <span class="hl hl-term" data-term="vital bulgular">vital bulguları</span> değerlendirilir; <span class="hl hl-term" data-term="hipotansiyon">hipotansiyonda</span> <span class="hl hl-dose" data-abbr="mL = mililitre">500-1000 mL</span> kristalloid, sol lateral 15-30° pozisyon, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> ve sıvı/kan. <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span>, batın <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> ve ≥20-24 haftada fetal kalp takibi yapılır.</li>
+<li><strong>Fetal izlem:</strong> ≥20-24 haftada 4-6 saat <span class="hl hl-term" data-term="nst" data-abbr="NST = Nonstress Test (Stres Olmayan Test)">NST</span>; 4 saatte ≥3 kontraksiyon, kanama, <span class="hl hl-term" data-term="uterus hassasiyeti">uterus hassasiyeti</span>, fetal distres veya maternal <span class="hl hl-term" data-term="yara">yaralanmada</span> yatış. Plasental ablasyon şüphesinde Kleihauer-Betke, koagülasyon/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span> ve <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> ile izlem sürer.</li>
+<li><strong>Acil obstetrik durum:</strong> Uterin <span class="hl hl-crit">rüptür</span>, plasental ablasyon veya fetal distres varsa acil sezaryen yapılır. Maternal <span class="hl hl-term" data-term="kardiyak arrest" data-abbr="Arrest = Kardiyak arrest (kalbin durması)">kardiyak arrestte</span> ≥20 hafta ise <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span>&#39;nin 4. dakikasında perimortem sezaryen uygulanır; <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span> kesilmez.</li>
+<li><strong>Preterm doğum riski:</strong> Tokoliz (<span class="hl hl-drug" data-drug="nifedipin">nifedipin</span> veya atosiban), 24-34 haftada <span class="hl hl-drug" data-drug="betametazon">betametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">12 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 24 saatte bir 2 doz, &lt;32 haftada <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> <span class="hl hl-dose" data-abbr="g = gram">4 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 20 dakikada + 1 g/saat ve <span class="hl hl-term" data-term="gbs" data-abbr="GBS = Guillain-Barré Syndrome (Guillain-Barré Sendromu)">GBS</span> profilaksisi; fetal izlemle doğum kararı verilir.</li>
+<li><strong>Profilaksi ve analjezi:</strong> <span class="hl hl-term" data-term="rh" data-abbr="Rh = Rhesus (Rh Kan Grubu)">Rh</span> negatifse anti-D <span class="hl hl-dose" data-abbr="mcg = mikrogram">300 mcg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 72 saat içinde (Kleihauer-Betke ile doz; 1. trimesterde <span class="hl hl-dose" data-abbr="mcg = mikrogram">50 mcg</span>) uygulanır; tetanoz aşısı, <span class="hl hl-term" data-term="yara">yara</span>/<span class="hl hl-term" data-term="kirik">kırık</span> bakımı yapılır. Analjezide <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>, gerekirse <span class="hl hl-drug" data-drug="opioid">opioid</span>; <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>&#39;den kaçınılır; güvenlik ve <span class="hl hl-term" data-term="es" data-abbr="ES = Eritrosit Süspansiyonu (kan ürünü; eritrosit konsantresi)">eş</span> şiddeti değerlendirilir.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Maternal: <span class="hl hl-crit">hemorajik şok</span>, <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>, uterin <span class="hl hl-crit">rüptür</span>, plasental ablasyon, ölüm.</li>
+<li>Fetal: distres, preterm doğum, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, plasental ablasyon, intrauterin ölüm.<br>Prognoz: maternal stabilizasyon ve erken obstetrik değerlendirme ile iyi; ablasyon/<span class="hl hl-crit">rüptür</span> ve <span class="hl hl-crit" data-term="sok">şok</span> kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Maternal vital, idrar çıkışı, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span>/koagülasyon, laktat; fetal kalp takibi 4-6 saat (yüksek riskte 24 saat), uterus kontraksiyonu, kanama/su; <span class="hl hl-term" data-term="nst" data-abbr="NST = Nonstress Test (Stres Olmayan Test)">NST</span>.</li>
+<li>Yatış: maternal instabilite, ablasyon şüphesi, 4 saatte ≥3 kontraksiyon, kanama/su, fetal distres, ≥20 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span> önemli travma.</li>
+<li>Taburcu: hafif travma, maternal/fetal iyi, 4-6 saat gözlem normal, güvenli ortam; yazılı uyarı.</li>
+<li>Konsültasyon: travma cerrahisi/acil, kadın doğum, anestezi, yenidoğan/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; sosyal hizmet.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: maternal <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span> öncelikli; sol lateral 15-30°, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, monitör, ısı koruma; <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span>, grup/çapraz, koagülasyon, laktat.</li>
+<li>≥20-24 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span> hafif künt travmada 4-6 saat fetal kalp takibi; uterus kontraksiyonu, kanama, <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span> ve fetal distres açısından izlem.</li>
+<li>Uterin <span class="hl hl-crit">rüptür</span>, ablasyon veya fetal distres: acil sezaryen; plasental ablasyon şüphesi: 4-6 saat monitor, fetal distres/kanamada doğum.</li>
+<li>Preterm eylem: tokoliz, 24-34 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span> <span class="hl hl-drug" data-drug="betametazon">betametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">12 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 24 saatte bir 2 doz; &lt;32 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span> <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> <span class="hl hl-dose" data-abbr="g = gram">4 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> + 1 g/saat; <span class="hl hl-term" data-term="gbs" data-abbr="GBS = Guillain-Barré Syndrome (Guillain-Barré Sendromu)">GBS</span> profilaksisi; <span class="hl hl-term" data-term="rh" data-abbr="Rh = Rhesus (Rh Kan Grubu)">Rh</span> negatifse anti-D <span class="hl hl-dose" data-abbr="mcg = mikrogram">300 mcg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 72 saat içinde.</li>
+<li>Tetanoz profilaksisi, <span class="hl hl-term" data-term="yara">yara</span>/<span class="hl hl-term" data-term="kirik">kırık</span> bakımı; analjezi (<span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>, gerekirse <span class="hl hl-drug" data-drug="opioid">opioid</span>; <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>&#39;den kaçın); perimortem sezaryen: maternal arrest ≥20 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span>, <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span>&#39;nin 4. dakikasında.</li>
+<li>Yatış: maternal instabilite, ablasyon şüphesi, 4 saatte ≥3 kontraksiyon, kanama/su, fetal distres, ≥20 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span> önemli travma. <span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>/<span class="hl hl-crit" data-term="sok">şok</span>/<span class="hl hl-term" data-term="yara">yaralanma</span> → travma <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Kritik: <span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">TA</span> &lt;90/60, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> düşüşü, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat &gt;2</span>, <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span> pozitif, fetal <span class="hl hl-term" data-term="bradikardi">bradikardi</span>.</li>
+<li>Konsültasyon: travma cerrahisi/acil, kadın doğum, anestezi, yenidoğan/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, sosyal hizmet.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburculuk: hafif travma, maternal/fetal iyi, 4-6 saat gözlem normal, kontraksiyon yok, kanama/su yok, fetal kalp normal, güvenli ortam.</li>
+<li>Reçete: <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> 6 saatte bir (max 4 g/gün); <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>&#39;den kaçın; tetanoz profilaksisi; <span class="hl hl-term" data-term="yara">yara</span> bakımı.</li>
+<li>Kontrol: 24-48 saatte obstetrik kontrol; <span class="hl hl-term" data-term="fetal hareket">fetal hareket</span> takibi; <span class="hl hl-term" data-term="rh" data-abbr="Rh = Rhesus (Rh Kan Grubu)">Rh</span> negatifse anti-D zamanı.</li>
+<li>Uyarılar: kanama, <span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span>, <span class="hl hl-term" data-term="kasilma">kasılma</span>, su gelişi, <span class="hl hl-term" data-term="fetal hareket">fetal hareket</span> azalması → acil; <span class="hl hl-term" data-term="es" data-abbr="ES = Eritrosit Süspansiyonu (kan ürünü; eritrosit konsantresi)">eş</span> şiddeti/sosyal destek.</li>
+<li>Konsültasyon: kadın doğum, sosyal hizmet; emniyetli ortam değerlendirmesi.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-hiperemezis_gravidarum.html"><small>← Önceki</small><span>Hiperemezis Gravidarum</span></a><a class="pg next" href="kat-kadin_dogum.html"><small>Kategori →</small><span>Kadın Doğum Acilleri</span></a></nav>
+  <p class="back-cat"><a href="kat-kadin_dogum.html">← Kadın Doğum Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Senkop • Acil Hekimliği</title>
+<meta name="description" content="Senkop: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#be123c">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-kardiyovaskuler.html">Kardiyovasküler Aciller</a><span>/</span><span>Senkop</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-kardiyovaskuler.html" style="--cat:#be123c"><span>🫀</span>Kardiyovasküler Aciller</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Senkop</h1>
+      <p class="d-aka">Senkop; bayılma; vazovagal senkop; kardiyojenik senkop; ortostatik hipotansiyon</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Egzersizde, sırtüstü pozisyonda, <span class="hl hl-term" data-term="carpinti">çarpıntı</span> eşliğinde veya bilinen kalp hastalığı/<span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> anormalliğiyle gelen <span class="hl hl-term" data-term="senkop">senkop</span>; açıklanamayan yaşlı <span class="hl hl-term" data-term="senkop">senkopu</span> kardiyak neden ve arrest riskini düşündürür.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Geçici <span class="hl hl-term" data-term="glob">global</span> serebral <span class="hl hl-term" data-term="hipoperfuzyon">hipoperfüzyona</span> bağlı ani, kısa <span class="hl hl-crit">bilinç kaybı</span>; tam düzelir. Kardiyak, refleks veya ortostatik neden olabilir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Kısa <span class="hl hl-crit">bilinç kaybı</span>, <span class="hl hl-crit">ani başlangıç</span>, kendiliğinden tam düzelme; düşme/travma.</li>
+<li>Prodrom: <span class="hl hl-term" data-term="bas donmesi">baş dönmesi</span>, <span class="hl hl-term" data-term="terleme">terleme</span>, <span class="hl hl-term" data-term="bulanti">bulantı</span>, <span class="hl hl-term" data-term="gorme">görmede</span> kararma; kardiyakta <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, palpitasyon.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Tetikleyici (uzun ayakta kalma, <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="oksuruk">öksürük</span>, efor), prodrom, süre, görgü tanığı, <span class="hl hl-term" data-term="yara">yaralanma</span>; önceki bayılmalar.</li>
+<li>Kalp hastalığı, <span class="hl hl-term" data-term="dm" data-abbr="DM = Diabetes Mellitus (Şeker Hastalığı)">DM</span>; antihipertansif/<span class="hl hl-drug" data-drug="diuretik">diüretik</span>, <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span> uzatan ilaç; ailede <span class="hl hl-crit">ani ölüm</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Vital, ortostatik <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> (yatarken 5 dk, ayakta 1-3 dk: <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> ≥20 veya <span class="hl hl-term" data-term="dbp" data-abbr="DBP = Diastolic Blood Pressure (diyastolik kan basıncı)">DBP</span> ≥10 düşüş), <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>; <span class="hl hl-term" data-term="kalp sesleri">kalp sesleri</span>, nörolojik muayene, travma.</li>
+<li><span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>/<span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="duzensiz nabiz">düzensiz nabız</span>, yeni <span class="hl hl-term" data-term="ufurum">üfürüm</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-crit" data-term="nobet">Nöbet</span>: postiktal <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, dil ısırma, inkontinans, tonik-klonik hareketler.</li>
+<li><span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span>: glukoz &lt;70 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, <span class="hl hl-term" data-term="terleme">terleme</span>, açlık, düzeltmeyle düzelme.</li>
+<li>İntoksikasyon: ilaç/alkol öyküsü, toksidrom.</li>
+<li>İnme/<span class="hl hl-term" data-term="tia" data-abbr="TIA = Transient Ischemic Attack (Geçici İskemik Atak)">TIA</span>: <span class="hl hl-term" data-term="fokal norolojik defisit">fokal nörolojik defisit</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukoz</span>, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, elektrolit, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>; endikasyona göre <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span>, <span class="hl hl-term" data-term="bnp" data-abbr="BNP = B-Type Natriuretic Peptide (kalp yükü belirteci)">BNP</span>, toksikoloji; <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>, telemetri, ortostatik test.<br>Beklenen: <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de aritmi, <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span>, <span class="hl hl-term" data-term="qt uzamasi" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi; uzaması sıklıkla &gt;440-460 ms)">QT uzaması</span>, pre-eksitasyon; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>/<span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>; <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>&#39;da yapısal hastalık.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>:</strong> Aritmi, <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span>, uzun/kısa <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span>, <span class="hl hl-term" data-term="preeksitasyon" data-abbr="Preeksitasyon = Ventrikülün normal iletim yolu dışından erken uyarılması (delta dalgası)">preeksitasyon</span> (<span class="hl hl-term" data-term="wpw" data-abbr="WPW = Wolff-Parkinson-White sendromu (preeksitasyon)">WPW</span>), Brugada ve <span class="hl hl-term" data-term="lvh" data-abbr="LVH = Left Ventricular Hypertrophy (sol ventrikül hipertrofisi)">LVH</span>/Q dalgası aranır; kardiyak <span class="hl hl-term" data-term="senkop">senkopun</span> <span class="hl hl-term" data-term="ana" data-abbr="ANA = Antinuclear Antibody (Antinükleer Antikor)">ana</span> tarama kapısıdır. Anormal <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> yüksek risk → monitörizasyon/yatış demektir; normal <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> kardiyak nedeni tam dışlamaz, <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>/telemetri gerekir.</li>
+<li><strong><span class="hl hl-term" data-term="kapiller glukoz">Kapiller glukoz</span>, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, elektrolit, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>:</strong> <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span> (&lt;70 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL) <span class="hl hl-term" data-term="senkop">senkopu</span> taklit eder ve düzeltilir; <span class="hl hl-term" data-term="anemi">anemi</span>/kanama, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> (<span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>) ve elektrolit bozukluğu ortostatik/refleks nedeni gösterir. <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> hipotiroidi veya tirotoksikozu araştırır.</li>
+<li><strong><span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">Troponin</span>, <span class="hl hl-term" data-term="bnp" data-abbr="BNP = B-Type Natriuretic Peptide (kalp yükü belirteci)">BNP</span>, <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>, toksikoloji:</strong> <span class="hl hl-term" data-term="gogus agrisi">Göğüs ağrısı</span>/<span class="hl hl-term" data-term="carpinti">çarpıntıda</span> <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> (0/1 saat) <span class="hl hl-term" data-term="acs" data-abbr="ACS = Acute Coronary Syndrome (akut koroner sendrom)">ACS</span>&#39;yi araştırır; <span class="hl hl-term" data-term="dispne">dispne</span>/<span class="hl hl-term" data-term="odem">ödemde</span> <span class="hl hl-term" data-term="bnp" data-abbr="BNP = B-Type Natriuretic Peptide (kalp yükü belirteci)">BNP</span> <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliğini</span> gösterir. Doğurgan çağ kadında gebelik testi zorunludur; ilaç/alkol öyküsünde toksikoloji istenir.</li>
+<li><strong><span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>, telemetri, ortostatik test:</strong> <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span> aort stenozu, kardiyomiyopati, <span class="hl hl-term" data-term="rv" data-abbr="RV = Right Ventricle (Sağ Ventrikül)">RV</span> yüklenmesi ve trombüs gibi yapısal nedeni araştırır; telemetri aritmiyi yakalar; ortostatik testte <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span>&#39;de ≥20 veya <span class="hl hl-term" data-term="dbp" data-abbr="DBP = Diastolic Blood Pressure (diyastolik kan basıncı)">DBP</span>&#39;de ≥10 mmHg düşüş <span class="hl hl-term" data-term="ortostatik hipotansiyon">ortostatik hipotansiyonu</span> doğrular. Yüksek risk veya anormal <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de yatış gerekir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik: <span class="hl hl-crit">ani başlangıç</span>, kısa süre, tam düzelme. Risk: Kanada <span class="hl hl-term" data-term="senkop">Senkop</span> Risk Skoru, San Francisco Kuralları; yüksek risk: efor/sırtüstü <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="carpinti">çarpıntı</span>, kalp hastalığı, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> anormalliği, açıklanamayan <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-crit">aktif kanama</span>, ileri yaş.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / kararlılık ayrımı:</strong> Eforda veya sırtüstü <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="carpinti">çarpıntı</span> eşliği, bilinen kalp hastalığı, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> anormalliği, açıklanamayan <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-crit">aktif kanama</span>, ileri yaş ve travma yüksek risktir → yatış, telemetri, <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>/kardiyoloji. Genç, tipik refleks prodromu (<span class="hl hl-term" data-term="terleme">terleme</span>, <span class="hl hl-term" data-term="bulanti">bulantı</span>, kararma), açık tetikleyici, normal <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve tam düzelme düşük risktir → ayaktan değerlendirme.</li>
+<li><strong>Kriter / skor:</strong> Kanada <span class="hl hl-term" data-term="senkop">Senkop</span> Risk Skoru ve San Francisco <span class="hl hl-term" data-term="senkop">Senkop</span> Kuralı yüksek riski belirler. Ortostatik test: yatarken 5 dk sonra ayakta 1-3 dk içinde <span class="hl hl-term" data-term="skb" data-abbr="SKB = Sistolik Kan Basıncı (Systolic Blood Pressure)">SKB</span> ≥20 veya <span class="hl hl-term" data-term="dkb" data-abbr="DKB = Diyastolik Kan Basıncı (küçük tansiyon)">DKB</span> ≥10 mmHg düşüş. <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de aritmi, <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span>, <span class="hl hl-term" data-term="qt uzamasi" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi; uzaması sıklıkla &gt;440-460 ms)">QT uzaması</span>, Brugada, <span class="hl hl-term" data-term="wpw" data-abbr="WPW = Wolff-Parkinson-White sendromu (preeksitasyon)">WPW</span>, <span class="hl hl-term" data-term="hcm" data-abbr="HCM = Hypertrophic Cardiomyopathy (hipertrofik kardiyomiyopati)">HCM</span>/<span class="hl hl-term" data-term="arvc" data-abbr="ARVC = Arrhythmogenic Right Ventricular Cardiomyopathy (aritmojenik sağ ventrikül kardiyomiyopatisi)">ARVC</span> bulguları ara; seçili hastada <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span>, <span class="hl hl-term" data-term="bnp" data-abbr="BNP = B-Type Natriuretic Peptide (kalp yükü belirteci)">BNP</span>, <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span> ve toksikoloji.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> <span class="hl hl-crit" data-term="nobet">Nöbet</span> (postiktal <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, dil ısırma, inkontinans, tonik-klonik hareket); <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> (glukoz &lt;70 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, düzeltince açılma); intoksikasyon; inme/<span class="hl hl-term" data-term="tia" data-abbr="TIA = Transient Ischemic Attack (Geçici İskemik Atak)">TIA</span> (<span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>); psikojenik bayılma (gözler kapalı, düşerken zarar verme); kardiyojenik <span class="hl hl-term" data-term="senkop">senkop</span> (prodromsuz, sırtüstü, <span class="hl hl-term" data-term="carpinti">çarpıntılı</span>).</li>
+<li><strong>Tedavi / özel durumlar:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="nabiz">nabız</span>/ritim monitörü. Refleks/ortostatik: sıvı-tuz, yavaş kalkma, kompresyon çorabı, tetikleyiciden kaçınma, antihipertansif/<span class="hl hl-drug" data-drug="diuretik">diüretik</span> ilaçları gözden geçirme. Kardiyak: aritmi/<span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span>/iskemiyi tedavi et; semptomatik <span class="hl hl-term" data-term="bradikardi">bradikardide</span> <span class="hl hl-drug" data-drug="atropin">atropin</span>/pacing, <span class="hl hl-term" data-term="tasikardi">taşikardide</span> antiaritmik veya <span class="hl hl-term" data-term="kardiyoversiyon">kardiyoversiyon</span>. Yüksek riskte acil gözlem; sürücülük ve yüksekte çalışma kısıtlaması. Gebelikte vazovagal sık; ektopik/kanama dışlanır.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="bilinc">Bilinç</span>, vital, ritim, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve ortostatik değişiklik. Tekrarlayan <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="carpinti">çarpıntı</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisit</span> veya travma kötüleşmedir → yatış. Düşük riskli hasta güvenilir refakatçi ve yazılı uyarılarla taburcu edilir; 72 saat içinde tekrarlayan olay kardiyoloji değerlendirmesi gerektirir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; yatır, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, gerekirse <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>; <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukoz</span> ve 12 derivasyon <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> al. <span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>/<span class="hl hl-term" data-term="yara">yaralanmada</span> <span class="hl hl-dose" data-abbr="mL = mililitre">500-1000 mL</span> kristalloid, aktif kanamada kan ürünleri. <span class="hl hl-crit" data-term="nobet">Nöbet</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, inme ve intoksikasyonu dışla.</li>
+<li>Ortostatik <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ölç (yatarken 5 dk, ayakta 1-3 dk; <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> ≥20 veya <span class="hl hl-term" data-term="dbp" data-abbr="DBP = Diastolic Blood Pressure (diyastolik kan basıncı)">DBP</span> ≥10 düşüş). Refleks/ortostatikte tetikleyiciyi kaldır, sıvı-tuz, yavaş kalkma ve kompresyon çorabı öner; ilaçları gözden geçir.</li>
+<li>Kardiyak neden: semptomatik <span class="hl hl-term" data-term="bradikardi">bradikardide</span> <span class="hl hl-drug" data-drug="atropin">atropin</span> <span class="hl hl-dose" data-abbr="mg = miligram">1 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (3-5 dakikada bir, max <span class="hl hl-dose" data-abbr="mg = miligram">3 mg</span>), yanıtsızsa pacing; <span class="hl hl-term" data-term="svt" data-abbr="SVT = Supraventriküler Taşikardi (hızlı dar QRS ritim)">SVT</span>&#39;de vagal manevra/<span class="hl hl-drug" data-drug="adenozin">adenozin</span>, kararsızsa <span class="hl hl-term" data-term="kardiyoversiyon">kardiyoversiyon</span>; <span class="hl hl-term" data-term="vt" data-abbr="VT = Ventriküler Taşikardi (hızlı geniş QRS ritim)">VT</span>&#39;de antiaritmik/<span class="hl hl-term" data-term="defibrilasyon">defibrilasyon</span>.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="bilinc">bilinç</span>, vital, ritim, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve ortostatik değişiklik. Eforla/sırtüstü <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="carpinti">çarpıntı</span>, kalp hastalığı, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> anormalliği, açıklanamayan <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> veya aktif kanamada yatış/kardiyoloji. Sevk/taburcu: düşük riskli, nedeni açık, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> normal ve refakatçisi olan hastanın devamı taburcu planında (başlık 10).</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Akut değerlendirme:</strong> Yatır, monitör, gerekirse <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukoz</span> ve 12 derivasyon <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>. <span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>/<span class="hl hl-term" data-term="yara">yaralanmada</span> <span class="hl hl-dose" data-abbr="mL = mililitre">500-1000 mL</span> kristalloid; kanamada kan ürünleri.</li>
+<li><strong>Refleks/ortostatik:</strong> Tetikleyiciyi (uzun ayakta kalma, sıcak, <span class="hl hl-term" data-term="agri">ağrı</span>) kaldır; tuz/sıvı artışı, yavaş kalkma, kompresyon çorabı; antihipertansif ve diüretikleri gözden geçir.</li>
+<li><strong><span class="hl hl-term" data-term="bradikardi">Bradikardi</span>:</strong> Semptomatikse <span class="hl hl-drug" data-drug="atropin">atropin</span> <span class="hl hl-dose" data-abbr="mg = miligram">1 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 3-5 dk&#39;da bir (max <span class="hl hl-dose" data-abbr="mg = miligram">3 mg</span>); yanıtsızsa sedasyonla transkutanöz pacing.</li>
+<li><strong><span class="hl hl-term" data-term="tasikardi">Taşikardi</span>/aritmi:</strong> Stabil <span class="hl hl-term" data-term="svt" data-abbr="SVT = Supraventriküler Taşikardi (hızlı dar QRS ritim)">SVT</span>&#39;de vagal manevra/<span class="hl hl-drug" data-drug="adenozin">adenozin</span>; kararsızda sedasyonla <span class="hl hl-term" data-term="senkronize kardiyoversiyon">senkronize kardiyoversiyon</span>; <span class="hl hl-term" data-term="vt" data-abbr="VT = Ventriküler Taşikardi (hızlı geniş QRS ritim)">VT</span>&#39;de antiaritmik/<span class="hl hl-term" data-term="defibrilasyon">defibrilasyon</span>. Kardiyak nedenli <span class="hl hl-term" data-term="senkop">senkopta</span> <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span> ve kardiyoloji konsültasyonu.</li>
+<li><strong>Risk ve taburcu:</strong> Efor/sırtüstü <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="carpinti">çarpıntı</span>, kalp hastalığı, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> anormalliği, açıklanamayan <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> veya ileri yaşta acil gözlem ve monitörizasyon; sürücülük/yüksekte çalışma kısıtlaması. Düşük riskli, nedeni açık ve <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> normal hastada ayaktan değerlendirme.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Travma, rekürren <span class="hl hl-term" data-term="senkop">senkop</span>, aritmi/<span class="hl hl-crit" data-term="nobet">nöbet</span>; kardiyak nedende <span class="hl hl-crit">ani ölüm</span>.</li>
+<li>Prognoz: genç, refleks <span class="hl hl-term" data-term="senkop">senkopta</span> iyi; yaşlı, kalp hastalığı, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> anormalliği ve açıklanamayan <span class="hl hl-term" data-term="senkop">senkopta</span> kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Yanıt: <span class="hl hl-term" data-term="bilinc">bilinç</span>, vital, ritim, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, ortostatik değişiklik; <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="yara">yaralanma</span>.</li>
+<li>Yatış: kardiyak <span class="hl hl-term" data-term="senkop">senkop</span>, yüksek risk skoru, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> anormalliği, açıklanamayan <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>/yaşlılık.</li>
+<li>Taburcu: düşük risk, açık tetikleyici, normal <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, refakatçi ve yazılı uyarılar varsa.</li>
+<li>Konsültasyon: kardiyoloji, nöroloji; elektrofizyoloji.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acil: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, vital, <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukoz</span>, ortostatik <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> (yatarken 5 dk, ayakta 1-3 dk: <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> ≥20 veya <span class="hl hl-term" data-term="dbp" data-abbr="DBP = Diastolic Blood Pressure (diyastolik kan basıncı)">DBP</span> ≥10 düşüş), 12 derivasyon <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, monitör. Kardiyak risk (efor/sırtüstü <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="carpinti">çarpıntı</span>, kalp hastalığı, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> anormalliği, açıklanamayan <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, kanama, ileri yaş) varsa gözlem.</li>
+<li>Neden tedavisi: <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, kanama, aritmi/<span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span> (<span class="hl hl-drug" data-drug="atropin">atropin</span>/pacing), <span class="hl hl-term" data-term="svt" data-abbr="SVT = Supraventriküler Taşikardi (hızlı dar QRS ritim)">SVT</span>/<span class="hl hl-term" data-term="vt" data-abbr="VT = Ventriküler Taşikardi (hızlı geniş QRS ritim)">VT</span> (<span class="hl hl-term" data-term="kardiyoversiyon">kardiyoversiyon</span>/antiaritmik); refleks/ortostatikte sıvı-tuz, kompresyon çorabı, tetikleyici ve ilaç düzenlemesi.</li>
+<li>Yatış: kardiyak <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de aritmi/<span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span>/<span class="hl hl-term" data-term="qt uzamasi" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi; uzaması sıklıkla &gt;440-460 ms)">QT uzaması</span>, eforla veya sırtüstü <span class="hl hl-term" data-term="senkop">senkop</span>, açıklanamayan <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-crit">aktif kanama</span>/<span class="hl hl-term" data-term="anemi">anemi</span>, yapısal kalp hastalığı, tekrarlayan <span class="hl hl-term" data-term="senkop">senkop</span>/<span class="hl hl-term" data-term="yara">yaralanma</span>, sosyal destek yokluğu → servis/telemetri/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="skb" data-abbr="SKB = Sistolik Kan Basıncı (Systolic Blood Pressure)">SKB</span> &gt;90, <span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span> ≥65, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> 60-100/dk, <span class="hl hl-term" data-term="bilinc">bilinç</span> tam, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94, ortostatik değişiklik &lt;20/10 mmHg, 4-6 saat semptomsuz; ritim izlemi.</li>
+<li>Kritik/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SKB &lt;90</span>, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;40 veya &gt;150/dk, geniş <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span>, <span class="hl hl-term" data-term="qtc" data-abbr="QTc = Kalp hızına göre düzeltilmiş QT aralığı">QTc</span> &gt;500 <span class="hl hl-term" data-term="ms" data-abbr="MS = Multiple Sclerosis (Multipl Skleroz)">ms</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>/<span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, ciddi travma → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; sürekli <span class="hl hl-term" data-term="vt" data-abbr="VT = Ventriküler Taşikardi (hızlı geniş QRS ritim)">VT</span>, <span class="hl hl-term" data-term="tam av blok" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık arası ileti)">tam AV blok</span>/pace, <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span> veya akut <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">MI</span> → koroner <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: düşük risk, açıklanmış ve düzeltilmiş tetikleyici (uzun ayakta kalma, <span class="hl hl-term" data-term="oksuruk">öksürük</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>), normal <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve vital, ortostatik <span class="hl hl-term" data-term="stabilite">stabilite</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span> tam, refakatçi ve yazılı uyarılar var.</li>
+<li>Reçete: refleks/ortostatikte sıvı-tuz artışı, kompresyon çorabı, yavaş kalkma; <span class="hl hl-crit" data-term="hipotansif">hipotansif</span> ilaçları (<span class="hl hl-drug" data-drug="diuretik">diüretik</span>, alfa blokör) azalt; gerekirse <span class="hl hl-drug" data-drug="fludrokortizon">fludrokortizon</span>/midodrin uzman kararıyla; demir eksikliğinde demir.</li>
+<li>Kontrol: 24-72 saatte aile hekimi/kardiyoloji; 1-2 haftada eğik masa testi, 24-48 saat Holter, <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>; tedavi yanıtına göre.</li>
+<li>Uyarılar: eforla/sırtüstü <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="carpinti">çarpıntı</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisit</span> → acil; sürücülük, yüksekte çalışma ve yüzme kısıtı; alkol ve <span class="hl hl-term" data-term="dehidratasyon">dehidratasyondan</span> kaçınma.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-kardiyak_arrest.html"><small>← Önceki</small><span>Kardiyak Arrest</span></a><a class="pg next" href="h-dvt.html"><small>Sonraki →</small><span>Derin Ven Trombozu</span></a></nav>
+  <p class="back-cat"><a href="kat-kardiyovaskuler.html">← Kardiyovasküler Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

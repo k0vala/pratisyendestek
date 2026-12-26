@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Diş Apsesi • Acil Hekimliği</title>
+<meta name="description" content="Diş Apsesi: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#92400e">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-dis_deri.html">Diş ve Dermatoloji Acilleri</a><span>/</span><span>Diş Apsesi</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-dis_deri.html" style="--cat:#92400e"><span>🦷</span>Diş ve Dermatoloji Acilleri</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Diş Apsesi</h1>
+      <p class="d-aka">Periapikal apse; odontojenik apse; diş apsesi</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-term" data-term="trismus">Trismus</span>, <span class="hl hl-term" data-term="disfaji">disfaji</span>, dil yükselmesi/<span class="hl hl-route" data-abbr="Sublingual = dil altına">sublingual</span> <span class="hl hl-term" data-term="sislik">şişlik</span> veya yüz-boyuna yayılan <span class="hl hl-term" data-term="sislik">şişlik</span>: Ludwig anjini/derin <span class="hl hl-term" data-term="apse">apse</span>; hava yolu acili, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> + cerrahi drenaj gerekir.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Diş pulpası ve periapikal dokunun enfeksiyonu; çürük veya travma sonrası periapikal, periodontal ya da perikoronal <span class="hl hl-term" data-term="apse">apse</span> gelişir. Kaynak kontrolü esastır.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Şiddetli, zonklayıcı, gece artan diş <span class="hl hl-term" data-term="agri">ağrısı</span>; ısırma, sıcak/soğuk <span class="hl hl-term" data-term="hassasiyet">hassasiyeti</span>.</li>
+<li>Dişeti/yüzde <span class="hl hl-term" data-term="sislik">şişlik</span>, <span class="hl hl-term" data-term="kizariklik">kızarıklık</span>, <span class="hl hl-term" data-term="ates">ateş</span>; <span class="hl hl-term" data-term="trismus">trismus</span>, <span class="hl hl-term" data-term="disfaji">disfaji</span> veya ağız tabanı şişliğinde hava yolu tehdidi.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Çürük, travma, geçirilmiş diş tedavisi, perikoronit (20 yaş), periodontal hastalık.</li>
+<li>Diyabet, immünsüpresyon (kemoterapi/<span class="hl hl-drug" data-drug="steroid">steroid</span>), sigara; <span class="hl hl-term" data-term="sislik">şişlik</span> yayılımı, yutma/solunum güçlüğü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>; yüz asimetrisi, lokal <span class="hl hl-term" data-term="sislik">şişlik</span>/<span class="hl hl-term" data-term="eritem">eritem</span>/<span class="hl hl-term" data-term="fluktuasyon">fluktuasyon</span>, <span class="hl hl-term" data-term="perkusyon">perküsyon</span> <span class="hl hl-term" data-term="hassasiyet">hassasiyeti</span>, çürük/<span class="hl hl-term" data-term="kirik">kırık</span> diş.</li>
+<li><span class="hl hl-term" data-term="trismus">Trismus</span>, submandibular <span class="hl hl-term" data-term="lenfadenopati">lenfadenopati</span>; <span class="hl hl-route" data-abbr="Sublingual = dil altına">sublingual</span> <span class="hl hl-term" data-term="sislik">şişlik</span>, dil yükselmesi, <span class="hl hl-term" data-term="drooling">drooling</span>, <span class="hl hl-crit" data-term="stridor">stridor</span> hava yolu acilidir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Pulpit: soğuk/sıcak <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, <span class="hl hl-term" data-term="perkusyon">perküsyon</span> duyarsız, <span class="hl hl-term" data-term="sislik">şişlik</span>/<span class="hl hl-term" data-term="ates">ateş</span> yok.</li>
+<li>Periodontal <span class="hl hl-term" data-term="apse">apse</span>: dişeti cebi, hareketli diş.</li>
+<li>Perikoronit: 20 yaş dişi üzerinde kapak şişliği.</li>
+<li>Sinüzit: yansıyan diş <span class="hl hl-term" data-term="agri">ağrısı</span>, burun bulguları.</li>
+<li>Trigeminal nevralji: paroksismal, tetik nokta, <span class="hl hl-term" data-term="apse">apse</span> yok.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: hafif olguda tetkik gerekmez; şiddetli/sistemikte <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, glukoz, kan kültürü.</li>
+<li>Periapikal/panoramik grafi; derin yayılım veya hava yolu riskinde kontrastlı boyun <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>.</li>
+<li>Beklenen: periapikal radyolusensi, <span class="hl hl-term" data-term="lokositoz">lökositoz</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> yüksekliği; <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>&#39;de <span class="hl hl-term" data-term="apse">apse</span>/hava yolu daralması.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Periapikal/panoramik grafi:</strong> Kök ucunda periapikal radyolusensi, çürük/restorasyon ve periodontal hastalığı gösterir; <span class="hl hl-term" data-term="apse">apseyi</span> pulpit ve perikoronitten ayırır. Klinik bulgu olmadan radyolüsensi görülmesi tedaviyi değiştirmez; asıl olan kaynak dişin belirlenmesidir.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, glukoz, kan kültürü:</strong> Hafif lokalize <span class="hl hl-term" data-term="apse">apseye</span> gerekmez; <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="halsizlik">halsizlik</span>, yaygın yüz şişliği veya immünsüpresyonda <span class="hl hl-term" data-term="lokositoz">lökositoz</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> yüksekliği sistemik tutulumu gösterir. Kan kültürü <span class="hl hl-term" data-term="sepsis">sepsis</span> ya da diyabet/immünsüpresyonda alınır; glukoz diyabet varlığını ortaya çıkarır.</li>
+<li><strong>Kontrastlı boyun <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>:</strong> <span class="hl hl-term" data-term="trismus">Trismus</span>, <span class="hl hl-term" data-term="disfaji">disfaji</span>, <span class="hl hl-route" data-abbr="Sublingual = dil altına">sublingual</span> <span class="hl hl-term" data-term="sislik">şişlik</span>/dil yükselmesi veya boyun-mediasten yayılımı (Ludwig anjini, retropharyngeal/parafaringeal <span class="hl hl-term" data-term="apse">apse</span>) düşünüldüğünde istenir; <span class="hl hl-term" data-term="apse">apseyi</span> <span class="hl hl-term" data-term="selulit">selülitten</span> ayırır, hava yolu daralmasını ve acil müdahale endikasyonunu gösterir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik: şiddetli diş <span class="hl hl-term" data-term="agri">ağrısı</span> + <span class="hl hl-term" data-term="perkusyon">perküsyon</span> <span class="hl hl-term" data-term="hassasiyet">hassasiyeti</span> + görüntülemede periapikal lezyon; yüz/boyun yayılımı hava yolu aciliyetini belirler.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Hafif / ağır ayrımı:</strong> Yalnızca lokal diş <span class="hl hl-term" data-term="agri">ağrısı</span>, <span class="hl hl-term" data-term="perkusyon">perküsyon</span> <span class="hl hl-term" data-term="hassasiyet">hassasiyeti</span> ve sınırlı dişeti şişliği olan immünkompetan hasta ayaktan diş hekimine yönlendirilir. <span class="hl hl-term" data-term="trismus">Trismus</span>, <span class="hl hl-term" data-term="disfaji">disfaji</span>, dil yükselmesi/<span class="hl hl-route" data-abbr="Sublingual = dil altına">sublingual</span> <span class="hl hl-term" data-term="sislik">şişlik</span>, yüz-boyuna yayılan <span class="hl hl-term" data-term="sislik">şişlik</span>, <span class="hl hl-crit" data-term="stridor">stridor</span>, <span class="hl hl-term" data-term="drooling">drooling</span>, <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>, <span class="hl hl-term" data-term="ates">ateşli</span> <span class="hl hl-term" data-term="sepsis">sepsis</span> veya immünsüpresyon ağır hastalıktır: hava yolu acili, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> + cerrahi drenaj, yatış. Ludwig anjini veya derin boyun <span class="hl hl-term" data-term="apse">apseyi</span> <span class="hl hl-crit">hava yolu obstrüksiyonu</span> ile ölümcül olabilir.</li>
+<li><strong>Kriter / görüntüleme:</strong> Klinik: şiddetli zonklayıcı diş <span class="hl hl-term" data-term="agri">ağrısı</span>, <span class="hl hl-term" data-term="perkusyon">perküsyon</span> <span class="hl hl-term" data-term="hassasiyet">hassasiyeti</span>, çürük/<span class="hl hl-term" data-term="kirik">kırık</span> diş ve yüzde <span class="hl hl-term" data-term="sislik">şişlik</span>; periapikal radyolusensi tanıyı destekler. Hafif olguda tetkik gerekmez; şiddetli/sistemikte <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, glukoz, kan kültürü. Derin yayılım veya hava yolu riskinde kontrastlı boyun <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>; <span class="hl hl-term" data-term="apse">apse</span>, genişlik ve hava yolu daralması değerlendirilir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Pulpit (soğuk/sıcak <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, <span class="hl hl-term" data-term="perkusyon">perküsyon</span> <span class="hl hl-term" data-term="hassasiyet">hassasiyeti</span> yok, <span class="hl hl-term" data-term="sislik">şişlik</span>/<span class="hl hl-term" data-term="ates">ateş</span> yok), periodontal <span class="hl hl-term" data-term="apse">apse</span> (dişeti cebi, hareketli diş), perikoronit (20 yaş dişi üzerinde kapak), sinüzit (burun bulguları, yansıyan <span class="hl hl-term" data-term="agri">ağrı</span>) ve trigeminal nevralji (paroksismal, tetik nokta, <span class="hl hl-term" data-term="apse">apse</span> yok). Fasiyal <span class="hl hl-term" data-term="selulit">selülit</span> veya parafaringeal/submandibular <span class="hl hl-term" data-term="apse">apseyi</span> &#39;basit diş şişliği&#39; sanmak; immünsüprese hastada yayılım hızlı olabilir.</li>
+<li><strong>Tedavi ayrıntıları:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; hava yolu ve yayılımı değerlendir. Analjezi: <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> 6 saatte bir (maks 4 g/gün), <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">400-600 mg</span> 8 saatte bir; rutin <span class="hl hl-drug" data-drug="opioid">opioid</span> gerekmez. <span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span> yalnız sistemik belirti, yüzde <span class="hl hl-term" data-term="sislik">şişlik</span>, immünsüpresyon veya yayılım riskinde: <span class="hl hl-drug" data-drug="amoksisilin">amoksisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">3×1</span> veya <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span> <span class="hl hl-dose" data-abbr="mg = miligram">625 mg</span> <span class="hl hl-dose">3×1</span>, 5-7 gün; alerjide <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span> <span class="hl hl-dose">4×1</span> veya <span class="hl hl-drug" data-drug="azitromisin">azitromisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">1×1</span> 3 gün. Kaynak kontrolü (drenaj, kök kanal veya çekim) esastır; <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> tek başına yetersizdir. Derin/Ludwig&#39;de <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="ampisilin">ampisilin</span>-<span class="hl hl-drug" data-drug="sulbaktam">sulbaktam</span> veya <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> + <span class="hl hl-drug" data-drug="metronidazol">metronidazol</span>, cerrahi drenaj ve hava yolu güvenliği.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="agri">Ağrı</span>, <span class="hl hl-term" data-term="sislik">şişlik</span>, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="trismus">trismus</span> ve yutma 24-48 saatte; yanıt yoksa drenaj yetersizliği veya dirençli etken ara. Yüz/boyun yayılımı, submandibular/parafaringeal <span class="hl hl-term" data-term="apse">apse</span>, mediastinit, osteomiyelit, <span class="hl hl-term" data-term="sepsis">sepsis</span>, endokardit ve hava yolu basısı kötüleşmedir. Kaynak kontrolü yapılmış/planlanmış, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> analjezi yeterli ve sistemik belirtisi olmayan hasta taburcu; 24-48 saatte diş hekimi kontrolü. Yayılımda acil <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> cerrahi/<span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> ve yatış.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; hava yolu ve yayılımı değerlendir: <span class="hl hl-term" data-term="trismus">trismus</span>, <span class="hl hl-term" data-term="disfaji">disfaji</span>, <span class="hl hl-route" data-abbr="Sublingual = dil altına">sublingual</span> <span class="hl hl-term" data-term="sislik">şişlik</span>, dil yükselmesi, <span class="hl hl-term" data-term="drooling">drooling</span>, <span class="hl hl-crit" data-term="stridor">stridor</span>, yüz-<span class="hl hl-term" data-term="boyun sisligi">boyun şişliği</span>.</li>
+<li>Analjezi: <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> 6 saatte bir (maks 4 g/gün) ± <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">400-600 mg</span> 8 saatte bir; rutin <span class="hl hl-drug" data-drug="opioid">opioid</span> gerekmez.</li>
+<li>Sistemik belirti, yüzde <span class="hl hl-term" data-term="sislik">şişlik</span>, immünsüpresyon veya yayılım riskinde ilk doz <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>: <span class="hl hl-drug" data-drug="amoksisilin">amoksisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">3×1</span> veya <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span> <span class="hl hl-dose" data-abbr="mg = miligram">625 mg</span> <span class="hl hl-dose">3×1</span>; alerjide <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span> <span class="hl hl-dose">4×1</span>.</li>
+<li>Diş hekimi/<span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> cerrahi ile kaynak kontrolü (drenaj, kök kanal veya çekim) acilde veya en kısa sürede planlanır; <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> tek başına yeterli değil.</li>
+<li>Derin/Ludwig anjininde <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="ampisilin">ampisilin</span>-<span class="hl hl-drug" data-drug="sulbaktam">sulbaktam</span> <span class="hl hl-dose" data-abbr="g = gram">3 g</span> 6 saatte bir veya <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> + <span class="hl hl-drug" data-drug="metronidazol">metronidazol</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> 8 saatte bir, acil cerrahi drenaj ve havayolu güvenliği.</li>
+<li>Acilde izlem: hava yolu, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="trismus">trismus</span>, yutma ve <span class="hl hl-term" data-term="sislik">şişlik</span>; <span class="hl hl-crit" data-term="stridor">stridor</span>, dil yükselmesi, yutamama veya <span class="hl hl-term" data-term="hipotansiyon">hipotansiyonda</span> acil <span class="hl hl-term" data-term="entubasyon">entübasyon</span>/<span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>. Sevk/taburcu: hafif, kaynak kontrolü planlanmış ve oral alım iyiyse taburcu; yayılım, <span class="hl hl-term" data-term="trismus">trismus</span>, <span class="hl hl-term" data-term="disfaji">disfaji</span> veya <span class="hl hl-term" data-term="toksik gorunum">toksik görünümde</span> yatış.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Hava yolu değerlendirmesi:</strong> <span class="hl hl-term" data-term="trismus">Trismus</span>, <span class="hl hl-term" data-term="disfaji">disfaji</span>, <span class="hl hl-route" data-abbr="Sublingual = dil altına">sublingual</span>/dil şişliği, boyun yayılımı ve <span class="hl hl-crit" data-term="stridor">stridor</span> acil değerlendirilir; hava yolu tehdidinde erken <span class="hl hl-term" data-term="entubasyon">entübasyon</span>/<span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> hazırlığı yapılır.</li>
+<li><strong>Analjezi:</strong> <span class="hl hl-drug" data-drug="parasetamol">Parasetamol</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> 6 saatte bir (maks 4 g/gün) ± <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">400–600 mg</span> 8 saatte bir; rutin <span class="hl hl-drug" data-drug="opioid">opioid</span> gerekmez.</li>
+<li><strong><span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span>:</strong> Yalnız sistemik belirti, yüzde <span class="hl hl-term" data-term="sislik">şişlik</span>, immünsüpresyon veya yayılım riskinde: <span class="hl hl-drug" data-drug="amoksisilin">amoksisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">3×1</span> veya <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span> <span class="hl hl-dose" data-abbr="mg = miligram">625 mg</span> <span class="hl hl-dose">3×1</span>, 5–7 gün; beta-laktam alerjisinde <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span> <span class="hl hl-dose">4×1</span> veya <span class="hl hl-drug" data-drug="azitromisin">azitromisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">1×1</span> 3 gün. İlk doz <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span>; <span class="hl hl-term" data-term="kusma">kusma</span>/<span class="hl hl-term" data-term="disfaji">disfajide</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol.</li>
+<li><strong>Kaynak kontrolü:</strong> Diş hekimi/<span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> cerrahi tarafından <span class="hl hl-term" data-term="apse drenaji">apse drenajı</span> (insizyon veya kök kanal tedavisi) ya da diş çekimi; <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> tek başına yetersizdir, 24–48 saat içinde planlanır.</li>
+<li><strong>Derin/Ludwig:</strong> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="ampisilin">ampisilin</span>-<span class="hl hl-drug" data-drug="sulbaktam">sulbaktam</span> 3 g/6 saat veya <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> 2 g/gün + <span class="hl hl-drug" data-drug="metronidazol">metronidazol</span> 500 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/8 saat; acil cerrahi drenaj ve hava yolu güvenliği.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Yayılan <span class="hl hl-term" data-term="selulit">selülit</span>/fasiit, Ludwig anjini, submandibular/parafaringeal <span class="hl hl-term" data-term="apse">apse</span>, mediastinit.</li>
+<li>Osteomiyelit, <span class="hl hl-term" data-term="sepsis">sepsis</span>, endokardit (riskli), <span class="hl hl-crit">hava yolu obstrüksiyonu</span>.</li>
+<li>Prognoz: kaynak kontrolüyle iyi; gecikme veya immünsüpresyonda kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="agri">Ağrı</span>, <span class="hl hl-term" data-term="sislik">şişlik</span>, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="trismus">trismus</span>, yutma 24-48 saatte; <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> yanıtı.</li>
+<li>Yatış: yüz/boyunda yayılım, <span class="hl hl-term" data-term="trismus">trismus</span>, <span class="hl hl-term" data-term="disfaji">disfaji</span>, toksisite, immünsüpresyon, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> gereksinimi.</li>
+<li>Taburcu: kaynak kontrolü yapılmış/planlanmış, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> analjezi yeterli, sistemik belirti yok; 24-48 saatte diş hekimi kontrolü ve uyarılar.</li>
+<li>Konsültasyon: diş hekimi/<span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> cerrahi (acil), <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>/cerrahi (Ludwig/derin <span class="hl hl-term" data-term="apse">apse</span>), enfeksiyon.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; hava yolu/yayılım değerlendirmesi: <span class="hl hl-term" data-term="trismus">trismus</span>, <span class="hl hl-term" data-term="disfaji">disfaji</span>, <span class="hl hl-route" data-abbr="Sublingual = dil altına">sublingual</span> <span class="hl hl-term" data-term="sislik">şişlik</span>, dil yükselmesi, <span class="hl hl-term" data-term="drooling">drooling</span>, <span class="hl hl-crit" data-term="stridor">stridor</span> → hava yolu acili; derin yayılım düşünülen hastada kontrastlı boyun <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>.</li>
+<li>Hafif: <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> analjezi + kaynak kontrolü. Sistemik belirti/yüzde <span class="hl hl-term" data-term="sislik">şişlik</span>/immünsüpresyon/yayılım riskinde <span class="hl hl-drug" data-drug="amoksisilin">amoksisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">3×1</span> veya <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span> <span class="hl hl-dose" data-abbr="mg = miligram">625 mg</span> <span class="hl hl-dose">3×1</span> 5–7 gün; alerjide <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span> <span class="hl hl-dose">4×1</span> veya <span class="hl hl-drug" data-drug="azitromisin">azitromisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">1×1</span> 3 gün; <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> tek başına yeterli değil.</li>
+<li>Derin/Ludwig: <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> (<span class="hl hl-drug" data-drug="ampisilin">ampisilin</span>-<span class="hl hl-drug" data-drug="sulbaktam">sulbaktam</span> veya <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span>+<span class="hl hl-drug" data-drug="metronidazol">metronidazol</span>), cerrahi drenaj, havayolu güvenliği. Yatış: yüz/boyunda yayılım, <span class="hl hl-term" data-term="trismus">trismus</span>, <span class="hl hl-term" data-term="disfaji">disfaji</span>, <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>, <span class="hl hl-term" data-term="ates">ateş</span>, immünsüpresyon, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> gereksinimi, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama → <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>/<span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> cerrahi servisi; <span class="hl hl-crit">hava yolu obstrüksiyonu</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>, mediastinit şüphesi → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/ameliyathane.</li>
+<li>Hedefler: hava yolu (<span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, <span class="hl hl-crit" data-term="stridor">stridor</span>, ses), <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="sislik">şişlik</span>/<span class="hl hl-term" data-term="trismus">trismus</span>, oral alım, lökosit/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> 24–48 saatte; <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> yanıtı 48–72 saatte; kaynak kontrolü zamanı; diyabetikte glukoz.</li>
+<li>Kritik: <span class="hl hl-crit" data-term="stridor">stridor</span>, solunum sıkıntısı, dil yükselmesi, yutamama, hızla artan <span class="hl hl-term" data-term="boyun sisligi">boyun şişliği</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>/<span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span> → acil <span class="hl hl-term" data-term="entubasyon">entübasyon</span>/trakeostomi, drenaj, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: kaynak kontrolü yapılmış veya 24 saat içinde kesin randevu planlanmış, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> analjezi yeterli, <span class="hl hl-term" data-term="ates">ateş</span>/toksisite yok, oral alım iyi, <span class="hl hl-term" data-term="sislik">şişlik</span> gerileme eğiliminde.</li>
+<li>Reçete: <span class="hl hl-drug" data-drug="amoksisilin">amoksisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">3×1</span> veya <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span> <span class="hl hl-dose" data-abbr="mg = miligram">625 mg</span> <span class="hl hl-dose">3×1</span> 5–7 gün (alerjide <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span> veya <span class="hl hl-drug" data-drug="azitromisin">azitromisin</span>); <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> 6 saatte bir (maks 4 g/gün) ve/veya <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">400–600 mg</span> 8 saatte bir; tuzlu su/klorheksidin gargara, soğuk kompres.</li>
+<li>Kontrol: 24–48 saatte diş hekimi/<span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> cerrahi; diyabet/immünsüpresde daha erken; <span class="hl hl-term" data-term="sislik">şişlik</span> geçmezse/artarsa acil.</li>
+<li>Uyarı: <span class="hl hl-term" data-term="boyun sisligi">boyun şişliği</span>, <span class="hl hl-term" data-term="trismus">trismus</span> artışı, yutma/solunum güçlüğü, <span class="hl hl-term" data-term="ses kisikligi">ses kısıklığı</span>, dilde <span class="hl hl-term" data-term="sislik">şişlik</span>, yüksek <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>/nefes darlığı → acil; antibiyotiği erken kesme; rutin <span class="hl hl-drug" data-drug="opioid">opioid</span> gerekmez.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="kat-dis_deri.html"><small>← Kategori</small><span>Diş ve Dermatoloji Acilleri</span></a><a class="pg next" href="h-dis_avulsiyonu.html"><small>Sonraki →</small><span>Diş Avülsiyonu</span></a></nav>
+  <p class="back-cat"><a href="kat-dis_deri.html">← Diş ve Dermatoloji Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

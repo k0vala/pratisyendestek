@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dismenore • Acil Hekimliği</title>
+<meta name="description" content="Dismenore: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#15803d">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-yesil.html">Yeşil Alan ve Minör Aciller</a><span>/</span><span>Dismenore</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-yesil.html" style="--cat:#15803d"><span>✅</span>Yeşil Alan ve Minör Aciller</a>
+        <span class="urgent urgent-green">YEŞİL</span>
+      </div>
+      <h1>Dismenore</h1>
+      <p class="d-aka">Primer dismenore; menstrual ağrı; sekonder dismenore ayırıcı</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> 25 yaş sonrası başlangıç, progresif/non-siklik <span class="hl hl-term" data-term="agri">ağrı</span>, disparoni, anormal kanama, <span class="hl hl-term" data-term="ates">ateş</span>-<span class="hl hl-term" data-term="akinti">akıntı</span> veya pozitif <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span> varsa sekonder neden/ektopik ara; <span class="hl hl-drug" data-drug="opioid">opioid</span> yazma.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Menstrüasyonla ilişkili, pelvik patoloji olmadan (primer) veya patolojiyle (sekonder) ortaya çıkan siklik <span class="hl hl-term" data-term="agri">ağrı</span>.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">Alt</span> karın/pelvik kramp, bel/uyluğa yayılım, kanama başlangıcında 24-48 saat, 2-3 gün sürer.</li>
+<li><span class="hl hl-term" data-term="bulanti">Bulantı</span>, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="halsizlik">halsizlik</span>, diyare; sekonderde progresif, non-siklik <span class="hl hl-term" data-term="agri">ağrı</span>, disparoni, ağır kanama.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Menarş, siklus düzeni, <span class="hl hl-term" data-term="agri">ağrının</span> zamanı/şiddeti (<span class="hl hl-term" data-term="vas" data-abbr="VAS = Visual Analog Scale (Görsel Ağrı Skalası)">VAS</span>), analjezi yanıtı, disparoni, disüri, <span class="hl hl-term" data-term="hematokezya">hematokezya</span>, infertilite, pelvik enfeksiyon/cerrahi.</li>
+<li>Son adet/gebelik ihtimali, hormonal doğum kontrolü, aile öyküsü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Vital: <span class="hl hl-term" data-term="ates">ateş</span>/<span class="hl hl-term" data-term="tasikardi">taşikardi</span> yok; batın yumuşak, <span class="hl hl-term" data-term="suprapubik hassasiyet">suprapubik hassasiyet</span>; <span class="hl hl-term" data-term="rebound">rebound</span>/<span class="hl hl-term" data-term="defans">defans</span>/<span class="hl hl-term" data-term="kitle">kitle</span> yok.</li>
+<li>Pelvik (endikasyonla): <span class="hl hl-term" data-term="servikal hareket hassasiyeti">servikal hareket hassasiyeti</span> yok, uterus/adneksler normal; spekulumda anormal <span class="hl hl-term" data-term="akinti">akıntı</span> yok.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Ektopik gebelik: amenore, pozitif <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>, <span class="hl hl-term" data-term="adneksiyal kitle">adneksiyal kitle</span>; acil.</li>
+<li><span class="hl hl-term" data-term="pid" data-abbr="PID = Pelvic Inflammatory Disease (Pelvik İnflamatuvar Hastalık)">PID</span>: <span class="hl hl-term" data-term="ates">ateş</span>, ikili <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, <span class="hl hl-term" data-term="akinti">akıntı</span>.</li>
+<li>Over torsiyonu: ani <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="kusma">kusma</span>, Doppler&#39;da akım yok.</li>
+<li>Endometriozis: progresif, disparoni, nodülerite.</li>
+<li>Adenomyozis/myom: büyük uterus, ağır kanama.</li>
+<li>Polip, <span class="hl hl-term" data-term="iud" data-abbr="IUD = Intrauterine Device (Rahim İçi Araç; spiral)">IUD</span>, apandisit/sistit.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>Her üreme çağı kadınında <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>; tam idrar/kültür (disüri varsa); <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> <span class="hl hl-term" data-term="ates">ateşte</span>; pelvik <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> sekonder neden/<span class="hl hl-term" data-term="kitle">kitle</span> şüphesinde; <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> ağır kanamada.<br>Beklenen: primer dismenorede hCG negatif, <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> ve lab normal.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">Beta-hCG</span> (zorunlu):</strong> Üreme çağındaki her kadında idrar veya serum hCG bakılır; pozitifse ektopik gebelik araştırılır ve dismenore tanısı konmaz.</li>
+<li><strong>Tam idrar tetkiki/kültür:</strong> Disüri, sık idrara çıkma veya <span class="hl hl-term" data-term="pelvik hassasiyet">pelvik hassasiyette</span> üriner enfeksiyon ayırımı için; piyüri/nitrit pozitifliği tedavi gerektirir.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> (<span class="hl hl-term" data-term="ates">ateş</span> veya ağır kanamada):</strong> <span class="hl hl-term" data-term="ates">Ateş</span> varsa <span class="hl hl-term" data-term="pid" data-abbr="PID = Pelvic Inflammatory Disease (Pelvik İnflamatuvar Hastalık)">PID</span>/<span class="hl hl-term" data-term="apse">apse</span> araştırılır; ağır menstrüel kanamada <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> düşüklüğü <span class="hl hl-term" data-term="anemi">anemi</span> lehinedir.</li>
+<li><strong>Pelvik <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>:</strong> 25 yaş sonrası başlangıç, progresif/non-siklik <span class="hl hl-term" data-term="agri">ağrı</span>, disparoni, anormal kanama, <span class="hl hl-term" data-term="kitle">kitle</span> veya tedaviye dirençte endometriozis, adenomyozis, myom, kist ve torsiyon araştırılır; primer dismenorede <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> ve lab normaldir.</li>
+<li><strong>İleri tetkik:</strong> Dirençli <span class="hl hl-term" data-term="agri">ağrıda</span> endikasyonla <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>/<span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">CA</span>-125, kesin tanı için laparoskopi; <span class="hl hl-term" data-term="ates">ateş</span> + <span class="hl hl-term" data-term="akinti">akıntıda</span> klamidya/gonokok <span class="hl hl-term" data-term="naat" data-abbr="NAAT = Nucleic Acid Amplification Test (Nükleik Asit Amplifikasyon Testi)">NAAT</span> yapılır. Görüntüleme gerekmedikçe ilk basamak klinik değerlendirmedir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik: fertil yaşta, siklusla uyumlu tekrarlayan <span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">alt</span> karın krampı, pelvik patoloji/muayene bulgusu yok → primer dismenore. 25 yaş sonrası başlangıç, progresif/non-siklik <span class="hl hl-term" data-term="agri">ağrı</span>, disparoni, infertilite, anormal kanama veya <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> anormalliğinde sekonder araştırma.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / ağırlık ayrımı:</strong> 25 yaş sonrası başlangıç, progresif/non-siklik <span class="hl hl-term" data-term="agri">ağrı</span>, disparoni, anormal kanama, <span class="hl hl-term" data-term="ates">ateş</span>/pürülan <span class="hl hl-term" data-term="akinti">akıntı</span>, pozitif <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>, <span class="hl hl-term" data-term="adneksiyal kitle">adneksiyal kitle</span>, <span class="hl hl-term" data-term="rebound">rebound</span>/<span class="hl hl-term" data-term="defans">defans</span> veya <span class="hl hl-term" data-term="kusma">kusma</span> sekonder neden, ektopik, torsiyon veya <span class="hl hl-term" data-term="pid" data-abbr="PID = Pelvic Inflammatory Disease (Pelvik İnflamatuvar Hastalık)">PID</span> lehinedir → <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>, pelvik <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>. Fertil yaşta, siklusla uyumlu, muayene/lab normal ve hCG negatif tekrarlayan kramp primer dismenoredir.</li>
+<li><strong>Kriter / lab:</strong> Tanı kliniktir; üreme çağında <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span> zorunludur. <span class="hl hl-term" data-term="ates">Ateşte</span> <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, <span class="hl hl-term" data-term="dizuri">dizüride</span> idrar/kültür, ağır kanamada <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span>, sekonder şüphesinde <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> istenir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Ektopikte amenore, pozitif hCG, <span class="hl hl-term" data-term="adneksiyal kitle">adneksiyal kitle</span>; <span class="hl hl-term" data-term="pid" data-abbr="PID = Pelvic Inflammatory Disease (Pelvik İnflamatuvar Hastalık)">PID</span>&#39;de <span class="hl hl-term" data-term="ates">ateş</span>, bilateral <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, <span class="hl hl-term" data-term="akinti">akıntı</span>; torsiyonda ani <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="kusma">kusma</span>, Doppler&#39;da akım kaybı; endometrioziste progresif <span class="hl hl-term" data-term="agri">ağrı</span>, disparoni; myom/adenomyoziste büyük uterus, ağır kanama; apandisit/sistitte göçen <span class="hl hl-term" data-term="agri">ağrı</span>. &quot;Normal adet <span class="hl hl-term" data-term="agri">ağrısı</span>&quot; demeden gebelik testi bak.</li>
+<li><strong>Tedavi:</strong> <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> erken/düzenli: <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">400-600 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 6-8 saatte bir (max 2400 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün, tok; ülser, böbrek hastalığı, gebelik, astımda kontrendike) veya <span class="hl hl-drug" data-drug="naproksen">naproksen</span> <span class="hl hl-dose" data-abbr="mg = miligram">250-500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 12 saatte bir (max 1250 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün). <span class="hl hl-drug" data-drug="opioid">Opioid</span> kullanma. Uygunsa kombine <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> kontraseptif veya progestin; yanıt 3-6 siklusta. Dirençli primerde <span class="hl hl-term" data-term="gnih" data-abbr="GNİH = Gonadotropin-Inhibitory Hormone (Gonadotropin İnhibitör Hormon; GnIH)">GNİH</span> veya laparoskopi.</li>
+<li><strong>İzlem:</strong> 2-3 siklusta <span class="hl hl-term" data-term="vas" data-abbr="VAS = Visual Analog Scale (Görsel Ağrı Skalası)">VAS</span>, analjezi ihtiyacı; <span class="hl hl-term" data-term="ates">ateş</span>, ağır kanama, çıkış olmayan <span class="hl hl-term" data-term="agri">ağrı</span>, gebelik şüphesi → dönüş. Yatış yalnızca şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>/<span class="hl hl-term" data-term="kusma">kusma</span> veya ektopik/torsiyon/<span class="hl hl-term" data-term="pid" data-abbr="PID = Pelvic Inflammatory Disease (Pelvik İnflamatuvar Hastalık)">PID</span> şüphesinde.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; her üreme çağı kadınında <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span> bak; 25 yaş sonrası başlangıç, progresif/non-siklik <span class="hl hl-term" data-term="agri">ağrı</span>, disparoni, anormal kanama, <span class="hl hl-term" data-term="ates">ateş</span>-<span class="hl hl-term" data-term="akinti">akıntı</span> veya pozitif hCG&#39;yi kırmızı bayrak say.</li>
+<li>Batın/pelvik muayene; <span class="hl hl-term" data-term="rebound">rebound</span>/<span class="hl hl-term" data-term="defans">defans</span>, <span class="hl hl-term" data-term="adneksiyal kitle">adneksiyal kitle</span> veya ektopik/torsiyon/<span class="hl hl-term" data-term="pid" data-abbr="PID = Pelvic Inflammatory Disease (Pelvik İnflamatuvar Hastalık)">PID</span> şüphesinde acil kadın doğum ve pelvik <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>.</li>
+<li>Primer dismenorede hızlı <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>: <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">400-600 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> tok (maks 2400 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün) veya <span class="hl hl-drug" data-drug="naproksen">naproksen</span> <span class="hl hl-dose" data-abbr="mg = miligram">250-500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> (maks 1250 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün); <span class="hl hl-drug" data-drug="opioid">opioid</span> verme.</li>
+<li>Sıcak uygulama (<span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">alt</span> batına 15-20 dakika), hidrasyon; <span class="hl hl-term" data-term="bulanti">bulantıda</span> antiemitik.</li>
+<li>Şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>/<span class="hl hl-term" data-term="kusma">kusmada</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı ve parenteral analjezi/antiemetik; altta yatan nedeni araştır.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="agri">ağrı</span>, vital ve pelvik bulgular; pozitif hCG + pelvik <span class="hl hl-term" data-term="agri">ağrı</span>/kanama, <span class="hl hl-term" data-term="rebound">rebound</span> veya hemodinamik bozulmada acil ektopik/<span class="hl hl-term" data-term="akut bati">akut batın</span> protokolü. Sevk/taburcu: sekonder neden dışlanmış, <span class="hl hl-term" data-term="agri">ağrı</span> kontrol altında ve oral alım iyiyse taburcu; ektopik, torsiyon, <span class="hl hl-term" data-term="pid" data-abbr="PID = Pelvic Inflammatory Disease (Pelvik İnflamatuvar Hastalık)">PID</span> veya kontrolsüz <span class="hl hl-term" data-term="kusma">kusmada</span> yatış.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Değerlendirme:</strong> Her üreme çağı kadınında <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span> bakılır; <span class="hl hl-term" data-term="ates">ateş</span>, anormal <span class="hl hl-term" data-term="akinti">akıntı</span>, disparoni, non-siklik/progresif <span class="hl hl-term" data-term="agri">ağrı</span> ve 25 yaş sonrası başlangıç sekonder neden açısından değerlendirilir. Batın ve gerektiğinde pelvik muayene yapılır.</li>
+<li><strong><span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> kullanımı:</strong> <span class="hl hl-drug" data-drug="ibuprofen">İbuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">400-600 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 6-8 saatte bir, tok karnına (max 2400 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün) veya <span class="hl hl-drug" data-drug="naproksen">naproksen</span> <span class="hl hl-dose" data-abbr="mg = miligram">250-500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 12 saatte bir (max 1250 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün). <span class="hl hl-term" data-term="agri">Ağrı</span> başlar başlamaz veya adet öncesi başlanır, 2-3 gün düzenli kullanılır; ülser, böbrek yetmezliği, gebelik ve <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> astımında kullanılmaz.</li>
+<li><strong>Sıcak ve destek:</strong> <span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">Alt</span> batına sıcak uygulama (sıcak su torbası, 15-20 dakika), dinlenme ve hafif egzersiz önerilir; <span class="hl hl-drug" data-drug="opioid">opioid</span> reçete edilmez; <span class="hl hl-term" data-term="bulanti">bulantı</span> ve <span class="hl hl-term" data-term="halsizlik">halsizlikte</span> oral alım desteklenir.</li>
+<li><strong>Hormonal tedavi:</strong> Sekonder neden yoksa uygun hastada kombine <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> kontraseptif (sigara, migren ve <span class="hl hl-term" data-term="vte" data-abbr="VTE = Venous Thromboembolism (venöz tromboembolizm)">VTE</span> riski değerlendirilerek) veya progestin başlanır; yanıt 3-6 siklusta değerlendirilir, yan etkilerde tedavi değiştirilir.</li>
+<li><strong>Dirençli primer dismenore:</strong> Yanıt yoksa <span class="hl hl-term" data-term="gnih" data-abbr="GNİH = Gonadotropin-Inhibitory Hormone (Gonadotropin İnhibitör Hormon; GnIH)">GNİH</span> araştırması veya tanı-tedavi amaçlı laparoskopi için kadın doğum konsültasyonu yapılır; yazılı dönüş uyarıları verilir ve 2-3 siklusta <span class="hl hl-term" data-term="vas" data-abbr="VAS = Visual Analog Scale (Görsel Ağrı Skalası)">VAS</span> ile yanıt değerlendirilir.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Okul/iş/yaşam kalitesi kaybı, kronik pelvik <span class="hl hl-term" data-term="agri">ağrı</span>, tedaviye direnç.</li>
+<li>Sekonder nedenin atlanması (endometriozis, ektopik, <span class="hl hl-term" data-term="pid" data-abbr="PID = Pelvic Inflammatory Disease (Pelvik İnflamatuvar Hastalık)">PID</span>, myom); <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> yan etkileri (<span class="hl hl-term" data-term="gis" data-abbr="GIS = Gastrointestinal System (Gastrointestinal Sistem / Sindirim Sistemi)">GIS</span> kanama, böbrek hasarı).</li>
+<li>Hormonal yan etkiler (<span class="hl hl-term" data-term="bulanti">bulantı</span>, spotting, <span class="hl hl-term" data-term="vte" data-abbr="VTE = Venous Thromboembolism (venöz tromboembolizm)">VTE</span>); <span class="hl hl-drug" data-drug="opioid">opioid</span> bağımlılığı.<br>Prognoz: primer dismenore tedavi/gebelikle geriler; sekonder nedene bağlı.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>2-3 siklusta <span class="hl hl-term" data-term="vas" data-abbr="VAS = Visual Analog Scale (Görsel Ağrı Skalası)">VAS</span>, analjezi ihtiyacı, yan etki; hormonal yanıt 3-6 ay.</li>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, anormal <span class="hl hl-term" data-term="akinti">akıntı</span>, ağır kanama, çıkış olmayan <span class="hl hl-term" data-term="agri">ağrı</span>, gebelik şüphesi → dönüş.</li>
+<li>Yatış: gerekmez; şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>/<span class="hl hl-term" data-term="kusma">kusma</span>, ektopik/torsiyon/<span class="hl hl-term" data-term="pid" data-abbr="PID = Pelvic Inflammatory Disease (Pelvik İnflamatuvar Hastalık)">PID</span> şüphesi hariç.</li>
+<li>Taburcu: sekonder neden dışlanmış, <span class="hl hl-term" data-term="agri">ağrı</span> kontrol altında, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> analjezi planı, yazılı uyarı.</li>
+<li>Konsültasyon: kadın doğum (sekonder neden/hormonal/cerrahi).</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: her fertil çağ kadınında <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>; kırmızı bayraklar (25 yaş sonrası başlangıç, progresif/non-siklik <span class="hl hl-term" data-term="agri">ağrı</span>, disparoni, anormal kanama, <span class="hl hl-term" data-term="ates">ateş</span>-<span class="hl hl-term" data-term="akinti">akıntı</span>) → sekonder neden ara.</li>
+<li>Nadir yatış: şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>/<span class="hl hl-term" data-term="kusma">kusma</span>, ektopik/torsiyon/<span class="hl hl-term" data-term="pid" data-abbr="PID = Pelvic Inflammatory Disease (Pelvik İnflamatuvar Hastalık)">PID</span> şüphesi, cerrahi gerektiren patoloji; hemodinamik instabilite → <span class="hl hl-term" data-term="akut bati">akut batın</span> protokolü.</li>
+<li>Hastane tedavisi: <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> hidrasyon, parenteral analjezi/antiemetik; ektopik/torsiyonda acil cerrahi; <span class="hl hl-term" data-term="pid" data-abbr="PID = Pelvic Inflammatory Disease (Pelvik İnflamatuvar Hastalık)">PID</span>&#39;de <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>.</li>
+<li>Kritik: pozitif <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span> + pelvik <span class="hl hl-term" data-term="agri">ağrı</span>/kanama → ektopik protokolü; <span class="hl hl-term" data-term="rebound">rebound</span>/<span class="hl hl-term" data-term="defans">defans</span>.</li>
+<li>Konsültasyon: kadın doğum (sekonder neden/hormonal/cerrahi).</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburculuk: sekonder neden dışlanmış, <span class="hl hl-term" data-term="agri">ağrı</span> kontrol altında, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> analjezi planı, yazılı uyarı.</li>
+<li>Reçete: <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> erken/düzenli — <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">400-600 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 6-8 saatte bir (max 2400 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün, tok; ülser/böbrek/gebelik/astımda kontrendike) veya <span class="hl hl-drug" data-drug="naproksen">naproksen</span> <span class="hl hl-dose" data-abbr="mg = miligram">250-500 mg</span> 12 saatte bir (max 1250 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün); <span class="hl hl-term" data-term="bulanti">bulantıya</span> antiemetik; <span class="hl hl-drug" data-drug="opioid">opioid</span> yazma.</li>
+<li>Hormonal: kombine <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> kontraseptif (uygunsa) veya progestin; yanıt 3-6 siklusta değerlendirilir; dirençli primerde <span class="hl hl-term" data-term="gnih" data-abbr="GNİH = Gonadotropin-Inhibitory Hormone (Gonadotropin İnhibitör Hormon; GnIH)">GNİH</span>/laparoskopi.</li>
+<li>Kontrol: 2-3 siklusta <span class="hl hl-term" data-term="vas" data-abbr="VAS = Visual Analog Scale (Görsel Ağrı Skalası)">VAS</span>, analjezi ihtiyacı, yan etki; hormonal yanıt 3-6 ay.</li>
+<li>Uyarılar: <span class="hl hl-term" data-term="ates">ateş</span>, anormal <span class="hl hl-term" data-term="akinti">akıntı</span>, ağır kanama, çıkış olmayan <span class="hl hl-term" data-term="agri">ağrı</span>, gebelik şüphesi → acil.</li>
+<li>Sıcak uygulama; yazılı dönüş uyarıları.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-ust_solunum_yolu_enfeksiyonu.html"><small>← Önceki</small><span>Üst Solunum Yolu Enfeksiyonu</span></a><a class="pg next" href="h-impetigo.html"><small>Sonraki →</small><span>İmpetigo</span></a></nav>
+  <p class="back-cat"><a href="kat-yesil.html">← Yeşil Alan ve Minör Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

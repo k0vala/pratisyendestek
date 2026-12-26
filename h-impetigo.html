@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>İmpetigo • Acil Hekimliği</title>
+<meta name="description" content="İmpetigo: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#15803d">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-yesil.html">Yeşil Alan ve Minör Aciller</a><span>/</span><span>İmpetigo</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-yesil.html" style="--cat:#15803d"><span>✅</span>Yeşil Alan ve Minör Aciller</a>
+        <span class="urgent urgent-green">YEŞİL</span>
+      </div>
+      <h1>İmpetigo</h1>
+      <p class="d-aka">Büllöz impetigo; impetigo kontagioza; piyoderma; bal kabuğu hastalığı</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-term" data-term="ates">Ateş</span>, hızlı yayılan <span class="hl hl-term" data-term="kizariklik">kızarıklık</span>/<span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, pürülan <span class="hl hl-term" data-term="akinti">akıntı</span>, <span class="hl hl-term" data-term="apse">apse</span> veya sistemik toksisite <span class="hl hl-term" data-term="selulit">selülit</span>/komplikasyon lehinedir; yenidoğan ve immünsüpresede yatış düşün.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>S. aureus ve/veya A grubu streptokokların neden olduğu yüzeyel, bulaşıcı <span class="hl hl-term" data-term="cilt">cilt</span> enfeksiyonu; non-büllöz (<span class="hl hl-term" data-term="bal" data-abbr="BAL = Bronchoalveolar Lavage (Bronkoalveolar Lavaj)">bal</span> kabuğu) veya büllöz form.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Ağız/burun çevresi veya ekstremitede kızarık zemin üzerinde <span class="hl hl-term" data-term="bal" data-abbr="BAL = Bronchoalveolar Lavage (Bronkoalveolar Lavaj)">bal</span> sarısı kabuk (non-büllöz).</li>
+<li>Gergin bül ve kızarık çevre (büllöz); hafif kaşıntı; <span class="hl hl-term" data-term="ates">ateş</span> genellikle yok; bölgesel <span class="hl hl-term" data-term="lenfadenopati">lenfadenopati</span> olabilir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Çocuk yaş (2-6 yaş sık), lezyonun yeri/süresi, yayılma, kaşıntı/<span class="hl hl-term" data-term="agri">ağrı</span>, öncesi <span class="hl hl-term" data-term="cilt">cilt</span> travması/egzama/böcek.</li>
+<li>Hijyen, kalabalık/kreş/okul, ailede benzer lezyon, immünsüpresyon/malnütrisyon/diyabet, böbrek hastalığı, alerji.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Vital stabil, <span class="hl hl-term" data-term="ates">ateş</span> yok; lezyon: altın sarısı kabuk, <span class="hl hl-term" data-term="eritem">eritemli</span> zemin, bül, yaygınlık.</li>
+<li><span class="hl hl-term" data-term="selulit">Selülit</span>/<span class="hl hl-term" data-term="apse">apse</span>/lenfanjit ara; glomerülonefrit bulgusu (<span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="hematuri">hematüri</span>, <span class="hl hl-term" data-term="ht" data-abbr="HT = Hypertension (Hipertansiyon / Yüksek Kan Basıncı)">HT</span>) yok; mukozal tutulum yok.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="selulit">Selülit</span>/erizipel: derin dermis, yaygın <span class="hl hl-term" data-term="eritem">eritem</span>, <span class="hl hl-term" data-term="ates">ateş</span>.</li>
+<li><span class="hl hl-term" data-term="apse">Apse</span>/furunkül: <span class="hl hl-term" data-term="fluktuasyon">fluktuasyon</span>, derin nodül.</li>
+<li>Egzama: kaşıntı, kuru, mevsimsel; sekonder impetigo eklenebilir.</li>
+<li>Herpes simpleks: küme veziküller, <span class="hl hl-term" data-term="agri">ağrı</span>, tekrarlayan.</li>
+<li>Suçiçeği: polimorfik lezyonlar, <span class="hl hl-term" data-term="ates">ateş</span>, gövde.</li>
+<li>Tinea: halkasal, kaşıntı; pemfigus/<span class="hl hl-term" data-term="ssss" data-abbr="SSSS = Staphylococcal Scalded Skin Syndrome (stafilokokal haşlanmış deri sendromu)">SSSS</span>: yaygın, mukozal, toksik.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>Tipik olarak gerekmez. Yaygın/dirençli/<span class="hl hl-term" data-term="mrsa" data-abbr="MRSA = Methicillin-Resistant Staphylococcus aureus (Metisiline Dirençli Staphylococcus aureus)">MRSA</span> şüphesinde lezyon kültürü; <span class="hl hl-term" data-term="ates">ateş</span>/sistemik bulguda <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>; glomerülonefrit şüphesinde idrar tetkiki, kreatinin, <span class="hl hl-term" data-term="aso" data-abbr="ASO = Antistreptolysin O (Anti-Streptolizin O)">ASO</span>.<br>Beklenen: kültürde S. aureus/S. pyogenes; hafif vakada lab normal.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Rutin lab gerekmez:</strong> Sınırlı impetigo klinik tanıdır; <span class="hl hl-term" data-term="bal" data-abbr="BAL = Bronchoalveolar Lavage (Bronkoalveolar Lavaj)">bal</span> kabuğu veya büllöz lezyon yeterlidir, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> gerekmez.</li>
+<li><strong>Lezyon kültürü:</strong> Yaygın, 48–72 saatte yanıtsız, tekrarlayan veya <span class="hl hl-term" data-term="mrsa" data-abbr="MRSA = Methicillin-Resistant Staphylococcus aureus (Metisiline Dirençli Staphylococcus aureus)">MRSA</span> şüpheli vakada alınır; duyarlılıkla <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span>/<span class="hl hl-term" data-term="tmp-smx" data-abbr="TMP-SMX = Trimethoprim-Sulfamethoxazole (Trimetoprim-Sülfametoksazol)">TMP-SMX</span>/<span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> seçimi yapılır.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>:</strong> <span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>, <span class="hl hl-term" data-term="selulit">selülit</span>/<span class="hl hl-term" data-term="lenfadenopati">lenfadenopati</span> veya sistemik yayılım şüphesinde bakılır; <span class="hl hl-term" data-term="lokositoz">lökositoz</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> yüksekliği invaziv enfeksiyon lehine yatış ve <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tedavi gerektirir.</li>
+<li><strong>İdrar tetkiki, kreatinin, <span class="hl hl-term" data-term="aso" data-abbr="ASO = Antistreptolysin O (Anti-Streptolizin O)">ASO</span> (glomerülonefrit şüphesi):</strong> Hafif vakada bakılmaz; <span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="hematuri">hematüri</span>, <span class="hl hl-term" data-term="hipertansiyon">hipertansiyon</span> veya <span class="hl hl-term" data-term="oliguri">oligüride</span> poststreptokokal glomerülonefrit araştırılır; idrarda eritrosit/<span class="hl hl-term" data-term="hematuri">hematüri</span> ve <span class="hl hl-term" data-term="kreatinin yuksekligi">kreatinin yüksekliği</span> tanıyı destekler.</li>
+<li><strong>Görüntüleme:</strong> Gerekmez; <span class="hl hl-term" data-term="selulit">selülit</span>/<span class="hl hl-term" data-term="apse">apse</span> veya <span class="hl hl-crit" data-term="nekrotizan fasiit">nekrotizan fasiit</span> şüphesinde <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>/<span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ve cerrahi değerlendirme yapılır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik tanı: <span class="hl hl-term" data-term="bal" data-abbr="BAL = Bronchoalveolar Lavage (Bronkoalveolar Lavaj)">bal</span> kabuğu veya büllöz lezyonlar + çocuk + bulaş/hijyen öyküsü. Sınırlı hastalık: ≤2-3 lezyon, &lt;2 cm, yüz dışı → <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">topikal</span>; yaygın: &gt;2 bölge/&gt;5 lezyon, geniş alan, <span class="hl hl-term" data-term="lenfadenopati">lenfadenopati</span>, <span class="hl hl-term" data-term="ates">ateş</span> veya immünsüprese → <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / ağırlık ayrımı:</strong> Sınırlı (≤2-3 lezyon, &lt;2 cm, yüz dışı) <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">topikal</span> tedaviyle ayaktan izlenir. <span class="hl hl-term" data-term="ates">Ateş</span>, hızlı yayılan <span class="hl hl-term" data-term="kizariklik">kızarıklık</span>/<span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, pürülan <span class="hl hl-term" data-term="akinti">akıntı</span>, <span class="hl hl-term" data-term="apse">apse</span>, <span class="hl hl-term" data-term="lenfadenopati">lenfadenopati</span> veya sistemik toksisite <span class="hl hl-term" data-term="selulit">selülit</span>/<span class="hl hl-term" data-term="apse">apse</span> lehinedir → <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span>/<span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>. Yaygın hastalık (&gt;2 bölge/&gt;5 lezyon), yenidoğan ve immünsüpresede yatış düşünülür.</li>
+<li><strong>Kriter / ayrıntı:</strong> Tanı kliniktir: ağız/burun çevresi veya ekstremitede kızarık zeminde <span class="hl hl-term" data-term="bal" data-abbr="BAL = Bronchoalveolar Lavage (Bronkoalveolar Lavaj)">bal</span> sarısı kabuk ya da gergin bül. Kültür yaygın/dirençli veya <span class="hl hl-term" data-term="mrsa" data-abbr="MRSA = Methicillin-Resistant Staphylococcus aureus (Metisiline Dirençli Staphylococcus aureus)">MRSA</span> şüphesinde; <span class="hl hl-term" data-term="ates">ateşte</span> <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>; glomerülonefrit şüphesinde idrar, kreatinin, <span class="hl hl-term" data-term="aso" data-abbr="ASO = Antistreptolysin O (Anti-Streptolizin O)">ASO</span>.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> <span class="hl hl-term" data-term="selulit">Selülit</span>/erizipel (derin dermis, yaygın <span class="hl hl-term" data-term="eritem">eritem</span>, <span class="hl hl-term" data-term="ates">ateş</span>), <span class="hl hl-term" data-term="apse">apse</span>/furunkül (<span class="hl hl-term" data-term="fluktuasyon">fluktuasyon</span>), egzama (kaşıntı, kuru), herpes (küme vezikül, <span class="hl hl-term" data-term="agri">ağrı</span>, tekrarlama), suçiçeği (polimorfik, gövde), tinea (halkasal, kaşıntı) ve pemfigus/<span class="hl hl-term" data-term="sss" data-abbr="SSS = Santral Sinir Sistemi (Central Nervous System)">SSS</span> (yaygın, mukoza, toksisite) ayrılır.</li>
+<li><strong>Tedavi:</strong> Ilık su-sabunla temizlik, kabuk yumuşatma, hijyen, ayrı havlu. Sınırlı: mupirosin %2 merhem 8 saatte bir 5-7 gün. Yaygın: sefalexin <span class="hl hl-dose" data-abbr="mg = miligram">25-50 mg/kg/gün</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 6-12 saatte bölünmüş (yetişkin <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> 6 saatte bir) 7 gün; <span class="hl hl-drug" data-drug="penisilin">penisilin</span> alerjisinde <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">20-30 mg/kg/gün</span> 8 saatte bir (max 1,8 g/gün); <span class="hl hl-term" data-term="mrsa" data-abbr="MRSA = Methicillin-Resistant Staphylococcus aureus (Metisiline Dirençli Staphylococcus aureus)">MRSA</span> şüphesinde <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span>, <span class="hl hl-term" data-term="tmp-smx" data-abbr="TMP-SMX = Trimethoprim-Sulfamethoxazole (Trimetoprim-Sülfametoksazol)">TMP-SMX</span> veya <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> (≥8 yaş). Okula <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> sonrası 24-48 saatte dönüş.</li>
+<li><strong>İzlem:</strong> 48-72 saatte yanıt; <span class="hl hl-term" data-term="ates">ateş</span>, yayılma, <span class="hl hl-term" data-term="apse">apse</span>, toksisitede dönüş. Poststreptokokal glomerülonefrit antibiyotikle önlenmez; <span class="hl hl-term" data-term="hematuri">hematüri</span>/<span class="hl hl-term" data-term="odem">ödem</span>/<span class="hl hl-term" data-term="ht" data-abbr="HT = Hypertension (Hipertansiyon / Yüksek Kan Basıncı)">HT</span>&#39;de değerlendir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; <span class="hl hl-term" data-term="ates">ateş</span>, hızlı yayılan <span class="hl hl-term" data-term="kizariklik">kızarıklık</span>, <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, pürülan <span class="hl hl-term" data-term="akinti">akıntı</span>, <span class="hl hl-term" data-term="apse">apse</span> veya sistemik toksisite ara; yenidoğan ve immünsüpresede yatış eşiği düşük.</li>
+<li>Lezyonları ılık su-sabun/antiseptikle temizle, kabukları yumuşat ve steril gazla al; hijyen, tırnak kesimi, ayrı havlu.</li>
+<li>Sınırlı hastalıkta (≤2-3 lezyon, &lt;2 cm, yüz dışı): mupirosin %2 merhemi 8 saatte bir uygula.</li>
+<li>Yaygın hastalıkta ilk doz: sefalexin <span class="hl hl-dose" data-abbr="mg = miligram">25-50 mg/kg/gün</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> (yetişkin <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> 6 saatte bir) veya alerjide <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">20-30 mg/kg/gün</span> 8 saatte bir; <span class="hl hl-term" data-term="mrsa" data-abbr="MRSA = Methicillin-Resistant Staphylococcus aureus (Metisiline Dirençli Staphylococcus aureus)">MRSA</span> şüphesinde <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span>/<span class="hl hl-term" data-term="tmp-smx" data-abbr="TMP-SMX = Trimethoprim-Sulfamethoxazole (Trimetoprim-Sülfametoksazol)">TMP-SMX</span>/<span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span>.</li>
+<li>Kaşıntı için emolyan, kısa süreli <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">topikal</span> <span class="hl hl-drug" data-drug="steroid">steroid</span>; kaşımayı önle.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="kizariklik">kızarıklık</span>, kabuk, yeni lezyon ve <span class="hl hl-term" data-term="ates">ateş</span>; <span class="hl hl-term" data-term="apse">apse</span>, <span class="hl hl-term" data-term="selulit">selülit</span>, sistemik enfeksiyon veya kanlı idrar/<span class="hl hl-term" data-term="odem">ödem</span> (glomerülonefrit) bulgusunda acil değerlendirme. Sevk/taburcu: sınırlı/hafif, oral alım iyi ve bakım verilebilirse taburcu; yaygın/komplike, yenidoğan veya immünsüpresede yatış.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Genel önlemler:</strong> Lezyonlar ılık su ve sabun veya antiseptikle günde 2-3 kez yıkanır, yumuşayan kabuklar steril gazla nazikçe alınır. Eller sık yıkanır, tırnaklar kesilir, havlu ve çamaşır ayrılır; <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> başlandıktan 24-48 saat sonra okula dönülebilir.</li>
+<li><strong>Sınırlı hastalık:</strong> ≤2-3 lezyon, &lt;2 cm ve yüz dışıysa mupirosin %2 merhem lezyona ince tabaka halinde 8 saatte bir 5-7 gün uygulanır; lezyon çevresi temiz tutulur ve 48-72 saatte yanıt kontrol edilir.</li>
+<li><strong>Yaygın hastalık:</strong> &gt;2 bölge, &gt;5 lezyon veya yüzde/geniş alanda sefalexin <span class="hl hl-dose" data-abbr="mg = miligram">25-50 mg/kg/gün</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 6-12 saatte bölünmüş (yetişkin <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> 6 saatte bir) 7 gün; <span class="hl hl-drug" data-drug="penisilin">penisilin</span> alerjisinde <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">20-30 mg/kg/gün</span> 8 saatte bir (max 1,8 g/gün). <span class="hl hl-term" data-term="mrsa" data-abbr="MRSA = Methicillin-Resistant Staphylococcus aureus (Metisiline Dirençli Staphylococcus aureus)">MRSA</span> riskinde <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span>, <span class="hl hl-term" data-term="tmp-smx" data-abbr="TMP-SMX = Trimethoprim-Sulfamethoxazole (Trimetoprim-Sülfametoksazol)">TMP-SMX</span> veya <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> (≥8 yaş).</li>
+<li><strong>Kaşıntı ve komplikasyon:</strong> Emoliyan nemlendiriciler ve kısa süreli <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">topikal</span> <span class="hl hl-drug" data-drug="steroid">steroid</span> kullanılır, kaşıma önlenir. <span class="hl hl-term" data-term="ates">Ateş</span>, hızlı yayılan <span class="hl hl-term" data-term="kizariklik">kızarıklık</span>, <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, pürülan <span class="hl hl-term" data-term="akinti">akıntı</span> veya <span class="hl hl-term" data-term="apse">apse</span> varsa <span class="hl hl-term" data-term="selulit">selülit</span>/<span class="hl hl-term" data-term="apse">apse</span> araştırılır; gerekirse <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> ve cerrahi drenaj yapılır.</li>
+<li><strong>Takip:</strong> 48-72 saatte <span class="hl hl-term" data-term="kizariklik">kızarıklık</span>, kabuk ve yeni lezyon açısından yanıt değerlendirilir, tedavi tamamlanır. Yenidoğan, immünsüprese veya yaygın/komplike vakada yatış ve uzman konsültasyonu planlanır; glomerülonefrit bulgularında idrar tetkiki istenir.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Yayılma/<span class="hl hl-term" data-term="selulit">selülit</span>, lenfanjit, <span class="hl hl-term" data-term="apse">apse</span>, nadiren <span class="hl hl-crit" data-term="nekrotizan fasiit">nekrotizan fasiit</span>.</li>
+<li>Bakteriyemi/<span class="hl hl-term" data-term="sepsis">sepsis</span> (immünsüprese, yenidoğan); poststreptokokal akut glomerülonefrit (nadir; <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> önlemez).</li>
+<li>Skar/postinflamatuar pigmentasyon, tedavi yanıtsızlığı/<span class="hl hl-term" data-term="mrsa" data-abbr="MRSA = Methicillin-Resistant Staphylococcus aureus (Metisiline Dirençli Staphylococcus aureus)">MRSA</span>.<br>Prognoz: uygun tedaviyle hızlı iyileşir; immünsüprese/komplike vakada kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>48-72 saatte yanıt (<span class="hl hl-term" data-term="kizariklik">kızarıklık</span>, kabuk, yeni lezyon), <span class="hl hl-term" data-term="ates">ateş</span>; tedaviyi tamamla.</li>
+<li>Yatış: gerekmez; yenidoğan, immünsüprese, yaygın/<span class="hl hl-term" data-term="selulit">selülit</span>/<span class="hl hl-term" data-term="apse">apse</span>/sistemik enfeksiyon veya bakım sorununda.</li>
+<li>Taburcu: sınırlı/hafif, oral alım iyi, bakım veren eğitilebilir, hijyen ve okul dönüşü anlatıldı.</li>
+<li>Konsültasyon: dermatoloji (dirençli), pediatri/enfeksiyon (yaygın/yenidoğan), nefroloji (glomerülonefrit).</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: toksisite/komplikasyon dışla; <span class="hl hl-term" data-term="ates">ateş</span>, yayılan <span class="hl hl-term" data-term="kizariklik">kızarıklık</span>/<span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, pürülan <span class="hl hl-term" data-term="akinti">akıntı</span>, <span class="hl hl-term" data-term="apse">apse</span>, <span class="hl hl-term" data-term="lenfadenopati">lenfadenopati</span> ara; lezyonları ılık su-sabun/antiseptikle temizle.</li>
+<li>Nadir yatış: yenidoğan, immünsüprese, yaygın/<span class="hl hl-term" data-term="selulit">selülit</span>/<span class="hl hl-term" data-term="apse">apse</span>/sistemik enfeksiyon, oral alım yokluğu, bakım sorunu → servis/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Hastane tedavisi: <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> (sefalexin/<span class="hl hl-drug" data-drug="klindamisin">klindamisin</span>; <span class="hl hl-term" data-term="mrsa" data-abbr="MRSA = Methicillin-Resistant Staphylococcus aureus (Metisiline Dirençli Staphylococcus aureus)">MRSA</span> şüphesinde <span class="hl hl-drug" data-drug="vankomisin">vankomisin</span>), <span class="hl hl-term" data-term="apse drenaji">apse drenajı</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> desteği.</li>
+<li>Kritik: <span class="hl hl-term" data-term="ates">ateş</span> + <span class="hl hl-term" data-term="tasikardi">taşikardi</span> + <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-crit" data-term="nekrotizan fasiit">nekrotizan fasiit</span> bulguları → acil cerrahi/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Konsültasyon: dermatoloji, pediatri/enfeksiyon, nefroloji (glomerülonefrit).</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburculuk: sınırlı/hafif, oral alım iyi, bakım veren eğitilebilir, hijyen ve okula 24-48 saat <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> sonrası dönüş anlatılmış.</li>
+<li>Reçete: sınırlı (≤2-3 lezyon, &lt;2 cm, yüz dışı) → mupirosin %2 merhem 8 saatte bir 5-7 gün; yaygın → sefalexin <span class="hl hl-dose" data-abbr="mg = miligram">25-50 mg/kg/gün</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 6-12 saatte bölünmüş (yetişkin <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> 6 saatte bir) 7 gün veya <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">20-30 mg/kg/gün</span> 8 saatte bir (max 1,8 g/gün); kaşıntıya emoliyan, kısa <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">topikal</span> <span class="hl hl-drug" data-drug="steroid">steroid</span>.</li>
+<li><span class="hl hl-term" data-term="yara">Yara</span> bakımı: kabukları yumuşat, tırnak kesme, havlu/çamaşır ayrı; okulda 24-48 saat <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> sonrası dönüş.</li>
+<li>Kontrol: 48-72 saatte yanıt (<span class="hl hl-term" data-term="kizariklik">kızarıklık</span>, kabuk, yeni lezyon), <span class="hl hl-term" data-term="ates">ateş</span>; tedaviyi tamamla.</li>
+<li>Uyarılar: <span class="hl hl-term" data-term="ates">ateş</span>, yayılan <span class="hl hl-term" data-term="kizariklik">kızarıklık</span>, <span class="hl hl-term" data-term="apse">apse</span>, kanlı idrar/<span class="hl hl-term" data-term="odem">ödem</span> (glomerülonefrit) → acil.</li>
+<li>Konsültasyon: dermatoloji (dirençli), pediatri/enfeksiyon.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-dismenore.html"><small>← Önceki</small><span>Dismenore</span></a><a class="pg next" href="kat-yesil.html"><small>Kategori →</small><span>Yeşil Alan ve Minör Aciller</span></a></nav>
+  <p class="back-cat"><a href="kat-yesil.html">← Yeşil Alan ve Minör Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

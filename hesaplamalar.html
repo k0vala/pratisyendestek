@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Klinik Hesaplamalar • Acil Hekimliği</title>
+<meta name="description" content="Acil hekimliği klinik hesaplayıcıları: GKS, qSOFA, CURB-65, NEWS2, CHA2DS2-VASc, HAS-BLED, Wells, PERC, Alvarado, LRINEC, BISAP, Child-Pugh, MELD-Na, ABCD2, QTc, Parkland, CrCl, anyon açığı, osmolalite." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="tools-page-body" style="--accent:#0d9488">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap tools-page">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><span>Klinik hesaplamalar</span></nav>
+  <header class="tools-head">
+    <span class="freq-kicker">Araçlar</span>
+    <h1>Klinik hesaplamalar</h1>
+    <p>Skorlar, EKG, böbrek, metabolik ve yanık hesaplamaları; her hesaplayıcının altında kaynak bilgisi vardır. Hastalık sayfalarında ilgili terim kartına tıkladığında aynı hesaplayıcı kartın içinde de açılır.</p>
+  </header>
+  <div class="calc-toolbar">
+    <label class="tool-search"><span aria-hidden="true">⌕</span><input type="search" id="calcSearch" placeholder="Hesaplayıcı ara: qSOFA, CURB-65, QTc, MELD…" autocomplete="off"></label>
+    <span class="tool-count" id="calcCount"></span>
+  </div>
+  <div class="chip-row" id="calcCats" aria-label="Kategori filtresi"></div>
+  <div class="calc-grid" id="calcGrid"></div>
+  <p class="tool-note">Bu hesaplamalar klinik karar desteği içindir; kesin karar hasta muayenesi, klinik bağlam ve kurum protokolüne göre verilir. Formüllerin kaynakları her kartın altında belirtilmiştir; güncel kılavuz ve yerel protokol esas alınmalıdır.</p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

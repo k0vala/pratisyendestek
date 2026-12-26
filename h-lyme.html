@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Lyme Hastalığı • Acil Hekimliği</title>
+<meta name="description" content="Lyme Hastalığı: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#c2410c">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-enfeksiyon.html">Enfeksiyon Acilleri</a><span>/</span><span>Lyme Hastalığı</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-enfeksiyon.html" style="--cat:#c2410c"><span>🦠</span>Enfeksiyon Acilleri</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Lyme Hastalığı</h1>
+      <p class="d-aka">Lyme borrelyozu; eritema migrans; Borrelia burgdorferi</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Ani <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span>/<span class="hl hl-term" data-term="senkop">senkop</span> (Lyme karditi) veya menenjit/Bell felci gibi nörolojik tutulum: yatış, monitör ve <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span>.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Ixodes kenesinin ısırmasıyla bulaşan Borrelia burgdorferi spiroket enfeksiyonu; erken lokalize, erken dissemine ve geç dönem tutulumlarıyla seyreder.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Erken lokalize: kene ısırığından 3-30 gün sonra büyüyen, halka şeklinde <span class="hl hl-term" data-term="eritem">eritema</span> migrans.</li>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="halsizlik">halsizlik</span>, miyalji, artralji, <span class="hl hl-term" data-term="lenfadenopati">lenfadenopati</span>; multipl <span class="hl hl-term" data-term="eritem">eritema</span> migrans.</li>
+<li>Geç: asimetrik oligoartrit (diz), fasiyal parezi/Bell, lenfositik menenjit, <span class="hl hl-term" data-term="radikulopati">radikülopati</span>, kardit (<span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span>; <span class="hl hl-term" data-term="carpinti">çarpıntı</span>, <span class="hl hl-term" data-term="senkop">senkop</span>).</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Endemik bölgede orman/çalılıkta bulunma, kene ısırığı/teması (hatırlanmayabilir).</li>
+<li><span class="hl hl-term" data-term="dokuntu">Döküntü</span> süresi/genişlemesi, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, eklem <span class="hl hl-term" data-term="agri">ağrısı</span>, fasiyal güçsüzlük, <span class="hl hl-term" data-term="carpinti">çarpıntı</span>/<span class="hl hl-term" data-term="senkop">senkop</span>.</li>
+<li>Seyahat (Kuzey Amerika, Avrupa, Karadeniz), mevsim; immünsüpresyon, gebelik, çocuk.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, vital; <span class="hl hl-term" data-term="bradikardi">bradikardi</span>/takikardi, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> (kardit).</li>
+<li><span class="hl hl-term" data-term="eritem">Eritema</span> migrans (boyut, sınır, ortası), multipl lezyonlar; sınırı çiz.</li>
+<li>Nörolojik: fasiyal parezi, <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>, radiküler <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="duyu">duyu</span>/<span class="hl hl-term" data-term="motor">motor</span> defisit.</li>
+<li>Eklem: oligoartrit, <span class="hl hl-term" data-term="sislik">şişlik</span>; kardiyak: <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, ritim bozukluğu.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Streptokokal <span class="hl hl-term" data-term="selulit">selülit</span>/erizipel: hızlı yayılan, <span class="hl hl-term" data-term="agri">ağrılı</span>, ısı artışı; <span class="hl hl-term" data-term="ates">ateş</span>.</li>
+<li>Tinea/kontakt dermatit: kaşıntı, skuam, maruziyet; genişleyen halka değil.</li>
+<li>Arı sokması/<span class="hl hl-term" data-term="isirik">ısırık</span> reaksiyonu: akut, kaşıntılı, hızla geriler.</li>
+<li><span class="hl hl-term" data-term="eritem">Eritema</span> multiforme/<span class="hl hl-term" data-term="dress" data-abbr="DRESS = Drug Reaction with Eosinophilia and Systemic Symptoms (İlaç Reaksiyonu/Eozinofili/Sistemik Tutulum)">DRESS</span>: ilaç öyküsü, sistemik bulgu.</li>
+<li>Romatoid <span class="hl hl-term" data-term="artrit">artrit</span>: eklem tutulumu, seroloji.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: erken <span class="hl hl-term" data-term="eritem">eritema</span> migrans&#39;<span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">ta</span> seroloji sıklıkla negatif (tanı klinik; 2 basamaklı seroloji 2-4 hafta sonra); <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span>, <span class="hl hl-term" data-term="lft" data-abbr="LFT = Liver Function Tests (Karaciğer Fonksiyon Testleri)">LFT</span>, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>; <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; nörolojikte <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> (hücre, protein, glukoz), Lyme antikor indeksi.</li>
+<li>Beklenen: lenfositik pleositoz, protein yüksekliği, normal glukoz.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Seroloji (2 basamaklı <span class="hl hl-term" data-term="elisa" data-abbr="ELISA = Enzyme-Linked Immunosorbent Assay (Enzim Bağlantılı İmmünosorbent Testi)">ELISA</span> + Western blot):</strong> Erken lokalize <span class="hl hl-term" data-term="eritem">eritema</span> migrans&#39;<span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">ta</span> duyarlılığı düşüktür ve negatif sonuç tanıyı dışlamaz; erken dönemde tanı kliniktir, seroloji 2-4 hafta sonra tekrarlanır. İki basamaklı pozitiflik geç tutulumu destekler.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span>, <span class="hl hl-term" data-term="lft" data-abbr="LFT = Liver Function Tests (Karaciğer Fonksiyon Testleri)">LFT</span> ve <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>:</strong> Sistemik inflamasyonu ve organ tutulumunu değerlendirir; genellikle hafif yükseklik dışında normaldir, ağır sistemik belirti diğer tanıları araştırmayı gerektirir.</li>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve kardiyak izlem:</strong> Karditte <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span>, <span class="hl hl-term" data-term="bradikardi">bradikardi</span> ve ritim bozukluğunu gösterir; semptomatik <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blokta</span> yatış ve geçici pacemaker gerekir.</li>
+<li><strong><span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span>:</strong> Nöroborrelyozda lenfositik pleositoz, protein yüksekliği ve normal glukoz beklenir; <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> Lyme antikor indeksi <span class="hl hl-route" data-abbr="İntratekal = omurilik sıvısı boşluğuna">intratekal</span> üretimi gösterir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Erken lokalize Lyme: endemik bölgede kene teması sonrası 5 cm&#39;den büyük, genişleyen <span class="hl hl-term" data-term="eritem">eritema</span> migrans ile klinik tanı; seroloji gerekmez. Diğer tutulumlar: klinik + 2 basamaklı seroloji.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / ağırlık ayrımı:</strong> Kardit (<span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span>, <span class="hl hl-term" data-term="senkop">senkop</span>), lenfositik menenjit, <span class="hl hl-term" data-term="radikulopati">radikülopati</span> veya ensefalopati yatış, monitör ve <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tedavi gerektirir; ileri <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blokta</span> geçici pacemaker düşünülür. Sistemik bulgusu olmayan, stabil, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alabilen erken lokalize hastada ayaktan <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tedavi yeterlidir.</li>
+<li><strong>Kriter / laboratuvar ayrıntısı:</strong> Erken lokalize Lyme tanısı kliniktir: kene temasından 3-30 gün sonra 5 cm&#39;den büyük, genişleyen <span class="hl hl-term" data-term="eritem">eritema</span> migrans; seroloji gerekmez ve erken dönemde negatiftir. İki basamaklı seroloji 2-4 hafta sonra tekrarlanır. Nöroborrelyozda <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span>&#39;<span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">ta</span> lenfositik pleositoz, protein yüksekliği ve normal glukoz beklenir; <span class="hl hl-route" data-abbr="İntratekal = omurilik sıvısı boşluğuna">intratekal</span> antikor indeksi bakılır. Karditte <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span> aranır; ekokardiyografi gerekir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Streptokokal <span class="hl hl-term" data-term="selulit">selülit</span>/erizipel hızlı yayılan, <span class="hl hl-term" data-term="agri">ağrılı</span> ve sıcaktır. Tinea veya kontakt dermatitte kaşıntı ve skuam vardır; genişleyen düzenli halka oluşmaz. Arı sokması/<span class="hl hl-term" data-term="isirik">ısırık</span> reaksiyonu akuttur, hızla geriler. <span class="hl hl-term" data-term="eritem">Eritema</span> multiforme ilaç öyküsüyle, <span class="hl hl-term" data-term="dress" data-abbr="DRESS = Drug Reaction with Eosinophilia and Systemic Symptoms (İlaç Reaksiyonu/Eozinofili/Sistemik Tutulum)">DRESS</span> sistemik bulgular ve eozinofiliyle gelir. Romatoid <span class="hl hl-term" data-term="artrit">artrit</span> simetrik eklem tutulumu ve serolojiyle ayrılır; post-Lyme sendromunda aktif enfeksiyon kanıtı yoktur.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Erken lokalize/dissemine: <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> 10-14 gün. &lt;8 yaş ve gebede <span class="hl hl-drug" data-drug="amoksisilin">amoksisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">3×1</span> 14-21 gün veya <span class="hl hl-drug" data-drug="sefuroksim">sefuroksim</span> aksetil <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span>. Nöroborrelyozda <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 24 saatte bir 14-28 gün; izole fasiyal parezide <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> 14 gün yeterlidir. Karditte <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 24 saatte bir 14-21 gün; semptomatik <span class="hl hl-term" data-term="bradikardi">bradikardi</span>/<span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blokta</span> geçici pacemaker. <span class="hl hl-term" data-term="artrit">Artritte</span> <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> 28 gün. Jarisch-Herxheimer reaksiyonu görülebilir; gebede <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> kullanılmaz. Seçili hastada tek doz <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> profilaksisi olabilir.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="dokuntu">Döküntü</span> ve sistemik belirtiler 2-4 haftada geriler; karditte <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve vital monitörde izlenir. Nöroborrelyozda düzelme haftalar-aylar sürebilir. <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span> ilerlemesi, <span class="hl hl-term" data-term="senkop">senkop</span>, yeni <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisit</span>, menenjit bulguları ve <span class="hl hl-crit">solunum yetmezliği</span> kötüleşmedir; acil uzman gerekir. Kardit, menenjit ve nöroborrelyoz yatırılır; ayaktan hastalar 2-4 haftada kontrole gelir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; kardit belirtisi (<span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="carpinti">çarpıntı</span>, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>/<span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span>) varsa <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, kardiyoloji; semptomatik <span class="hl hl-term" data-term="bradikardi">bradikardi</span>/ileri <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blokta</span> geçici pacemaker hazırlığı.</li>
+<li>Nöroborrelyoz (menenjit, <span class="hl hl-term" data-term="radikulopati">radikülopati</span>, ensefalit) düşündüren bulguda <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> ve nöroloji; ilk doz <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 24 saatte bir (<span class="hl hl-dose" data-abbr="mL = mililitre">100 mL</span> <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span>&#39;de 30 dk). İzole fasiyal parezide <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-dose">2×1</span> başlanabilir (idame başlık 10).</li>
+<li>Erken lokalize (<span class="hl hl-term" data-term="eritem">eritema</span> migrans)/dissemine: <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> ilk doz; 8 yaş altı/gebe: <span class="hl hl-drug" data-drug="amoksisilin">amoksisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">3×1</span> veya <span class="hl hl-drug" data-drug="sefuroksim">sefuroksim</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span>. Kene sonrası 72 saat içinde tek doz <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">200 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> profilaksisini değerlendir.</li>
+<li>Jarisch-Herxheimer (<span class="hl hl-term" data-term="ates">ateş</span>, miyalji, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>) riskini anlat; ilk dozdan sonra 1–2 saat takip et.</li>
+<li>Acilde izlem: karditte <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>/ritim ve vital; nörolojide <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>. <span class="hl hl-term" data-term="tam av blok" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık arası ileti)">Tam AV blok</span>, hemodinamik instabilite, miyokardit veya şiddetli nörolojik tutulumda <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/yatış. Sevk/taburcu: kardit, menenjit veya şiddetli nöroborrelyoz yatış; <span class="hl hl-term" data-term="ates">ateşsiz</span>, stabil, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alan erken hasta taburcu; reçete, idame ve kontrol başlık 10&#39;da.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Erken lokalize/dissemine:</strong> <span class="hl hl-drug" data-drug="doksisiklin">Doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> 10-14 gün; bol su, dik pozisyon, güneşten kaçınma. 8 yaş altında ve gebede <span class="hl hl-drug" data-drug="amoksisilin">amoksisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">3×1</span> 14-21 gün veya <span class="hl hl-drug" data-drug="sefuroksim">sefuroksim</span> aksetil <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">2×1</span>; yemekle ver.</li>
+<li><strong>Nöroborrelyoz:</strong> <span class="hl hl-drug" data-drug="seftriakson">Seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 24 saatte bir (<span class="hl hl-dose" data-abbr="mL = mililitre">100 mL</span> <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span>/30 dk veya yavaş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>) 14-28 gün; <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span> öncesi alerji kontrolü. İzole fasiyal parezide <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> 14 gün.</li>
+<li><strong>Kardit:</strong> Yatış, monitör; <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 14-21 gün. Semptomatik <span class="hl hl-term" data-term="bradikardi">bradikardi</span>/ileri <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blokta</span> geçici pacemaker hazırlığı yap, kardiyoloji çağır.</li>
+<li><strong><span class="hl hl-term" data-term="artrit">Artrit</span>:</strong> <span class="hl hl-drug" data-drug="doksisiklin">Doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> 28 gün.</li>
+<li><strong>Kene sonrası profilaksi:</strong> Endemik bölgede uygun <span class="hl hl-term" data-term="isirik">ısırıktan</span> sonraki 72 saat içinde tek doz <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">200 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>.</li>
+<li><strong>İzlem:</strong> Tedavi başında Jarisch-Herxheimer reaksiyonu (<span class="hl hl-term" data-term="ates">ateş</span>, miyalji, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>) için uyar; 2-4 haftada yanıtı değerlendir, karditte <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> izle.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Kardit: ileri <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, nadir miyokardit.</li>
+<li>Nöroborrelyoz: kalıcı nöropati, ensefalopati (nadir), fasiyal parezi sekeli.</li>
+<li><span class="hl hl-term" data-term="artrit">Artrit</span>: tekrarlayan/geç <span class="hl hl-term" data-term="artrit">artrit</span>; <span class="hl hl-term" data-term="yorgunluk">yorgunluk</span>-<span class="hl hl-term" data-term="agri">ağrı</span> sendromu.</li>
+<li>Prognoz: erken tedaviyle çok iyi; gecikmede sekel.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>2-4 haftada <span class="hl hl-term" data-term="dokuntu">döküntü</span> ve sistemik belirti gerilemesi; karditte <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>/monitör.</li>
+<li>Nöroborrelyozda iyileşme haftalar-aylar.</li>
+<li>Yatış: kardit/<span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span>, menenjit, şiddetli nöroborrelyoz.</li>
+<li>Taburcu: ayaktan <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tedavi, kene korunması; 2-4 hafta kontrol.</li>
+<li>Konsültasyon: enfeksiyon, nöroloji, kardiyoloji, romatoloji.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: kardit şüphesinde (<span class="hl hl-term" data-term="carpinti">çarpıntı</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>/<span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span>) <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, monitör, yatış ve <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>/gün 14–21 gün; semptomatik <span class="hl hl-term" data-term="bradikardi">bradikardi</span>/ileri <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blokta</span> geçici pacemaker.</li>
+<li>Nöroborrelyoz (menenjit, <span class="hl hl-term" data-term="radikulopati">radikülopati</span>, ensefalit): <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>, yatış ve parenteral tedavi, <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>/gün 14–28 gün; izole fasiyal parezide <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> 14 gün.</li>
+<li>Yatış: semptomatik kardit/<span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span>, menenjit, şiddetli nörolojik tutulum, <span class="hl hl-term" data-term="senkop">senkop</span>; <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-term" data-term="tam av blok" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık arası ileti)">tam AV blok</span>, hemodinamik instabilite, pacemaker ihtiyacı, miyokardit.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="nabiz">nabız</span> ve ritim stabil, <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span> gerilemesi, <span class="hl hl-term" data-term="ates">ateş</span> &lt;38°C, nörolojik düzelme; <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> sürekli veya 6–12 saatte bir.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: kardit yok veya gerilemiş, vital stabil, oral alım var, <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisit</span> stabil, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tedavi tamamlanmış veya <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> plan yapılmış.</li>
+<li>Reçete: erken lokalize hastalıkta <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-dose">2×1</span> 10–14 gün (8 yaş altı/gebe: <span class="hl hl-drug" data-drug="amoksisilin">amoksisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">3×1</span> 14–21 gün veya <span class="hl hl-drug" data-drug="sefuroksim">sefuroksim</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">2×1</span>); <span class="hl hl-term" data-term="artrit">artritte</span> 28 gün; Jarisch-Herxheimer bilgisi verilir.</li>
+<li>Kontrol: 2–4 hafta içinde; seroloji 2–4 hafta sonra tekrar; kene korunması eğitimi.</li>
+<li>Uyarılar: <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="carpinti">çarpıntı</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, fasiyal düşme, şiddetli <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, eklem şişliği → acil başvuru.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-kkka.html"><small>← Önceki</small><span>Kırım-Kongo Kanamalı Ateşi (KKKA)</span></a><a class="pg next" href="h-tularemi.html"><small>Sonraki →</small><span>Tularemi</span></a></nav>
+  <p class="back-cat"><a href="kat-enfeksiyon.html">← Enfeksiyon Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

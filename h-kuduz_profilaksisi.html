@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kuduz Sonrası Profilaksi • Acil Hekimliği</title>
+<meta name="description" content="Kuduz Sonrası Profilaksi: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#c2410c">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-enfeksiyon.html">Enfeksiyon Acilleri</a><span>/</span><span>Kuduz Sonrası Profilaksi</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-enfeksiyon.html" style="--cat:#c2410c"><span>🦠</span>Enfeksiyon Acilleri</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Kuduz Sonrası Profilaksi</h1>
+      <p class="d-aka">Kuduz PEP; kuduz aşı ve immünoglobulin profilaksisi</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Kategori <span class="hl hl-term" data-term="iii" data-abbr="III = Roman numeral 3 (Roma rakamı 3; evre/sınıf 3)">III</span> temas (kanayan <span class="hl hl-term" data-term="isirik">ısırık</span>, mukoza/salya teması, <span class="hl hl-term" data-term="yara">yarasa</span>) veya immünsüpresyonda <span class="hl hl-drug" data-drug="asi">aşı</span> + kuduz immünoglobulin geciktirilmez; klinik kuduz gelişmişse <span class="hl hl-drug" data-drug="asi">aşı</span> faydasız.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Kuduz virüsü maruziyeti sonrası hastalığı önlemek için <span class="hl hl-term" data-term="yara">yara</span> bakımı, kuduz aşısı ve gereğinde immünoglobulin uygulanması. Klinik kuduz geliştikten sonra ölümcüldür.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Temas sonrası başvuru: hayvan ısırığı, tırmalama, salya/mukoza teması.</li>
+<li>Klinik kuduz: prodrom → hidrofobi, aerofobi, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, <span class="hl hl-term" data-term="kasilma">kasılmalar</span>, paralizi, ölüm.</li>
+<li>Gelişmiş hastalıkta tanı klinik ve laboratuvar.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Hayvan türü, sahipli/yabani, <span class="hl hl-drug" data-drug="asi">aşı</span> durumu, gözlem imkanı; <span class="hl hl-term" data-term="isirik">ısırık</span> şekli, salya teması.</li>
+<li>Temas zamanı, <span class="hl hl-term" data-term="yara yeri">yara yeri</span> (yüz, el, boyun riskli), yıkanmış <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">mı</span>.</li>
+<li>Önceki kuduz/tetanoz aşısı, immünsüpresyon, gebelik, alerji.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="yara">Yara</span>: derinlik, kanama, yabancı cisim; kategori belirleme.</li>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, vital; gelişmiş kuduz bulguları (<span class="hl hl-term" data-term="fotofobi">fotofobi</span>, hipersalivasyon).</li>
+<li>Tetanoz <span class="hl hl-term" data-term="yara">yarası</span> değerlendirmesi.</li>
+<li>Kırmızı bayrak: baş-boyun/el <span class="hl hl-term" data-term="yara">yarası</span>, multipl derin <span class="hl hl-term" data-term="isirik">ısırık</span>, yabani/<span class="hl hl-term" data-term="yara">yarasa</span> teması, immünsüpresyon.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Tetanoz: <span class="hl hl-term" data-term="trismus">trismus</span>, <span class="hl hl-term" data-term="spazm">spazm</span>, kirli <span class="hl hl-term" data-term="yara">yara</span>; <span class="hl hl-drug" data-drug="asi">aşı</span> durumu.</li>
+<li><span class="hl hl-term" data-term="yara">Yara</span> enfeksiyonu/<span class="hl hl-term" data-term="selulit">selülit</span>: <span class="hl hl-term" data-term="kizariklik">kızarıklık</span>, <span class="hl hl-term" data-term="akinti">akıntı</span>, <span class="hl hl-term" data-term="ates">ateş</span>.</li>
+<li>Diğer viral ensefalitler (<span class="hl hl-term" data-term="hsv" data-abbr="HSV = Herpes Simplex Virus (Herpes Simpleks Virüsü)">HSV</span>, arbovirüs): <span class="hl hl-crit">bilinç bozukluğu</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>; <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span>.</li>
+<li>Kuduz korkusu/<span class="hl hl-term" data-term="anksiyete">anksiyete</span>: hayvan gözlemde, nörolojik bulgu yok.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: rutin tetkik gerekmez; tanı klinik, tetanoz aşısı ve <span class="hl hl-term" data-term="yara">yara</span> bakımı.</li>
+<li>Beklenen: gelişmiş kuduzda <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span>&#39;<span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">ta</span> lenfositik pleositoz, <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>&#39;da temporal/hipokampal tutulum, <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span>/antikor; hayvan beyni veterinerden, köpek/kedi 10 gün gözlem.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Rutin laboratuvar:</strong> Profilaksi kararı klinik temas kategorisiyle verilir; tetkik gerekmez, tetanoz <span class="hl hl-drug" data-drug="asi">aşı</span> durumu ve <span class="hl hl-term" data-term="yara">yara</span> bakımı önceliklidir. Kategori I&#39;de profilaksi yok, Kategori <span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span>&#39;de <span class="hl hl-drug" data-drug="asi">aşı</span>, Kategori <span class="hl hl-term" data-term="iii" data-abbr="III = Roman numeral 3 (Roma rakamı 3; evre/sınıf 3)">III</span>&#39;te <span class="hl hl-drug" data-drug="asi">aşı</span> + immünoglobulin uygulanır.</li>
+<li><strong>Gelişmiş kuduzda <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span>:</strong> Lenfositik pleositoz ve hafif protein yüksekliği görülebilir; normal <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> kuduzu dışlamaz, tanı klinik ve etiyolojik doğrulanır.</li>
+<li><strong>Kuduz <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span>/antikor (<span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span>, tükürük, doku):</strong> Kesin tanı içindir; profilaksi endikasyonu için beklenmez.</li>
+<li><strong><span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>:</strong> Temporal/hipokampal <span class="hl hl-term" data-term="t2" data-abbr="T2 = T2-Weighted MRI Sequence (T2 Ağırlıklı MR Sekansı)">T2</span> tutulumu ensefaliti destekler; hayvan 10 gün gözlem ve veteriner incelemesi temas riskini netleştirir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-term" data-term="who" data-abbr="WHO = World Health Organization (Dünya Sağlık Örgütü)">WHO</span>: Kategori I (sağlam deri) → yok; Kategori <span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span> (deriyi <span class="hl hl-term" data-term="asma" data-abbr="ASMA = ASMA — Anti-Smooth Muscle Antibody (Anti-düz kas antikoru)">aşmayan</span> tırmalama, salya) → <span class="hl hl-drug" data-drug="asi">aşı</span>; Kategori <span class="hl hl-term" data-term="iii" data-abbr="III = Roman numeral 3 (Roma rakamı 3; evre/sınıf 3)">III</span> (deriyi aşan <span class="hl hl-term" data-term="isirik">ısırık</span>, mukoza/salya, <span class="hl hl-term" data-term="yara">yarasa</span>) → <span class="hl hl-drug" data-drug="asi">aşı</span> + <span class="hl hl-term" data-term="rig" data-abbr="RIG = Rabies Immune Globulin (Kuduz İmmünoglobulini)">RIG</span>.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / kategori ayrımı:</strong> Sağlam deriye temas (Kategori I) profilaksi gerektirmez. Deriyi <span class="hl hl-term" data-term="asma" data-abbr="ASMA = ASMA — Anti-Smooth Muscle Antibody (Anti-düz kas antikoru)">aşmayan</span> tırmalama, sıyrık veya salya teması (Kategori <span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span>) <span class="hl hl-drug" data-drug="asi">aşı</span> gerektirir. Kanayan <span class="hl hl-term" data-term="isirik">ısırık</span>, mukoza/salya teması, <span class="hl hl-term" data-term="yara">yarasa</span> teması, çoklu/derin veya baş-boyun-el <span class="hl hl-term" data-term="yara">yarası</span> (Kategori <span class="hl hl-term" data-term="iii" data-abbr="III = Roman numeral 3 (Roma rakamı 3; evre/sınıf 3)">III</span>) <span class="hl hl-drug" data-drug="asi">aşı</span> + kuduz immünoglobulin (<span class="hl hl-term" data-term="rig" data-abbr="RIG = Rabies Immune Globulin (Kuduz İmmünoglobulini)">RIG</span>) gerektirir. İmmünsüpresede <span class="hl hl-term" data-term="yara">yaralanma</span> hafif görünse bile <span class="hl hl-term" data-term="rig" data-abbr="RIG = Rabies Immune Globulin (Kuduz İmmünoglobulini)">RIG</span> verilir; klinik kuduz gelişmişse <span class="hl hl-drug" data-drug="asi">aşı</span>/<span class="hl hl-term" data-term="rig" data-abbr="RIG = Rabies Immune Globulin (Kuduz İmmünoglobulini)">RIG</span> faydasızdır, tedavi destek ve palyatiftir.</li>
+<li><strong>Kriter / laboratuvar ayrıntısı:</strong> Kategori öykü ve <span class="hl hl-term" data-term="yara">yara</span> muayenesiyle belirlenir; rutin laboratuvar gerekmez. Sağlıklı köpek/kedi 10 gün gözlenir, yabani hayvan ve <span class="hl hl-term" data-term="yara">yarasada</span> hemen profilaksi başlanır. <span class="hl hl-term" data-term="yara">Yara</span> sabun ve bol suyla ≥15 dakika yıkanır, povidon iyot veya alkolle dezenfekte edilir; dikişten kaçınılır. Gelişmiş kuduzda <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span>&#39;<span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">ta</span> lenfositik pleositoz, <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>&#39;da temporal/hipokampal tutulum, <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span> veya antikor bakılır. Tetanoz ve <span class="hl hl-term" data-term="yara">yara</span> değerlendirilir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Tetanozda <span class="hl hl-term" data-term="trismus">trismus</span>, <span class="hl hl-term" data-term="spazm">spazm</span> ve kirli <span class="hl hl-term" data-term="yara">yara</span> öyküsü vardır. <span class="hl hl-term" data-term="selulit">Selülit</span>/<span class="hl hl-term" data-term="yara">yara</span> enfeksiyonu <span class="hl hl-term" data-term="kizariklik">kızarıklık</span>, <span class="hl hl-term" data-term="akinti">akıntı</span> ve <span class="hl hl-term" data-term="ates">ateşle</span> ayrılır. <span class="hl hl-term" data-term="hsv" data-abbr="HSV = Herpes Simplex Virus (Herpes Simpleks Virüsü)">HSV</span> veya arbovirüs ensefalitinde <span class="hl hl-crit">bilinç bozukluğu</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span> ve <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span> bulgusu öne çıkar. Kuduz fobisinde hayvan gözlemdedir, nörolojik bulgu yoktur. Gelişmiş kuduzda hidrofobi, aerofobi, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span> ve hipersalivasyon tipiktir.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Aşılanmamış kişiye 0, 3, 7, 14, 28. günlerde deltoid kasına <span class="hl hl-drug" data-drug="asi">aşı</span>; tam aşılanmışsa 0 ve 3. günde iki doz, <span class="hl hl-term" data-term="rig" data-abbr="RIG = Rabies Immune Globulin (Kuduz İmmünoglobulini)">RIG</span> gerekmez. Kategori <span class="hl hl-term" data-term="iii" data-abbr="III = Roman numeral 3 (Roma rakamı 3; evre/sınıf 3)">III</span> ve immünsüpresede <span class="hl hl-term" data-term="rig" data-abbr="RIG = Rabies Immune Globulin (Kuduz İmmünoglobulini)">RIG</span> <span class="hl hl-dose" data-abbr="IU = Uluslararası Ünite (International Unit)">20 IU/kg</span> insan veya <span class="hl hl-dose" data-abbr="IU = Uluslararası Ünite (International Unit)">40 IU/kg</span> at kaynaklı olarak <span class="hl hl-term" data-term="yara">yara</span> çevresine infiltre edilir, kalanı <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> uygulanır; aşıyla aynı bölgeye yapılmaz. Gebelik, bebeklik ve immünsüpresyonda <span class="hl hl-term" data-term="rig" data-abbr="RIG = Rabies Immune Globulin (Kuduz İmmünoglobulini)">RIG</span> ve <span class="hl hl-drug" data-drug="asi">aşı</span> ertelenmez; immünsüpresede antikor takibi düşünülür. <span class="hl hl-drug" data-drug="asi">Aşı</span> sonrası <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="ates">ateş</span>, nadiren alerjik veya nörolojik reaksiyon görülebilir.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-drug" data-drug="asi">Aşı</span> takvimi kaydedilir, hayvan 10 gün gözlenir, <span class="hl hl-term" data-term="yara">yara</span> 48-72 saatte kontrol edilir. Halk sağlığına bildirim ve temaslı takibi yapılır. Nörolojik belirti (<span class="hl hl-term" data-term="parestezi">parestezi</span>, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, <span class="hl hl-term" data-term="yutma guclugu">yutma güçlüğü</span>) gelişirse acil yatış ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> gerekir. Zamanında tam profilaksiyle korunma neredeyse tamdır; takvim aksatılırsa risk hızla artar.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="yara">Yara</span> bakımı hemen: sabun ve bol akan suyla en az 15 dakika yıka; %70 alkol veya povidon iyot uygula, yabancı cismi çıkar; dikişten kaçın, tetanoz durumunu değerlendir.</li>
+<li>Kategori belirle: Kategori <span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span> (tırmık, kanamayan <span class="hl hl-term" data-term="isirik">ısırık</span>) <span class="hl hl-drug" data-drug="asi">aşı</span>; Kategori <span class="hl hl-term" data-term="iii" data-abbr="III = Roman numeral 3 (Roma rakamı 3; evre/sınıf 3)">III</span> (kanayan <span class="hl hl-term" data-term="isirik">ısırık</span>, mukoza/salya teması, <span class="hl hl-term" data-term="yara">yarasa</span>) veya immünsüpresede <span class="hl hl-drug" data-drug="asi">aşı</span> + <span class="hl hl-term" data-term="rig" data-abbr="RIG = Rabies Immune Globulin (Kuduz İmmünoglobulini)">RIG</span>.</li>
+<li><span class="hl hl-drug" data-drug="asi">Aşı</span> ilk doz acilde: aşılanmamışta deltoide <span class="hl hl-dose" data-abbr="mL = mililitre">1 mL</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> (çocukta uyluk anterolateral, gluteal değil); daha önce tam aşılanmışta o gün bir doz, <span class="hl hl-term" data-term="rig" data-abbr="RIG = Rabies Immune Globulin (Kuduz İmmünoglobulini)">RIG</span> gerekmez. Takvim (0, 3, 7, 14, 28 veya 0–3) başlık 10.</li>
+<li><span class="hl hl-term" data-term="rig" data-abbr="RIG = Rabies Immune Globulin (Kuduz İmmünoglobulini)">RIG</span>: insan kaynaklı <span class="hl hl-dose" data-abbr="IU = Uluslararası Ünite (International Unit)">20 IU/kg</span> veya at kaynaklı <span class="hl hl-dose" data-abbr="IU = Uluslararası Ünite (International Unit)">40 IU/kg</span>; dozun tamamına yakınını <span class="hl hl-term" data-term="yara">yara</span> çevresine/tabanına infiltre et, kalanı <span class="hl hl-drug" data-drug="asi">aşı</span> yerinden uzak <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span>; aşıyla aynı enjektör/ekstremite kullanma. Gebe/immünsüprese/bebekte erteleme.</li>
+<li>Acilde izlem: <span class="hl hl-crit" data-term="anafilaksi">anafilaksi</span>/alerjik reaksiyon için 15–30 dk gözlem, <span class="hl hl-term" data-term="yara">yara</span> ve tetanoz planı; klinik kuduz (hidrofobi, aerofobi, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>) varsa <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/palyatif destek. Sevk/taburcu: <span class="hl hl-term" data-term="yara">yara</span> bakımı öğretilmiş, ilk <span class="hl hl-drug" data-drug="asi">aşı</span> ± <span class="hl hl-term" data-term="rig" data-abbr="RIG = Rabies Immune Globulin (Kuduz İmmünoglobulini)">RIG</span> yapılmış, yazılı takvim, hayvan gözlem ve devam planı başlık 10&#39;da olacak şekilde taburcu; ciddi alerji/klinik kuduzda yatış; halk sağlığına bildir.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong><span class="hl hl-term" data-term="yara">Yara</span> bakımı:</strong> Hemen sabun ve bol akan suyla en az 15 dk yıka; %70 alkol veya povidon iyot uygula, yabancı cismi çıkar. Dikişten kaçın; gerekirse gevşek birkaç dikiş at. Tetanoz durumunu kontrol et.</li>
+<li><strong><span class="hl hl-drug" data-drug="asi">Aşı</span>:</strong> Aşılanmamışta 0, 3, 7, 14, 28. günlerde yetişkin deltoid kasına <span class="hl hl-dose" data-abbr="mL = mililitre">1 mL</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> (çocukta uyluk anterolateral). Daha önce tam aşılanmışsa 0 ve 3. günde iki doz; <span class="hl hl-term" data-term="rig" data-abbr="RIG = Rabies Immune Globulin (Kuduz İmmünoglobulini)">RIG</span> gerekmez. Aşıyı gluteal bölgeye yapma.</li>
+<li><strong><span class="hl hl-term" data-term="rig" data-abbr="RIG = Rabies Immune Globulin (Kuduz İmmünoglobulini)">RIG</span>:</strong> Kategori <span class="hl hl-term" data-term="iii" data-abbr="III = Roman numeral 3 (Roma rakamı 3; evre/sınıf 3)">III</span> (kanayan <span class="hl hl-term" data-term="isirik">ısırık</span>, mukoza/salya, <span class="hl hl-term" data-term="yara">yarasa</span>) veya immünsüpresede endike: insan kaynaklı <span class="hl hl-dose" data-abbr="IU = Uluslararası Ünite (International Unit)">20 IU/kg</span>, at kaynaklı <span class="hl hl-dose" data-abbr="IU = Uluslararası Ünite (International Unit)">40 IU/kg</span>. Dozun mümkün olan tamamını <span class="hl hl-term" data-term="yara">yara</span> çevresine ve tabanına infiltre et; kalanı <span class="hl hl-drug" data-drug="asi">aşı</span> yerinden uzakta <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> uygula. Aşıyla aynı enjektör ve ekstremiteyi kullanma.</li>
+<li><strong>Özel durum:</strong> İmmünsüprese, gebe ve bebekte <span class="hl hl-drug" data-drug="asi">aşı</span> ve <span class="hl hl-term" data-term="rig" data-abbr="RIG = Rabies Immune Globulin (Kuduz İmmünoglobulini)">RIG</span> geciktirilmez.</li>
+<li><strong>İzlem:</strong> Sahipli hayvanda 10 gün gözlem, yabani/yeni hayvanda veteriner ve halk sağlığına bildir. <span class="hl hl-drug" data-drug="asi">Aşı</span> takvimini yaz; alerjik reaksiyon ve nörolojik semptom için uyar; klinik kuduzda <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/palyatif bakım.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="yara">Yara</span> enfeksiyonu, tetanoz; <span class="hl hl-drug" data-drug="asi">aşı</span> yan etkileri (<span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="ates">ateş</span>, nadir alerji/nörolojik reaksiyon).</li>
+<li>Profilaksi eksik/gecikirse kuduz gelişir: mortalite ~%100.</li>
+<li>Prognoz: zamanında tam profilaksi ile korunma neredeyse %100; klinik kuduzda kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-drug" data-drug="asi">Aşı</span> takvimi tamamlanması, <span class="hl hl-term" data-term="yara">yara</span> bakımı; 48-72 saatte <span class="hl hl-term" data-term="yara">yara</span> kontrolü.</li>
+<li>Alerjik reaksiyon, nörolojik semptom; immünsüpresede antikor yanıtı.</li>
+<li>Yatış: klinik kuduz, ciddi alerjik reaksiyon; aksi halde ayaktan.</li>
+<li>Taburcu: takvim ve gözlem planı yapılmış, geri dönüş uyarıları.</li>
+<li>Konsültasyon: enfeksiyon, halk sağlığı (bildirim), gerekirse <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; veteriner gözlem.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="yara">yara</span> hemen sabun ve bol suyla ≥15 dakika yıkanır, dezenfekte edilir; dikiş ertelenir, tetanoz değerlendirilir.</li>
+<li>Kategori <span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span>: <span class="hl hl-drug" data-drug="asi">aşı</span>; Kategori <span class="hl hl-term" data-term="iii" data-abbr="III = Roman numeral 3 (Roma rakamı 3; evre/sınıf 3)">III</span> (kanayan <span class="hl hl-term" data-term="isirik">ısırık</span>, mukoza/salya teması, <span class="hl hl-term" data-term="yara">yarasa</span>) veya immünsüprese: <span class="hl hl-drug" data-drug="asi">aşı</span> + <span class="hl hl-term" data-term="rig" data-abbr="RIG = Rabies Immune Globulin (Kuduz İmmünoglobulini)">RIG</span> <span class="hl hl-dose" data-abbr="IU = Uluslararası Ünite (International Unit)">20 IU/kg</span> (insan) veya <span class="hl hl-dose" data-abbr="IU = Uluslararası Ünite (International Unit)">40 IU/kg</span> (at) <span class="hl hl-term" data-term="yara">yara</span> çevresine infiltre, kalan <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span>; <span class="hl hl-drug" data-drug="asi">aşı</span> ile aynı yere yapılmaz.</li>
+<li><span class="hl hl-drug" data-drug="asi">Aşı</span> takvimi: aşılanmamışta 0, 3, 7, 14, 28. gün; tam aşılanmışta 0 ve 3. gün, <span class="hl hl-term" data-term="rig" data-abbr="RIG = Rabies Immune Globulin (Kuduz İmmünoglobulini)">RIG</span> gerekmez; gebelik ve immünsüpresyonda ertelenmez.</li>
+<li>Yatış/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: klinik kuduz (hidrofobi, aerofobi, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, otonomik tutulum), ciddi alerjik reaksiyon; klinik kuduzda destek ve palyatif bakım.</li>
+<li>Zaman eşiği: profilaksi temas sonrası en kısa sürede (ilk saatlerde) başlanır; gecikse de semptom başlayana kadar <span class="hl hl-drug" data-drug="asi">aşı</span> + <span class="hl hl-term" data-term="rig" data-abbr="RIG = Rabies Immune Globulin (Kuduz İmmünoglobulini)">RIG</span> uygulanır.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: <span class="hl hl-term" data-term="yara">yara</span> bakımı öğretilmiş, ilk <span class="hl hl-drug" data-drug="asi">aşı</span> dozu yapılmış, gerekiyorsa <span class="hl hl-term" data-term="rig" data-abbr="RIG = Rabies Immune Globulin (Kuduz İmmünoglobulini)">RIG</span> uygulanmış, yazılı takvim verilmiş.</li>
+<li>Plan: 3, 7, 14, 28. gün <span class="hl hl-drug" data-drug="asi">aşı</span> dozları (tam aşılanmışta 3. gün); <span class="hl hl-term" data-term="yara">yara</span> pansumanı; <span class="hl hl-term" data-term="yara">yara</span> enfeksiyonu riski varsa <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span>; analjezik.</li>
+<li>Kontrol: 48–72 saatte <span class="hl hl-term" data-term="yara">yara</span>; hayvan 10 gün gözlem (köpek/kedi); alerjik ve nörolojik belirti izlemi, halk sağlığı bildirimi.</li>
+<li>Uyarılar: <span class="hl hl-drug" data-drug="asi">aşı</span> günlerini kaçırmama; <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="yara">yara</span> kızarıklığı veya nörolojik belirti → acil başvuru.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-deri_apsesi.html"><small>← Önceki</small><span>Deri Apsesi</span></a><a class="pg next" href="h-tetanoz.html"><small>Sonraki →</small><span>Tetanoz</span></a></nav>
+  <p class="back-cat"><a href="kat-enfeksiyon.html">← Enfeksiyon Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

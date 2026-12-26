@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hiphema • Acil Hekimliği</title>
+<meta name="description" content="Hiphema: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#047857">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-kbb_goz.html">KBB (Kulak-Burun-Boğaz) ve Göz Acilleri</a><span>/</span><span>Hiphema</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-kbb_goz.html" style="--cat:#047857"><span>👁️</span>KBB (Kulak-Burun-Boğaz) ve Göz Acilleri</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Hiphema</h1>
+      <p class="d-aka">Ön kamarada kan; travmatik hiphema; hyphema</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Orak hücre hastalığı, total <span class="hl hl-term" data-term="hiphema">hiphema</span>, yüksek <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> veya retina görünmüyorsa acil oftalmoloji; orak hücre hastalığı ve yüksek <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>&#39;de yatış gerekir.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Ön kamarada kan birikmesi; sıklıkla künt/penetran göz travması sonrası, kanama diatesisi ve orak hücre hastalığında daha ciddi seyreder.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Travma sonrası bulanık <span class="hl hl-term" data-term="gorme">görme</span>, <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="kizariklik">kızarıklık</span>, <span class="hl hl-term" data-term="fotofobi">fotofobi</span>; hafif olgular silik olabilir.</li>
+<li>Ön kamarada kırmızı renk/seviye; total <span class="hl hl-term" data-term="hiphema">hiphemada</span> <span class="hl hl-term" data-term="gorme">görme</span> belirgin azalır; lens/retina <span class="hl hl-term" data-term="yara">yaralanması</span> eşlik edebilir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Travmanın mekanizması (künt/penetran, oyun, spor, trafik), zamanı, şiddeti.</li>
+<li>Orak hücre hastalığı/trait, kanama diatesisi, <span class="hl hl-drug" data-drug="aspirin">aspirin</span>/<span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>/<span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span>, alkol, göz cerrahisi/travması, tetanoz.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="gorme">Görme</span>, <span class="hl hl-term" data-term="pupil">pupil</span> (<span class="hl hl-term" data-term="rapd" data-abbr="RAPD = Rölatif afferent pupilla defekti (Marcus Gunn pupillası)">RAPD</span>, <span class="hl hl-term" data-term="deformite">deformite</span>), göz hareketleri, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>; ön kamarada kan seviyesi/yüzdesi.</li>
+<li>Seidel, ön kamara derinliği, lens, <span class="hl hl-term" data-term="korneal abrazyon">korneal abrazyon</span>; fundus görünmezse B-scan <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>.</li>
+<li><span class="hl hl-term" data-term="glob">Globe</span> rüptürü (teardrop <span class="hl hl-term" data-term="pupil">pupil</span>, subkonjonktival kanama, anormal ön kamara, düşük <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>); kapak zorlanmaz.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="glob">Globe</span> rüptürü: bütünlük bozuk, <span class="hl hl-term" data-term="pupil">pupil</span> deforme, <span class="hl hl-term" data-term="gorme">görme</span> çok kötü, ön kamara derinliği anormal.</li>
+<li>İzole <span class="hl hl-term" data-term="korneal abrazyon">korneal abrazyon</span>: floresein defekt, ön kamara temiz.</li>
+<li>Subkonjonktival kanama: ön kamara temiz, <span class="hl hl-term" data-term="gorme">görme</span> normal.</li>
+<li>Lens <span class="hl hl-term" data-term="dislokasyon">dislokasyonu</span>: iridodonez, travmatik katarakt.</li>
+<li>Vitreöz hemoraji/retina dekolmanı: fundus görünmez, <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> ayırır.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: <span class="hl hl-term" data-term="gorme">görme</span>, <span class="hl hl-term" data-term="pupil">pupil</span>, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, ön segment; orak hücre taraması (trait, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> elektroforezi; çocuk/siyah ırk), koagülasyon (<span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>, <span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span>, trombosit).</li>
+<li>B-scan <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> (retina dekolmanı/vitreöz kanama), orbita <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> (<span class="hl hl-term" data-term="kirik">kırık</span>, yabancı cisim, <span class="hl hl-term" data-term="glob">glob</span> bütünlüğü).</li>
+<li>Beklenen: ön kamarada kan, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> yüksek; <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>&#39;de retina yatışık/dekolman; <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>&#39;de <span class="hl hl-term" data-term="kirik">kırık</span>/yabancı cisim.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="gorme">Görme</span> keskinliği, <span class="hl hl-term" data-term="pupil">pupil</span>/<span class="hl hl-term" data-term="rapd" data-abbr="RAPD = Rölatif afferent pupilla defekti (Marcus Gunn pupillası)">RAPD</span>, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>:</strong> Kan yüzdesi (%1-25, %25-50, %50-75, total) ciddiyeti belirler. <span class="hl hl-term" data-term="rapd" data-abbr="RAPD = Rölatif afferent pupilla defekti (Marcus Gunn pupillası)">RAPD</span>, teardrop/düzensiz <span class="hl hl-term" data-term="pupil">pupil</span> <span class="hl hl-term" data-term="glob">globe</span> rüptürü düşündürür. <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> &gt;24-30 mmHg veya total <span class="hl hl-term" data-term="hiphema">hiphema</span> yatış ve <span class="hl hl-crit" data-term="hipotansif">hipotansif</span> tedavi gerektirir; <span class="hl hl-term" data-term="rebound">rebound</span> yükselme 24-72 saatte olabilir.</li>
+<li><strong>Orak hücre taraması (<span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> elektroforezi, periferik yayma):</strong> Siyah ırk, çocuk, hemolitik <span class="hl hl-term" data-term="anemi">anemi</span> veya açıklanamayan <span class="hl hl-term" data-term="hiphema">hiphemada</span> yapılır; orak hücre hastalığı/trait riskli seyreder, hidrasyon ve hematoloji konsültasyonu, düşük eşikle cerrahi gerektirir.</li>
+<li><strong><span class="hl hl-term" data-term="pt" data-abbr="PT = Prothrombin Time (protrombin zamanı)">PT</span>/<span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>, <span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span>, trombosit:</strong> <span class="hl hl-drug" data-drug="antikoagulan">Antikoagülan</span> veya <span class="hl hl-term" data-term="koagulopati">koagülopati</span> kanamayı ağırlaştırır; <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span> &gt;4 veya trombosit &lt;50.000&#39;de replasman düşünülür ve oftalmoloji acil çağrılır.</li>
+<li><strong>B-scan <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>:</strong> Fundus görünmüyorsa retina dekolmanı, vitreöz hemoraji veya yabancı cismi gösterir; <span class="hl hl-term" data-term="glob">glob</span> rüptürü şüphesinde bası yapılmaz.</li>
+<li><strong>Orbita <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> (kontrastsız ince kesit):</strong> Künt veya penetran travmada orbita kırığı, yabancı cisim ve <span class="hl hl-term" data-term="glob">glob</span> bütünlüğünü değerlendirir; <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> metalik cisimde kontrendike.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik tanı; ön kamara kan yüzdesi (mikrohiphema, %1-25, %25-50, %50-75, total) ciddiyet ve tedaviyi belirler. Yüksek risk: orak hücre, yüksek <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, total <span class="hl hl-term" data-term="hiphema">hiphema</span>, <span class="hl hl-term" data-term="koagulopati">koagülopati</span>.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Hafif / ağır ayrımı:</strong> Total <span class="hl hl-term" data-term="hiphema">hiphema</span>, <span class="hl hl-term" data-term="gorme">görme</span> belirgin azalmış, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> yüksek (&gt;25-30 mmHg), orak hücre hastalığı, <span class="hl hl-term" data-term="koagulopati">koagülopati</span>/<span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> kullanımı, <span class="hl hl-term" data-term="glob">globe</span> rüptürü şüphesi veya fundus görülemiyorsa ağır kabul edilir → yatış ve acil oftalmoloji. Küçük (%1-25) <span class="hl hl-term" data-term="hiphema">hiphema</span>, <span class="hl hl-term" data-term="gorme">görme</span> normal, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> normal, orak hücre yok ve fundus görünürse ayaktan 24-48 saatte bir kontrol uygundur. Orak hücreli hastada düşük <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> bile risklidir.</li>
+<li><strong>Kriter / sınıflama ayrıntısı:</strong> Ön kamara kan miktarı (mikrohiphema, %1-25, %25-50, %50-75, total) ve <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> ciddiyeti belirler. <span class="hl hl-term" data-term="pupil">Pupil</span>/<span class="hl hl-term" data-term="rapd" data-abbr="RAPD = Rölatif afferent pupilla defekti (Marcus Gunn pupillası)">RAPD</span>, travma öncesi <span class="hl hl-term" data-term="gorme">görme</span> ve mekanizma kaydedilir; lens hasarı, <span class="hl hl-term" data-term="korneal abrazyon">korneal abrazyon</span> ve ön kamara derinliği değerlendirilir. Fundus görünmezse B-scan <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> retina dekolmanı/vitreöz kanamayı, orbita <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> <span class="hl hl-term" data-term="kirik">kırık</span>/yabancı cismi gösterir. Koagülasyon testleri (<span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>, <span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span>, trombosit) alınır; orak hücre taraması çocukta ve riskli grupta yapılır.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> <span class="hl hl-term" data-term="glob">Globe</span> rüptüründe teardrop <span class="hl hl-term" data-term="pupil">pupil</span>, subkonjonktival kanama, anormal ön kamara derinliği ve düşük <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> vardır; göz kapağı zorlanmaz ve bası uygulanmaz. İzole <span class="hl hl-term" data-term="korneal abrazyon">korneal abrazyonda</span> ön kamara temizdir. Subkonjonktival kanamada ön kamarada kan yoktur. Lens <span class="hl hl-term" data-term="dislokasyon">dislokasyonu</span> iridodonez veya travmatik kataraktla; vitreöz hemoraji ve retina dekolmanı fundus görünmediğinde <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> ile ayrılır.</li>
+<li><strong>Tedavi ayrıntıları / özel durumlar:</strong> Baş 30-45° yüksekte istirahat; <span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="oksuruk">öksürük</span> ve ıkınmayı önlemek için antiemetik ve gerekirse laksatif, göz kalkanı. <span class="hl hl-drug" data-drug="aspirin">Aspirin</span>/<span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> kaçınılır, <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> tercih edilir. <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> yüksekse timolol %0,5, apraklonidin %0,5 veya dorzolamid; gerekirse <span class="hl hl-drug" data-drug="mannitol">mannitol</span> %20 <span class="hl hl-dose" data-abbr="g = gram">1-2 g/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>. Orak hücrede karbonik anhidraz inhibitörleri dikkatle kullanılır (asidoz riski); hidrasyon, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, hematoloji ve gerekirse transfüzyon/exchange. Cerrahi: total <span class="hl hl-term" data-term="hiphema">hiphema</span>, kontrolsüz <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, korneal kanlanma, orak hücre veya konservatif tedavi başarısızlığı.</li>
+<li><strong>İzlem / kötüleşme işaretleri:</strong> <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, <span class="hl hl-term" data-term="gorme">görme</span>, <span class="hl hl-term" data-term="pupil">pupil</span> ve kan seviyesi 24-48 saatte bir; tedavi sonrası ilk 24 saatte daha sık. <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> ilk 24-72 saatte yükselebilir. Yeniden kanama genellikle 2-5. günde olur; kan seviyesi artışı, ani <span class="hl hl-term" data-term="gorme">görme</span> azalması ve <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> sıçraması kötüleşme işaretidir → acil oftalmoloji. Fundus açıldığında <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> tekrarı; yüksek <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, orak hücre, <span class="hl hl-term" data-term="koagulopati">koagülopati</span> ve retina hasarı yatış gerektirir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; travma değerlendirmesi; <span class="hl hl-term" data-term="gorme">görme</span>, <span class="hl hl-term" data-term="pupil">pupil</span>, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, kan seviyesi ve Seidel/<span class="hl hl-term" data-term="glob">globe</span> rüptürü bulgularını kaydet; acil oftalmoloji.</li>
+<li>Baş 30-45° yüksekte istirahat, göz kalkanı; okuma/ekran kısıtı; <span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="oksuruk">öksürük</span> ve ıkınmayı önle (<span class="hl hl-drug" data-drug="ondansetron">ondansetron</span>, gerekirse laksatif).</li>
+<li><span class="hl hl-drug" data-drug="parasetamol">Parasetamol</span> ile analjezi; <span class="hl hl-drug" data-drug="aspirin">aspirin</span> ve <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> verme; tetanoz.</li>
+<li><span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> yüksekse <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">topikal</span> timolol %0,5, apraklonidin %0,5 veya dorzolamid; gerekirse <span class="hl hl-drug" data-drug="mannitol">mannitol</span> %20 <span class="hl hl-dose" data-abbr="g = gram">1-2 g/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>.</li>
+<li>Orak hücrede hidrasyon, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, hematoloji; inatçı yüksek <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>&#39;da <span class="hl hl-route" data-abbr="İntravenöz = damar içine">intravenöz</span> tedavi düzenle.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, <span class="hl hl-term" data-term="gorme">görme</span> ve <span class="hl hl-term" data-term="pupil">pupil</span> 1-2 saatte bir; <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> &gt;30-35 mmHg, total <span class="hl hl-term" data-term="hiphema">hiphema</span>, retina dekolmanı veya orak hücre krizinde acil oftalmoloji/cerrahi. Sevk/taburcu: <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> normal, kan geriliyor ve fundus normalse taburcu; yüksek <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, total <span class="hl hl-term" data-term="hiphema">hiphema</span>, orak hücre, <span class="hl hl-term" data-term="koagulopati">koagülopati</span> veya çocukta yatış.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>İlk yönetim:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; acil oftalmoloji. Baş 30-45° yüksekte istirahat; göz kalkanı, okuma/ekran kısıtı; <span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="oksuruk">öksürük</span>, ıkınma ve Valsalva&#39;yı önlemek için antiemetik (<span class="hl hl-drug" data-drug="ondansetron">ondansetron</span>), gerekirse laksatif. Kan seviyesi/yüzdesini, <span class="hl hl-term" data-term="gorme">görme</span>, <span class="hl hl-term" data-term="pupil">pupil</span> ve <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>&#39;u kaydet; Seidel ve <span class="hl hl-term" data-term="glob">globe</span> rüptürü belirtilerini ara.</li>
+<li><strong>İlaç:</strong> <span class="hl hl-drug" data-drug="parasetamol">Parasetamol</span> ile analjezi; <span class="hl hl-drug" data-drug="aspirin">aspirin</span> ve <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> verme; tetanoz. Orak hücre taraması, koagülasyon ve B-scan <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>.</li>
+<li><strong>Yüksek <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>:</strong> <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">Topikal</span> timolol %0,5 <span class="hl hl-dose">2×1</span>, apraklonidin %0,5 <span class="hl hl-dose">3×1</span> veya dorzolamid %2 <span class="hl hl-dose">2×1</span> (orak hücrede karbonik anhidraz inhibitörü dikkatli); gerekirse <span class="hl hl-drug" data-drug="mannitol">mannitol</span> %20 <span class="hl hl-dose" data-abbr="g = gram">1-2 g/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 20-30 dk&#39;da; <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>&#39;u ilk 24-72 saatte sık, sonra 24-48 saatte bir izle.</li>
+<li><strong>Orak hücre:</strong> Hidrasyon, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, hematoloji; gerekirse transfüzyon/exchange.</li>
+<li><strong>Cerrahi:</strong> Total <span class="hl hl-term" data-term="hiphema">hiphema</span>, kontrolsüz <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, korneal kanlanma, orak hücre veya konservatif başarısızlıkta ön kamara lavajı.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Sekonder glokom, korneal hemosiderin, <span class="hl hl-term" data-term="pupiller">pupiller</span> blok, retina dekolmanı, vitreöz kanama.</li>
+<li>Optik atrofi, kalıcı <span class="hl hl-term" data-term="gorme kaybi">görme kaybı</span>.</li>
+<li>Prognoz: çoğu 1-2 haftada geriler; orak hücre, total <span class="hl hl-term" data-term="hiphema">hiphema</span>, yüksek <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, <span class="hl hl-term" data-term="koagulopati">koagülopati</span> kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, <span class="hl hl-term" data-term="gorme">görme</span>, <span class="hl hl-term" data-term="pupil">pupil</span>, kan seviyesi 24-48 saatte bir; <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> 24-72 saatte yükselebilir; fundus açıldığında <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> tekrarı.</li>
+<li>Yatış: yüksek/kontrolsüz <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, total <span class="hl hl-term" data-term="hiphema">hiphema</span>, orak hücre, <span class="hl hl-term" data-term="koagulopati">koagülopati</span>, çocuk, retina <span class="hl hl-term" data-term="yara">yaralanması</span>.</li>
+<li>Taburcu: <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> normal, kan geriliyor, fundus normal; 48-72 saatte oftalmoloji kontrolü, aktivite kısıtlaması.</li>
+<li>Konsültasyon: acil oftalmoloji, hematoloji (orak hücre, <span class="hl hl-term" data-term="koagulopati">koagülopati</span>).</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; travma değerlendirmesi; acil oftalmoloji; baş 30-45° yüksekte istirahat; <span class="hl hl-term" data-term="kusma">kusma</span>/<span class="hl hl-term" data-term="oksuruk">öksürük</span>/ıkınmayı önle (antiemetik, laksatif); göz kalkanı; <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>; <span class="hl hl-drug" data-drug="aspirin">aspirin</span>/<span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> kaçın; <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> yüksekse <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">topikal</span> timolol %0,5, apraklonidin %0,5 veya dorzolamid; gerekirse <span class="hl hl-drug" data-drug="mannitol">mannitol</span> %20 <span class="hl hl-dose" data-abbr="g = gram">1-2 g/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; orak hücrede hidrasyon, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, hematoloji, gerekirse transfüzyon/exchange; cerrahi (ön kamara lavajı): total <span class="hl hl-term" data-term="hiphema">hiphema</span>, kontrolsüz <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, korneal kanlanma, orak hücre veya konservatif başarısızlık; tetanoz.</li>
+<li>Yatış: yüksek/kontrolsüz <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, total <span class="hl hl-term" data-term="hiphema">hiphema</span>, orak hücre hastalığı/trait, <span class="hl hl-term" data-term="koagulopati">koagülopati</span>, çocuk hasta, retina <span class="hl hl-term" data-term="yara">yaralanması</span>/dekolman, penetran travma şüphesi, <span class="hl hl-term" data-term="kusma">kusma</span>/<span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama → servis; <span class="hl hl-term" data-term="glob">globe</span> rüptürü, retrobulber <span class="hl hl-term" data-term="hematom">hematom</span>, cerrahi gerektiren veya çoklu travma → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> &lt;21 mmHg ve dalgalanma yok; kan seviyesi 24-48 saatte geriliyor; <span class="hl hl-term" data-term="gorme">görme</span>/<span class="hl hl-term" data-term="pupil">pupil</span> stabil; <span class="hl hl-term" data-term="agri">ağrı</span> kontrolü; orak hücrede HbS düşürülüyor, hidrasyon yeterli.</li>
+<li>Kritik: <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> &gt;30-35 mmHg veya medikal tedaviye dirençli, total <span class="hl hl-term" data-term="hiphema">hiphema</span>/korneal kanlanma, <span class="hl hl-term" data-term="gorme">görme</span> düşüşü, retina dekolmanı, orak hücre krizi, devam eden kanama → acil oftalmoloji, cerrahi.</li>
+<li>Konsültasyon: acil oftalmoloji, hematoloji (orak hücre, <span class="hl hl-term" data-term="koagulopati">koagülopati</span>), travma cerrahisi/nöroşirürji, anestezi.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> normal, kan geriliyor, fundus normal/<span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>&#39;de retina yatışık, <span class="hl hl-term" data-term="agri">ağrı</span> yok, oral alım iyi, 24-48 saat gözlem stabil.</li>
+<li>Reçete: <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">topikal</span> <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> düşürücüler (timolol %0,5 <span class="hl hl-dose">2×1</span>, gerekirse dorzolamid/apraklonidin) göz hekimi planıyla; <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>; gerekirse antiemetik; gece göz kalkanı; <span class="hl hl-drug" data-drug="aspirin">aspirin</span>/<span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> kaçın; sikloplejik göz hekimi uygun görürse.</li>
+<li>Kontrol: 48-72 saatte oftalmoloji; 2-5 gün tekrarlayan kanama açısından; <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> 24-72 saatte yükselebileceğinden erken; fundus açılınca <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> tekrarı; 1-2 haftada iyileşme.</li>
+<li>Uyarılar: <span class="hl hl-term" data-term="gorme">görme</span> azalması, şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>, kırmızılık/kan seviyesinde artış, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>/<span class="hl hl-term" data-term="bulanti">bulantı</span>-<span class="hl hl-term" data-term="kusma">kusma</span>, ışık çakması/perde → acil.</li>
+<li>Kısıt: 1-2 hafta ağır kaldırma, spor, eğilme/ıkınma yasak; baş 30-45° yüksek yatma; <span class="hl hl-term" data-term="gorme">görme</span> net olana kadar araç kullanma.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-uveit.html"><small>← Önceki</small><span>Akut Üveit</span></a><a class="pg next" href="h-globe_rupturu.html"><small>Sonraki →</small><span>Globe Rüptürü</span></a></nav>
+  <p class="back-cat"><a href="kat-kbb_goz.html">← KBB (Kulak-Burun-Boğaz) ve Göz Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

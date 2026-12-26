@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Yılan Isırığı • Acil Hekimliği</title>
+<meta name="description" content="Yılan Isırığı: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#6d28d9">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-toksikoloji.html">Toksikoloji ve Zehirlenmeler</a><span>/</span><span>Yılan Isırığı</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-toksikoloji.html" style="--cat:#6d28d9"><span>🧪</span>Toksikoloji ve Zehirlenmeler</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Yılan Isırığı</h1>
+      <p class="d-aka">Yılan envenomasyonu; Vipera ısırığı</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> İlerleyen <span class="hl hl-term" data-term="sislik">şişlik</span>/<span class="hl hl-term" data-term="ekimoz">ekimoz</span> veya <span class="hl hl-term" data-term="diseti kanamasi">dişeti kanaması</span>, <span class="hl hl-term" data-term="hematuri">hematüri</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>; <span class="hl hl-term" data-term="turnike">turnike</span>, kesi, emme yasak.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Zehirli yılan ısırığı; Türkiye&#39;de Vipera türleri lokal doku hasarı ve <span class="hl hl-term" data-term="koagulopati">koagülopati</span> yapar, bazı türlerde nörotoksisite görülür.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Lokal <span class="hl hl-term" data-term="agri">ağrı</span>, giderek artan <span class="hl hl-term" data-term="sislik">şişlik</span>, <span class="hl hl-term" data-term="ekimoz">ekimoz</span>, bül, <span class="hl hl-term" data-term="nekroz">nekroz</span>, <span class="hl hl-term" data-term="lenfadenopati">lenfadenopati</span>.</li>
+<li>Sistemik: <span class="hl hl-term" data-term="bulanti">bulantı</span>/<span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="bas donmesi">baş dönmesi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="diseti kanamasi">dişeti kanaması</span>, <span class="hl hl-term" data-term="hematuri">hematüri</span>, <span class="hl hl-term" data-term="melena">melena</span>; nörotoksisite (pitoz, <span class="hl hl-term" data-term="diplopi">diplopi</span>, güçsüzlük).</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="isirik">Isırık</span> zamanı/yeri, yılanın görünümü/fotoğrafı, boyutu, sayı; <span class="hl hl-term" data-term="turnike">turnike</span>/kesi/emme uygulaması.</li>
+<li>Önceki <span class="hl hl-term" data-term="isirik">ısırık</span>/<span class="hl hl-drug" data-drug="antivenom">antivenom</span>, alerji, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> kullanımı, tetanoz durumu, sistemik semptomlar.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="isirik">Isırık</span> izi, progresif <span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="ekimoz">ekimoz</span>, bül, <span class="hl hl-term" data-term="nekroz">nekroz</span>; kol/ekstremite çevresini işaretle, <span class="hl hl-term" data-term="nabiz">nabız</span> ve perfüzyonu izle.</li>
+<li><span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, kanama; pitoz/<span class="hl hl-term" data-term="diplopi">diplopi</span>/bulbar güçsüzlük/solunum sıkıntısı kırmızı bayrak.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Zehirsiz yılan: lokal minimal reaksiyon, sistemik bulgu yok.</li>
+<li>Kuru <span class="hl hl-term" data-term="isirik">ısırık</span>: 6–12 saatte <span class="hl hl-term" data-term="koagulopati">koagülopati</span> gelişmez.</li>
+<li>Böcek ısırığı: lokal <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="koagulopati">koagülopati</span> yok.</li>
+<li><span class="hl hl-crit" data-term="kompartman sendromu">Kompartman sendromu</span>: <span class="hl hl-term" data-term="agri">ağrı</span>, gergin <span class="hl hl-term" data-term="kompartman">kompartman</span>; <span class="hl hl-term" data-term="ates">ateş</span>/kanama yok.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>, <span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span>, <span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>, <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, elektrolit, glukoz, <span class="hl hl-term" data-term="lft" data-abbr="LFT = Liver Function Tests (Karaciğer Fonksiyon Testleri)">LFT</span>, kan grubu; <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; 20 dk tüm kan pıhtılaşma testi.<br>Beklenen: <span class="hl hl-term" data-term="koagulopati">koagülopati</span> (<span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>/<span class="hl hl-term" data-term="aptt uzamasi">aPTT uzaması</span>, <span class="hl hl-term" data-term="fibrinojen dusuklugu">fibrinojen düşüklüğü</span>), <span class="hl hl-term" data-term="lokositoz">lökositoz</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliği, <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span>, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>; başlangıçta normal olabilir, seri tekrar.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>20 dk tüm kan pıhtılaşma testi, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>, <span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span> ve <span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>:</strong> Yatak başı pıhtılaşma testi <span class="hl hl-term" data-term="koagulopati">koagülopatiyi</span> erken gösterir; <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>/<span class="hl hl-term" data-term="aptt uzamasi">aPTT uzaması</span> ve <span class="hl hl-term" data-term="fibrinojen dusuklugu">fibrinojen düşüklüğü</span> sistemik envenomasyonun kanıtıdır ve <span class="hl hl-drug" data-drug="antivenom">antivenom</span> endikasyonudur. Başlangıç değerleri normal olabilir, 6–12 saatte seri tekrar gerekir.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, elektrolit ve kan grubu:</strong> <span class="hl hl-term" data-term="trombositopeni">Trombositopeni</span>, <span class="hl hl-term" data-term="lokositoz">lökositoz</span> ve <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliği doku hasarı/<span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyolizi</span> gösterir; kreatinin yükselmesi <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> veya hipovolemiyi işaret eder. Elektrolit ve kan grubu hazırlığı <span class="hl hl-drug" data-drug="antivenom">antivenom</span>, transfüzyon ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> kararını etkiler.</li>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, glukoz, <span class="hl hl-term" data-term="lft" data-abbr="LFT = Liver Function Tests (Karaciğer Fonksiyon Testleri)">LFT</span> ve <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>:</strong> <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> elektrolit bozukluğu/<span class="hl hl-term" data-term="hipotansiyon">hipotansiyona</span> bağlı değişiklikleri arar; <span class="hl hl-term" data-term="lft" data-abbr="LFT = Liver Function Tests (Karaciğer Fonksiyon Testleri)">LFT</span> <span class="hl hl-term" data-term="koagulopati">koagülopati</span> veya eşlik eden hastalığı değerlendirir. <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">Beta-hCG</span> gebelikte takip ve <span class="hl hl-drug" data-drug="antivenom">antivenom</span> kararını etkiler; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> <span class="hl hl-term" data-term="bilinc">bilinç</span> değişikliğini ayırır.</li>
+<li><strong>Görüntüleme ve toksik tarama:</strong> Rutin görüntüleme gerekmez; <span class="hl hl-crit" data-term="kompartman sendromu">kompartman sendromu</span> düşündüren olguda cerrahi konsültasyon esastır, <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>/<span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> seçilmiş vakada düşünülür. Toksik tarama <span class="hl hl-drug" data-drug="antivenom">antivenom</span> kararını değiştirmez; yılanın fotoğrafı ve öyküsü belirleyicidir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik tanı: yılan ısırığı + ilerleyen <span class="hl hl-term" data-term="sislik">şişlik</span>/<span class="hl hl-term" data-term="ekimoz">ekimoz</span> veya sistemik/<span class="hl hl-term" data-term="koagulopati">koagülopati</span>. <span class="hl hl-drug" data-drug="antivenom">Antivenom</span>: sistemik belirti, hızla ilerleyen <span class="hl hl-term" data-term="sislik">şişlik</span>, <span class="hl hl-term" data-term="koagulopati">koagülopati</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / şiddet ayrımı:</strong> Sistemik belirti, hızla ilerleyen <span class="hl hl-term" data-term="sislik">şişlik</span>, <span class="hl hl-term" data-term="koagulopati">koagülopati</span> (<span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>/<span class="hl hl-term" data-term="aptt uzamasi">aPTT uzaması</span>, <span class="hl hl-term" data-term="fibrinojen dusuklugu">fibrinojen düşüklüğü</span>), <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> ve nörotoksisite (pitoz, <span class="hl hl-term" data-term="diplopi">diplopi</span>, bulbar güçsüzlük, solunum sıkıntısı) ağır tablodur → <span class="hl hl-drug" data-drug="antivenom">antivenom</span>. <span class="hl hl-crit" data-term="kompartman sendromu">Kompartman sendromu</span> riski vardır. Kuru <span class="hl hl-term" data-term="isirik">ısırık</span>/hafif: lokal minimal reaksiyon, sistemik bulgu yok, 12–24 saat normal koagülasyon. Çocuk, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> kullanımı, önceki <span class="hl hl-drug" data-drug="antivenom">antivenom</span> ve gecikme riski artırır.</li>
+<li><strong>Kriter / lab ayrıntısı:</strong> Tanı kliniktir; 20 dk tüm kan pıhtılaşma testi (20WBCT) ve seri <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>/<span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span>/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span> yapılır, başlangıçta normal olabilir. <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, elektrolit, glukoz, <span class="hl hl-term" data-term="lft" data-abbr="LFT = Liver Function Tests (Karaciğer Fonksiyon Testleri)">LFT</span>, kan grubu ve <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> istenir. Ekstremite çevresi işaretlenir ve progresif <span class="hl hl-term" data-term="sislik">şişlik</span> ölçülür.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Zehirsiz yılan (minimal lokal reaksiyon, sistemik bulgu yok), kuru <span class="hl hl-term" data-term="isirik">ısırık</span> (6–12 saatte <span class="hl hl-term" data-term="koagulopati">koagülopati</span> gelişmez), böcek ısırığı (lokal <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="koagulopati">koagülopati</span> yok), <span class="hl hl-crit" data-term="kompartman sendromu">kompartman sendromu</span> (gergin <span class="hl hl-term" data-term="kompartman">kompartman</span>; <span class="hl hl-term" data-term="ates">ateş</span>/kanama yok) ve <span class="hl hl-crit" data-term="anafilaksi">anafilaksi</span> (<span class="hl hl-term" data-term="urtiker">ürtiker</span>, <span class="hl hl-term" data-term="hisilti">hışıltı</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>).</li>
+<li><strong><span class="hl hl-drug" data-drug="antidot">Antidot</span> / <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> eşikleri:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, hareketsizlik ve ekstremitenin kalp hizasında tutulması; <span class="hl hl-term" data-term="turnike">turnike</span>, kesi, emme, buz, alkol, <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> ve <span class="hl hl-drug" data-drug="aspirin">aspirin</span> yasak. İzotonik <span class="hl hl-dose" data-abbr="mL = mililitre">10–20 mL/kg</span> (<span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>), <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> ve tetanoz profilaksisi. <span class="hl hl-drug" data-drug="antivenom">Antivenom</span> sistemik belirti/<span class="hl hl-term" data-term="koagulopati">koagülopati</span>/ilerleyen <span class="hl hl-term" data-term="sislik">şişlikte</span> ulusal protokol ve ürün dozuna göre <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; <span class="hl hl-term" data-term="anafilaksi">anafilaksiye</span> hazır olunur. <span class="hl hl-term" data-term="kompartman">Kompartmanda</span> cerrahi konsültasyon; rutin fasyotomi yapılmaz, iskemi varsa uzman kararı. <span class="hl hl-term" data-term="nekroz">Nekrozda</span> geç <span class="hl hl-term" data-term="debridman">debridman</span>, enfeksiyonda <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>. Sistemik/<span class="hl hl-term" data-term="koagulopati">koagülopati</span> ve nörotoksisite <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> endikasyonudur.</li>
+<li><strong>İzlem / kötüleşme:</strong> Ekstremite çevresi, <span class="hl hl-term" data-term="agri">ağrı</span>, vital ve nörolojik muayene; <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>/<span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span>/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span> 6–12 saatte bir, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>/renal ve 24 saat gözlem. <span class="hl hl-term" data-term="sislik">Şişlik</span> ilerlemesi, kanama (dişeti, <span class="hl hl-term" data-term="hematuri">hematüri</span>, <span class="hl hl-term" data-term="melena">melena</span>), <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, pitoz/<span class="hl hl-term" data-term="diplopi">diplopi</span>/solunum sıkıntısı ve <span class="hl hl-term" data-term="oliguri">oligüri</span> kötüleşmedir. Taburcu: kuru <span class="hl hl-term" data-term="isirik">ısırık</span>/asemptomatik ve 12–24 saat sonra normal muayene/laboratuvar.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; hastayı hareketsiz tut, ısırılan ekstremiteyi kalp hizasında tut. <span class="hl hl-term" data-term="turnike">Turnike</span>, kesi, emme, buz, alkol ve <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>/<span class="hl hl-drug" data-drug="aspirin">aspirin</span> yasak.</li>
+<li><span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; <span class="hl hl-term" data-term="hipotansiyon">hipotansiyonda</span> izotonik <span class="hl hl-dose" data-abbr="mL = mililitre">10–20 mL/kg</span>, <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>, tetanoz. Ekstremite çevresini işaretle, 15–30 dakikada bir ölç; 20 dakikalık tam kan pıhtılaşma testi, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>/<span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span>/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, renal istemi.</li>
+<li><span class="hl hl-drug" data-drug="antivenom">Antivenom</span>: sistemik belirti (<span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, kanama, nörotoksisite), <span class="hl hl-term" data-term="koagulopati">koagülopati</span> veya hızla ilerleyen <span class="hl hl-term" data-term="sislik">şişlikte</span> ulusal protokol/ürün dozuna göre <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yavaş; <span class="hl hl-crit" data-term="anafilaksi">anafilaksi</span> için <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,3–0,5 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> (çocuk <span class="hl hl-dose" data-abbr="mg = miligram">0,01 mg/kg</span>) hazırda.</li>
+<li><span class="hl hl-term" data-term="kompartman sendromu">Kompartman sendromunda</span> cerrahi konsültasyon; rutin fasyotomi yapma. Solunum kası güçsüzlüğü, pitoz/<span class="hl hl-term" data-term="diplopi">diplopi</span> → erken <span class="hl hl-term" data-term="entubasyon">entübasyon</span>.</li>
+<li><strong>Acilde izlem:</strong> Ekstremite çevresi, <span class="hl hl-term" data-term="agri">ağrı</span>, vital, nörolojik muayene; <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>/<span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span>/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span> 6–12 saatte bir, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>/renal ve 12–24 saat gözlem. <span class="hl hl-crit">Aktif kanama</span>, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>&gt;2, <span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>&lt;100, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, yutma/solunum güçlüğü → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/<span class="hl hl-drug" data-drug="antivenom">antivenom</span>. Sevk/taburcu: kuru <span class="hl hl-term" data-term="isirik">ısırık</span>/asemptomatik ve 12–24 saat sonra normal muayene/laboratuvarsa taburcu; sistemik/<span class="hl hl-term" data-term="koagulopati">koagülopati</span> varsa yatış.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>İlk yardım ve nakil:</strong> Hastayı hareketsiz tut, ısırılan ekstremiteyi kalp hizasında pozisyonla; <span class="hl hl-term" data-term="turnike">turnike</span>, kesi, emme, buz, alkol ve <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>/<span class="hl hl-drug" data-drug="aspirin">aspirin</span> yasak. Hızla hastaneye taşı, tetanoz durumunu değerlendir.</li>
+<li><strong>Destek:</strong> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, <span class="hl hl-term" data-term="hipotansiyon">hipotansiyonda</span> izotonik <span class="hl hl-dose" data-abbr="mL = mililitre">10–20 mL/kg</span>; analjezi için <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>; ekstremite çevresini işaretleyip 15–30 dk&#39;da bir ölç, <span class="hl hl-term" data-term="nabiz">nabız</span> ve perfüzyonu izle; 20 dk pıhtılaşma testi, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>, <span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span>, <span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span> ve <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> takibi.</li>
+<li><strong><span class="hl hl-drug" data-drug="antivenom">Antivenom</span>:</strong> Sistemik belirti, <span class="hl hl-term" data-term="koagulopati">koagülopati</span> veya hızla ilerleyen <span class="hl hl-term" data-term="sislik">şişlikte</span> ulusal protokol ve ürün dozuna göre <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span> başlat; ilk 10–15 dk yavaş ve sürekli gözetim altında ver. <span class="hl hl-term" data-term="anafilaksi">Anafilaksiye</span> hazır ol: <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,3–0,5 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> (çocuk <span class="hl hl-dose" data-abbr="mg = miligram">0,01 mg/kg</span>), 100% <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı, monitör. Reaksiyonda infüzyonu durdur, tedavi et, yanıt sonrası dikkatle devam et; doz tekrarı ürün kılavuzuna göre.</li>
+<li><strong><span class="hl hl-term" data-term="kompartman">Kompartman</span>/<span class="hl hl-term" data-term="nekroz">nekroz</span>:</strong> <span class="hl hl-term" data-term="kompartman sendromu">Kompartman sendromunda</span> cerrahi konsültasyon; rutin fasyotomi yapma, iskemi varsa uzman kararı verir. <span class="hl hl-term" data-term="nekroz">Nekroz</span> için geç <span class="hl hl-term" data-term="debridman">debridman</span>; enfeksiyonda <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-crit" data-term="kompartman sendromu">Kompartman sendromu</span>, doku <span class="hl hl-term" data-term="nekroz">nekrozu</span>/amputasyon, <span class="hl hl-term" data-term="koagulopati">koagülopati</span>/kanama, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>/<span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, enfeksiyon, tetanoz, serum hastalığı, ölüm.<br>Prognoz: erken <span class="hl hl-drug" data-drug="antivenom">antivenom</span> iyi; gecikme, sistemik kanama ve nörotoksisitede kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Ekstremite çevresi, <span class="hl hl-term" data-term="agri">ağrı</span>, vital, nörolojik muayene; <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>/<span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span>/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span> 6–12 saatte bir, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>/renal; 24 saat gözlem.<br>Yatış: sistemik/<span class="hl hl-term" data-term="koagulopati">koagülopati</span>, ilerleyen <span class="hl hl-term" data-term="sislik">şişlik</span>, çocuk.<br>Taburcu: kuru <span class="hl hl-term" data-term="isirik">ısırık</span>/asemptomatik, 12–24 saat sonra normal muayene/laboratuvar.<br>Konsültasyon: toksikoloji/114, cerrahi, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde/serviste: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, hareketsizlik, ekstremite kalp hizasında; <span class="hl hl-term" data-term="turnike">turnike</span>, kesi, emme, buz, alkol, <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>/<span class="hl hl-drug" data-drug="aspirin">aspirin</span> yasak; <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, izotonik <span class="hl hl-dose" data-abbr="mL = mililitre">10–20 mL/kg</span> (<span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>), <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>, tetanoz profilaksisi; ekstremite çevresini işaretle, <span class="hl hl-term" data-term="nabiz">nabız</span>/perfüzyon takibi; 20 dk tüm kan pıhtılaşma testi, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>/<span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span>/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, renal, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>.</li>
+<li><span class="hl hl-drug" data-drug="antivenom">Antivenom</span>: sistemik belirti (<span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, kanama, nörotoksisite), <span class="hl hl-term" data-term="koagulopati">koagülopati</span> veya hızla ilerleyen <span class="hl hl-term" data-term="sislik">şişlikte</span> ulusal protokol ve ürün dozuna göre <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; <span class="hl hl-crit" data-term="anafilaksi">anafilaksi</span> hazırlığı; <span class="hl hl-term" data-term="kompartman sendromu">kompartman sendromunda</span> cerrahi konsültasyon, rutin fasyotomi yok.</li>
+<li>Yatış/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: sistemik/<span class="hl hl-term" data-term="koagulopati">koagülopati</span>, ilerleyen <span class="hl hl-term" data-term="sislik">şişlik</span>, çocuk, gebelik → servis; <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>/<span class="hl hl-crit" data-term="sok">şok</span>, sistemik kanama, solunum kas güçsüzlüğü, <span class="hl hl-term" data-term="anjiyoodem">anjiyoödem</span>/anaflaksi, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, <span class="hl hl-crit" data-term="kompartman sendromu">kompartman sendromu</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, en az 24 saat gözlem.</li>
+<li>Hedefler: ekstremite çevresi ilerlemiyor, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>/<span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span> normal, <span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>&gt;150 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, trombosit&gt;100.000, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> düşüşü, idrar çıkışı &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>, <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span>≥90, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>≥%94.</li>
+<li>Kritik değerler: <span class="hl hl-crit">aktif kanama</span>, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>&gt;2, <span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>&lt;100, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, pitoz/<span class="hl hl-term" data-term="diplopi">diplopi</span>/solunum sıkıntısı → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/<span class="hl hl-drug" data-drug="antivenom">antivenom</span>.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: kuru <span class="hl hl-term" data-term="isirik">ısırık</span>/asemptomatik, 12–24 saat sonra normal muayene ve normal <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>/<span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span>/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>/<span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>/renal, oral alım iyi, güvenilir hasta.</li>
+<li>Psikiyatri: gerekmez (intihar dışı); tetanoz durumu tamamlanmalı.</li>
+<li>Reçete: <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>; <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> rutin değil; <span class="hl hl-term" data-term="yara">yara</span> bakımı, ekstremite elevasyonu, sıkı giysi ve efor kısıtı; <span class="hl hl-drug" data-drug="aspirin">aspirin</span>/<span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> yasak.</li>
+<li>Kontrol: 24–48 saat ve 1 hafta içinde; <span class="hl hl-term" data-term="sislik">şişlik</span> artışı, morarma, <span class="hl hl-term" data-term="diseti kanamasi">dişeti kanaması</span>, kanlı idrar, nefes darlığı, <span class="hl hl-term" data-term="yutma guclugu">yutma güçlüğü</span>, göz kapağı düşüklüğü → acil.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-etilen_glikol.html"><small>← Önceki</small><span>Etilen Glikol Zehirlenmesi</span></a><a class="pg next" href="h-akrep_sokmasi.html"><small>Sonraki →</small><span>Akrep Sokması</span></a></nav>
+  <p class="back-cat"><a href="kat-toksikoloji.html">← Toksikoloji ve Zehirlenmeler kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

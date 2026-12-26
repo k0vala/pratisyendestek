@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Üst Solunum Yolu Enfeksiyonu • Acil Hekimliği</title>
+<meta name="description" content="Üst Solunum Yolu Enfeksiyonu: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#15803d">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-yesil.html">Yeşil Alan ve Minör Aciller</a><span>/</span><span>Üst Solunum Yolu Enfeksiyonu</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-yesil.html" style="--cat:#15803d"><span>✅</span>Yeşil Alan ve Minör Aciller</a>
+        <span class="urgent urgent-green">YEŞİL</span>
+      </div>
+      <h1>Üst Solunum Yolu Enfeksiyonu</h1>
+      <p class="d-aka">ÜSYE; soğuk algınlığı; viral farenjit; nazofarenjit; grip ayırıcı</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-term" data-term="dispne">Dispne</span>, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%94</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-crit" data-term="stridor">stridor</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>, <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span> veya 5 günden uzun yüksek <span class="hl hl-term" data-term="ates">ateş</span> varsa komplikasyon/bakteriyel neden ara.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Viral üst solunum yolu enfeksiyonu; kendini sınırlar, <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> genellikle gerekmez.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Burun <span class="hl hl-term" data-term="akinti">akıntısı</span>/tıkanıklık, hapşırma, boğaz <span class="hl hl-term" data-term="agri">ağrısı</span>, kuru <span class="hl hl-term" data-term="oksuruk">öksürük</span>, hafif-orta <span class="hl hl-term" data-term="ates">ateş</span>.</li>
+<li>3-7 gün sürer; <span class="hl hl-term" data-term="oksuruk">öksürük</span> 2-3 hafta kalabilir. Kötüleşme, kulak/<span class="hl hl-term" data-term="yuz agrisi">yüz ağrısı</span>, <span class="hl hl-term" data-term="dispne">dispne</span> komplikasyon işareti.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Semptom başlangıcı/süresi, <span class="hl hl-term" data-term="ates">ateş</span>, boğaz <span class="hl hl-term" data-term="agri">ağrısı</span>/<span class="hl hl-term" data-term="yutma guclugu">yutma güçlüğü</span>, <span class="hl hl-term" data-term="oksuruk">öksürük</span> (<span class="hl hl-term" data-term="balgam">balgam</span>/kan), <span class="hl hl-term" data-term="dispne">dispne</span>/<span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, kulak/<span class="hl hl-term" data-term="yuz agrisi">yüz ağrısı</span>.</li>
+<li>Yaş, gebelik, kronik akciğer/kalp/böbrek hastalığı, immünsüpresyon, sigara.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>; orofarenkste <span class="hl hl-term" data-term="eritem">eritem</span>, <span class="hl hl-term" data-term="tonsil hipertrofisi">tonsil hipertrofisi</span>, eksüda yok/az; hassas servikal <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span>.</li>
+<li>Akciğerler temiz; otitis/sinüzit/<span class="hl hl-term" data-term="apse">apse</span> yok; <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span> yok; <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span> yok.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Streptokok farenjiti: <span class="hl hl-term" data-term="ates">ateş</span>, eksüda, hassas ön servikal <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span>, <span class="hl hl-term" data-term="oksuruk">öksürük</span> yok.</li>
+<li>İnfluenza: ani yüksek <span class="hl hl-term" data-term="ates">ateş</span>, miyalji, salgın.</li>
+<li>Rinosinüzit: pürülan <span class="hl hl-term" data-term="akinti">akıntı</span> &gt;10 gün, <span class="hl hl-term" data-term="yuz agrisi">yüz ağrısı</span>.</li>
+<li>Otitis media: <span class="hl hl-term" data-term="kulak agrisi">kulak ağrısı</span>, bombe membran.</li>
+<li><span class="hl hl-term" data-term="pnomoni">Pnömoni</span>/bronşit: <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="takipne">takipne</span>, <span class="hl hl-term" data-term="ral">ral</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>Rutin lab gerekmez. <span class="hl hl-term" data-term="centor" data-abbr="Centor = Centor (McIsaac) farenjit skoru">Centor</span> ≥2-3&#39;te hızlı streptokok testi; influenza/<span class="hl hl-term" data-term="covid-19" data-abbr="COVID-19 = Coronavirus Disease 2019 (Koronavirüs Hastalığı 2019)">COVID-19</span> testi riskli hastada veya salgında; <span class="hl hl-term" data-term="ates">ateş</span> &gt;5 gün, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="ral">ral</span> veya <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> düşüklüğünde akciğer grafisi, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>.<br>Beklenen: viral <span class="hl hl-term" data-term="usye" data-abbr="ÜSYE = Üst Solunum Yolu Enfeksiyonu (upper respiratory tract infection)">ÜSYE</span>&#39;de lab normal; streptokok testi pozitifliği <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> endikasyonu.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Rutin lab yok:</strong> Tipik viral <span class="hl hl-term" data-term="usye" data-abbr="ÜSYE = Üst Solunum Yolu Enfeksiyonu (upper respiratory tract infection)">ÜSYE</span> tanısı kliniktir; <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> tedaviyi değiştirmez, <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> endikasyonu yoktur.</li>
+<li><strong>Hızlı streptokok testi (± kültür):</strong> <span class="hl hl-term" data-term="centor" data-abbr="Centor = Centor (McIsaac) farenjit skoru">Centor</span>/McIsaac ≥3 ise (<span class="hl hl-term" data-term="ates">ateş</span> &gt;38°C, <span class="hl hl-term" data-term="tonsil eksudasi">tonsil eksüdası</span>, hassas ön servikal <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span>, <span class="hl hl-term" data-term="oksuruk">öksürük</span> yokluğu) yapılır; pozitifse <span class="hl hl-drug" data-drug="penisilin">penisilin</span> V/<span class="hl hl-drug" data-drug="amoksisilin">amoksisilin</span> 10 gün verilir. Test negatifse kültürle doğrulanabilir, skor &lt;3&#39;te test gerekmez.</li>
+<li><strong>İnfluenza/<span class="hl hl-term" data-term="covid-19" data-abbr="COVID-19 = Coronavirus Disease 2019 (Koronavirüs Hastalığı 2019)">COVID-19</span> testi:</strong> Riskli hastada (gebelik, ≥65 yaş, immünsüprese, kronik hastalık), salgında veya ağır seyirde bakılır; pozitif ve ilk 48 saat içindeyse <span class="hl hl-drug" data-drug="oseltamivir">oseltamivir</span> endikasyonu doğar.</li>
+<li><strong>Akciğer grafisi, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>:</strong> <span class="hl hl-term" data-term="ates">Ateş</span> &gt;5 gün, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="takipne">takipne</span>, <span class="hl hl-term" data-term="ral">ral</span>, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%94</span> veya <span class="hl hl-term" data-term="toksik gorunum">toksik görünümde</span> <span class="hl hl-term" data-term="pnomoni">pnömoni</span>/komplikasyon araştırılır; grafi <span class="hl hl-term" data-term="pnomoni">pnömoniyi</span> destekler, normal olması erken <span class="hl hl-term" data-term="pnomoni">pnömoniyi</span> dışlamaz.</li>
+<li><strong>Görüntüleme endikasyonu:</strong> <span class="hl hl-term" data-term="yuz agrisi">Yüz ağrısı</span> &gt;10 gün (sinüzit), <span class="hl hl-term" data-term="kulak agrisi">kulak ağrısı</span>/bombe membran (otitis) veya peritonsiller <span class="hl hl-term" data-term="apse">apse</span> bulgusunda <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> değerlendirmesi ve endikasyonla <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>/<span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> yapılır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik tanı. <span class="hl hl-term" data-term="centor" data-abbr="Centor = Centor (McIsaac) farenjit skoru">Centor</span>/McIsaac (<span class="hl hl-term" data-term="ates">ateş</span> &gt;38°C, <span class="hl hl-term" data-term="tonsil eksudasi">tonsil eksüdasi</span>, hassas ön servikal <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span>, <span class="hl hl-term" data-term="oksuruk">öksürük</span> yokluğu) ≥3 ise streptokok testi; pozitif kültür/antijen streptokok farenjiti. Düşük <span class="hl hl-term" data-term="centor" data-abbr="Centor = Centor (McIsaac) farenjit skoru">Centor</span> ve komplikasyon yokluğunda <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> gerekmez.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / ağırlık ayrımı:</strong> <span class="hl hl-term" data-term="dispne">Dispne</span>, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%94</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-term" data-term="ates">ateş</span> &gt;5 gün veya riskli hasta (yaşlı, gebelik, immünsüprese, kronik hastalık) ileri değerlendirme gerekir. Düşük <span class="hl hl-term" data-term="centor" data-abbr="Centor = Centor (McIsaac) farenjit skoru">Centor</span>, normal <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ve oral alımda viral <span class="hl hl-term" data-term="usye" data-abbr="ÜSYE = Üst Solunum Yolu Enfeksiyonu (upper respiratory tract infection)">ÜSYE</span> ayaktan izlenir.</li>
+<li><strong>Kriter / skor:</strong> <span class="hl hl-term" data-term="centor" data-abbr="Centor = Centor (McIsaac) farenjit skoru">Centor</span>/McIsaac (<span class="hl hl-term" data-term="ates">ateş</span> &gt;38°C, <span class="hl hl-term" data-term="tonsil eksudasi">tonsil eksüdası</span>, ön servikal <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span>, <span class="hl hl-term" data-term="oksuruk">öksürük</span> yokluğu, yaş) ≥3 ise strep testi yapılır. Pozitifse <span class="hl hl-drug" data-drug="penisilin">penisilin</span> V <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 12 saatte bir veya <span class="hl hl-drug" data-drug="amoksisilin">amoksisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> 12 saatte bir 10 gün; alerjide <span class="hl hl-drug" data-drug="azitromisin">azitromisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> 1. gün, <span class="hl hl-dose" data-abbr="mg = miligram">250 mg</span> 2-5. gün.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Streptokok (<span class="hl hl-term" data-term="ates">ateş</span>, eksüda, ön <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span>, <span class="hl hl-term" data-term="oksuruk">öksürük</span> yok), influenza (ani <span class="hl hl-term" data-term="ates">ateş</span>, miyalji), rinosinüzit (&gt;10 gün pürülan <span class="hl hl-term" data-term="akinti">akıntı</span>, <span class="hl hl-term" data-term="yuz agrisi">yüz ağrısı</span>), otitis media (<span class="hl hl-term" data-term="kulak agrisi">kulak ağrısı</span>, bombe membran), <span class="hl hl-term" data-term="pnomoni">pnömoni</span>/bronşit (<span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="takipne">takipne</span>, <span class="hl hl-term" data-term="ral">ral</span>) ve <span class="hl hl-term" data-term="ebv" data-abbr="EBV = Epstein-Barr Virus (Epstein-Barr Virüsü)">EBV</span> (<span class="hl hl-drug" data-drug="amoksisilin">amoksisilin</span> <span class="hl hl-term" data-term="dokuntu">döküntüsü</span>) ayrılır.</li>
+<li><strong>Tedavi:</strong> <span class="hl hl-drug" data-drug="parasetamol">Parasetamol</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 6 saatte bir (max <span class="hl hl-dose" data-abbr="g = gram">4 g</span>), <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">400 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 8 saatte bir, hidrasyon. Grip riskli grupta <span class="hl hl-drug" data-drug="oseltamivir">oseltamivir</span> <span class="hl hl-dose" data-abbr="mg = miligram">75 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 12 saatte bir 5 gün (ilk 48 saatte; ağır/riskli daha geç). <span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span>/<span class="hl hl-drug" data-drug="opioid">opioid</span> gereksiz; gebelikte <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>, 3. trimesterde <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>&#39;den kaçın.</li>
+<li><strong>İzlem:</strong> <span class="hl hl-term" data-term="ates">Ateş</span> &gt;5 gün, kötüleşme, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> → dönüş. Yatış: <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-term" data-term="pnomoni">pnömoni</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; kırmızı bayrakları dışla: <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%94</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-crit" data-term="stridor">stridor</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>, <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span> veya &gt;5 gün <span class="hl hl-term" data-term="ates">ateş</span>.</li>
+<li>Semptomatik: <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 6 saatte bir (maks 4 g/gün) veya <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">400 mg</span> 8 saatte bir; bol sıvı, tuzlu su gargara.</li>
+<li><span class="hl hl-term" data-term="centor" data-abbr="Centor = Centor (McIsaac) farenjit skoru">Centor</span> ≥3 veya hızlı strep testi pozitifse <span class="hl hl-drug" data-drug="penisilin">penisilin</span> V <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 12 saatte bir veya <span class="hl hl-drug" data-drug="amoksisilin">amoksisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> 12 saatte bir ilk doz; alerjide <span class="hl hl-drug" data-drug="azitromisin">azitromisin</span>.</li>
+<li>Riskli grupta (yaşlı, gebelik, immünsüprese, kronik hastalık) influenza şüphesinde <span class="hl hl-drug" data-drug="oseltamivir">oseltamivir</span> <span class="hl hl-dose" data-abbr="mg = miligram">75 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 12 saatte bir ilk doz.</li>
+<li>Gereksiz <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> ve <span class="hl hl-drug" data-drug="opioid">opioid</span> verme; oral alımı ve hidrasyonu değerlendir.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, solunum sayısı ve oral alım; <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-term" data-term="takipne">takipne</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> veya <span class="hl hl-term" data-term="bilinc">bilinç</span> değişikliğinde acil değerlendirme/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Sevk/taburcu: komplikasyon yok, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> normal ve oral alım yeterliyse taburcu; <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-term" data-term="pnomoni">pnömoni</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> veya riskli hastada yatış.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Değerlendirme:</strong> <span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, solunum, hidrasyon ve riskli hasta (yaşlı, gebelik, immünsüprese, kronik akciğer/kalp hastalığı) değerlendirilir. <span class="hl hl-term" data-term="dispne">Dispne</span>, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%94</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span> ve 5 günden uzun <span class="hl hl-term" data-term="ates">ateş</span> kırmızı bayrak sayılır.</li>
+<li><strong>Semptomatik tedavi:</strong> <span class="hl hl-drug" data-drug="parasetamol">Parasetamol</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 6 saatte bir (max 4 g/gün) veya <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">400 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 8 saatte bir (tok, kontrendikasyona dikkat); bol sıvı, dinlenme, tuzlu su gargara ve serum fizyolojik burun spreyi. Gereksiz <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> ve <span class="hl hl-drug" data-drug="opioid">opioid</span> yazılmaz.</li>
+<li><strong>Streptokok farenjiti:</strong> <span class="hl hl-term" data-term="centor" data-abbr="Centor = Centor (McIsaac) farenjit skoru">Centor</span> ≥3 veya hızlı antijen/kültür pozitifse <span class="hl hl-drug" data-drug="penisilin">penisilin</span> V <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 12 saatte bir 10 gün veya <span class="hl hl-drug" data-drug="amoksisilin">amoksisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 12 saatte bir 10 gün; <span class="hl hl-drug" data-drug="penisilin">penisilin</span> alerjisinde <span class="hl hl-drug" data-drug="azitromisin">azitromisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 1. gün, <span class="hl hl-dose" data-abbr="mg = miligram">250 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 2-5. günler.</li>
+<li><strong>İnfluenza:</strong> Riskli grupta veya ağır hastada <span class="hl hl-drug" data-drug="oseltamivir">oseltamivir</span> <span class="hl hl-dose" data-abbr="mg = miligram">75 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 12 saatte bir 5 gün; ilk 48 saatte başlanması ideal, ağır/riskli hastada gecikse de verilir. Çocuk ve böbrek yetmezliğinde doz ayarlanır.</li>
+<li><strong>Takip ve dönüş:</strong> <span class="hl hl-term" data-term="ates">Ateş</span> &gt;5 gün, kötüleşme, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, kulak/<span class="hl hl-term" data-term="yuz agrisi">yüz ağrısı</span> veya <span class="hl hl-term" data-term="dehidratasyon">dehidratasyonda</span> dönüş önerilir. 3-7 gün içinde iyileşme beklenir; komplikasyon şüphesinde akciğer grafisi, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span> ve <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> bakılır.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Otitis media, sinüzit, bronşit, <span class="hl hl-term" data-term="pnomoni">pnömoni</span>, astım/<span class="hl hl-term" data-term="koah alevlenmesi" data-abbr="KOAH = Kronik Obstrüktif Akciğer Hastalığı">KOAH alevlenmesi</span>.</li>
+<li>Streptokok sonrası glomerülonefrit; <span class="hl hl-term" data-term="ebv" data-abbr="EBV = Epstein-Barr Virus (Epstein-Barr Virüsü)">EBV</span>&#39;de <span class="hl hl-drug" data-drug="amoksisilin">amoksisilin</span> <span class="hl hl-term" data-term="dokuntu">döküntüsü</span>; <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>.<br>Prognoz: çoğu 1-2 haftada kendini sınırlar; riskli hasta ve komplikasyonda kötüleşir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, semptom süresi, oral alım, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>; <span class="hl hl-term" data-term="ates">ateş</span> &gt;5 gün, kötüleşme, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> → dönüş.</li>
+<li>Yatış: <span class="hl hl-term" data-term="dispne">dispne</span>/<span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-term" data-term="pnomoni">pnömoni</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>.</li>
+<li>Taburcu: komplikasyon yok, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> normal, oral alım yeterli, yazılı uyarı.</li>
+<li>Konsültasyon: <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> (otitis/sinüzit), göğüs hastalıkları/enfeksiyon (<span class="hl hl-term" data-term="pnomoni">pnömoni</span>).</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: kırmızı bayrakları dışla (<span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%94</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-crit" data-term="stridor">stridor</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>, <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>, <span class="hl hl-term" data-term="ates">ateş</span> &gt;5 gün); riskli hasta değerlendirmesi.</li>
+<li>Nadir yatış: <span class="hl hl-crit" data-term="hipoksi">hipoksi</span> (<span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%94</span> oda havasında), <span class="hl hl-term" data-term="pnomoni">pnömoni</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>/oral alım yokluğu, nörolojik bulgu, immünsüprese/ağır kronik hastalık → servis/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Hastane tedavisi: <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> hidrasyon, gerekirse <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> (<span class="hl hl-term" data-term="pnomoni">pnömoni</span>/<span class="hl hl-term" data-term="sepsis">sepsis</span>), influenza riskli grupta <span class="hl hl-drug" data-drug="oseltamivir">oseltamivir</span> <span class="hl hl-dose" data-abbr="mg = miligram">75 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 12 saatte bir 5 gün.</li>
+<li>Kritik: <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, <span class="hl hl-term" data-term="takipne">takipne</span> &gt;30/dk, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-crit">bilinç değişikliği</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Konsültasyon: göğüs hastalıkları/enfeksiyon (<span class="hl hl-term" data-term="pnomoni">pnömoni</span>), <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> (otitis/sinüzit).</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburculuk: komplikasyon yok, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%95, oral alım yeterli, <span class="hl hl-term" data-term="ates">ateş</span> kontrol altında, yazılı uyarı verilmiş.</li>
+<li>Reçete: semptomatik <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> 6 saatte bir (max <span class="hl hl-dose" data-abbr="g = gram">4 g</span>), <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">400 mg</span> 8 saatte bir; streptokok farenjitinde <span class="hl hl-drug" data-drug="penisilin">penisilin</span> V <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> 12 saatte bir 10 gün veya <span class="hl hl-drug" data-drug="amoksisilin">amoksisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> 12 saatte bir 10 gün (alerjide <span class="hl hl-drug" data-drug="azitromisin">azitromisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> 1. gün, <span class="hl hl-dose" data-abbr="mg = miligram">250 mg</span> 2-5. gün); grip riskli grupta <span class="hl hl-drug" data-drug="oseltamivir">oseltamivir</span>; viralde <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> yok.</li>
+<li>Kontrol: 3-5 gün içinde <span class="hl hl-term" data-term="ates">ateş</span>/semptom; <span class="hl hl-term" data-term="ates">ateş</span> &gt;5 gün, <span class="hl hl-term" data-term="dispne">dispne</span>, kulak/<span class="hl hl-term" data-term="yuz agrisi">yüz ağrısı</span>, <span class="hl hl-term" data-term="dokuntu">döküntü</span> → hastane.</li>
+<li>Uyarılar: <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="ates">ateş</span> &gt;5 gün, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-crit">bilinç değişikliği</span> → acil; iyileşme 1-2 hafta; <span class="hl hl-term" data-term="oksuruk">öksürük</span> 3 hafta kalabilir.</li>
+<li>İstirahat, sigara yasağı, el hijyeni; <span class="hl hl-term" data-term="ates">ateşsiz</span> 24 saat sonra iş/okul dönüşü.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-bocek_isirigi.html"><small>← Önceki</small><span>Böcek Isırığı ve Sokması</span></a><a class="pg next" href="h-dismenore.html"><small>Sonraki →</small><span>Dismenore</span></a></nav>
+  <p class="back-cat"><a href="kat-yesil.html">← Yeşil Alan ve Minör Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

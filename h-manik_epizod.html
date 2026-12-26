@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Manik Epizod • Acil Hekimliği</title>
+<meta name="description" content="Manik Epizod: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#334155">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-psikiyatri.html">Psikiyatrik Aciller</a><span>/</span><span>Manik Epizod</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-psikiyatri.html" style="--cat:#334155"><span>🧩</span>Psikiyatrik Aciller</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Manik Epizod</h1>
+      <p class="d-aka">Mani; bipolar bozukluk mani; hipomani</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Mani + <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>/uykusuzluk + <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> veya <span class="hl hl-term" data-term="psikoz">psikoz</span>: hızlı yatış; karışık mani (depresif belirti + <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>) <span class="hl hl-term" data-term="intihar riski">intihar riski</span> yüksektir.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Bipolar bozukluk veya organik nedene bağlı; en az bir hafta süren yükselmiş enerji, grandiyözite ve artmış aktivite dönemi.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Grandiyözite, azalmış uyku ihtiyacı, hızlı/konuşkan konuşma, düşünce uçuşması, dikkat dağınıklığı.</li>
+<li>Artmış amaçlı aktivite, parasal savurganlık, cinsel disinhibisyon, <span class="hl hl-term" data-term="saldirganlik">saldırganlık</span>; psikotik bulgular eklenebilir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Süre, işlev kaybı, önceki manik/depresif dönem, ilaç (antidepresan, <span class="hl hl-drug" data-drug="steroid">steroid</span>, <span class="hl hl-drug" data-drug="levodopa">levodopa</span>), alkol/uyarıcı.</li>
+<li>Aile öyküsü, uyku yoksunluğu; <span class="hl hl-term" data-term="intihar dusuncesi">intihar düşüncesi</span> ve karışık belirtiler.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Vital, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, kilo kaybı; <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, tiroid bulguları; nörolojik muayene.</li>
+<li>Mental durum: konuşma hızı, uyku, psikomotor <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, <span class="hl hl-term" data-term="psikoz">psikoz</span>; <span class="hl hl-term" data-term="saldirganlik">saldırganlık</span> ve <span class="hl hl-term" data-term="intihar riski">intihar riski</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Uyarıcı intoksikasyonu: madde öyküsü, <span class="hl hl-term" data-term="midriyazis">midriyazis</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, toksikoloji.</li>
+<li><span class="hl hl-crit" data-term="deliryum">Deliryum</span>: <span class="hl hl-term" data-term="bilinc">bilinç</span>/dikkat dalgalanması, <span class="hl hl-term" data-term="ates">ateş</span>, fokal bulgu.</li>
+<li>Tirotoksikoz: <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> düşük, serbest <span class="hl hl-term" data-term="t4" data-abbr="T4 = Thyroxine (Tiroksin Hormonu)">T4</span> yüksek, <span class="hl hl-term" data-term="tremor">tremor</span>, göz bulguları.</li>
+<li>Şizofreni: başlangıç yaşı, <span class="hl hl-term" data-term="halusinasyon">halüsinasyon</span>/<span class="hl hl-term" data-term="sanri">sanrı</span> belirgin, grandiyözite dönemsel.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: glukoz, elektrolit, böbrek/karaciğer testleri, tam kan, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>/serbest <span class="hl hl-term" data-term="t4" data-abbr="T4 = Thyroxine (Tiroksin Hormonu)">T4</span>, toksikoloji, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; <span class="hl hl-drug" data-drug="lityum">lityum</span> kullanıyorsa <span class="hl hl-drug" data-drug="lityum">lityum</span> düzeyi.</li>
+<li>Beklenen: <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>, toksikoloji veya tiroid bozukluğu; çoğu normaldir.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Glukoz, elektrolit, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, karaciğer testleri, tam kan:</strong> <span class="hl hl-term" data-term="dehidratasyon">Dehidratasyon</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>, böbrek/karaciğer bozukluğu ve enfeksiyon araştırılır; <span class="hl hl-drug" data-drug="lityum">lityum</span> başlanacaksa bazal kreatinin ve <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> bakılması zorunludur. Normal değerler maniyi organik nedene bağlamaz.</li>
+<li><strong><span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>/serbest <span class="hl hl-term" data-term="t4" data-abbr="T4 = Thyroxine (Tiroksin Hormonu)">T4</span>:</strong> Hipertiroidi maniyi taklit edebilir; hipotiroidi duygudurum belirtileri yapar. Tiroid bozukluğu saptanırsa endokrin tedavi gerekir; normal olması mani tanısını destekler.</li>
+<li><strong>Toksikoloji:</strong> Kokain, amfetamin, <span class="hl hl-drug" data-drug="steroid">steroid</span> ve kannabinoid gibi maddeler manik tablo yapabilir; pozitiflik madde ilişkili maniyi düşündürür ama bipolar bozukluğu dışlamaz. Negatif tarama tamamen dışlamaz.</li>
+<li><strong><span class="hl hl-drug" data-drug="lityum">Lityum</span> düzeyi:</strong> Kullanan hastada 12. saatlik düzey hedeflenir; akut tedavi 0,8–1,2 mEq/L, idame 0,6–0,8 mEq/L, &gt;1,5 mEq/L toksiktir. Toksik düzeyde ilaç kesilir, hidrasyon ve hemodiyaliz değerlendirilir; böbrek işlevi ve <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> düşüklüğü düzeyi yükseltir.</li>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>:</strong> <span class="hl hl-term" data-term="qtc" data-abbr="QTc = Kalp hızına göre düzeltilmiş QT aralığı">QTc</span> ve aritmi değerlendirilir; <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span> uzatan antipsikotiklerden kaçınılır. Normal <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span> veya <span class="hl hl-term" data-term="dehidratasyon">dehidratasyonu</span> dışlamaz.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-term" data-term="dsm-5" data-abbr="DSM-5 = Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (Ruhsal Bozuklukların Tanı El Kitabı, 5. baskı)">DSM-5</span> manik dönem: yükselmiş/irritabl duygulanım ve artmış enerjiyle en az üç belirti (grandiyözite, az uyku, konuşkanlık, düşünce uçuşması, riskli davranış); işlev bozukluğu veya yatış gerektirir.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / yatış ayrımı:</strong> Mani; grandiyözite, azalmış uyku ihtiyacı, konuşkanlık, düşünce uçuşması, artmış amaçlı aktivite, parasal savurganlık ve cinsel disinhibisyonla en az 1 hafta (veya yatış gerektirecek kadar) süren, işlevselliği belirgin bozan dönemdir. <span class="hl hl-term" data-term="psikoz">Psikoz</span>, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, <span class="hl hl-term" data-term="saldirganlik">saldırganlık</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, uykusuzluk ve yememe varsa yüksek risk → yatış. Karışık manide depresif belirti + <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span> birliktedir ve <span class="hl hl-term" data-term="intihar riski">intihar riski</span> yüksektir; hipomani aynı belirtilerle ≥4 gün sürer ama işlevsellik belirgin bozulmaz, <span class="hl hl-term" data-term="psikoz">psikoz</span> yoktur ve yatış gerektirmez.</li>
+<li><strong>Kriter / ayırıcı tuzaklar:</strong> <span class="hl hl-term" data-term="dsm-5" data-abbr="DSM-5 = Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (Ruhsal Bozuklukların Tanı El Kitabı, 5. baskı)">DSM-5</span>’e göre yükselmiş/irritabl duygulanım ve artmış enerjiyle birlikte en az 3 belirti (irritabl duygulanımda 4) gerekir. Uyarıcı intoksikasyonu madde öyküsü, <span class="hl hl-term" data-term="midriyazis">midriyazis</span> ve toksikolojiyle; delirium <span class="hl hl-term" data-term="bilinc">bilinç</span>/dikkat dalgalanması ve <span class="hl hl-term" data-term="ates">ateşle</span>; tirotoksikoz <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> düşüklüğü, serbest <span class="hl hl-term" data-term="t4" data-abbr="T4 = Thyroxine (Tiroksin Hormonu)">T4</span> yüksekliği, <span class="hl hl-term" data-term="tremor">tremor</span> ve göz bulgularıyla; şizofreni <span class="hl hl-term" data-term="halusinasyon">halüsinasyon</span>/<span class="hl hl-term" data-term="sanri">sanrının</span> daha kalıcı ve grandiyözitenin dönemsel olmamasıyla ayrılır. Antidepresan, <span class="hl hl-drug" data-drug="steroid">steroid</span>, <span class="hl hl-drug" data-drug="levodopa">levodopa</span> veya madde kullanımı ikincil mani yapabilir; mutlaka sorulur.</li>
+<li><strong>Tıbbi dışlama / laboratuvar:</strong> Glukoz, elektrolit, böbrek/karaciğer, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>/serbest <span class="hl hl-term" data-term="t4" data-abbr="T4 = Thyroxine (Tiroksin Hormonu)">T4</span>, toksikoloji ve <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> alınır; <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> ve böbrek bozukluğu sık görülür. <span class="hl hl-drug" data-drug="lityum">Lityum</span> kullanan hastada <span class="hl hl-drug" data-drug="lityum">lityum</span> düzeyi, tiroid/böbrek fonksiyonları ve <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; <span class="hl hl-drug" data-drug="valproat">valproat</span> kullanan hastada karaciğer testleri ve kan sayımı kontrol edilir. <span class="hl hl-term" data-term="ates">Ateş</span>, rijidite veya <span class="hl hl-crit">bilinç değişikliği</span> <span class="hl hl-term" data-term="nms" data-abbr="NMS = Neuroleptic Malignant Syndrome (Nöroleptik Malign Sendrom)">NMS</span>/<span class="hl hl-term" data-term="serotonin sendromu">serotonin sendromu</span> lehinedir.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Sakin ortam, az uyaran, güvenlik, hidratasyon ve elektrolit düzeltme. <span class="hl hl-term" data-term="ajitasyon">Ajitasyonda</span> <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>/<span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span> veya <span class="hl hl-term" data-term="haloperidol">haloperidol</span> <span class="hl hl-dose" data-abbr="mg = miligram">2–5 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>/<span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span>; <span class="hl hl-drug" data-drug="olanzapin">olanzapin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5–10 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> (benzodiazepinle dikkatli). Psikiyatri önerisiyle <span class="hl hl-drug" data-drug="olanzapin">olanzapin</span> 10–15 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün veya <span class="hl hl-drug" data-drug="risperidon">risperidon</span> 2–6 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün; <span class="hl hl-drug" data-drug="lityum">lityum</span>/<span class="hl hl-drug" data-drug="valproat">valproat</span> <span class="hl hl-term" data-term="anca" data-abbr="ANCA = Antineutrophil Cytoplasmic Antibody (anti-nötrofil sitoplazmik antikor)">ancak</span> psikiyatri planı, düzey takibi ve kontrendikasyon değerlendirmesiyle. Antidepresan monoterapisi maniyi alevlendirebilir; <span class="hl hl-term" data-term="ekt" data-abbr="EKT = Electroconvulsive Therapy (Elektrokonvülsif Terapi)">EKT</span>, ağır/refrakter veya <span class="hl hl-term" data-term="katatoni">katatonik</span> olguda düşünülür.</li>
+<li><strong>İzlem:</strong> Uyku, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, sıvı dengesi, elektrolit, duygulanım ve risk her vardiyada; <span class="hl hl-term" data-term="eps" data-abbr="EPS = Extrapyramidal Symptoms (Ekstrapiramidal Semptomlar)">EPS</span>, sedasyon, <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span> ve <span class="hl hl-drug" data-drug="lityum">lityum</span>/<span class="hl hl-drug" data-drug="valproat">valproat</span> düzeyleri izlenir. <span class="hl hl-term" data-term="psikoz">Psikoz</span>/<span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, işlev kaybı, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-term" data-term="intihar riski">intihar riski</span> veya tedavi uyumsuzluğunda yatış; taburculuk stabil duygulanım, uyku düzeni, güvenli ortam ve psikiyatri randevusuyla.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ol>
+<li>Güvenlik: sakin, az uyaranlı ortam, yeterli personel; saldırı ve <span class="hl hl-term" data-term="intihar riski">intihar riskini</span> değerlendir.</li>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, hidrasyon; <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> ve elektrolit bozukluğunu <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı ve replasmanla tedavi et.</li>
+<li><span class="hl hl-term" data-term="ajitasyon">Ajitasyon</span>: <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>/<span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span> veya <span class="hl hl-term" data-term="haloperidol">haloperidol</span> <span class="hl hl-dose" data-abbr="mg = miligram">2–5 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>/<span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> ± <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span>; <span class="hl hl-drug" data-drug="olanzapin">olanzapin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5–10 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> (benzodiazepinle dikkatli).</li>
+<li>Psikiyatri önerisiyle ilk doz: <span class="hl hl-drug" data-drug="olanzapin">olanzapin</span> 10–15 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün veya <span class="hl hl-drug" data-drug="risperidon">risperidon</span> 2–6 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün; <span class="hl hl-drug" data-drug="lityum">lityum</span>/<span class="hl hl-drug" data-drug="valproat">valproat</span> <span class="hl hl-term" data-term="anca" data-abbr="ANCA = Antineutrophil Cytoplasmic Antibody (anti-nötrofil sitoplazmik antikor)">ancak</span> psikiyatri planıyla; <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> ve <span class="hl hl-drug" data-drug="lityum">lityum</span> düzeyi al.<br><strong>Acilde izlem:</strong> Uyku, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, duygulanım, sıvı dengesi ve <span class="hl hl-term" data-term="intihar riski">intihar riskini</span> her vardiyada izle; <span class="hl hl-drug" data-drug="lityum">lityum</span> &gt;1,5 mmol/L, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &lt;125 mmol/L, kreatinin artışı, <span class="hl hl-term" data-term="ates">ateş</span> + rijidite, <span class="hl hl-term" data-term="qtc" data-abbr="QTc = Kalp hızına göre düzeltilmiş QT aralığı">QTc</span> &gt;500 <span class="hl hl-term" data-term="ms" data-abbr="MS = Multiple Sclerosis (Multipl Skleroz)">ms</span>, <span class="hl hl-term" data-term="saldirganlik">saldırganlık</span> veya intihar girişiminde <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/psikiyatri yatışına yükselt. Sevk/taburcu: <span class="hl hl-term" data-term="psikoz">psikoz</span>/<span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, belirgin işlev kaybı, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, uykusuzluk, <span class="hl hl-term" data-term="intihar riski">intihar riski</span> veya güvenli ortam yoksa yatış; duygulanım ve uyku düzenli, hidrasyon ve vital normal, risk düşük, güvenli refakatçi ve psikiyatri takibi varsa taburcu.</li>
+</ol>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Güvenlik:</strong> Sakin ortam, az uyaran, yeterli personel; <span class="hl hl-term" data-term="saldirganlik">saldırganlık</span> ve <span class="hl hl-term" data-term="intihar riski">intihar riskini</span> (karışık mani) değerlendir; kaçış ve silah riskini kontrol et. Deeskalasyon, gerekirse kısa süreli kısıtlama.</li>
+<li><strong>Tıbbi destek:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör; <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="ates">ateş</span> ve elektrolit bozukluğunu ara/düzelt; oral alım yoksa <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı ver, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemiyi</span> dışla. Uyarıcı intoksikasyonu, tirotoksikoz ve <span class="hl hl-term" data-term="deliryum">deliryumu</span> düşün.</li>
+<li><strong><span class="hl hl-term" data-term="ajitasyon">Ajitasyon</span>:</strong> <span class="hl hl-drug" data-drug="lorazepam">Lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg</span> <span class="hl hl-route" data-abbr="PO/IV = ağız yoluyla veya damar içi">PO/IV</span>/<span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> veya <span class="hl hl-term" data-term="haloperidol">haloperidol</span> <span class="hl hl-dose" data-abbr="mg = miligram">2–5 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>/<span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span>; alternatif <span class="hl hl-drug" data-drug="olanzapin">olanzapin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5–10 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span>. <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> sonrası vital, sedasyon ve <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> izle; benzodiazepinle birlikte olanzapine dikkat.</li>
+<li><strong>Antimanik tedavi:</strong> Psikiyatri önerisiyle <span class="hl hl-drug" data-drug="olanzapin">olanzapin</span> 10–15 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün veya <span class="hl hl-drug" data-drug="risperidon">risperidon</span> 2–6 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün; <span class="hl hl-drug" data-drug="lityum">lityum</span>/<span class="hl hl-drug" data-drug="valproat">valproat</span> <span class="hl hl-term" data-term="anca" data-abbr="ANCA = Antineutrophil Cytoplasmic Antibody (anti-nötrofil sitoplazmik antikor)">ancak</span> psikiyatri planı ve düzey takibiyle. Lityumda böbrek, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, ilaç etkileşimi ve toksisiteyi izle.</li>
+<li><strong>Yatış:</strong> <span class="hl hl-term" data-term="psikoz">Psikoz</span>, şiddetli <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, işlev kaybı, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-term" data-term="intihar riski">intihar riski</span> veya tedavi uyumsuzluğunda psikiyatri yatışı; gerekirse acil psikiyatri/yasal süreç.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Tükenme, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, elektrolit bozukluğu, travma, intihar (karışık mani).</li>
+<li>Prognoz: düzenli koruyucu tedaviyle iyi; madde kullanımı, hızlı döngü ve tedavi uyumsuzluğu kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Uyku, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, sıvı dengesi, duygulanım ve risk her vardiyada; <span class="hl hl-term" data-term="eps" data-abbr="EPS = Extrapyramidal Symptoms (Ekstrapiramidal Semptomlar)">EPS</span> ve sedasyon izlenir.</li>
+<li>Yatış: <span class="hl hl-term" data-term="psikoz">psikoz</span>/<span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, işlev kaybı, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-term" data-term="intihar riski">intihar riski</span>, tedavi uyumsuzluğu.</li>
+<li>Taburcu: stabil duygulanım, uyku düzeni, güvenli ortam, psikiyatri takibi ve reçete.</li>
+<li>Konsültasyon: psikiyatri; organik neden şüphesinde nöroloji/endokrinoloji.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acil: güvenlik, sakin ortam; <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, hidrasyon; <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> ve elektrolit tedavisi; <span class="hl hl-term" data-term="ajitasyon">ajitasyonda</span> <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>/<span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span> veya <span class="hl hl-term" data-term="haloperidol">haloperidol</span> <span class="hl hl-dose" data-abbr="mg = miligram">2–5 mg</span> ± <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> ya da <span class="hl hl-drug" data-drug="olanzapin">olanzapin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5–10 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span>; psikiyatri önerisiyle <span class="hl hl-drug" data-drug="olanzapin">olanzapin</span> 10–15 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün veya <span class="hl hl-drug" data-drug="risperidon">risperidon</span> 2–6 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün; <span class="hl hl-drug" data-drug="lityum">lityum</span>/<span class="hl hl-drug" data-drug="valproat">valproat</span> psikiyatri planıyla; <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, <span class="hl hl-drug" data-drug="lityum">lityum</span> düzeyi.</li>
+<li>Yatış: <span class="hl hl-term" data-term="psikoz">psikoz</span>/<span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, belirgin işlev kaybı, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, şiddetli uykusuzluk, karışık mani/<span class="hl hl-term" data-term="intihar riski">intihar riski</span>, <span class="hl hl-term" data-term="saldirganlik">saldırganlık</span>, tedavi uyumsuzluğu veya güvenli ortam yokluğu.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: ciddi <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>/elektrolit bozukluğu, <span class="hl hl-drug" data-drug="lityum">lityum</span> toksisitesi, böbrek yetmezliği, <span class="hl hl-term" data-term="nms" data-abbr="NMS = Neuroleptic Malignant Syndrome (Nöroleptik Malign Sendrom)">NMS</span>/<span class="hl hl-term" data-term="serotonin sendromu">serotonin sendromu</span>, refrakter <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span> veya <span class="hl hl-term" data-term="entubasyon">entübasyon</span> ihtiyacı.</li>
+<li>İzlem/hedef: uyku, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, duygulanım, sıvı dengesi ve <span class="hl hl-term" data-term="intihar riski">intihar riski</span> her vardiyada; hedef uyku ≥6–8 saat, sakin davranış, yeterli hidrasyon, <span class="hl hl-drug" data-drug="lityum">lityum</span> düzeyi 0,6–1,2 mmol/L, <span class="hl hl-term" data-term="qtc" data-abbr="QTc = Kalp hızına göre düzeltilmiş QT aralığı">QTc</span> &lt;500 <span class="hl hl-term" data-term="ms" data-abbr="MS = Multiple Sclerosis (Multipl Skleroz)">ms</span>.</li>
+<li>Kritik: <span class="hl hl-drug" data-drug="lityum">lityum</span> &gt;1,5 mmol/L, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &lt;125 mmol/L, kreatinin artışı, <span class="hl hl-term" data-term="ates">ateş</span> + rijidite, <span class="hl hl-term" data-term="ajitasyon">ajitasyonla</span> <span class="hl hl-term" data-term="saldirganlik">saldırganlık</span> veya intihar girişimi → acil <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/psikiyatri; <span class="hl hl-drug" data-drug="lityum">lityum</span> kullanan hastada dehidrasyon ve ilaç etkileşimleri araştırılır.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: duygulanım stabil, uyku düzeni sağlanmış, sıvı dengesi ve vital normal, <span class="hl hl-term" data-term="intihar riski">intihar riski</span> düşük, güvenli ortam/refakatçi var, ilaç uyumu ve psikiyatri takibi planlı.</li>
+<li>Reçete: psikiyatri planıyla duygudurum dengeleyici (<span class="hl hl-drug" data-drug="lityum">lityum</span>/<span class="hl hl-drug" data-drug="valproat">valproat</span>) veya <span class="hl hl-drug" data-drug="olanzapin">olanzapin</span>/<span class="hl hl-drug" data-drug="risperidon">risperidon</span>; kısa süreli <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span> (uyku için); <span class="hl hl-drug" data-drug="lityum">lityum</span> düzeyi, böbrek ve tiroid takibi; 1–2 haftalık sınırlı reçete.</li>
+<li>Kontrol: 3–7 gün içinde psikiyatri; <span class="hl hl-drug" data-drug="lityum">lityum</span> başlandıysa 5–7 gün sonra düzey kontrolü; uyarı: uykusuzluk, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, <span class="hl hl-term" data-term="intihar dusuncesi">intihar düşüncesi</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, titreme/<span class="hl hl-term" data-term="ishal">ishal</span>/<span class="hl hl-term" data-term="kusma">kusma</span> (<span class="hl hl-drug" data-drug="lityum">lityum</span> toksisitesi) → acil.</li>
+<li>Aile eğitimi: ilaç uyumu, alkol/maddeden kaçınma, düzenli uyku ve erken nüks belirtileri.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-akut_psikoz.html"><small>← Önceki</small><span>Akut Psikoz</span></a><a class="pg next" href="h-panik_atak.html"><small>Sonraki →</small><span>Panik Atak</span></a></nav>
+  <p class="back-cat"><a href="kat-psikiyatri.html">← Psikiyatrik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

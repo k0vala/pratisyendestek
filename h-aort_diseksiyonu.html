@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Akut Aort Diseksiyonu • Acil Hekimliği</title>
+<meta name="description" content="Akut Aort Diseksiyonu: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#be123c">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-kardiyovaskuler.html">Kardiyovasküler Aciller</a><span>/</span><span>Akut Aort Diseksiyonu</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-kardiyovaskuler.html" style="--cat:#be123c"><span>🫀</span>Kardiyovasküler Aciller</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Akut Aort Diseksiyonu</h1>
+      <p class="d-aka">Aort diseksiyonu; Stanford tip A/B; akut aort sendromu</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Ani yırtıcı göğüs/sırt <span class="hl hl-term" data-term="agri">ağrısı</span> + <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>/<span class="hl hl-term" data-term="nabiz">nabız</span> farkı veya <span class="hl hl-term" data-term="fokal norolojik defisit">fokal nörolojik defisit</span>: antikoagülasyon/fibrinolizden kaçın, <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> anjiyografi ve acil kardiyotorasik cerrahi; tip A cerrahi acildir.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Aort intimal yırtığıyla kanın media tabakasına ilerlemesi; Stanford A (asendan) veya B (inen). Tip A cerrahi acildir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Ani, hızla maksimuma ulaşan yırtıcı göğüs/sırt/<span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span>; <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="terleme">terleme</span>.</li>
+<li><span class="hl hl-term" data-term="norolojik defisit">Nörolojik defisit</span>, ekstremitede <span class="hl hl-term" data-term="agri">ağrı</span>/<span class="hl hl-term" data-term="solukluk">solukluk</span>/<span class="hl hl-term" data-term="nabiz kaybi">nabız kaybı</span>, <span class="hl hl-term" data-term="hemoptizi">hemoptizi</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ht" data-abbr="HT = Hypertension (Hipertansiyon / Yüksek Kan Basıncı)">HT</span>, ileri yaş, Marfan/Ehlers-Danlos, biküspid aort kapağı, gebelik, kokain, travma, aort cerrahisi.</li>
+<li><span class="hl hl-term" data-term="agri">Ağrının</span> ani başlangıcı, yayılımı, şiddeti; <span class="hl hl-term" data-term="senkop">senkop</span>/nörolojik belirti.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İki koldan <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> (fark &gt;20 mmHg), <span class="hl hl-term" data-term="nabiz">nabız</span> farkı; <span class="hl hl-term" data-term="tasikardi">taşikardi</span>/<span class="hl hl-term" data-term="bradikardi">bradikardi</span>, yeni aort yetmezliği <span class="hl hl-term" data-term="ufurum">üfürümü</span>, <span class="hl hl-term" data-term="jvd" data-abbr="JVD = Juguler ven distansiyonu (boyun toplardamarı dolgunluğu)">JVD</span>.</li>
+<li><span class="hl hl-term" data-term="fokal norolojik defisit">Fokal nörolojik defisit</span>, ekstremite iskemisi, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> (<span class="hl hl-crit">rüptür</span>/<span class="hl hl-crit">tamponad</span>), abdominal <span class="hl hl-term" data-term="ufurum">üfürüm</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="acs" data-abbr="ACS = Acute Coronary Syndrome (akut koroner sendrom)">ACS</span>: <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="st-t" data-abbr="ST-T = ST Segment and T Wave Changes (ST-T Dalga Değişiklikleri)">ST-T</span> değişikliği, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> (diseksiyonda da yükselir).</li>
+<li><span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span>: ani <span class="hl hl-term" data-term="dispne">dispne</span>, plöretik <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>; <span class="hl hl-term" data-term="ctpa" data-abbr="CTPA = Computed Tomography Pulmonary Angiography (BT Pulmoner Anjiyografi)">CTPA</span>.</li>
+<li>Perikardit: pozisyonla <span class="hl hl-term" data-term="agri">ağrı</span>, yaygın <span class="hl hl-term" data-term="st elevasyonu" data-abbr="ST = EKG'de S dalgası sonu–T dalgası başı arası segment (ST yükselmesi)">ST elevasyonu</span>/<span class="hl hl-term" data-term="pr" data-abbr="PR = PR aralığı (EKG'de P dalgası başından QRS başına kadar süre)">PR</span> depresyonu.</li>
+<li>Kas-iskelet/<span class="hl hl-term" data-term="gerd" data-abbr="GERD = Gastroesophageal Reflux Disease (Gastroözofageal Reflü Hastalığı)">GERD</span>: <span class="hl hl-term" data-term="palpasyon">palpasyonla</span> <span class="hl hl-term" data-term="agri">ağrı</span>; yüksek riskte diseksiyon dışlanmalıdır.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span>, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, grup-ekran, koagülasyon, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, akciğer grafisi; stabilse <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> anjiyografi, unstabilse <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>/<span class="hl hl-term" data-term="tee" data-abbr="TEE = Transesophageal Echocardiography (Transözofageal Ekokardiyografi)">TEE</span>.<br>Beklenen: Mediasten genişlemesi; <span class="hl hl-term" data-term="cta" data-abbr="CTA = Computed Tomography Angiography (kontrastlı damar BT'si)">CTA</span>&#39;da intimal flep/yalancı lümen; <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>&#39;da aort yetmezliği/<span class="hl hl-crit">tamponad</span>.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> anjiyografi:</strong> Altın standarttır; intimal flep, yalancı lümen, tip A/B ayrımı, intramural <span class="hl hl-term" data-term="hematom">hematom</span>, penetran ülser ve malperfüzyon araştırılır. Tip A cerrahi acil, komplike tip B <span class="hl hl-term" data-term="tevar" data-abbr="TEVAR = Thoracic Endovascular Aortic Repair (Torasik Endovasküler Aort Onarımı)">TEVAR</span>; instabilse <span class="hl hl-term" data-term="tee" data-abbr="TEE = Transesophageal Echocardiography (Transözofageal Ekokardiyografi)">TEE</span>/<span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>&#39;ya geçilir.</li>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> + <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span>:</strong> Koroner tutulum veya miyokard iskemisi nedeniyle <span class="hl hl-term" data-term="st" data-abbr="ST = ST Segment (QRS ile T dalgası arası)">ST</span> değişikliği ve <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> yükselişi <span class="hl hl-term" data-term="aort diseksiyonu">aort diseksiyonunu</span> dışlamaz; hafif yükseklik görülebilir. <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ayrıca <span class="hl hl-term" data-term="bradikardi">bradikardi</span>/<span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span> ve perikardiyal tutulumu arar.</li>
+<li><strong>Akciğer grafisi, <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>/<span class="hl hl-term" data-term="tee" data-abbr="TEE = Transesophageal Echocardiography (Transözofageal Ekokardiyografi)">TEE</span>:</strong> Grafide mediasten genişlemesi, plevral efüzyon, aort konturu silinmesi aranır; normal grafik diseksiyonu dışlamaz. <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>/<span class="hl hl-term" data-term="tee" data-abbr="TEE = Transesophageal Echocardiography (Transözofageal Ekokardiyografi)">TEE</span> aort yetmezliği, perikardiyal efüzyon/<span class="hl hl-crit">tamponad</span> ve asendan flebi gösterir; instabil hastada hızlı tanı sağlar.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, grup-ekran, koagülasyon:</strong> <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> <span class="hl hl-crit">rüptür</span>/kan kaybını, trombosit ve koagülasyon cerrahi hazırlık ve transfüzyon planını gösterir; <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> kullanımı varsa nötrleme planlanır. İki geniş damar yolu ve grup-eşleşmesi cerrahi gelmeden hazırlanır.</li>
+<li><strong><span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>:</strong> Renal arter tutulumu/malperfüzyon ve <span class="hl hl-term" data-term="dehidratasyon">dehidratasyonu</span> değerlendirir; <span class="hl hl-term" data-term="kreatinin yuksekligi">kreatinin yüksekliği</span> kontrast riski ve <span class="hl hl-drug" data-drug="esmolol">esmolol</span>, <span class="hl hl-drug" data-drug="labetalol">labetalol</span>, <span class="hl hl-drug" data-drug="nikardipin">nikardipin</span> doz seçimini etkiler.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik şüphe + <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> anjiyografi (altın standart); unstabilde <span class="hl hl-term" data-term="tee" data-abbr="TEE = Transesophageal Echocardiography (Transözofageal Ekokardiyografi)">TEE</span>/<span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>. Stanford A: asendan tutulum (cerrahi acil); Stanford B: sol subklavyen sonrası inen aort. İntramural <span class="hl hl-term" data-term="hematom">hematom</span>/penetran ülser akut aort sendromudur.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> <span class="hl hl-term" data-term="skb" data-abbr="SKB = Sistolik Kan Basıncı (Systolic Blood Pressure)">SKB</span> ≥90, <span class="hl hl-term" data-term="bilinc">bilinç</span> açık, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> ve malperfüzyon yoksa bile bu hasta cerrahi acildir; <span class="hl hl-term" data-term="anca" data-abbr="ANCA = Antineutrophil Cytoplasmic Antibody (anti-nötrofil sitoplazmik antikor)">ancak</span> <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-crit">tamponad</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-crit">rüptür</span> veya uç organ malperfüzyonu kararsızlıktır → doğrudan ameliyathane/cerrahi ekip. <span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span> <span class="hl hl-crit">tamponad</span> ya da rüptürdür, vazodilatör verilmez.</li>
+<li><strong>Kriter / görüntüleme:</strong> Ani, maksimuma hızla ulaşan yırtıcı göğüs/sırt/<span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span>; iki kol <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> farkı &gt;20 mmHg, <span class="hl hl-term" data-term="nabiz">nabız</span> farkı, yeni aort yetmezliği <span class="hl hl-term" data-term="ufurum">üfürümü</span>, <span class="hl hl-term" data-term="fokal norolojik defisit">fokal nörolojik defisit</span>. <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> anjiyografi altın standart; unstabilse <span class="hl hl-term" data-term="tee" data-abbr="TEE = Transesophageal Echocardiography (Transözofageal Ekokardiyografi)">TEE</span>/<span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>. Stanford A asendan tutulum (cerrahi acil), B inen aort (medikal/<span class="hl hl-term" data-term="tevar" data-abbr="TEVAR = Thoracic Endovascular Aortic Repair (Torasik Endovasküler Aort Onarımı)">TEVAR</span>). <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de inferior <span class="hl hl-term" data-term="st elevasyonu" data-abbr="ST = EKG'de S dalgası sonu–T dalgası başı arası segment (ST yükselmesi)">ST elevasyonu</span> (koroner ostium tutulumu) veya yeni <span class="hl hl-term" data-term="ar" data-abbr="AR = Aortic Regurgitation (aort yetersizliği; aort kapağı regürjitasyonu)">AR</span> olabilir; akciğer grafisi normal olabilir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> <span class="hl hl-term" data-term="stemi" data-abbr="STEMI = ST-Elevation Myocardial Infarction (ST yükselmeli MI)">STEMI</span> (<span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> yükselir; fibrinoliz/antikoagülasyon diseksiyonda ölümcül); <span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span> (<span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-term" data-term="ctpa" data-abbr="CTPA = Computed Tomography Pulmonary Angiography (BT Pulmoner Anjiyografi)">CTPA</span>); perikardit (yaygın <span class="hl hl-term" data-term="st" data-abbr="ST = ST Segment (QRS ile T dalgası arası)">ST</span>, pozisyonla <span class="hl hl-term" data-term="agri">ağrı</span>); kas-iskelet <span class="hl hl-term" data-term="agri">ağrısı</span> veya <span class="hl hl-term" data-term="gerd" data-abbr="GERD = Gastroesophageal Reflux Disease (Gastroözofageal Reflü Hastalığı)">GERD</span>; renal kolik/<span class="hl hl-crit">mezenterik iskemi</span> (malperfüzyon). <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">Troponin</span> yüksekliği diseksiyonu dışlamaz.</li>
+<li><strong>Tedavi / özel durumlar:</strong> 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, monitör, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>; antikoagülasyon ve fibrinoliz kontrendike. Önce hız: <span class="hl hl-drug" data-drug="esmolol">esmolol</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">500 mcg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> bolus, <span class="hl hl-dose" data-abbr="mcg = mikrogram">50-200 mcg/kg/dk</span> veya <span class="hl hl-drug" data-drug="labetalol">labetalol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span>), <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;60; sonra <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> 100-120 için <span class="hl hl-drug" data-drug="nikardipin">nikardipin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/saat</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-drug" data-drug="nitroprussid">nitroprussid</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">0,3-0,5 mcg/kg/dk</span>. <span class="hl hl-drug" data-drug="morfin">Morfin</span> <span class="hl hl-dose" data-abbr="mg = miligram">2-5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>. Tip A acil cerrahi; komplike tip B&#39;de <span class="hl hl-term" data-term="tevar" data-abbr="TEVAR = Thoracic Endovascular Aortic Repair (Torasik Endovasküler Aort Onarımı)">TEVAR</span>; komplikasyonsuz B yoğun medikal izlem.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;60, <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> 100-120, <span class="hl hl-term" data-term="bilinc">bilinç</span>, nörolojik durum, ekstremite <span class="hl hl-term" data-term="nabiz">nabızları</span>, idrar ve laktat; 5-15 dk&#39;da <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>. <span class="hl hl-crit">Rüptür</span>, <span class="hl hl-crit">tamponad</span>, malperfüzyon, refrakter <span class="hl hl-term" data-term="agri">ağrı</span> veya <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> kontrolsüzlüğü kötüleşmedir; tüm hastalar <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/kardiyotorasik cerrahi.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, monitör, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, iki koldan <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>; acil kardiyotorasik cerrahi çağır, stabilse <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> anjiyografi, unstabilse <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>/<span class="hl hl-term" data-term="tee" data-abbr="TEE = Transesophageal Echocardiography (Transözofageal Ekokardiyografi)">TEE</span> planla. Antikoagülasyon ve fibrinoliz verme.</li>
+<li><span class="hl hl-drug" data-drug="morfin">Morfin</span> <span class="hl hl-dose" data-abbr="mg = miligram">2-5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> titre. Önce hızı düşür: <span class="hl hl-drug" data-drug="esmolol">esmolol</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">500 mcg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> bolus, sonra <span class="hl hl-dose" data-abbr="mcg = mikrogram">50-200 mcg/kg/dk</span> veya <span class="hl hl-drug" data-drug="labetalol">labetalol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (10 dakikada bir <span class="hl hl-dose" data-abbr="mg = miligram">40-80 mg</span>, max <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span>); hedef <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;60.</li>
+<li>Sonra <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> 100-120 için <span class="hl hl-drug" data-drug="nikardipin">nikardipin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/saat</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">15 mg/saat</span>) veya <span class="hl hl-drug" data-drug="nitroprussid">nitroprussid</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">0,3-0,5 mcg/kg/dk</span>. <span class="hl hl-term" data-term="hipotansiyon">Hipotansiyonda</span> <span class="hl hl-crit">rüptür</span>/<span class="hl hl-crit">tamponad</span> düşün; sıvıyı kısıtla, vazopressör başla, acil cerrahi.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> ve iki koldan <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> 5-15 dakikada bir; <span class="hl hl-term" data-term="bilinc">bilinç</span>, nörolojik durum, ekstremite <span class="hl hl-term" data-term="nabiz">nabızları</span>, idrar ve laktat. <span class="hl hl-crit">Rüptür</span>, <span class="hl hl-crit">tamponad</span>, malperfüzyon veya refrakter <span class="hl hl-term" data-term="agri">ağrıda</span> acil cerrahi/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Sevk/taburcu: tüm akut diseksiyonlar <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/kardiyotorasik cerrahi yatışıdır; acilden taburcu edilmez.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Hazırlık:</strong> 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, monitör, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, iki koldan <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>; acil <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> anjiyografi planı ve kardiyotorasik cerrahiyi bilgilendir; antikoagülasyon ve fibrinolizden kaçın.</li>
+<li><strong>Analjezi:</strong> <span class="hl hl-drug" data-drug="morfin">Morfin</span> <span class="hl hl-dose" data-abbr="mg = miligram">2-5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> titre ederek; <span class="hl hl-term" data-term="bilinc">bilinç</span>, solunum ve <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> izle.</li>
+<li><strong>Önce hızı düşür:</strong> <span class="hl hl-drug" data-drug="esmolol">Esmolol</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">500 mcg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 1 dk&#39;da bolus, ardından <span class="hl hl-dose" data-abbr="mcg = mikrogram">50-200 mcg/kg/dk</span> <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>; veya <span class="hl hl-drug" data-drug="labetalol">labetalol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, 10 dk&#39;da bir <span class="hl hl-dose" data-abbr="mg = miligram">40-80 mg</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span>). Hedef <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;60; 5 dk&#39;da bir <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span>/<span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> kontrolü.</li>
+<li><strong>Sonra tansiyon:</strong> <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> 100-120 için <span class="hl hl-drug" data-drug="nikardipin">nikardipin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/saat</span> <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">15 mg/saat</span>) veya <span class="hl hl-drug" data-drug="nitroprussid">nitroprussid</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">0,3-0,5 mcg/kg/dk</span>; periferik perfüzyon, idrar ve <span class="hl hl-term" data-term="bilinc">bilinç</span> izle.</li>
+<li><strong><span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>:</strong> <span class="hl hl-crit">Rüptür</span>/<span class="hl hl-crit">tamponad</span> düşün; sıvıyı kısıtla, vazopressör ve acil cerrahi.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-crit">Rüptür</span>, <span class="hl hl-crit">tamponad</span>, akut aort yetmezliği, koroner/mezenterik/renal/ekstremite malperfüzyonu, inme, spinal iskemi, ölüm.</li>
+<li>Prognoz: tip A&#39;da saatler içinde yüksek mortalite; tip B&#39;de tıbbi/<span class="hl hl-term" data-term="tevar" data-abbr="TEVAR = Thoracic Endovascular Aortic Repair (Torasik Endovasküler Aort Onarımı)">TEVAR</span> ile daha iyi.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Yanıt: <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;60, <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> 100-120, <span class="hl hl-term" data-term="bilinc">bilinç</span>, nörolojik/ekstremite perfüzyonu, idrar, laktat; 5-15 dk&#39;da <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>.</li>
+<li>Yatış: tüm akut diseksiyonlar <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/kardiyotorasik cerrahi.</li>
+<li>Taburcu: acil diseksiyon taburcu edilmez.</li>
+<li>Konsültasyon: kardiyotorasik/damar cerrahisi.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acil: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, monitör, iki koldan <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>; stabilde <span class="hl hl-term" data-term="cta" data-abbr="CTA = Computed Tomography Angiography (kontrastlı damar BT'si)">CTA</span>, unstabilde <span class="hl hl-term" data-term="tee" data-abbr="TEE = Transesophageal Echocardiography (Transözofageal Ekokardiyografi)">TEE</span>/<span class="hl hl-term" data-term="pocus" data-abbr="POCUS = Point-of-Care Ultrasound (yatak başı ultrasonografi)">POCUS</span>; acil kardiyotorasik cerrahi. Antikoagülasyon ve fibrinoliz kontrendike; Stanford tip A cerrahi acildir.</li>
+<li>Tıbbi tedavi: <span class="hl hl-drug" data-drug="morfin">morfin</span> <span class="hl hl-dose" data-abbr="mg = miligram">2-5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> titre; önce hızı düşür: <span class="hl hl-drug" data-drug="esmolol">esmolol</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">500 mcg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> bolus, <span class="hl hl-dose" data-abbr="mcg = mikrogram">50-200 mcg/kg/dk</span> veya <span class="hl hl-drug" data-drug="labetalol">labetalol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span>), <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;60; sonra <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> 100-120 için <span class="hl hl-drug" data-drug="nikardipin">nikardipin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/saat</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-drug" data-drug="nitroprussid">nitroprussid</span>.</li>
+<li>Yatış: tüm akut diseksiyonlar <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/kardiyotorasik cerrahi yoğun bakım; komplike tip B (<span class="hl hl-crit">rüptür</span>, malperfüzyon, dirençli <span class="hl hl-term" data-term="agri">ağrı</span>) <span class="hl hl-term" data-term="tevar" data-abbr="TEVAR = Thoracic Endovascular Aortic Repair (Torasik Endovasküler Aort Onarımı)">TEVAR</span>; komplikesiz tip B yoğun medikal izlem. <span class="hl hl-term" data-term="hipotansiyon">Hipotansiyonda</span> <span class="hl hl-crit">rüptür</span>/<span class="hl hl-crit">tamponad</span> düşün, sıvıyı kısıtla, vazopressör.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;60, <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> 100-120, iki kol farkı &lt;10-20 mmHg, <span class="hl hl-term" data-term="bilinc">bilinç</span> açık, idrar &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>, laktat düşüşü, nörolojik ve ekstremite perfüzyonu.</li>
+<li>Kritik: <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> farkı artışı, <span class="hl hl-term" data-term="fokal norolojik defisit">fokal nörolojik defisit</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat ≥4</span> mmol/L, <span class="hl hl-term" data-term="oliguri">oligüri</span>/<span class="hl hl-term" data-term="anuri">anüri</span>, yeni aort yetmezliği veya <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span> → acil cerrahi/endovasküler girişim.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: acil diseksiyon taburcu edilmez; cerrahi/<span class="hl hl-term" data-term="tevar" data-abbr="TEVAR = Thoracic Endovascular Aortic Repair (Torasik Endovasküler Aort Onarımı)">TEVAR</span> sonrası <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> çıkışı, ≥48-72 saat stabil, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;60-70, <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> 100-120, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> ilaçlara geçilmiş, <span class="hl hl-term" data-term="cta" data-abbr="CTA = Computed Tomography Angiography (kontrastlı damar BT'si)">CTA</span> kontrolü planlanmış.</li>
+<li>Reçete: <span class="hl hl-drug" data-drug="metoprolol">metoprolol</span> süksinat <span class="hl hl-dose" data-abbr="mg = miligram">1-2 mg/kg/gün</span> veya <span class="hl hl-drug" data-drug="bisoprolol">bisoprolol</span>; gerekiyorsa <span class="hl hl-term" data-term="arb" data-abbr="ARB = Angiotensin II Receptor Blocker (Anjiyotensin Blokörü; tüberkülozda asit dirençli basil)">ARB</span>/ACEi veya kalsiyum antagonisti; statin; <span class="hl hl-term" data-term="agri">ağrı</span> için <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>; antikoagülasyon kararı girişime göre.</li>
+<li>Kontrol: 1-2 haftada kardiyovasküler cerrahi/kardiyoloji; 1, 3, 6 ve 12. ayda <span class="hl hl-term" data-term="cta" data-abbr="CTA = Computed Tomography Angiography (kontrastlı damar BT'si)">CTA</span>; genetik değerlendirme (Marfan/Ehlers-Danlos) ve komorbidite yönetimi.</li>
+<li>Uyarılar: ani yırtıcı göğüs/sırt <span class="hl hl-term" data-term="agri">ağrısı</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisit</span>, ekstremitede <span class="hl hl-term" data-term="solukluk">solukluk</span>/<span class="hl hl-term" data-term="agri">ağrı</span> → 112; sigara, ağır kaldırma, Valsalva ve temas sporlarından kaçınma; <span class="hl hl-term" data-term="nabiz">nabız</span>/<span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> takibi.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-hipertansif_acil.html"><small>← Önceki</small><span>Hipertansif Acil</span></a><a class="pg next" href="h-aaa_rupturu.html"><small>Sonraki →</small><span>Rüptüre Abdominal Aort Anevrizması</span></a></nav>
+  <p class="back-cat"><a href="kat-kardiyovaskuler.html">← Kardiyovasküler Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

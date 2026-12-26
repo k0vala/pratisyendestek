@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Enfeksiyon Acilleri • Acil Hekimliği</title>
+<meta name="description" content="Sepsis, menenjit, nötröpenik ateş, cilt enfeksiyonları, zoonozlar ve profilaksiler." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="category-page" style="--accent:#c2410c">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><span>Enfeksiyon Acilleri</span></nav>
+  <header class="cat-head" style="--cat:#c2410c">
+    <span class="cat-ico big" aria-hidden="true">🦠</span>
+    <div>
+      <h1>Enfeksiyon Acilleri</h1>
+      <p>Sepsis, menenjit, nötröpenik ateş, cilt enfeksiyonları, zoonozlar ve profilaksiler.</p>
+      <small>14 hastalık</small>
+    </div>
+  </header>
+  <div class="dis-grid"><a class="dis-card" href="h-sepsis.html">
+      <span class="dis-top"><span class="urgent urgent-red">KIRMIZI</span><span class="dis-aka">Sepsis; septik şok; enfeksiyona bağlı organ disfonksiyonu</span></span>
+      <span class="dis-name">Sepsis ve Septik Şok</span>
+      <span class="dis-flag">Hipotansiyon/konfüzyon/takipne + enfeksiyon = sepsis; sıvıya rağmen MAP &lt;65 ve laktat &gt;2 mmol/L septik şok, antibiyotik ilk saatte.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-bakteriyel_menenjit.html">
+      <span class="dis-top"><span class="urgent urgent-red">KIRMIZI</span><span class="dis-aka">Akut bakteriyel menenjit; meningokoksemi</span></span>
+      <span class="dis-name">Bakteriyel Menenjit</span>
+      <span class="dis-flag">Ateş + ense sertliği + bilinç değişikliği/peteşi: LP/BT'yi bekleme, antibiyotiği 30-60 dk içinde başla; damlacık izolasyonu.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-ensefalit.html">
+      <span class="dis-top"><span class="urgent urgent-red">KIRMIZI</span><span class="dis-aka">Viral ensefalit; herpes simpleks ensefaliti (HSE)</span></span>
+      <span class="dis-name">Akut Ensefalit</span>
+      <span class="dis-flag">Ateş + bilinç değişikliği/kişilik değişikliği + nöbet veya fokal bulgu: asikloviri geciktirme; MR/LP sonucunu bekleme.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-notropenik_ates.html">
+      <span class="dis-top"><span class="urgent urgent-red">KIRMIZI</span><span class="dis-aka">Febril nötropeni; nötropenik ateş</span></span>
+      <span class="dis-name">Nötröpenik Ateş</span>
+      <span class="dis-flag">Nötrofil &lt;500 + ateş: antibiyotiği ilk 60 dakikada başla; ateş düşürücüyle bekleme; kültürler yalnızca antibiyotiği geciktirmeden alınır.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-selulit.html">
+      <span class="dis-top"><span class="urgent urgent-yellow">SARI</span><span class="dis-aka">Yumuşak doku selüliti; erizipel (yüzeyel formu)</span></span>
+      <span class="dis-name">Selülit</span>
+      <span class="dis-flag">Ağrı ile muayene uyumsuzluğu, hızlı ilerleme, bül, krepitasyon veya sistemik toksisite: nekrotizan fasiiti düşün, acil cerrahi çağır.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-deri_apsesi.html">
+      <span class="dis-top"><span class="urgent urgent-yellow">SARI</span><span class="dis-aka">Kutanoz apse; pürülan deri enfeksiyonu; furunkül/karbunkül</span></span>
+      <span class="dis-name">Deri Apsesi</span>
+      <span class="dis-flag">Yüz/el/perine apsesi, hızlı yayılan selülit, krepitasyon/nekroz veya sistemik toksisite: derin apse/Fournier ara, cerrahi değerlendir.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-kuduz_profilaksisi.html">
+      <span class="dis-top"><span class="urgent urgent-red">KIRMIZI</span><span class="dis-aka">Kuduz PEP; kuduz aşı ve immünoglobulin profilaksisi</span></span>
+      <span class="dis-name">Kuduz Sonrası Profilaksi</span>
+      <span class="dis-flag">Kategori III temas (kanayan ısırık, mukoza/salya teması, yarasa) veya immünsüpresyonda aşı + kuduz immünoglobulin geciktirilmez; klinik kuduz gelişmişse aşı faydasız.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-tetanoz.html">
+      <span class="dis-top"><span class="urgent urgent-red">KIRMIZI</span><span class="dis-aka">Clostridium tetani enfeksiyonu; tetanus</span></span>
+      <span class="dis-name">Tetanoz</span>
+      <span class="dis-flag">Trismus + yaygın rijidite/spazm veya otonomik instabilite: hava yolu ve YB gerekir; TIG aynı gün uygula, aşı sonra.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-kkka.html">
+      <span class="dis-top"><span class="urgent urgent-red">KIRMIZI</span><span class="dis-aka">KKKA; Kırım-Kongo hemorajik ateşi; CCHF</span></span>
+      <span class="dis-name">Kırım-Kongo Kanamalı Ateşi (KKKA)</span>
+      <span class="dis-flag">Endemik bölgede kene/hayvan teması + ateş + trombositopeni/lökopeni/transaminaz yüksekliği: temas izolasyonu, koagülasyon takibi, erken İH başvurusu.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-lyme.html">
+      <span class="dis-top"><span class="urgent urgent-yellow">SARI</span><span class="dis-aka">Lyme borrelyozu; eritema migrans; Borrelia burgdorferi</span></span>
+      <span class="dis-name">Lyme Hastalığı</span>
+      <span class="dis-flag">Ani AV blok/senkop (Lyme karditi) veya menenjit/Bell felci gibi nörolojik tutulum: yatış, monitör ve IV seftriakson.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-tularemi.html">
+      <span class="dis-top"><span class="urgent urgent-yellow">SARI</span><span class="dis-aka">Tavşan ateşi; Francisella tularensis enfeksiyonu</span></span>
+      <span class="dis-name">Tularemi</span>
+      <span class="dis-flag">Lenfadenopati + ateş + kırsal/hayvan teması: kültür alınırken laboratuvara bildir (bulaş riski); ağır pnömonik/tifoidal formda yatış.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-bruselloz.html">
+      <span class="dis-top"><span class="urgent urgent-yellow">SARI</span><span class="dis-aka">Malta humması; Akdeniz ateşi; Brucella enfeksiyonu</span></span>
+      <span class="dis-name">Bruselloz</span>
+      <span class="dis-flag">Ateş + nörolojik bulgu/şiddetli sırt ağrısı/üfürüm veya büyük eklem tutulumu: nörobruselloz, spondilodiskit/apse veya endokardit ara; yatış ve IV tedavi.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-sitma.html">
+      <span class="dis-top"><span class="urgent urgent-red">KIRMIZI</span><span class="dis-aka">Malarya; Plasmodium enfeksiyonu</span></span>
+      <span class="dis-name">Sıtma</span>
+      <span class="dis-flag">Endemik bölge seyahati + ateş + bilinç değişikliği/hipoglisemi/asidoz/oligüri/parazitemi: şiddetli sıtma; IV artesunat ve YB, yayma/hızlı test hemen.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-hiv_pep.html">
+      <span class="dis-top"><span class="urgent urgent-yellow">SARI</span><span class="dis-aka">HIV PEP; temas sonrası profilaksi</span></span>
+      <span class="dis-name">HIV Temas Sonrası Profilaksi (PEP)</span>
+      <span class="dis-flag">Riskli temas sonrası ilk 72 saat (tercihen &lt;2 saat) içinde başla; süre geçtiyse PEP endikasyonu yoktur, ancak test ve danışmanlık yapılır.</span>
+      <span class="dis-go">Aç →</span>
+    </a></div>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

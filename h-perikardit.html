@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Akut Perikardit • Acil Hekimliği</title>
+<meta name="description" content="Akut Perikardit: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#be123c">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-kardiyovaskuler.html">Kardiyovasküler Aciller</a><span>/</span><span>Akut Perikardit</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-kardiyovaskuler.html" style="--cat:#be123c"><span>🫀</span>Kardiyovasküler Aciller</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Akut Perikardit</h1>
+      <p class="d-aka">Akut perikardit; perikardiyal efüzyon; rekürren perikardit</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>, <span class="hl hl-term" data-term="jvd" data-abbr="JVD = Juguler ven distansiyonu (boyun toplardamarı dolgunluğu)">JVD</span>, <span class="hl hl-term" data-term="pulsus paradoksus">pulsus paradoksus</span> veya <span class="hl hl-term" data-term="dispne">dispne</span>: <span class="hl hl-crit">kardiyak tamponad</span> ara; <span class="hl hl-term" data-term="ates">ateş</span> &gt;38°C, subakut başlangıç, büyük efüzyon (&gt;20 mm), <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> yanıtsızlığı veya <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> yüksekliği yüksek risk.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Perikardiyal inflamasyon; sıklıkla viral veya idiyopatik, plöretik <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span> ve efüzyonla seyreder. <span class="hl hl-crit">Tamponad</span> gelişirse hayatı tehdit eder.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Plöretik, pozisyonla değişen <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span> (yatınca artar, öne eğilince azalır); <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="halsizlik">halsizlik</span>.</li>
+<li>Perikardiyal frotman; efüzyonda <span class="hl hl-term" data-term="dispne">dispne</span>, tamponadda <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>/<span class="hl hl-term" data-term="jvd" data-abbr="JVD = Juguler ven distansiyonu (boyun toplardamarı dolgunluğu)">JVD</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Viral üst solunum yolu enfeksiyonu, travma, <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">MI</span>/perikardiyotomi sonrası (<span class="hl hl-term" data-term="dress" data-abbr="DRESS = Drug Reaction with Eosinophilia and Systemic Symptoms (İlaç Reaksiyonu/Eozinofili/Sistemik Tutulum)">Dressler</span>), <span class="hl hl-term" data-term="uremi">üremi</span>, tüberküloz, kanser, radyasyon, otoimmün hastalık.</li>
+<li>İlaçlar (<span class="hl hl-drug" data-drug="hidralazin">hidralazin</span>, <span class="hl hl-drug" data-drug="izoniazid">izoniazid</span>, minosiklin), <span class="hl hl-term" data-term="ates">ateş</span>, kilo kaybı.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Vital, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>; frotman, <span class="hl hl-term" data-term="jvd" data-abbr="JVD = Juguler ven distansiyonu (boyun toplardamarı dolgunluğu)">JVD</span>, <span class="hl hl-term" data-term="raller">raller</span>, <span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="pulsus paradoksus">pulsus paradoksus</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>.</li>
+<li><span class="hl hl-crit">Tamponad</span>: <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> + <span class="hl hl-term" data-term="jvd" data-abbr="JVD = Juguler ven distansiyonu (boyun toplardamarı dolgunluğu)">JVD</span> + uzak <span class="hl hl-term" data-term="kalp sesleri">kalp sesleri</span>; acil <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="stemi" data-abbr="STEMI = ST-Elevation Myocardial Infarction (ST yükselmeli MI)">STEMI</span>: <span class="hl hl-term" data-term="st elevasyonu" data-abbr="ST = EKG'de S dalgası sonu–T dalgası başı arası segment (ST yükselmesi)">ST elevasyonu</span> bölgesel, resiprokal depresyon, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> yüksekliği.</li>
+<li>Miyokardit: <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> daha belirgin, <span class="hl hl-term" data-term="dispne">dispne</span>/aritmi, <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>&#39;da duvar hareket kusuru.</li>
+<li><span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span>: ani <span class="hl hl-term" data-term="dispne">dispne</span>, plöretik <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>; <span class="hl hl-term" data-term="ctpa" data-abbr="CTPA = Computed Tomography Pulmonary Angiography (BT Pulmoner Anjiyografi)">CTPA</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span>, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, otoimmün belirteçler, <span class="hl hl-term" data-term="hiv" data-abbr="HIV = Human Immunodeficiency Virus (İnsan Bağışıklık Yetmezliği Virüsü)">HIV</span>/<span class="hl hl-term" data-term="tb" data-abbr="TB = Tuberculosis (Tüberküloz)">TB</span> testi, <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>, akciğer grafisi.<br>Beklenen: Yaygın konkav <span class="hl hl-term" data-term="st elevasyonu" data-abbr="ST = EKG'de S dalgası sonu–T dalgası başı arası segment (ST yükselmesi)">ST elevasyonu</span> + <span class="hl hl-term" data-term="pr" data-abbr="PR = PR aralığı (EKG'de P dalgası başından QRS başına kadar süre)">PR</span> depresyonu (aVR&#39;de <span class="hl hl-term" data-term="pr" data-abbr="PR = PR aralığı (EKG'de P dalgası başından QRS başına kadar süre)">PR</span> elevasyonu), hafif <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> yüksekliği; <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>&#39;da efüzyon, tamponadda <span class="hl hl-term" data-term="rv" data-abbr="RV = Right Ventricle (Sağ Ventrikül)">RV</span> diyastolik kollaps.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>:</strong> Yaygın konkav <span class="hl hl-term" data-term="st elevasyonu" data-abbr="ST = EKG'de S dalgası sonu–T dalgası başı arası segment (ST yükselmesi)">ST elevasyonu</span> ve <span class="hl hl-term" data-term="pr" data-abbr="PR = PR aralığı (EKG'de P dalgası başından QRS başına kadar süre)">PR</span> depresyonu (aVR&#39;de <span class="hl hl-term" data-term="pr" data-abbr="PR = PR aralığı (EKG'de P dalgası başından QRS başına kadar süre)">PR</span> elevasyonu) tipiktir; bölgesel <span class="hl hl-term" data-term="st elevasyonu" data-abbr="ST = EKG'de S dalgası sonu–T dalgası başı arası segment (ST yükselmesi)">ST elevasyonu</span>/resiprokal depresyon <span class="hl hl-term" data-term="stemi" data-abbr="STEMI = ST-Elevation Myocardial Infarction (ST yükselmeli MI)">STEMI</span> lehinedir. <span class="hl hl-term" data-term="dusuk voltaj">Düşük voltaj</span>/<span class="hl hl-term" data-term="elektriksel alternans">elektriksel alternans</span> efüzyon-<span class="hl hl-crit">tamponad</span> uyarısıdır; normal <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> perikarditi dışlamaz.</li>
+<li><strong><span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">Troponin</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span>:</strong> Hafif <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> yükselişi miyoperikarditi gösterir ve yüksek risk demektir; <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span> inflamasyonu ve tedavi yanıtını izler, yüksek <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> nüks riskiyle ilişkilidir. Belirgin <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> + duvar hareket kusuru miyokardit lehinedir.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, otoimmün belirteçler, <span class="hl hl-term" data-term="hiv" data-abbr="HIV = Human Immunodeficiency Virus (İnsan Bağışıklık Yetmezliği Virüsü)">HIV</span>/<span class="hl hl-term" data-term="tb" data-abbr="TB = Tuberculosis (Tüberküloz)">TB</span> testi:</strong> <span class="hl hl-term" data-term="ates">Ateş</span>/<span class="hl hl-term" data-term="lokositoz">lökositoz</span> pürülan veya tüberküloz; üre/kreatinin <span class="hl hl-term" data-term="uremi">üremik</span>; <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> hipotiroidi; <span class="hl hl-term" data-term="ana" data-abbr="ANA = Antinuclear Antibody (Antinükleer Antikor)">ANA</span>/<span class="hl hl-term" data-term="rf" data-abbr="RF = Rheumatoid Factor (romatoid faktör)">RF</span>, <span class="hl hl-term" data-term="hiv" data-abbr="HIV = Human Immunodeficiency Virus (İnsan Bağışıklık Yetmezliği Virüsü)">HIV</span> ve <span class="hl hl-term" data-term="igra" data-abbr="IGRA = Interferon-Gamma Release Assay (İnterferon-Gama Salınım Testi)">IGRA</span> otoimmün/<span class="hl hl-term" data-term="tb" data-abbr="TB = Tuberculosis (Tüberküloz)">TB</span> etiyolojiyi araştırır. Yüksek riskli veya tedaviye dirençli hastada istenir.</li>
+<li><strong><span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>, akciğer grafisi:</strong> <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span> efüzyon miktarını, <span class="hl hl-crit">tamponad</span> fizyolojisini (<span class="hl hl-term" data-term="rv" data-abbr="RV = Right Ventricle (Sağ Ventrikül)">RV</span> diyastolik kollaps, <span class="hl hl-term" data-term="ra" data-abbr="RA = Rheumatoid Arthritis (Romatoid Artrit)">RA</span> kollaps, geniş <span class="hl hl-term" data-term="ivc" data-abbr="IVC = Inferior Vena Cava (Alt Vena Kava)">IVC</span>) ve duvar hareketini değerlendirir; &gt;20 mm efüzyon yüksek risk → drenaj/yatış. Grafide kardiyomegali ve akciğer patolojileri aranır; normal grafik tanıyı dışlamaz.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-term" data-term="esc" data-abbr="ESC = European Society of Cardiology (Avrupa Kardiyoloji Derneği)">ESC</span> 2019 tanı: 4 bulgudan en az 2&#39;si — plöretik <span class="hl hl-term" data-term="agri">ağrı</span>, perikardiyal frotman, yaygın <span class="hl hl-term" data-term="st elevasyonu" data-abbr="ST = EKG'de S dalgası sonu–T dalgası başı arası segment (ST yükselmesi)">ST elevasyonu</span>/<span class="hl hl-term" data-term="pr" data-abbr="PR = PR aralığı (EKG'de P dalgası başından QRS başına kadar süre)">PR</span> depresyonu, yeni/artan efüzyon. Yüksek risk: <span class="hl hl-term" data-term="ates">ateş</span> &gt;38°C, büyük efüzyon, <span class="hl hl-crit">tamponad</span>, <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> yanıtsızlığı, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span>, travma, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> yüksekliği.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / kararlılık ayrımı:</strong> Tipik viral/idiyopatik olgu düşük risklidir → ayaktan tedavi. <span class="hl hl-term" data-term="ates">Ateş</span> &gt;38°C, subakut başlangıç, büyük efüzyon (&gt;20 mm), <span class="hl hl-crit">tamponad</span>, <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> yanıtsızlığı, immünsüpresyon, travma, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> kullanımı, tüberküloz/malignite veya <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> yüksekliği yüksek risktir → yatış, <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span> ve etiyoloji araştırması.</li>
+<li><strong>Kriter / <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ayrıntısı:</strong> <span class="hl hl-term" data-term="esc" data-abbr="ESC = European Society of Cardiology (Avrupa Kardiyoloji Derneği)">ESC</span> 2019 tanı: 4 bulgudan ≥2&#39;si — plöretik <span class="hl hl-term" data-term="agri">ağrı</span>, perikardiyal frotman, yaygın <span class="hl hl-term" data-term="st elevasyonu" data-abbr="ST = EKG'de S dalgası sonu–T dalgası başı arası segment (ST yükselmesi)">ST elevasyonu</span>/<span class="hl hl-term" data-term="pr" data-abbr="PR = PR aralığı (EKG'de P dalgası başından QRS başına kadar süre)">PR</span> depresyonu, yeni/artan efüzyon. <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de yaygın konkav <span class="hl hl-term" data-term="st elevasyonu" data-abbr="ST = EKG'de S dalgası sonu–T dalgası başı arası segment (ST yükselmesi)">ST elevasyonu</span>, <span class="hl hl-term" data-term="pr" data-abbr="PR = PR aralığı (EKG'de P dalgası başından QRS başına kadar süre)">PR</span> depresyonu (aVR&#39;de <span class="hl hl-term" data-term="pr" data-abbr="PR = PR aralığı (EKG'de P dalgası başından QRS başına kadar süre)">PR</span> elevasyonu), Spodick işareti. <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>&#39;da efüzyon, tamponadda <span class="hl hl-term" data-term="rv" data-abbr="RV = Right Ventricle (Sağ Ventrikül)">RV</span> diyastolik kollaps aranır.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> <span class="hl hl-term" data-term="stemi" data-abbr="STEMI = ST-Elevation Myocardial Infarction (ST yükselmeli MI)">STEMI</span> (<span class="hl hl-term" data-term="st" data-abbr="ST = ST Segment (QRS ile T dalgası arası)">ST</span> bölgesel, resiprokal depresyon, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> belirgin yükselir); <span class="hl hl-term" data-term="erken repolarizasyon">erken repolarizasyon</span> (genç, sporcu, J noktası çentik, <span class="hl hl-term" data-term="pr" data-abbr="PR = PR aralığı (EKG'de P dalgası başından QRS başına kadar süre)">PR</span> normal); miyokardit (<span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> daha yüksek, <span class="hl hl-term" data-term="dispne">dispne</span>, duvar hareket kusuru, aritmi); <span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span> (ani <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>); plörezi/<span class="hl hl-term" data-term="pnomoni">pnömoni</span>; kostokondrit (<span class="hl hl-term" data-term="palpasyon">palpasyonla</span> <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>); <span class="hl hl-term" data-term="gerd" data-abbr="GERD = Gastroesophageal Reflux Disease (Gastroözofageal Reflü Hastalığı)">GERD</span>.</li>
+<li><strong>Tedavi / özel durumlar:</strong> Yüksek doz <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>: <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">600 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 8 saatte bir veya <span class="hl hl-drug" data-drug="aspirin">aspirin</span> <span class="hl hl-dose" data-abbr="mg = miligram">750-1000 mg</span> + <span class="hl hl-term" data-term="ppi" data-abbr="PPI = Proton Pump Inhibitor (Proton Pompa İnhibitörü)">PPI</span>. Kolşisin <span class="hl hl-dose" data-abbr="mg = miligram">0,5 mg</span> <span class="hl hl-dose">2x1</span> (≥70 kg) veya 0,5 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün (&lt;70 kg), 3 ay. <span class="hl hl-drug" data-drug="steroid">Steroid</span> yalnız <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> kontrendike veya dirençliyse; gerekirse <span class="hl hl-drug" data-drug="prednizon">prednizon</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,2-0,5 mg/kg/gün</span> ve yavaş azaltma. Tamponadda acil <span class="hl hl-term" data-term="perikardiyosentez">perikardiyosentez</span>. Gebelikte üçüncü trimesterde <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> kontrendike; kolşisin dikkatle. 3 ay ağır egzersizden kaçınma.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="agri">Ağrı</span>, <span class="hl hl-term" data-term="ates">ateş</span>, frotman, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> ve <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>; ilaç yan etkileri ve uyum. <span class="hl hl-term" data-term="dispne">Dispne</span>, ortaya çıkan <span class="hl hl-term" data-term="jvd" data-abbr="JVD = Juguler ven distansiyonu (boyun toplardamarı dolgunluğu)">JVD</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="pulsus paradoksus">pulsus paradoksusu</span> <span class="hl hl-crit">tamponad</span> işaretidir → acil <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>/girişim. <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> yanıtsızlığı veya 6 haftada rekürrens kardiyolojiye yönlendirilir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>; <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="jvd" data-abbr="JVD = Juguler ven distansiyonu (boyun toplardamarı dolgunluğu)">JVD</span>, <span class="hl hl-term" data-term="pulsus paradoksus">pulsus paradoksus</span> veya <span class="hl hl-term" data-term="dispne">dispne</span> varsa <span class="hl hl-crit">tamponad</span> düşünüp acil <span class="hl hl-term" data-term="perikardiyosentez">perikardiyosentez</span> hazırla. <span class="hl hl-term" data-term="ates">Ateş</span>, travma, malignite, <span class="hl hl-term" data-term="uremi">üremi</span>, tüberküloz ve antikoagülanı sorgula.</li>
+<li><span class="hl hl-term" data-term="agri">Ağrı</span> için yüksek doz <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>: <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">600 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> (veya <span class="hl hl-drug" data-drug="aspirin">aspirin</span> <span class="hl hl-dose" data-abbr="mg = miligram">750-1000 mg</span>) + mide koruyucu <span class="hl hl-term" data-term="ppi" data-abbr="PPI = Proton Pump Inhibitor (Proton Pompa İnhibitörü)">PPI</span>. Kolşisin <span class="hl hl-dose" data-abbr="mg = miligram">0,5 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> başla; devamı yatış/taburcu planında (başlık 10). <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> kontrendike veya dirençliyse <span class="hl hl-drug" data-drug="steroid">steroid</span> düşün, kardiyolojiye danış.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="ates">ateş</span>, frotman (kalp dinlemede sürtünme sesi), <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="jvd" data-abbr="JVD = Juguler ven distansiyonu (boyun toplardamarı dolgunluğu)">JVD</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ve <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>. <span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="jvd" data-abbr="JVD = Juguler ven distansiyonu (boyun toplardamarı dolgunluğu)">JVD</span> artışı veya <span class="hl hl-term" data-term="pulsus paradoksus">pulsus paradoksusta</span> acil <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span> ve <span class="hl hl-term" data-term="perikardiyosentez">perikardiyosentez</span>/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Sevk/taburcu: <span class="hl hl-term" data-term="ates">ateş</span> &gt;38°C, efüzyon &gt;20 mm, subakut başlangıç, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> yüksekliği, travma veya <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> yanıtsızlığında yatır; düşük riskli ve <span class="hl hl-term" data-term="agri">ağrısı</span> kontrol altındaki hastanın devamı taburcu planında (başlık 10).</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong><span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>:</strong> <span class="hl hl-drug" data-drug="ibuprofen">İbuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">600 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 8 saatte bir (veya <span class="hl hl-drug" data-drug="aspirin">aspirin</span> <span class="hl hl-dose" data-abbr="mg = miligram">750-1000 mg</span> 8 saatte bir), tok mideye; birlikte <span class="hl hl-term" data-term="ppi" data-abbr="PPI = Proton Pump Inhibitor (Proton Pompa İnhibitörü)">PPI</span> (<span class="hl hl-drug" data-drug="omeprazol">ömeprazol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span>) ver. <span class="hl hl-term" data-term="agri">Ağrı</span> gerileyince dozu kademeli azalt; <span class="hl hl-term" data-term="gi" data-abbr="GI = Gastrointestinal (Sindirim Sistemiyle İlgili)">GI</span> kanama, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, renal fonksiyon izle.</li>
+<li><strong>Kolşisin:</strong> ≥70 kg&#39;da <span class="hl hl-dose" data-abbr="mg = miligram">0,5 mg</span> <span class="hl hl-dose">2x1</span>, &lt;70 kg&#39;da 0,5 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>, 3 ay; <span class="hl hl-term" data-term="ishal">ishal</span>, <span class="hl hl-term" data-term="bulanti">bulantı</span>, kas <span class="hl hl-term" data-term="agri">ağrısı</span> ve lökosit takibi.</li>
+<li><strong><span class="hl hl-drug" data-drug="steroid">Steroid</span>:</strong> Yalnızca <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> kontrendike veya dirençliyse <span class="hl hl-drug" data-drug="prednizon">prednizon</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,2-0,5 mg/kg/gün</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>; 2-4 haftada yavaş azalt, <span class="hl hl-term" data-term="rebound">rebound</span> için kolşisinle birlikte.</li>
+<li><strong>İzlem:</strong> <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span>, <span class="hl hl-term" data-term="agri">ağrı</span> ve <span class="hl hl-term" data-term="ates">ateş</span> takibi; <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="jvd" data-abbr="JVD = Juguler ven distansiyonu (boyun toplardamarı dolgunluğu)">JVD</span> veya <span class="hl hl-term" data-term="dispne">dispne</span> gelişirse <span class="hl hl-crit">tamponad</span> düşünüp acil <span class="hl hl-term" data-term="perikardiyosentez">perikardiyosentez</span> hazırla; 3 ay ağır egzersizden kaçın, nüks veya yüksek riskte kardiyoloji takibi.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-crit">Tamponad</span>, rekürren/konstriktif perikardit, nadiren miyokardit; <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>/kolşisin yan etkileri.</li>
+<li>Prognoz: çoğu viral/idiyopatik vakada iyi; yüksek risk, tüberküloz, malignite ve tamponadda kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Yanıt: <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="ates">ateş</span>, frotman, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>; ilaç yan etkisi/uyumu.</li>
+<li>Yatış: <span class="hl hl-crit">tamponad</span>, yüksek risk, büyük efüzyon, <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> direnci, ciddi etyoloji.</li>
+<li>Taburcu: düşük risk, semptomlar kontrol altı, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tedavi ve 1-2 haftada takip.</li>
+<li>Konsültasyon: kardiyoloji; efüzyon/tamponadda girişim.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acil: <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>; <span class="hl hl-crit">tamponad</span> bulgusu varsa acil <span class="hl hl-term" data-term="perikardiyosentez">perikardiyosentez</span>; etiyolojiyi araştır (viral, tüberküloz, <span class="hl hl-term" data-term="uremi">üremi</span>, otoimmün, malignite). Yüksek risk: <span class="hl hl-term" data-term="ates">ateş</span> &gt;38°C, efüzyon &gt;20 mm, <span class="hl hl-crit">tamponad</span>, <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> yanıtsızlığı, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span>, travma, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> yüksekliği.</li>
+<li>Tedavi: <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">600 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 8 saatte bir (veya <span class="hl hl-drug" data-drug="aspirin">aspirin</span> <span class="hl hl-dose" data-abbr="mg = miligram">750-1000 mg</span>) + <span class="hl hl-term" data-term="ppi" data-abbr="PPI = Proton Pump Inhibitor (Proton Pompa İnhibitörü)">PPI</span>; kolşisin <span class="hl hl-dose" data-abbr="mg = miligram">0,5 mg</span> <span class="hl hl-dose">2x1</span> (≥70 kg) veya 0,5 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün (&lt;70 kg), 3 ay; <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> kontrendike/dirençliyse <span class="hl hl-drug" data-drug="prednizon">prednizon</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,2-0,5 mg/kg/gün</span> yavaş azalt.</li>
+<li>Yatış: <span class="hl hl-crit">tamponad</span> veya efüzyon &gt;20 mm, <span class="hl hl-term" data-term="ates">ateş</span> &gt;38°C, subakut başlangıç (&gt;1 hafta), tüberküloz/malignite/otoimmün/travma, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span>, <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> yanıtsızlığı, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> yüksekliği, oral alım sorunu → servis/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="agri">ağrı</span> &lt;2/10, <span class="hl hl-term" data-term="ates">ateş</span> &lt;38°C, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> düşüşü, frotman gerilemesi, <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>&#39;da efüzyon artmaması; <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>/<span class="hl hl-term" data-term="ppi" data-abbr="PPI = Proton Pump Inhibitor (Proton Pompa İnhibitörü)">PPI</span> uyumu. <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-crit">tamponad</span>, hemodinamik instabilite, <span class="hl hl-term" data-term="perikardiyosentez">perikardiyosentez</span> sonrası izlem.</li>
+<li>Kritik: <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SKB &lt;90</span> + <span class="hl hl-term" data-term="jvd" data-abbr="JVD = Juguler ven distansiyonu (boyun toplardamarı dolgunluğu)">JVD</span> (<span class="hl hl-crit">tamponad</span>), <span class="hl hl-term" data-term="pulsus paradoksus">pulsus paradoksus</span> &gt;10 mmHg, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, yeni büyük efüzyon, <span class="hl hl-crit">tamponad</span> fizyolojisi → acil drenaj.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: düşük risk, <span class="hl hl-term" data-term="agri">ağrı</span> kontrol altında, <span class="hl hl-term" data-term="ates">ateş</span> &lt;38°C, vital stabil, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>/kolşisin alabilen, <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>&#39;da <span class="hl hl-crit">tamponad</span> yok, efüzyon az/kontrollü, takip planı var.</li>
+<li>Reçete: <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">600 mg</span> 8 saatte bir kademeli azaltılarak; kolşisin <span class="hl hl-dose" data-abbr="mg = miligram">0,5 mg</span> <span class="hl hl-dose">2x1</span> veya 0,5 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün 3 ay; <span class="hl hl-term" data-term="ppi" data-abbr="PPI = Proton Pump Inhibitor (Proton Pompa İnhibitörü)">PPI</span> mide koruması; kontrendikasyonda düşük doz <span class="hl hl-drug" data-drug="steroid">steroid</span>; ilaç uyumu eğitimi.</li>
+<li>Kontrol: 1-2 haftada kardiyoloji; 4-6 haftada <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> ve <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>; semptom sürerse daha erken; 3 ay ağır egzersizden kaçınma.</li>
+<li>Uyarılar: artan <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="ates">ateş</span> &gt;38°C, ayakta <span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="carpinti">çarpıntı</span>, bayılma → acil; <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>/kolşisinin <span class="hl hl-term" data-term="ishal">ishal</span>, mide <span class="hl hl-term" data-term="agri">ağrısı</span> yan etkileri; alkol ve yüksek doz steroidden kaçınma.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-pulmoner_emboli.html"><small>← Önceki</small><span>Pulmoner Emboli</span></a><a class="pg next" href="h-kardiyak_tamponad.html"><small>Sonraki →</small><span>Kardiyak Tamponad</span></a></nav>
+  <p class="back-cat"><a href="kat-kardiyovaskuler.html">← Kardiyovasküler Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Septik Abortus • Acil Hekimliği</title>
+<meta name="description" content="Septik Abortus: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#7e22ce">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-kadin_dogum.html">Kadın Doğum Acilleri</a><span>/</span><span>Septik Abortus</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-kadin_dogum.html" style="--cat:#7e22ce"><span>🤰</span>Kadın Doğum Acilleri</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Septik Abortus</h1>
+      <p class="d-aka">Septik düşük; abortus + sepsis; puerperal sepsis (abortus kaynaklı)</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-term" data-term="ates">Ateş</span> + <span class="hl hl-term" data-term="uterus hassasiyeti">uterus hassasiyeti</span> + kötü kokulu <span class="hl hl-term" data-term="akinti">akıntı</span> + düşük öyküsü = septik abortus; <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> ve uterus boşaltma saatler içinde, şokta <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Abortus zemininde endometrit/parametrit ve <span class="hl hl-term" data-term="sepsis">sepsise</span> ilerleyen enfeksiyon; acil geniş spektrumlu <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> ve uterus boşaltma gerektirir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, titreme, pelvik <span class="hl hl-term" data-term="agri">ağrı</span>, kötü kokulu <span class="hl hl-term" data-term="akinti">akıntı</span>, <span class="hl hl-term" data-term="kusma">kusma</span>/<span class="hl hl-term" data-term="ishal">ishal</span>.</li>
+<li>Şokta <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>; Clostridium&#39;da hemoliz/<span class="hl hl-term" data-term="cilt">cilt</span> değişikliği.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Düşük veya gebelik sonlandırma öyküsü ve koşulları, başlangıç, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="akinti">akıntı</span> kokusu.</li>
+<li><span class="hl hl-term" data-term="iud" data-abbr="IUD = Intrauterine Device (Rahim İçi Araç; spiral)">IUD</span>, immünsüpresyon, <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> kullanımı, alerji.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span> ≥38°C veya <span class="hl hl-term" data-term="hipotermi">hipotermi</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="takipne">takipne</span>.</li>
+<li>Batın <span class="hl hl-term" data-term="hassasiyet">hassasiyeti</span>; uterus hassas/büyük, serviks açık, kötü kokulu <span class="hl hl-term" data-term="akinti">akıntı</span>, kanama.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Ektopik <span class="hl hl-crit">rüptür</span>: <span class="hl hl-term" data-term="ates">ateş</span> yok, <span class="hl hl-term" data-term="adneksiyal kitle">adneksiyal kitle</span>, <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span> pozitif.</li>
+<li><span class="hl hl-term" data-term="pid" data-abbr="PID = Pelvic Inflammatory Disease (Pelvik İnflamatuvar Hastalık)">PID</span>/tubo-ovaryan <span class="hl hl-term" data-term="apse">apse</span>: <span class="hl hl-term" data-term="ates">ateş</span> hafif, bilateral <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>/<span class="hl hl-term" data-term="kitle">kitle</span>.</li>
+<li>Apandisit: sağ <span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">alt</span> kadran, göçen <span class="hl hl-term" data-term="agri">ağrı</span>.</li>
+<li>Puerperal <span class="hl hl-term" data-term="sepsis">sepsis</span>: doğum sonrası dönem.</li>
+<li>Üriner <span class="hl hl-term" data-term="sepsis">sepsis</span>: pyüri, kültür pozitifliği.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="pct" data-abbr="PCT = Procalcitonin (bakteriyel enfeksiyon belirteci)">PCT</span>, laktat, kan gazı, kan kültürü ×2, idrar ve serviks kültürü, <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>, koagülasyon/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>, grup/çapraz, batın-pelvik <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>.<br>Beklenen: <span class="hl hl-term" data-term="lokositoz">lökositoz</span>/<span class="hl hl-term" data-term="lokopeni">lökopeni</span>, <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span>, yüksek <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/laktat, <span class="hl hl-term" data-term="koagulopati">koagülopati</span>, <span class="hl hl-term" data-term="apse">apse</span>/serbest sıvı.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="pct" data-abbr="PCT = Procalcitonin (bakteriyel enfeksiyon belirteci)">PCT</span>:</strong> <span class="hl hl-term" data-term="lokositoz">Lökositoz</span>/<span class="hl hl-term" data-term="lokopeni">lökopeni</span>, <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span> ve yüksek <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="pct" data-abbr="PCT = Procalcitonin (bakteriyel enfeksiyon belirteci)">PCT</span> <span class="hl hl-term" data-term="sepsis">sepsisi</span> destekler ve takipte kullanılır; trombosit &lt;100.000 <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> gelişimini düşündürür.</li>
+<li><strong>Laktat ve kan gazı:</strong> <span class="hl hl-crit" data-term="laktat yuksekligi">Laktat &gt;2</span> mmol/L doku <span class="hl hl-term" data-term="hipoperfuzyon">hipoperfüzyonunu</span>, ≥4 mmol/L <span class="hl hl-crit" data-term="septik sok">septik şok</span> ve yoğun bakım değerlendirmesini gösterir; asidoz ve <span class="hl hl-term" data-term="anyon acigi">anyon açığı</span> ciddiyeti yansıtır.</li>
+<li><strong>Kan kültürü ×2, servikal ve idrar kültürü:</strong> Etkeni ve kaynağı belirler, antibiyotiğin daraltılmasını sağlar; <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> öncesi alınır.</li>
+<li><strong>Koagülasyon, <span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>, <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span>, grup/çapraz:</strong> <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> panelidir; uzamış <span class="hl hl-term" data-term="pt" data-abbr="PT = Prothrombin Time (protrombin zamanı)">PT</span>/<span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span>, <span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span> &lt;2 g/L ve <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span> yüksekliği destekler, kan ürünü hazırlığına yön verir. <span class="hl hl-term" data-term="rh" data-abbr="Rh = Rhesus (Rh Kan Grubu)">Rh</span> negatifse anti-D <span class="hl hl-dose" data-abbr="mcg = mikrogram">300 mcg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> yapılır.</li>
+<li><strong>Pelvik <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>:</strong> Uterusta gebelik artığı, <span class="hl hl-term" data-term="apse">apse</span> veya serbest sıvı/<span class="hl hl-term" data-term="nekroz">nekroz</span> araştırır; kaynak kontrolü ve uterus boşaltma kararını destekler.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Gebelik kaybı + <span class="hl hl-term" data-term="ates">ateş</span> ≥38°C veya <span class="hl hl-term" data-term="hipotermi">hipotermi</span> + pelvik <span class="hl hl-term" data-term="agri">ağrı</span>/<span class="hl hl-term" data-term="uterus hassasiyeti">uterus hassasiyeti</span> + kötü kokulu <span class="hl hl-term" data-term="akinti">akıntı</span>. <span class="hl hl-term" data-term="sepsis">Sepsis</span>: <span class="hl hl-term" data-term="sofa" data-abbr="SOFA = Sequential Organ Failure Assessment (organ yetmezliği skoru)">SOFA</span> ≥2 artış veya <span class="hl hl-term" data-term="qsofa" data-abbr="qSOFA = Quick Sequential Organ Failure Assessment (hızlı organ yetmezliği skoru)">qSOFA</span> ≥2, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat &gt;2</span> mmol/L.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Hafif / ağır ayrımı:</strong> <span class="hl hl-term" data-term="ates">Ateş</span> ≥38°C veya <span class="hl hl-term" data-term="hipotermi">hipotermi</span> + pelvik <span class="hl hl-term" data-term="agri">ağrı</span> + <span class="hl hl-term" data-term="uterus hassasiyeti">uterus hassasiyeti</span> + kötü kokulu <span class="hl hl-term" data-term="akinti">akıntı</span> septik abortustur. <span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span> (<span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>), <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &gt;120/dk, <span class="hl hl-term" data-term="takipne">takipne</span> (<span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> ≥22), <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;15</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span> (&lt;<span class="hl hl-dose" data-abbr="mL = mililitre">0.5 mL/kg/saat</span>), <span class="hl hl-crit" data-term="laktat yuksekligi">laktat &gt;2</span> mmol/L, <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span>/<span class="hl hl-term" data-term="koagulopati">koagülopati</span> veya <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> = <span class="hl hl-term" data-term="agir sepsis">ağır sepsis</span>/<span class="hl hl-crit" data-term="sok">şok</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, kaynak kontrolü saatler içinde. <span class="hl hl-term" data-term="toksik gorunum">Toksik görünüm</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat yüksekliği</span> ve organ disfonksiyonu olmayan erken vakada yatış ve <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> yeterlidir.</li>
+<li><strong>Kriter / lab ayrıntısı:</strong> <span class="hl hl-term" data-term="sepsis">Sepsis</span> tanısı <span class="hl hl-term" data-term="sofa" data-abbr="SOFA = Sequential Organ Failure Assessment (organ yetmezliği skoru)">SOFA</span> ≥2 veya <span class="hl hl-term" data-term="qsofa" data-abbr="qSOFA = Quick Sequential Organ Failure Assessment (hızlı organ yetmezliği skoru)">qSOFA</span> ≥2 (<span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> ≥22, <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP ≤100</span>, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;15</span>) ve <span class="hl hl-crit" data-term="laktat yuksekligi">laktat &gt;2</span> mmol/L ile desteklenir. <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span> (<span class="hl hl-term" data-term="lokositoz">lökositoz</span> veya <span class="hl hl-term" data-term="lokopeni">lökopeni</span>), <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="pct" data-abbr="PCT = Procalcitonin (bakteriyel enfeksiyon belirteci)">PCT</span>, koagülasyon/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>, trombosit, kan kültürü ×2, idrar ve serviks kültürü, <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>, <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span> ve batın-pelvik <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> iste. <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>&#39;de <span class="hl hl-term" data-term="apse">apse</span>, serbest sıvı veya uterusta gaz/<span class="hl hl-term" data-term="nekroz">nekroz</span> araştır. Clostridium şüphesi hemoliz, <span class="hl hl-term" data-term="cilt">cilt</span> değişikliği ve gazla düşünülür.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Ektopik rüptürde <span class="hl hl-term" data-term="ates">ateş</span> genellikle yoktur, <span class="hl hl-term" data-term="adneksiyal kitle">adneksiyal kitle</span> ve <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span> pozitifliği öndedir. <span class="hl hl-term" data-term="pid" data-abbr="PID = Pelvic Inflammatory Disease (Pelvik İnflamatuvar Hastalık)">PID</span>/tubo-ovaryan <span class="hl hl-term" data-term="apse">apse</span> daha sinsi seyreder, bilateral <span class="hl hl-term" data-term="kitle">kitle</span> vardır. Apandisit sağ <span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">alt</span> kadran ve göçen <span class="hl hl-term" data-term="agri">ağrı</span>; puerperal <span class="hl hl-term" data-term="sepsis">sepsis</span> doğum sonrası dönem; üriner <span class="hl hl-term" data-term="sepsis">sepsis</span> pyüri ve idrar kültürüyle ayrılır. &quot;Düşük sonrası <span class="hl hl-term" data-term="ates">ateş</span>&quot; en sık atlanan <span class="hl hl-term" data-term="sepsis">sepsis</span> nedenidir.</li>
+<li><strong>Tedavi ayrıntıları:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-dose" data-abbr="mL = mililitre">30 mL/kg</span> kristalloid, sonda, laktat takibi. İlk saatte <span class="hl hl-drug" data-drug="piperasilin-tazobaktam">piperasilin-tazobaktam</span> <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 6-8 saatte bir veya <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">600-900 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir + <span class="hl hl-drug" data-drug="gentamisin">gentamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/kg/gün</span>; alternatif <span class="hl hl-drug" data-drug="meropenem">meropenem</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir. Acil uterus boşaltma, refrakterde histerektomi. <span class="hl hl-drug" data-drug="norepinefrin">Norepinefrin</span> ile <span class="hl hl-term" data-term="oab" data-abbr="OAB = Ortalama Arter Basıncı (Mean Arterial Pressure; MAP)">OAB</span> ≥65 mmHg hedefle. <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>&#39;te kan ürünleri; tetanoz ve <span class="hl hl-term" data-term="rh" data-abbr="Rh = Rhesus (Rh Kan Grubu)">Rh</span> negatifse anti-D. Clostridium&#39;da <span class="hl hl-drug" data-drug="penisilin">penisilin</span> + <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span>, cerrahi ve hiperbarik <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> düşünülebilir.</li>
+<li><strong>İzlem / kötüleşme:</strong> Saatlik vital, idrar çıkışı, <span class="hl hl-term" data-term="bilinc">bilinç</span> ve laktat 2-4 saatte bir; <span class="hl hl-term" data-term="ates">ateş</span>, trombosit, koagülasyon ve <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> takibi. Laktatın düşmemesi, persistan <span class="hl hl-term" data-term="tasikardi">taşikardi</span>/<span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> veya yeni <span class="hl hl-crit">organ yetmezliği</span> kaynak kontrolünün yetersizliğidir; <span class="hl hl-term" data-term="apse">apse</span>, nekrotizan endometrit veya tromboflebit araştır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ol>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-dose" data-abbr="mL = mililitre">30 mL/kg</span> kristalloid, sonda ve idrar çıkışı; laktat, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="pct" data-abbr="PCT = Procalcitonin (bakteriyel enfeksiyon belirteci)">PCT</span>, koagülasyon/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>, grup/çapraz, kan kültürü ve pelvik <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> iste.</li>
+<li>İlk saatte geniş spektrum: <span class="hl hl-drug" data-drug="piperasilin-tazobaktam">piperasilin-tazobaktam</span> <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 6–8 saatte bir veya <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">600–900 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir + <span class="hl hl-drug" data-drug="gentamisin">gentamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/kg/gün</span>; alternatif <span class="hl hl-drug" data-drug="meropenem">meropenem</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir.</li>
+<li>Acil uterus boşaltma; refrakterde histerektomi; <span class="hl hl-drug" data-drug="norepinefrin">norepinefrin</span> ile <span class="hl hl-term" data-term="oab" data-abbr="OAB = Ortalama Arter Basıncı (Mean Arterial Pressure; MAP)">OAB</span> ≥65 mmHg.</li>
+<li><span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>&#39;te kan ürünleri; tetanoz profilaksisi; <span class="hl hl-term" data-term="rh" data-abbr="Rh = Rhesus (Rh Kan Grubu)">Rh</span> negatifse anti-D.<br><strong>Acilde izlem:</strong> Saatlik vital, idrar ≥30 mL/saat, <span class="hl hl-term" data-term="bilinc">bilinç</span>, laktat, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> ve koagülasyonu izle; <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat &gt;2</span>–4, <span class="hl hl-term" data-term="oliguri">oligüri</span>, trombosit &lt;100.000, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span> uzaması, <span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span> &lt;2 g/L veya organ disfonksiyonunda <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye yükselt. Sevk/taburcu: tüm hastalar yatırılır; <span class="hl hl-crit" data-term="sok">şok</span> veya organ disfonksiyonunda <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, acilden taburcu yok.</li>
+</ol>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong><span class="hl hl-term" data-term="sepsis">Sepsis</span> paketi:</strong> <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; kristalloid <span class="hl hl-dose" data-abbr="mL = mililitre">500-1000 mL</span> hızlı başlanır, toplam <span class="hl hl-dose" data-abbr="mL = mililitre">30 mL/kg</span> (ilk 3 saatte) verilir. Sonda takılır, saatlik idrar çıkışı izlenir. İlk saatte kan kültürü ×2, laktat, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, koagülasyon/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span> ve kan grubu gönderilir.</li>
+<li><strong><span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span>:</strong> İlk saatte <span class="hl hl-drug" data-drug="piperasilin-tazobaktam">piperasilin-tazobaktam</span> <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (<span class="hl hl-dose" data-abbr="mL = mililitre">100 mL</span> <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span>&#39;de 30 dk <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>) 6-8 saatte bir veya <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">600-900 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir + <span class="hl hl-drug" data-drug="gentamisin">gentamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/kg/gün</span> tek doz <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; alternatif <span class="hl hl-drug" data-drug="meropenem">meropenem</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir. Kültür sonucuna göre daraltılır.</li>
+<li><strong>Kaynak kontrolü:</strong> <span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span> başlanır başlanmaz kadın doğum tarafından servikal ürün/kan pıhtısı boşaltılır; gerekirse vakum/kürtaj yapılır, <span class="hl hl-term" data-term="apse">apse</span> drene edilir. Refrakter şokta histerektomi düşünülür; doku patoloji ve kültüre gönderilir.</li>
+<li><strong>Vazopressör:</strong> <span class="hl hl-drug" data-drug="norepinefrin">Norepinefrin</span> <span class="hl hl-dose" data-abbr="mg = miligram">4 mg/250 mL</span> <span class="hl hl-term" data-term="d5" data-abbr="D5 = Dextrose 5% Solution (%5 Dekstroz Solüsyonu)">D5</span> veya <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span> (<span class="hl hl-dose" data-abbr="mcg = mikrogram">16 mcg/mL</span>) hazırlanır; periferik büyük damardan <span class="hl hl-dose" data-abbr="mcg = mikrogram">0,05-0,1 mcg/kg/dk</span> başlanıp <span class="hl hl-term" data-term="ortalama arter basinci">ortalama arter basıncı</span> ≥65 mmHg&#39;ye titre edilir. Ekstravazasyon ve distal iskemi izlenir.</li>
+<li><strong><span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> ve profilaksi:</strong> Eritrosit, <span class="hl hl-term" data-term="tdp" data-abbr="TDP = Taze Donmuş Plazma (Fresh Frozen Plasma)">TDP</span>, trombosit, kriyoprecipitat/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span> replasmanı yapılır; tetanoz aşısı ve <span class="hl hl-term" data-term="rh" data-abbr="Rh = Rhesus (Rh Kan Grubu)">Rh</span> negatifse anti-D <span class="hl hl-dose" data-abbr="mcg = mikrogram">300 mcg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> uygulanır. Clostridium şüphesinde <span class="hl hl-drug" data-drug="penisilin g">penisilin G</span> 24 milyon U/gün + <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span> başlanır; cerrahi ve hiperbarik <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> açısından değerlendirilir.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-crit" data-term="septik sok">Septik şok</span>, <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>, <span class="hl hl-term" data-term="akut bobrek hasari">akut böbrek hasarı</span>, <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>, ölüm.</li>
+<li>Pelvik <span class="hl hl-term" data-term="apse">apse</span>, nekrotizan endometrit, tromboflebit; geç infertilite/Asherman.<br>Prognoz: erken <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> ve kaynak kontrolüyle iyi; gecikme ve şokta kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Saatlik vital, idrar çıkışı, <span class="hl hl-term" data-term="bilinc">bilinç</span>, laktat, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>; kültüre göre <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> daraltma.</li>
+<li>Yatış: tüm hastalar; şokta <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Taburcu: <span class="hl hl-term" data-term="ates">ateşsiz</span> 24-48 saat, laktat/lökosit normal, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> antibiyotiğe geçiş.</li>
+<li>Konsültasyon: kadın doğum (acil), enfeksiyon, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, anestezi.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-dose" data-abbr="mL = mililitre">30 mL/kg</span> kristalloid, sonda, idrar çıkışı; laktat, kan gazı, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="pct" data-abbr="PCT = Procalcitonin (bakteriyel enfeksiyon belirteci)">PCT</span>, koagülasyon/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>, 2 set kan kültürü, grup/çapraz, pelvik <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>.</li>
+<li>İlk saatte geniş spektrum: <span class="hl hl-drug" data-drug="piperasilin-tazobaktam">piperasilin-tazobaktam</span> <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 6-8 saatte bir veya <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">600-900 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir + <span class="hl hl-drug" data-drug="gentamisin">gentamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/kg/gün</span>; alternatif <span class="hl hl-drug" data-drug="meropenem">meropenem</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir.</li>
+<li>Acil uterus boşaltma; refrakterde histerektomi; <span class="hl hl-drug" data-drug="norepinefrin">norepinefrin</span> ile <span class="hl hl-term" data-term="oab" data-abbr="OAB = Ortalama Arter Basıncı (Mean Arterial Pressure; MAP)">OAB</span> ≥65 mmHg; <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>&#39;te kan ürünleri, tetanoz profilaksisi, <span class="hl hl-term" data-term="rh" data-abbr="Rh = Rhesus (Rh Kan Grubu)">Rh</span> negatifse anti-D. Clostridium şüphesinde <span class="hl hl-drug" data-drug="penisilin">penisilin</span> + <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span>.</li>
+<li>Yatış: tüm hastalar; <span class="hl hl-crit" data-term="sok">şok</span> (sistolik &lt;90, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat &gt;2</span>), <span class="hl hl-term" data-term="bilinc">bilinç</span> bozulması, oksijen ihtiyacı, <span class="hl hl-term" data-term="oliguri">oligüri</span> veya organ disfonksiyonu → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="oab" data-abbr="OAB = Ortalama Arter Basıncı (Mean Arterial Pressure; MAP)">OAB</span> ≥65, idrar ≥30 mL/saat, laktat normalleşmesi, <span class="hl hl-term" data-term="ates">ateş</span> gerilemesi. Kritik: <span class="hl hl-crit" data-term="laktat yuksekligi">laktat &gt;2</span>-4, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, trombosit &lt;100.000, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span> uzaması, <span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span> &lt;2 g/L.</li>
+<li>Konsültasyon: kadın doğum acil, enfeksiyon, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/anestezi, gerekirse hematoloji.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburculuk: <span class="hl hl-term" data-term="ates">ateşsiz</span> 24-48 saat, laktat/lökosit normalleşmiş, oral alım iyi, kanama kontrol altında, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> antibiyotiğe geçilmiş.</li>
+<li>Reçete: kültür yönelimli <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> (ör. <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span> 875/<span class="hl hl-dose" data-abbr="mg = miligram">125 mg</span> 12 saatte bir) 5-7 gün; <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> 6 saatte bir (max 4 g/gün); gerekirse demir replasmanı.</li>
+<li>Kontrol: 48-72 saat ve 1 hafta; <span class="hl hl-term" data-term="ates">ateş</span>, kötü koku, kanama, <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span> takibi; kültür sonucuna göre <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> düzeltme.</li>
+<li>Uyarılar: <span class="hl hl-term" data-term="ates">ateş</span> ≥38°C, titreme, <span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span> artışı, yoğun kanama, kötü <span class="hl hl-term" data-term="akinti">akıntı</span> → acil dönüş; gebelik erteleme danışmanlığı.</li>
+<li>Konsültasyon: enfeksiyon/kadın doğum polikliniği.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-dusuk_abortus.html"><small>← Önceki</small><span>Düşük (Abortus)</span></a><a class="pg next" href="h-preeklampsi.html"><small>Sonraki →</small><span>Preeklampsi</span></a></nav>
+  <p class="back-cat"><a href="kat-kadin_dogum.html">← Kadın Doğum Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

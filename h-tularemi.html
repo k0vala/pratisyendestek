@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Tularemi • Acil Hekimliği</title>
+<meta name="description" content="Tularemi: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#c2410c">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-enfeksiyon.html">Enfeksiyon Acilleri</a><span>/</span><span>Tularemi</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-enfeksiyon.html" style="--cat:#c2410c"><span>🦠</span>Enfeksiyon Acilleri</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Tularemi</h1>
+      <p class="d-aka">Tavşan ateşi; Francisella tularensis enfeksiyonu</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-term" data-term="lenfadenopati">Lenfadenopati</span> + <span class="hl hl-term" data-term="ates">ateş</span> + kırsal/hayvan teması: kültür alınırken laboratuvara bildir (bulaş riski); ağır <span class="hl hl-term" data-term="pnomoni">pnömonik</span>/tifoidal formda yatış.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Francisella tularensis&#39;in neden olduğu zoonotik enfeksiyon; ülseroglandüler, orofaringeal, oküloglandüler, <span class="hl hl-term" data-term="pnomoni">pnömonik</span> ve tifoidal formları vardır.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Ani <span class="hl hl-term" data-term="ates">ateş</span>, titreme, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, miyalji, <span class="hl hl-term" data-term="halsizlik">halsizlik</span>.</li>
+<li>Ülseroglandüler: giriş yerinde <span class="hl hl-term" data-term="agri">ağrılı</span> ülser + bölgesel <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span>.</li>
+<li>Orofaringeal: boğaz <span class="hl hl-term" data-term="agri">ağrısı</span>, tonsillit, servikal <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span>; oküloglandüler: konjonktivit + preauriküler <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span>.</li>
+<li><span class="hl hl-term" data-term="pnomoni">Pnömonik</span>: <span class="hl hl-term" data-term="oksuruk">öksürük</span>, <span class="hl hl-term" data-term="dispne">dispne</span>; tifoidal: <span class="hl hl-term" data-term="sepsis">sepsis</span>, <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> olmadan <span class="hl hl-term" data-term="ates">ateş</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Kırsal alan, çiftlik, orman, avcılık; tavşan/yabani hayvan teması, kene/sinek ısırığı.</li>
+<li>Kontamine su/yiyecek, hastalıklı hayvan eti/bakımı; kemirgen, kuş.</li>
+<li>İnkübasyon 3-5 gün (1-21 gün); <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span>, boğaz <span class="hl hl-term" data-term="agri">ağrısı</span>, <span class="hl hl-term" data-term="oksuruk">öksürük</span>.</li>
+<li>İmmünsüpresyon, gebelik; laboratuvar maruziyeti.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>.</li>
+<li>Bölgesel <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> (hassas, fluktuan/süpüre olabilir), lenfanjit; <span class="hl hl-term" data-term="cilt">cilt</span> ülseri.</li>
+<li>Farenjit, tonsillit; konjonktivit, <span class="hl hl-term" data-term="periorbital odem">periorbital ödem</span>.</li>
+<li><span class="hl hl-term" data-term="ral">Ral</span>, <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>; <span class="hl hl-term" data-term="hepa" data-abbr="HEPA = High-Efficiency Particulate Air (Yüksek Etkili Partikül Hava Filtresi)">hepatosplenomegali</span>; <span class="hl hl-crit" data-term="septik sok">septik şok</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Streptokokal farenjit/lenfadenit: sık, kültür; hayvan/su öyküsü yok.</li>
+<li>Tüberküloz lenfadenit: kronik, soğuk abse, gece <span class="hl hl-term" data-term="terleme">terlemesi</span>; <span class="hl hl-term" data-term="arb" data-abbr="ARB = Angiotensin II Receptor Blocker (Anjiyotensin Blokörü; tüberkülozda asit dirençli basil)">ARB</span>/<span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span>.</li>
+<li>Kedi tırmığı: kedi teması, subakut <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span>; Bartonella.</li>
+<li>Bruselloz: çiğ süt/peynir, dalgalı <span class="hl hl-term" data-term="ates">ateş</span>; seroloji.</li>
+<li><span class="hl hl-term" data-term="kkka" data-abbr="KKKA = Kırım-Kongo Kanamalı Ateşi (Crimean-Congo Hemorrhagic Fever)">KKKA</span>: kene teması, <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span>/<span class="hl hl-term" data-term="lokopeni">lökopeni</span>, <span class="hl hl-term" data-term="transaminaz yuksekligi">transaminaz yüksekliği</span>.</li>
+<li>Lenfoma: kronik <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span>, B semptomları; biyopsi.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span> (<span class="hl hl-term" data-term="lokopeni">lökopeni</span>/<span class="hl hl-term" data-term="lokositoz">lökositoz</span>), <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, <span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span>, <span class="hl hl-term" data-term="lft" data-abbr="LFT = Liver Function Tests (Karaciğer Fonksiyon Testleri)">LFT</span>, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>; <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>.</li>
+<li>Seroloji (mikroaglütinasyon, <span class="hl hl-term" data-term="elisa" data-abbr="ELISA = Enzyme-Linked Immunosorbent Assay (Enzim Bağlantılı İmmünosorbent Testi)">ELISA</span>; 4 kat artış veya tek yüksek titre), <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span> (kan, aspirat, doku); kültür özel besiyeri, laboratuvara bildirim.</li>
+<li>Akciğer grafisi/<span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>.</li>
+<li>Beklenen: <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> aspiratında pürülan inflamasyon; serolojide titre artışı.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> ve <span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span>:</strong> <span class="hl hl-term" data-term="lokopeni">Lökopeni</span>/<span class="hl hl-term" data-term="lokositoz">lökositoz</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> ve <span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span> yüksekliği sistemik inflamasyonu gösterir; normal değerler tularemiyi dışlamaz, klinik ve epidemiyoloji esastır.</li>
+<li><strong>Seroloji (mikroaglütinasyon/<span class="hl hl-term" data-term="elisa" data-abbr="ELISA = Enzyme-Linked Immunosorbent Assay (Enzim Bağlantılı İmmünosorbent Testi)">ELISA</span>):</strong> ≥1/160 titre veya 2-4 hafta ara ile 4 kat artış tanıyı destekler; tek yüksek titre klinikle birlikte yorumlanır, erken dönemde negatif olabilir.</li>
+<li><strong><span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span> ve kültür (kan, aspirat, doku):</strong> Etkeni doğrular; kültür özel besiyeri gerektirir ve laboratuvara önceden bildirim şarttır, standart kültürde üreme genellikle olmaz.</li>
+<li><strong><span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> ve akciğer grafisi/<span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>:</strong> Fluktuan süpürasyonu ve <span class="hl hl-term" data-term="pnomoni">pnömonik</span> tutulumu gösterir; <span class="hl hl-term" data-term="apse">apse</span> drene edilir, <span class="hl hl-term" data-term="pnomoni">pnömonik</span> veya tifoidal formda yatış gerekir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik + epidemiyolojik öykü + seroloji (mikroaglütinasyon ≥1/160 veya 4 kat titre artışı) veya <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span>/kültür. Tek yüksek titre klinikle desteklenmelidir.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> <span class="hl hl-term" data-term="pnomoni">Pnömonik</span>/tifoidal form, <span class="hl hl-term" data-term="sepsis">sepsis</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> düşüklüğü, organ disfonksiyonu, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama, gebelik, immünsüpresyon ve süpürasyon yatış ve <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tedavi gerektirir. Hafif <span class="hl hl-term" data-term="ates">ateşli</span>, stabil, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alabilen ülseroglandüler hasta ayaktan izlenir; <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> hızla büyüyor veya fluktuanlaşıyorsa cerrahi değerlendirme gerekir.</li>
+<li><strong>Kriter / laboratuvar ayrıntısı:</strong> Tanı klinik + epidemiyolojik öykü + seroloji (mikroaglütinasyon ≥1/160 veya 2-4 hafta arayla 4 kat titre artışı) veya <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span>/kültür ile konur; tek yüksek titre klinikle desteklenmelidir. Kültür özel besiyeri gerektirir; laboratuvara önceden bildirim yapılır. <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>&#39;de boyut ve süpürasyon açısından izlenir; akciğer tutulumunda grafi/<span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> çekilir. Erken dönemde kültür ve seroloji negatif olabilir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Streptokokal farenjit/lenfadenit sık görülür; hayvan/su öyküsü yoktur. Tüberküloz lenfadeniti kronik, soğuk <span class="hl hl-term" data-term="apse">apse</span>, gece <span class="hl hl-term" data-term="terleme">terlemesi</span> ve <span class="hl hl-term" data-term="arb" data-abbr="ARB = Angiotensin II Receptor Blocker (Anjiyotensin Blokörü; tüberkülozda asit dirençli basil)">ARB</span>/<span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span> ile ayrılır. Kedi tırmığında kedi teması ve subakut <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> vardır; Bartonella serolojisi bakılır. Brusellozda çiğ süt/peynir öyküsü ve dalgalı <span class="hl hl-term" data-term="ates">ateş</span> öne çıkar. <span class="hl hl-term" data-term="kkka" data-abbr="KKKA = Kırım-Kongo Kanamalı Ateşi (Crimean-Congo Hemorrhagic Fever)">KKKA</span>&#39;da <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span>/<span class="hl hl-term" data-term="lokopeni">lökopeni</span> ve <span class="hl hl-term" data-term="transaminaz yuksekligi">transaminaz yüksekliği</span> tipiktir. Lenfomada kronik <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> ve B semptomları biyopsi gerektirir.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Ağır formda streptomisin <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 12 saatte bir 10 gün veya <span class="hl hl-drug" data-drug="gentamisin">gentamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/kg/gün</span> <span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span> 10 gün kullanılır; aminoglikozidler nefrotoksik ve ototoksiktir, renal fonksiyon ve işitme izlenir. Alternatif <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> 14-21 gün veya <span class="hl hl-drug" data-drug="siprofloksasin">siprofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> 14 gündür. Fluktuan <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> drene edilir ve kültür gönderilir. Gebelik ve çocukta risk-fayda değerlendirmesi İH ile yapılır; <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> &lt;8 yaş ve gebelikte, aminoglikozidler dikkatle kullanılır. <span class="hl hl-drug" data-drug="parasetamol">Parasetamol</span>, sıvı desteği ve lezyon bakımı sağlanır; beta-laktamlar etkisizdir.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> boyutu ve genel durum 48-72 saatte değerlendirilir; yanıt 5-7 günde beklenir. <span class="hl hl-term" data-term="ates">Ateşin</span> sürmesi, <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> büyümesi/süpürasyonu, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span> veya <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> kötüleşmedir; drenaj ve tedavi gözden geçirilir. <span class="hl hl-term" data-term="pnomoni">Pnömonik</span>/tifoidal form, <span class="hl hl-term" data-term="sepsis">sepsis</span>, gebelik ve immünsüpresyon yatırılır; halk sağlığına bildirim ve temas araştırması yapılır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; ağır form (<span class="hl hl-term" data-term="pnomoni">pnömoni</span>, <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>, tifoidal seyir, <span class="hl hl-term" data-term="sepsis">sepsis</span>, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüklüğü</span>, <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat ≥2</span>) varsa monitör, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol ve yatış.</li>
+<li>İlk <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>: streptomisin <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 12 saatte bir (derin gluteal, lidokainle <span class="hl hl-term" data-term="agri">ağrıyı</span> azalt) veya <span class="hl hl-drug" data-drug="gentamisin">gentamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/kg/gün</span> <span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span> (8 saatte bir); alternatif <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> veya <span class="hl hl-drug" data-drug="siprofloksasin">siprofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> başla (idame başlık 10).</li>
+<li>Fluktuan lenf bezini asepsiyle iğneyle aspire et, kültür gönder; insizyon-drenajdan kaçın, gerekirse <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> eşliğinde yap. Lezyonu kapat.</li>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>/analjezi için <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>, sıvı desteği; gebe/çocukta risk-fayda ve İH önerisi. Numune gönderirken laboratuvara Francisella şüphesini önceden bildir; halk sağlığı bildirimi.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, vital, <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> boyutu, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tolerans; 48–72 saatte yanıt. <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%92</span>/<span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>, <span class="hl hl-term" data-term="pnomoni">pnömoni</span>/<span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>, tifoidal seyir, <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>/<span class="hl hl-crit" data-term="laktat yuksekligi">laktat ≥2</span>, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama, sıvı kaybı veya <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> süpürasyonunda yatış; <span class="hl hl-crit" data-term="septik sok">septik şok</span>/solunum yetmezliğinde <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Sevk/taburcu: hafif, <span class="hl hl-term" data-term="ates">ateşsiz</span>, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alan, <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> kontrol altında taburcu; reçete ve kontrol planı başlık 10&#39;da.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Genel:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="ates">ateş</span> için analjezi/sıvı desteği; lezyonu kapat, ağır formda yatış. Numune alırken laboratuvara Francisella şüphesini önceden bildir, kültürü biyogüvenlikle gönder.</li>
+<li><strong>Streptomisin:</strong> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 12 saatte bir 10 gün; derin glutal kas içine, lidokainle <span class="hl hl-term" data-term="agri">ağrıyı</span> azaltarak; enjeksiyon yerini döndür, her dozdan önce <span class="hl hl-term" data-term="vertigo">vertigo</span>/tinnitus/<span class="hl hl-term" data-term="isitme kaybi">işitme kaybı</span> ve böbrek fonksiyonunu sor.</li>
+<li><strong><span class="hl hl-drug" data-drug="gentamisin">Gentamisin</span>:</strong> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/kg/gün</span> <span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span> 8 saatte bir (veya tek doz) 10 gün; düzey takibi varsa yap, nefrotoksisite/ototoksisiteyi izle.</li>
+<li><strong>Alternatif <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span>:</strong> <span class="hl hl-drug" data-drug="doksisiklin">Doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> 14-21 gün veya <span class="hl hl-drug" data-drug="siprofloksasin">siprofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">2×1</span> 14 gün; bol su, dik pozisyon, antiasit/demirle 2 saat ara.</li>
+<li><strong>Lenf bezi:</strong> Fluktuan <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span>&#39;yi asepsiyle iğneyle aspire et, kültür gönder; insizyon-drenajdan kaçın, gerekirse <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> eşliğinde yap.</li>
+<li><strong>İzlem:</strong> <span class="hl hl-term" data-term="ates">Ateş</span> ve <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> boyutu 48-72 saatte; yanıtsızlıkta tedaviyi gözden geçir; temaslı taraması ve bildirim.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> süpürasyonu; <span class="hl hl-term" data-term="pnomoni">pnömoni</span>/<span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>; tifoidal formda <span class="hl hl-term" data-term="sepsis">sepsis</span>, <span class="hl hl-crit" data-term="sok">şok</span>.</li>
+<li>Menenjit, perikardit, osteomiyelit nadir; tedavisiz mortalite %5-15.</li>
+<li>Prognoz: erken uygun antibiyotikle iyi; süpürasyon/gecikme ve ağır formlarda kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> boyutu, genel durum 48-72 saatte; yanıt 5-7 günde.</li>
+<li>Yanıt: <span class="hl hl-term" data-term="ates">ateş</span> düşmesi, <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> gerilemesi; yanıtsızlıkta drenaj, kültür.</li>
+<li>Yatış: <span class="hl hl-term" data-term="pnomoni">pnömonik</span>/tifoidal form, <span class="hl hl-term" data-term="sepsis">sepsis</span>, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama, gebelik, bağışıklık baskılanması.</li>
+<li>Taburcu: <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tedavi, <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> takibi; bildirim, temas araştırması.</li>
+<li>Konsültasyon: enfeksiyon, gerekirse cerrahi, halk sağlığı.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; ağır form (<span class="hl hl-term" data-term="pnomoni">pnömonik</span>, tifoidal, <span class="hl hl-term" data-term="sepsis">sepsis</span>) yatış ve <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> destek; streptomisin <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 12 saatte bir veya <span class="hl hl-drug" data-drug="gentamisin">gentamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/kg/gün</span> <span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span> 10 gün; alternatif <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> veya <span class="hl hl-drug" data-drug="siprofloksasin">siprofloksasin</span>.</li>
+<li>Yatış: <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%92</span>/<span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>, <span class="hl hl-term" data-term="pnomoni">pnömoni</span>/<span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>, tifoidal seyir, <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span> veya <span class="hl hl-crit" data-term="laktat yuksekligi">laktat ≥2</span>, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama, ciddi <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, immünsüprese/gebe, <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> süpürasyonu.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-crit" data-term="septik sok">septik şok</span>, <span class="hl hl-crit">solunum yetmezliği</span>, <span class="hl hl-crit">bilinç bozukluğu</span>, <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="ates">ateş</span> &lt;38°C, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%92, <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> gerilemesi 5–7 günde, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> düşüşü; 48–72 saatte değerlendirme, yanıtsızlıkta drenaj/kültür.</li>
+<li>Güvenlik: kültür/örnek gönderirken laboratuvara önceden bildirilir; halk sağlığına bildirim yapılır.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: <span class="hl hl-term" data-term="ates">ateşsiz</span>, vital stabil, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alabilen, <span class="hl hl-term" data-term="pnomoni">pnömoni</span>/<span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span> yok, <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> kontrol altında, komorbiditeler stabil.</li>
+<li>Reçete: <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> 14–21 gün veya <span class="hl hl-drug" data-drug="siprofloksasin">siprofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> 14 gün (yaş, gebelik, İH önerisine göre); analjezik/antipiretik, sıvı.</li>
+<li>Kontrol: 48–72 saatte ve 1–2 haftada; <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> boyutu; 1. ayda seroloji kontrolü.</li>
+<li>Uyarılar: <span class="hl hl-term" data-term="ates">ateş</span> sürerse, nefes darlığı, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> artışı/<span class="hl hl-term" data-term="fluktuasyon">fluktuasyon</span>, <span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span> → acil başvuru.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-lyme.html"><small>← Önceki</small><span>Lyme Hastalığı</span></a><a class="pg next" href="h-bruselloz.html"><small>Sonraki →</small><span>Bruselloz</span></a></nav>
+  <p class="back-cat"><a href="kat-enfeksiyon.html">← Enfeksiyon Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

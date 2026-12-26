@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Çevresel Aciller • Acil Hekimliği</title>
+<meta name="description" content="Hipotermi, sıcak çarpması, boğulma, dalış ve yükseklik acilleri." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="category-page" style="--accent:#15803d">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><span>Çevresel Aciller</span></nav>
+  <header class="cat-head" style="--cat:#15803d">
+    <span class="cat-ico big" aria-hidden="true">🌡️</span>
+    <div>
+      <h1>Çevresel Aciller</h1>
+      <p>Hipotermi, sıcak çarpması, boğulma, dalış ve yükseklik acilleri.</p>
+      <small>9 hastalık</small>
+    </div>
+  </header>
+  <div class="dis-grid"><a class="dis-card" href="h-hipotermi.html">
+      <span class="dis-top"><span class="urgent urgent-red">KIRMIZI</span><span class="dis-aka">Vücut sıcaklığı &lt;35°C; kazara hipotermi; soğuk çarpması</span></span>
+      <span class="dis-name">Hipotermi</span>
+      <span class="dis-flag">Titreme kaybı, bilinç değişikliği, bradikardi/aritmi ve &lt;28°C: ısıtılana kadar ölü sayma, nazik hareket, KPR + aktif iç ısıtma.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-donma.html">
+      <span class="dis-top"><span class="urgent urgent-yellow">SARI</span><span class="dis-aka">Frostbite; soğuk ısırığı; lokal doku donması</span></span>
+      <span class="dis-name">Donma</span>
+      <span class="dis-flag">Donmuş dokuya ovalama, alkol, kar veya doğrudan sıcak uygulama yapma; 37–39°C su banyosuyla hızlı yeniden ısıt ve erken amputasyondan kaçın.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-sicak_carpmasi.html">
+      <span class="dis-top"><span class="urgent urgent-red">KIRMIZI</span><span class="dis-aka">Heat stroke; hipertermik acil; klasik/egzersiz kaynaklı sıcak çarpması</span></span>
+      <span class="dis-name">Sıcak Çarpması</span>
+      <span class="dis-flag">Merkezî sıcaklık &gt;40°C + SSS bozukluğu (konfüzyon/ataksi/nöbet/koma) = sıcak çarpması; 30 dakika içinde &lt;39°C'ye soğut, antipiretik işe yaramaz.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-sicak_bitkinligi.html">
+      <span class="dis-top"><span class="urgent urgent-yellow">SARI</span><span class="dis-aka">Heat exhaustion; ısı bitkinliği</span></span>
+      <span class="dis-name">Sıcak Bitkinliği</span>
+      <span class="dis-flag">Merkezî sıcaklık &lt;40°C ve SSS normal olmalı; bilinç bulanıklığı, nöbet veya &gt;40°C varsa sıcak çarpması kabul et.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-bogulma.html">
+      <span class="dis-top"><span class="urgent urgent-red">KIRMIZI</span><span class="dis-aka">Drowning; suda boğulma; submersion</span></span>
+      <span class="dis-name">Boğulma</span>
+      <span class="dis-flag">Boğulma hipoksik arreste yol açar: önce ventilasyon/O2, KPR'de ventilasyonu aksatma; başlangıçta iyi görünen hasta da en az 4–6 saat izlenir.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-dekompresyon_hastaligi.html">
+      <span class="dis-top"><span class="urgent urgent-red">KIRMIZI</span><span class="dis-aka">DCS; vurgun; dekompresyon sendromu; arteriyel gaz embolisi (AGE)</span></span>
+      <span class="dis-name">Dekompresyon Hastalığı</span>
+      <span class="dis-flag">Dalış sonrası ani bilinç değişikliği, nöbet veya fokal defisit = arteriyel gaz embolisi; %100 O2 + acil hiperbarik merkez, uçak yolculuğu yok.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-akut_dag_hastaligi.html">
+      <span class="dis-top"><span class="urgent urgent-yellow">SARI</span><span class="dis-aka">AMS; acute mountain sickness; yükseklik hastalığı</span></span>
+      <span class="dis-name">Akut Dağ Hastalığı (AMS)</span>
+      <span class="dis-flag">Baş ağrısına ataksi, konfüzyon veya bilinç değişikliği eklenirse HACE'dir; iniş, O2 ve deksametazon geciktirilmez.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-yuksek_irtifa_odemi.html">
+      <span class="dis-top"><span class="urgent urgent-red">KIRMIZI</span><span class="dis-aka">HACE; high altitude cerebral edema; yüksek irtifa beyin ödemi</span></span>
+      <span class="dis-name">Yüksek İrtifa Serebral Ödemi (HACE)</span>
+      <span class="dis-flag">Yüksek irtifada ataksi, konfüzyon veya bilinç bozukluğu HACE'dir; ölüme yol açar, ilk tedavi acil iniş + O2 + deksametazon.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-yuksek_irtifa_pulmoner_odemi.html">
+      <span class="dis-top"><span class="urgent urgent-red">KIRMIZI</span><span class="dis-aka">HAPE; high altitude pulmonary edema; yüksek irtifa akciğer ödemi</span></span>
+      <span class="dis-name">Yüksek İrtifa Pulmoner Ödemi (HAPE)</span>
+      <span class="dis-flag">Yüksek irtifada dinlenmede dispne, pembe/köpüklü balgam ve hipoksemi HAPE'dir; hızlı iniş + O2 + nifedipin hayat kurtarır.</span>
+      <span class="dis-go">Aç →</span>
+    </a></div>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

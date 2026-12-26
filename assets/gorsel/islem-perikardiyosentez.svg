@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 410" role="img" aria-label="Perikardiyosentez şeması">
+<title>Perikardiyosentez (subksifoid yaklaşım)</title>
+<rect x="0" y="0" width="900" height="410" fill="#ffffff"/>
+<text x="18" y="28" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Perikardiyosentez — subksifoid yaklaşım</text>
+<text x="18" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#64748b">Kardiyak tamponad şüphesinde acil; ideal koşullarda ultrason eşliğinde yapılır.</text>
+<g transform="translate(90,70)">
+  <g transform="translate(0,0)" >
+    <path d="M72.80000000000001 8 C31.2 20, 20.8 70, 36.400000000000006 150 L46.8 250 L213.2 250 L223.6 150 C239.20000000000002 70, 228.8 20, 187.2 8 C156 0, 104 0, 72.80000000000001 8 Z" fill="#f8fafc" stroke="#475569" stroke-width="2"/>
+    <path d="M98.8 40 C124.8 34, 135.20000000000002 34, 161.2 40" fill="none" stroke="#94a3b8" stroke-width="2"/>
+    <line x1="130" y1="10" x2="130" y2="180" stroke="#cbd5e1" stroke-width="1" stroke-dasharray="4 4"/>
+  </g>
+  <line x1="130" y1="195" x2="85" y2="238" stroke="#334155" stroke-width="3"/>
+  <circle cx="130" cy="195" r="6" fill="#f59e0b" stroke="#92400e"/>
+  <text x="120" y="230" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#92400e">ksifoid</text>
+  <line x1="136" y1="190" x2="192" y2="98" stroke="#b91c1c" stroke-width="2.4"/>
+  <path d="M188 106 L194 96 L197 108" fill="none" stroke="#b91c1c" stroke-width="2"/>
+  <circle cx="139" cy="185" r="5" fill="#fee2e2" stroke="#b91c1c" stroke-width="1.5"/>
+  <text x="205" y="98" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#7f1d1d">İğne yönü: sol omuza doğru</text>
+  <text x="205" y="112" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#7f1d1d">ksifoid altından 30–45° açı</text>
+  <text x="205" y="126" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#7f1d1d">(veya apikal US kılavuzlu)</text>
+</g>
+<g transform="translate(480,78)">
+  <text x="0" y="0" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#1e293b">1. Hasta supin, baş yükseltilmiş; monitör, O2, defibrilatör ve resüsitasyon ekibi hazır.</text><text x="0" y="22" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#1e293b">2. US ile en yakın sıvı penceresini ve güvenli giriş yolunu doğrula (ideal); septum/karaciğer damarlarından kaçın.</text><text x="0" y="44" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#1e293b">3. Subksifoid giriş: ksifoidin 0,5–1 cm altı, 30–45° açıyla sol omuz yönüne ilerle; negatif aspirasyon yapma.</text><text x="0" y="66" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#1e293b">4. İğne ucunu kalp zarı boşluğuna al, tel ve kateteri ilerlet; aspirasyonu yavaş sürdür, ani hipotansiyon/kardiyak aritmide dur.</text><text x="0" y="88" font-family="Segoe UI, Arial, sans-serif" font-size="11.2" fill="#1e293b">5. Alınan sıvıyı incelemeye gönder; hastayı kardiyoloji/KYB ve kesin drenaj planı için hazırla.</text>
+</g>
+</svg>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Akut Böbrek Hasarı (AKI) • Acil Hekimliği</title>
+<meta name="description" content="Akut Böbrek Hasarı (AKI): tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#0e7490">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-renal.html">Renal ve Ürolojik Aciller</a><span>/</span><span>Akut Böbrek Hasarı (AKI)</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-renal.html" style="--cat:#0e7490"><span>💧</span>Renal ve Ürolojik Aciller</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Akut Böbrek Hasarı (AKI)</h1>
+      <p class="d-aka">AKI; akut böbrek yetmezliği; akut renal hasar</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">Hiperkalemiye</span> eşlik eden <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliği, refrakter <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span>, <span class="hl hl-term" data-term="anuri">anüri</span> veya <span class="hl hl-term" data-term="uremi">üremik</span> ensefalopatide acil diyaliz; <span class="hl hl-term" data-term="anuri">anüri</span> + <span class="hl hl-term" data-term="ates">ateş</span> + hidronefrozda acil drenaj.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Saatler-günler içinde <span class="hl hl-term" data-term="gfr" data-abbr="GFR = Glomerular Filtration Rate (glomerüler filtrasyon hızı)">GFR</span>&#39;nin ani düşüşü; prerenal, renal veya postrenal nedenlidir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Sıklıkla asemptomatik <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> artışı; <span class="hl hl-term" data-term="oliguri">oligüri</span>/anksüri, <span class="hl hl-term" data-term="halsizlik">halsizlik</span>, <span class="hl hl-term" data-term="bulanti">bulantı</span>.</li>
+<li>Ağır: <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemik</span> aritmi, <span class="hl hl-term" data-term="uremi">üremik</span> <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>.</li>
+<li>Nedene göre <span class="hl hl-term" data-term="ates">ateş</span>/<span class="hl hl-term" data-term="dokuntu">döküntü</span> (<span class="hl hl-term" data-term="ain" data-abbr="AIN = Anterior Interosseous Nerve (Ön İnterosöz Sinir)">AİN</span>), <span class="hl hl-term" data-term="hematuri">hematüri</span>/<span class="hl hl-term" data-term="odem">ödem</span> (glomerülonefrit), <span class="hl hl-term" data-term="idrar yapamama">idrar yapamama</span> (postrenal).</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Sıvı kaybı, <span class="hl hl-term" data-term="sepsis">sepsis</span>, <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span>.</li>
+<li><span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>, aminoglikozid, kontrast, ACEi/<span class="hl hl-term" data-term="arb" data-abbr="ARB = Angiotensin II Receptor Blocker (Anjiyotensin Blokörü; tüberkülozda asit dirençli basil)">ARB</span>; yeni ilaç.</li>
+<li>Taş, prostat semptomları, tek böbrek; <span class="hl hl-term" data-term="dokuntu">döküntü</span>, <span class="hl hl-term" data-term="ates">ateş</span>, eklem <span class="hl hl-term" data-term="agri">ağrısı</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Volüm: <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, kuru mukoza; veya <span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="jvp" data-abbr="JVP = Jugular Venous Pressure (boyun venası basıncı)">JVP</span> yüksekliği, rall.</li>
+<li>Palpe mesane, flank <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>.</li>
+<li>Kırmızı bayrak: <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span> <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;si (sivri T, geniş <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span>), <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>, <span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-term" data-term="anuri">anüri</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Prerenal: <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span> &gt;20, idrar <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &lt;20, FENa &lt;1%, sıvıya yanıt.</li>
+<li><span class="hl hl-term" data-term="atn" data-abbr="ATN = Acute Tubular Necrosis (Akut Tübüler Nekroz)">ATN</span>: FENa &gt;2%, granüler silendir, sıvıya yanıtsız.</li>
+<li>Postrenal: <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>&#39;de hidronefroz, <span class="hl hl-term" data-term="anuri">anüri</span>.</li>
+<li>Glomerülonefrit: <span class="hl hl-term" data-term="hematuri">hematüri</span>, eritrosit silendiri, <span class="hl hl-term" data-term="proteinuri">proteinüri</span>, <span class="hl hl-term" data-term="ht" data-abbr="HT = Hypertension (Hipertansiyon / Yüksek Kan Basıncı)">HT</span>.</li>
+<li><span class="hl hl-term" data-term="ain" data-abbr="AIN = Anterior Interosseous Nerve (Ön İnterosöz Sinir)">AİN</span>: <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="dokuntu">döküntü</span>, eozinofili, ilaç sonrası.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, kan gazı, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, idrar/mikroskopi, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, renal <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>.</li>
+<li>Beklenen: <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> ve <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> yüksek; prerenalde <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span> yüksek, <span class="hl hl-term" data-term="atn" data-abbr="ATN = Acute Tubular Necrosis (Akut Tübüler Nekroz)">ATN</span>&#39;de silendir/FENa yüksek, postrenalde hidronefroz.</li>
+<li>Şüphede <span class="hl hl-term" data-term="anca" data-abbr="ANCA = Antineutrophil Cytoplasmic Antibody (anti-nötrofil sitoplazmik antikor)">ANCA</span>, anti-<span class="hl hl-term" data-term="gbm" data-abbr="GBM = Glomerular Basement Membrane (glomerül bazal membranı)">GBM</span>, kompleman, <span class="hl hl-term" data-term="ana" data-abbr="ANA = Antinuclear Antibody (Antinükleer Antikor)">ANA</span>.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> ve <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>:</strong> 48 saatte <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> ≥0,3 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL artış veya 7 günde ≥1,5 kat yükselme <span class="hl hl-term" data-term="kdigo" data-abbr="KDIGO = Kidney Disease: Improving Global Outcomes (Böbrek Hastalığı Kılavuzu)">KDIGO</span> <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> tanısıdır; <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> &gt;20 prerenal, idrar <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &lt;20 ve FENa &lt;1% <span class="hl hl-term" data-term="dehidratasyon">dehidratasyonu</span> destekler, FENa &gt;2% <span class="hl hl-term" data-term="atn" data-abbr="ATN = Acute Tubular Necrosis (Akut Tübüler Nekroz)">ATN</span>&#39;ye yönlendirir.</li>
+<li><strong><span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> ve kan gazı:</strong> <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> &gt;5,5 mEq/L acil değerlendirme, &gt;6,5 veya <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de sivri T/geniş <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span>&#39;de <span class="hl hl-drug" data-drug="kalsiyum glukonat">kalsiyum glukonat</span>, <span class="hl hl-drug" data-drug="insulin">insülin</span>+glukoz, <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span> ve acil diyaliz endikasyonudur; <span class="hl hl-term" data-term="ph" data-abbr="pH = Potential of Hydrogen (asitlik-bazlık göstergesi)">pH</span> &lt;7,2 ve <span class="hl hl-term" data-term="anyon acigi">anyon açığı</span> artışı diyaliz değerlendirmesi gerektirir.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span> ve idrar:</strong> Eozinofili+<span class="hl hl-term" data-term="dokuntu">döküntü</span> <span class="hl hl-term" data-term="ain" data-abbr="AIN = Anterior Interosseous Nerve (Ön İnterosöz Sinir)">AİN</span>&#39;yi, eritrosit silendiri/<span class="hl hl-term" data-term="hematuri">hematüri</span> glomerülonefriti, piyüri İYE&#39;yi gösterir; idrar çıkışı &lt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span> ×6 saat <span class="hl hl-term" data-term="oliguri">oligüridir</span>.</li>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>:</strong> <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">Hiperkalemi</span> taramasıdır; <span class="hl hl-term" data-term="pr uzamasi" data-abbr="PR = P dalgası başından QRS başına kadar süre (&gt;200 ms uzamış)">PR uzaması</span>, sivri T ve <span class="hl hl-term" data-term="qrs genislemesi" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu; &gt;120 ms geniş)">QRS genişlemesi</span> acil müdahale eşiğidir.</li>
+<li><strong>Renal <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>:</strong> Hidronefroz postrenal obstrüksiyonu kanıtlar, <span class="hl hl-term" data-term="anuri">anüri</span>+<span class="hl hl-term" data-term="ates">ateşte</span> acil drenaj gerekir; normal <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> obstrüksiyonu dışlamaz.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-term" data-term="kdigo" data-abbr="KDIGO = Kidney Disease: Improving Global Outcomes (Böbrek Hastalığı Kılavuzu)">KDIGO</span>: 48 saatte <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> ≥0,3 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL artış, 7 günde ≥1,5 kat artış veya idrar çıkışı &lt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span> ×6 saat; evre 1-3.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliği olan <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span>, refrakter <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span>, <span class="hl hl-term" data-term="anuri">anüri</span>, <span class="hl hl-term" data-term="uremi">üremik</span> ensefalopati veya refrakter asidoz acil diyaliz gerektirir. <span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>/<span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat ≥4</span>, <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüklüğü</span> ve <span class="hl hl-term" data-term="ates">ateş</span> + hidronefroz acildir. Evre 1, normotansif, idrar çıkışı korunmuş, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> &lt;5,5, asidozsuz ve sıvıya yanıtlı hasta kararlıdır.</li>
+<li><strong>Kriter / evre ayrıntısı:</strong> <span class="hl hl-term" data-term="kdigo" data-abbr="KDIGO = Kidney Disease: Improving Global Outcomes (Böbrek Hastalığı Kılavuzu)">KDIGO</span> evre 1: <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> 1,5-1,9 kat veya ≥0,3 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL artış ya da idrar &lt;0,5 mL/kg/sa ×6-12 sa; evre 2: 2,0-2,9 kat veya &lt;0,5 ×12 sa; evre 3: ≥3 kat, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> ≥4,0, <span class="hl hl-term" data-term="rrt" data-abbr="RRT = Renal Replacement Therapy (Böbrek Replasman Tedavisi; diyaliz)">RRT</span>, &lt;0,3 ×24 sa veya <span class="hl hl-term" data-term="anuri">anüri</span> ×12 sa. Bazal <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> yoksa <span class="hl hl-term" data-term="mdrd" data-abbr="MDRD = Modification of Diet in Renal Disease (böbrek hastalığında diyet modifikasyonu; eGFR formülü)">MDRD</span>. FENa &lt;1% prerenal lehine ama <span class="hl hl-drug" data-drug="diuretik">diüretik</span>/ACEi/<span class="hl hl-term" data-term="arb" data-abbr="ARB = Angiotensin II Receptor Blocker (Anjiyotensin Blokörü; tüberkülozda asit dirençli basil)">ARB</span>&#39;de yanıltır; FEÜre güvenilir; <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> hidronefrozu gösterir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> <span class="hl hl-term" data-term="atn" data-abbr="ATN = Acute Tubular Necrosis (Akut Tübüler Nekroz)">ATN</span> lehine granüler silendir, FENa &gt;2% ve sıvıya yanıtsızlık vardır. Konjesif <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliğinde</span> sıvı yüklemek zararlıdır; <span class="hl hl-term" data-term="jvp" data-abbr="JVP = Jugular Venous Pressure (boyun venası basıncı)">JVP</span>, rall, <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span> bak. Kasta <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> yalancı yüksektir; kontrast nefropatisi 48-72 saatte gelir. <span class="hl hl-term" data-term="ain" data-abbr="AIN = Anterior Interosseous Nerve (Ön İnterosöz Sinir)">AİN</span>&#39;de <span class="hl hl-term" data-term="ates">ateş</span>-<span class="hl hl-term" data-term="dokuntu">döküntü</span>-eozinofili her zaman yoktur. <span class="hl hl-term" data-term="hepa" data-abbr="HEPA = High-Efficiency Particulate Air (Yüksek Etkili Partikül Hava Filtresi)">Hepatorenalde</span> ACEi kes, <span class="hl hl-drug" data-drug="albumin">albumin</span> düşün; tek böbrekte obstrüksiyon <span class="hl hl-term" data-term="anuri">anüriyle</span> gelir.</li>
+<li><strong>Tedavi ayrıntıları:</strong> <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliğinde önce <span class="hl hl-drug" data-drug="kalsiyum glukonat">kalsiyum glukonat</span> %10 <span class="hl hl-dose" data-abbr="mL = mililitre">10-20 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; ardından <span class="hl hl-drug" data-drug="insulin">insülin</span> <span class="hl hl-dose">10 Ü</span> + %25 glukoz <span class="hl hl-dose" data-abbr="mL = mililitre">100 mL</span>, <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span> <span class="hl hl-route" data-abbr="Nebül = nebülizatörle (solukla birlikte) verme">nebül</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> bağlayıcı. Kalsiyum <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;yi düzeltir, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>&#39;yi düşürmez. Nefrotoksikleri (<span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>, ACEi/<span class="hl hl-term" data-term="arb" data-abbr="ARB = Angiotensin II Receptor Blocker (Anjiyotensin Blokörü; tüberkülozda asit dirençli basil)">ARB</span>, <span class="hl hl-drug" data-drug="diuretik">diüretik</span>) kes; <span class="hl hl-drug" data-drug="metformin">metformin</span>, <span class="hl hl-drug" data-drug="gabapentin">gabapentin</span>, <span class="hl hl-drug" data-drug="dabigatran">dabigatran</span>/<span class="hl hl-term" data-term="doac" data-abbr="DOAC = Direct Oral Anticoagulant (Doğrudan Oral Antikoagülan)">DOAC</span> dozunu ayarla. <span class="hl hl-dose" data-abbr="mL = mililitre">500 mL</span> kristalloid sonrası yanıtı değerlendir; konjesyonda kısıtla. Postrenalde kateter, taş/hidronefrozda stent veya nefrostomi; <span class="hl hl-term" data-term="ates">ateş</span> + obstrüksiyon acildir.</li>
+<li><strong>Özel durumlar:</strong> Gebede prerenal, piyelonefrit ve <span class="hl hl-term" data-term="preeklampsi">preeklampsi</span> önceliklidir; ilaçları obstetrisle seç. Yaşlıda <span class="hl hl-term" data-term="oliguri">oligüri</span> az sıvı alımına bağlı olabilir. <span class="hl hl-term" data-term="hepa" data-abbr="HEPA = High-Efficiency Particulate Air (Yüksek Etkili Partikül Hava Filtresi)">Hepatorenalde</span> <span class="hl hl-drug" data-drug="albumin">albumin</span> ve <span class="hl hl-drug" data-drug="terlipressin">terlipressin</span> İH kararıyla kullanılır. Dirençli asidozda bikarbonat destek amaçlıdır; yanıt yoksa <span class="hl hl-term" data-term="rrt" data-abbr="RRT = Renal Replacement Therapy (Böbrek Replasman Tedavisi; diyaliz)">RRT</span> gerekir.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>, idrar çıkışı ve kilo 24 saatte bir (ağırda sık), <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve asidoz izlenir. Yanıt 24-48 saatte idrar &gt;0,5 mL/kg/sa ve <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> düşüşüdür. <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> artışı, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliği, <span class="hl hl-term" data-term="oliguri">oligüri</span>-<span class="hl hl-term" data-term="anuri">anüri</span>, <span class="hl hl-term" data-term="dispne">dispne</span> veya <span class="hl hl-crit" data-term="bilinc bulanikligi">bilinç bulanıklığı</span> kötüleşmedir; evre 2-3, refrakter <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span> veya obstrüksiyonda yatır. Taburcuda 48-72 saatte <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>/<span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> kontrolü planlanır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; monitör, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>; <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span>, <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span> ve <span class="hl hl-crit" data-term="sok">şok</span> öncelikli değerlendirilir.</li>
+<li>Hipovolemi varsa <span class="hl hl-dose" data-abbr="mL = mililitre">250–500 mL</span> kristalloid boluslarını <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ve konjesyona göre yinele; <span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="jvp" data-abbr="JVP = Jugular Venous Pressure (boyun venası basıncı)">JVP</span> yüksekliği veya rall varsa sıvıyı kıs, loop <span class="hl hl-drug" data-drug="diuretik">diüretik</span> düşün.</li>
+<li>Nefrotoksikleri kes (<span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>, aminoglikozid, kontrast, ACEi/<span class="hl hl-term" data-term="arb" data-abbr="ARB = Angiotensin II Receptor Blocker (Anjiyotensin Blokörü; tüberkülozda asit dirençli basil)">ARB</span>), ilaç dozlarını böbrek fonksiyonuna göre ayarla.</li>
+<li><span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">Hiperkalemi</span>: <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliğinde %10 <span class="hl hl-drug" data-drug="kalsiyum glukonat">kalsiyum glukonat</span> <span class="hl hl-dose" data-abbr="mL = mililitre">10–20 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yavaş; <span class="hl hl-drug" data-drug="insulin">insülin</span> <span class="hl hl-dose">10 U</span> + %50 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> 25 g <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">10–20 mg</span> <span class="hl hl-route" data-abbr="Nebül = nebülizatörle (solukla birlikte) verme">nebül</span>; <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> bağlayıcı <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span>. Refrakter veya <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliğinde acil diyaliz çağır.</li>
+<li>Postrenal obstrüksiyonda steril mesane kateteri; üst üriner obstrüksiyonda üroloji ile stent/nefrostomi. <span class="hl hl-term" data-term="ates">Ateş</span> + hidronefrozda acil drenaj.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, idrar çıkışı (&gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>), <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, asidoz ve <span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span> ≥65. <span class="hl hl-crit">K &gt;6,5</span>/<span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliği, <span class="hl hl-term" data-term="anuri">anüri</span>, refrakter asidoz/<span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;8</span> veya <span class="hl hl-term" data-term="uremi">üremik</span> ensefalopatide acil diyaliz/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Sevk/taburcu: evre 2–3, <span class="hl hl-term" data-term="oliguri">oligüri</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> &gt;5,5–6, <span class="hl hl-term" data-term="hco3" data-abbr="HCO3 = Bicarbonate (bikarbonat)">HCO3</span> &lt;18 veya obstrüksiyonda yatış; evre 1, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> düşüyor, oral alım iyiyse 48–72 saatte kontrolle taburcu.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span> ve izlem:</strong> Monitör tak, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> ihtiyaca göre ver; <span class="hl hl-term" data-term="hipotansiyon">hipotansiyonda</span> periferik damar yolu açıp <span class="hl hl-dose" data-abbr="mL = mililitre">250-500 mL</span> kristalloid boluslarını <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ve konjesyon bulgularına göre yinele. Volüm yüklenmesinde (<span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="jvp" data-abbr="JVP = Jugular Venous Pressure (boyun venası basıncı)">JVP</span> yüksekliği, rall) sıvıyı kıs; idrar/diyaliz gereksinimini değerlendir.</li>
+<li><strong>Nefrotoksikler:</strong> <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>, aminoglikozid, kontrast, ACEi/<span class="hl hl-term" data-term="arb" data-abbr="ARB = Angiotensin II Receptor Blocker (Anjiyotensin Blokörü; tüberkülozda asit dirençli basil)">ARB</span>&#39;u kes; böbrek yetersizliğine göre ilaç dozlarını düzenle.</li>
+<li><strong><span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">Hiperkalemi</span>:</strong> <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve sürekli kardiyak monitörle; <span class="hl hl-drug" data-drug="kalsiyum glukonat">kalsiyum glukonat</span> %10&#39;u <span class="hl hl-dose" data-abbr="mL = mililitre">10-20 mL</span> 2-5 dk&#39;da yavaş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> it (<span class="hl hl-term" data-term="kardiyak arrest" data-abbr="Arrest = Kardiyak arrest (kalbin durması)">kardiyak arrestte</span> daha hızlı). Ardından <span class="hl hl-dose" data-abbr="ünite = ilacın etki birimi (IU)">10 ünite</span> regüler <span class="hl hl-drug" data-drug="insulin">insülin</span> + 25 g glukoz (%50 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> <span class="hl hl-dose" data-abbr="mL = mililitre">50 mL</span>) <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemiyi</span> 1-2 saatlik aralarla glukozla izle. <span class="hl hl-drug" data-drug="salbutamol">Salbutamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">10-20 mg</span> <span class="hl hl-route" data-abbr="Nebül = nebülizatörle (solukla birlikte) verme">nebül</span> 10 dk maskeyle; <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> bağlayıcıyı 1-2 yemek kaşığı suyla <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> al. Etkiler geçici, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliğinde acil diyaliz çağır.</li>
+<li><strong>Postrenal drenaj:</strong> <span class="hl hl-term" data-term="ates">Ateş</span>/obstrüksiyonda asepsiyle üretral kateter tak, çıkış yoksa suprapubik/nefrostomi ile üroloji drenajı.</li>
+<li><strong>Acil diyaliz:</strong> Geçici damar yolu/femoral kateter <span class="hl hl-term" data-term="ac" data-abbr="AC = Alternating Current (Alternatif akım); AC grafi = Akciğer grafisi (Chest X-ray)">aç</span>; stabil hemodinamiyle diyaliz başlat, arreste kadar monitörde izle.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">Hiperkalemi</span>/aritmi, asidoz, <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span>, <span class="hl hl-term" data-term="uremi">üremik</span> ensefalopati, kanama, <span class="hl hl-term" data-term="sepsis">sepsis</span>; <span class="hl hl-term" data-term="kronik bobrek hastaligi">kronik böbrek hastalığı</span>.</li>
+<li>Prognoz: prerenal/obstrüktif düzelme iyi; <span class="hl hl-term" data-term="atn" data-abbr="ATN = Acute Tubular Necrosis (Akut Tübüler Nekroz)">ATN</span>&#39;de mortalite etyoloji ve evreye bağlı.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, idrar çıkışı ve kilo 24 saatte bir; <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, asidoz.</li>
+<li>Yanıt: idrar &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> düşüşü 24-48 saatte.</li>
+<li>Yatış: evre 2-3, <span class="hl hl-term" data-term="oliguri">oligüri</span>/anksüri, refrakter <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span>, asidoz, <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span>, obstrüksiyon.</li>
+<li>Taburcu: evre 1, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> düşüyor, sıvı/ilaç düzenlenmiş; 48-72 saatte kontrol.</li>
+<li>Konsültasyon: nefroloji, üroloji (drenaj); <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde/serviste: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; hipovolemi varsa izotonik kristalloid, konjesyon varsa sıvı kısıtlaması + loop <span class="hl hl-drug" data-drug="diuretik">diüretik</span>; <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>, aminoglikozid, ACEi/<span class="hl hl-term" data-term="arb" data-abbr="ARB = Angiotensin II Receptor Blocker (Anjiyotensin Blokörü; tüberkülozda asit dirençli basil)">ARB</span> ve kontrastı kes, renal doz ayarı yap.</li>
+<li>Yatış: <span class="hl hl-term" data-term="kdigo" data-abbr="KDIGO = Kidney Disease: Improving Global Outcomes (Böbrek Hastalığı Kılavuzu)">KDIGO</span> evre 2–3 (<span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> 2–3 kat veya ≥4 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL), idrar çıkışı &lt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span> &gt;6–12 saat/<span class="hl hl-term" data-term="oliguri">oligüri</span>-<span class="hl hl-term" data-term="anuri">anüri</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> &gt;5,5–6 mEq/L, <span class="hl hl-term" data-term="hco3" data-abbr="HCO3 = Bicarbonate (bikarbonat)">HCO3</span> &lt;18, refrakter <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span>, <span class="hl hl-term" data-term="uremi">üremik</span> ensefalopati/perikardit, obstrüksiyon veya <span class="hl hl-term" data-term="ates">ateşli</span> hidronefroz → servis; diyaliz gerektiren veya hemodinamik instabil hasta → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span> ≥65–70 mmHg, idrar çıkışı &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> &lt;5,5, <span class="hl hl-term" data-term="hco3" data-abbr="HCO3 = Bicarbonate (bikarbonat)">HCO3</span> &gt;18–20, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> 24–48 saatte düşüş, sıvı dengesi; <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>/<span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>/gaz 12–24 saatte bir.</li>
+<li>Kritik değerler: <span class="hl hl-crit">K &gt;6,5</span> veya <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliği (sivri T, <span class="hl hl-term" data-term="qrs genislemesi" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu; &gt;120 ms geniş)">QRS genişlemesi</span>, <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span>), <span class="hl hl-term" data-term="anuri">anüri</span>, refrakter asidoz/<span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;8</span> → acil diyaliz ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-crit" data-term="sok">şok</span>, invaziv ventilasyon, sürekli renal replasman; nefroloji 24 saat içinde, obstrüksiyonda üroloji acil.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: evre 1, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> son 24 saatte düşüyor, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> &lt;5,5, idrar çıkışı &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>, oral alım ve vitaller stabil, nefrotoksik maruziyet yok.</li>
+<li>Reçete: altta yatan nedenin tedavisi; nefrotoksik ilaçlar kesilir, renal doz ayarlı ilaç listesi verilir; <span class="hl hl-term" data-term="odem">ödem</span> varsa <span class="hl hl-drug" data-drug="diuretik">diüretik</span> düzenlenir; özel reçete gerekmez.</li>
+<li>Kontrol: 48–72 saatte <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>, idrar çıkışı ve kilo; nefroloji polikliniği 1–2 hafta içinde.</li>
+<li>Uyarılar: idrar çıkışında azalma, kilo artışı/<span class="hl hl-term" data-term="odem">ödem</span>, nefes darlığı, <span class="hl hl-term" data-term="bulanti">bulantı</span>-<span class="hl hl-term" data-term="kusma">kusma</span>, kas güçsüzlüğü/<span class="hl hl-term" data-term="carpinti">çarpıntı</span> → acil başvuru; diyaliz ihtiyacı gelişirse yatış.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="kat-renal.html"><small>← Kategori</small><span>Renal ve Ürolojik Aciller</span></a><a class="pg next" href="h-akut_pyelonefrit.html"><small>Sonraki →</small><span>Akut Pyelonefrit</span></a></nav>
+  <p class="back-cat"><a href="kat-renal.html">← Renal ve Ürolojik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hiponatremi • Acil Hekimliği</title>
+<meta name="description" content="Hiponatremi: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#0f766e">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-endokrin.html">Endokrin ve Metabolik Aciller</a><span>/</span><span>Hiponatremi</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-endokrin.html" style="--cat:#0f766e"><span>🧬</span>Endokrin ve Metabolik Aciller</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Hiponatremi</h1>
+      <p class="d-aka">Sodyum düşüklüğü; hiponatremi</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-crit" data-term="nobet">Nöbet</span>, <span class="hl hl-crit" data-term="koma">koma</span> veya <span class="hl hl-crit">solunum yetmezliği</span>/ hızla kötüleşen <span class="hl hl-term" data-term="bilinc">bilinç</span>: %3 NaCl hemen; düzeltme hızı 24 saatte ≤8–10 mEq/L, aşırı düzeltme osmotik demiyelinizasyon yapar.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Serum sodyumunun &lt;135 mEq/L olması; hafif 130–134, orta 125–129, ciddi &lt;125. Beyin <span class="hl hl-term" data-term="odem">ödemiyle</span> ilişkili semptomlar acili belirler.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Hafif/ kronik: <span class="hl hl-term" data-term="bulanti">bulantı</span>, <span class="hl hl-term" data-term="halsizlik">halsizlik</span>, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, dikkat azalması.</li>
+<li>Orta/ ciddi: <span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="koma">koma</span>, <span class="hl hl-crit">solunum yetmezliği</span>.</li>
+<li>Akut (&lt;48 saat) veya ciddi semptomlar hızlı müdahale gerektirir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Sıvı kaybı/ alımı: aşırı su, <span class="hl hl-term" data-term="kusma">kusma</span>/ <span class="hl hl-term" data-term="ishal">ishal</span>, <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span>, siroz, <span class="hl hl-term" data-term="siadh" data-abbr="SIADH = Syndrome of Inappropriate Antidiuretic Hormone (Uygunsuz Antidiüretik Hormon Sendromu)">SIADH</span>, adrenal yetmezlik, hipotiroidi.</li>
+<li>Başlangıç, <span class="hl hl-crit" data-term="nobet">nöbet</span>/ <span class="hl hl-crit">bilinç değişikliği</span>, ilaçlar (<span class="hl hl-term" data-term="ssri" data-abbr="SSRI = Selective Serotonin Reuptake Inhibitor (Seçici Serotonin Geri Alım İnhibitörü)">SSRI</span>, <span class="hl hl-drug" data-drug="karbamazepin">karbamazepin</span>, tiazid), alkol, idrar çıkışı.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="bilinc">Bilinç</span> düzeyi, <span class="hl hl-term" data-term="oryantasyon">oryantasyon</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>.</li>
+<li>Volüm: hipovolemi (<span class="hl hl-term" data-term="turgor">turgor</span> azalması, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="ortostaz">ortostaz</span>), hipervolemi (<span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="asit">asit</span>, <span class="hl hl-term" data-term="jvb" data-abbr="JVB = Juguler Venöz Basınç (Juguler venöz dolgunluk; boyun veni dolgunluğu)">JVB</span>), övolemi (<span class="hl hl-term" data-term="siadh" data-abbr="SIADH = Syndrome of Inappropriate Antidiuretic Hormone (Uygunsuz Antidiüretik Hormon Sendromu)">SIADH</span>).</li>
+<li><span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span> (adrenal), <span class="hl hl-term" data-term="bradikardi">bradikardi</span> (hipotiroidi), hiperpigmentasyon.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Hipovolemik: <span class="hl hl-term" data-term="gis" data-abbr="GIS = Gastrointestinal System (Gastrointestinal Sistem / Sindirim Sistemi)">GIS</span> kaybı/ <span class="hl hl-drug" data-drug="diuretik">diüretik</span>; idrar <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &lt;20 veya &gt;20.</li>
+<li>Hipervolemik: <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span>, siroz, nefrotik sendrom; idrar <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &lt;20.</li>
+<li>Övolemik: <span class="hl hl-term" data-term="siadh" data-abbr="SIADH = Syndrome of Inappropriate Antidiuretic Hormone (Uygunsuz Antidiüretik Hormon Sendromu)">SIADH</span> (idrar <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &gt;20, idrar ozm &gt;100, ürik <span class="hl hl-term" data-term="asit">asit</span> düşük), hipotiroidi.</li>
+<li>Psödohiponatremi: <span class="hl hl-term" data-term="hiperglisemi" data-abbr="Glukoz = kan şekeri; hiperglisemi = yüksek kan şekeri">hiperglisemi</span>/ <span class="hl hl-drug" data-drug="mannitol">mannitol</span>/ lipid.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: serum <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, glukoz, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, elektrolit, serum/ idrar ozmolalitesi, idrar <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, kortizol, ürik <span class="hl hl-term" data-term="asit">asit</span>.</li>
+<li>Beklenen: hipovolemide <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/ <span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span> yüksek, idrar <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> düşük; <span class="hl hl-term" data-term="siadh" data-abbr="SIADH = Syndrome of Inappropriate Antidiuretic Hormone (Uygunsuz Antidiüretik Hormon Sendromu)">SIADH</span>&#39;de idrar <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &gt;20, ozmolalite yüksek, ürik <span class="hl hl-term" data-term="asit">asit</span> düşük.</li>
+<li><span class="hl hl-crit" data-term="nobet">Nöbet</span> varsa tedavi tetkik bekletmez.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Serum <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>:</strong> 130–134 hafif, 125–129 orta, &lt;125 ciddi. <span class="hl hl-crit" data-term="nobet">Nöbet</span>, <span class="hl hl-crit" data-term="koma">koma</span> veya solunum yetmezliğinde %3 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">100–150 mL</span> 10–20 dk; ilk 1–2 saatte hedef 4–6 mEq/L artış.</li>
+<li><strong>Glukoz:</strong> <span class="hl hl-term" data-term="hiperglisemi" data-abbr="Glukoz = kan şekeri; hiperglisemi = yüksek kan şekeri">Hiperglisemide</span> psödohiponatremi; her 100 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL glukoz artışı <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>&#39;yı ~1.6 mEq/L düşürür, düzeltilmiş <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> hesaplanır.</li>
+<li><strong>Serum/idrar ozmolalitesi, idrar <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, ürik <span class="hl hl-term" data-term="asit">asit</span>:</strong> İdrar ozm &lt;100 aşırı su; idrar <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &lt;20 hipovolemik veya hipervolemik (<span class="hl hl-term" data-term="kky" data-abbr="KKY = Konjestif Kalp Yetmezliği (kalbin pompalama yetersizliği; CHF)">KKY</span>/siroz); &gt;20 övolemik → <span class="hl hl-term" data-term="siadh" data-abbr="SIADH = Syndrome of Inappropriate Antidiuretic Hormone (Uygunsuz Antidiüretik Hormon Sendromu)">SIADH</span> (idrar ozm &gt;100, ürik <span class="hl hl-term" data-term="asit">asit</span> düşük). Hipovolemide <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span> yüksek.</li>
+<li><strong><span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, kortizol:</strong> Hipotiroidi ve adrenal yetmezlik dışlanır; <span class="hl hl-term" data-term="adrenal kriz">adrenal krizde</span> önce <span class="hl hl-drug" data-drug="hidrokortizon">hidrokortizon</span> verilir.</li>
+<li><strong>Düzeltme hızı:</strong> 24 saatte ≤8–10 mEq/L (48 saatte ≤18). Aşırı yükselmede <span class="hl hl-drug" data-drug="desmopressin">desmopressin</span> + %5 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span>; alkolik/malnütr hastada <span class="hl hl-term" data-term="ods" data-abbr="ODS = Osmotic Demyelination Syndrome (Ozmotik Demiyelinizasyon Sendromu)">ODS</span> riski yüksek.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Serum <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &lt;135 mEq/L. Şiddet: hafif 130–134, orta 125–129, ciddi &lt;125. Semptomatik <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> acildir; idrar <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>/ ozmolalite etiyolojiyi belirler.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> <span class="hl hl-crit" data-term="nobet">Nöbet</span>, <span class="hl hl-crit" data-term="koma">koma</span>, <span class="hl hl-crit">solunum yetmezliği</span> veya derin <span class="hl hl-term" data-term="letarji">letarji</span> ciddi semptomatik <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremidir</span>; %3 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">100–150 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 10–20 dakikada hemen verilir, ilk 1–2 saatte <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> 4–6 mEq/L yükseltilir. <span class="hl hl-term" data-term="bas agrisi">Baş ağrısı</span>, <span class="hl hl-term" data-term="bulanti">bulantı</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span> veya <span class="hl hl-term" data-term="ataksi">ataksi</span> orta semptomlardır. Düzeltme 24 saatte ≤8–10, 48 saatte ≤18 mEq/L&#39;dir; aşılması <span class="hl hl-term" data-term="ods" data-abbr="ODS = Osmotic Demyelination Syndrome (Ozmotik Demiyelinizasyon Sendromu)">ODS</span> riski taşır.</li>
+<li><strong>Kriter / etiyoloji:</strong> <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &lt;135 mEq/L&#39;dir; hafif 130–134, orta 125–129, ciddi &lt;125. Psödohiponatremi (<span class="hl hl-term" data-term="hiperglisemi" data-abbr="Glukoz = kan şekeri; hiperglisemi = yüksek kan şekeri">hiperglisemi</span>, <span class="hl hl-drug" data-drug="mannitol">mannitol</span>, lipid/protein) dışlanır; düzeltilmiş <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> = ölçülen <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> + 1.6 × [(glukoz − 100)/100]. Serum ozmolalitesi &lt;275 mOsm/kg <span class="hl hl-term" data-term="hipotoni">hipotonik</span> <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremidir</span>. İdrar ozmolalitesi &gt;100 <span class="hl hl-term" data-term="adh" data-abbr="ADH = Antidiuretic Hormone (antidiüretik hormon; vazopressin)">ADH</span> etkisini, &lt;100 düşük solüt/polidipsiyi düşündürür. Hipovolemikte idrar <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &lt;20 ekstrarenal, &gt;20 renal kayıptır; övolemik <span class="hl hl-term" data-term="siadh" data-abbr="SIADH = Syndrome of Inappropriate Antidiuretic Hormone (Uygunsuz Antidiüretik Hormon Sendromu)">SIADH</span>&#39;de idrar <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &gt;20 ve ürik <span class="hl hl-term" data-term="asit">asit</span> düşüktür; hipervolemikte <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span>, siroz veya nefrotik sendrom vardır. <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> ve kortizol bakılır.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> <span class="hl hl-term" data-term="siadh" data-abbr="SIADH = Syndrome of Inappropriate Antidiuretic Hormone (Uygunsuz Antidiüretik Hormon Sendromu)">SIADH</span>&#39;de idrar <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &gt;20, ozmolalite &gt;100, düşük ürik <span class="hl hl-term" data-term="asit">asit</span> ve övolemi vardır; <span class="hl hl-term" data-term="ssri" data-abbr="SSRI = Selective Serotonin Reuptake Inhibitor (Seçici Serotonin Geri Alım İnhibitörü)">SSRI</span>, <span class="hl hl-drug" data-drug="karbamazepin">karbamazepin</span>, tiazid, akciğer hastalığı, <span class="hl hl-term" data-term="cns" data-abbr="CNS = Central Nervous System (merkezi sinir sistemi)">CNS</span> ve malignite araştırılır. Adrenal yetmezlik <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>, <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span> ve <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemiyle</span>; hipotiroidi <span class="hl hl-term" data-term="bradikardi">bradikardi</span> ve <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> yüksekliğiyle ayrılır. Primer polidipsi ve bira/çay düşük idrar ozmolalitesiyle; psödohiponatremi normal iyonize <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> ile ayrılır. Tiazid <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremisi</span> yaşlı kadında akut ve semptomatik olabilir.</li>
+<li><strong>Tedavi / özel durumlar:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör. Semptomatikse %3 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">100–150 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 10–20 dk; ilk 1–2 saatte <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> 4–6 mEq/L artışı hedeflenir, semptom gerileyince durulur. Hipovolemikte %0.9 NaCl; hipervolemikte sıvı kısıtlaması ve loop <span class="hl hl-drug" data-drug="diuretik">diüretik</span> (tiazid değil); <span class="hl hl-term" data-term="siadh" data-abbr="SIADH = Syndrome of Inappropriate Antidiuretic Hormone (Uygunsuz Antidiüretik Hormon Sendromu)">SIADH</span>&#39;de sıvı kısıtlaması. Adrenal yetmezlikte <span class="hl hl-drug" data-drug="hidrokortizon">hidrokortizon</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, hipotiroidide <span class="hl hl-drug" data-drug="levotiroksin">levotiroksin</span>. Tiazid, <span class="hl hl-term" data-term="ssri" data-abbr="SSRI = Selective Serotonin Reuptake Inhibitor (Seçici Serotonin Geri Alım İnhibitörü)">SSRI</span> ve <span class="hl hl-drug" data-drug="karbamazepin">karbamazepin</span> kesilir. Dirençli/ciddi semptomatik olguda <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> ve nefroloji.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> 1–2 saatte bir, sonra 4–6 saatte bir; <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span> ve <span class="hl hl-term" data-term="bilinc">bilinç</span> izlenir. Hızlı düzeltme sonrası <span class="hl hl-term" data-term="disfaji">disfaji</span>, kuadriparezi, <span class="hl hl-crit" data-term="koma">koma</span> veya <span class="hl hl-term" data-term="bilinc">bilinç</span> gerilemesi <span class="hl hl-term" data-term="ods" data-abbr="ODS = Osmotic Demyelination Syndrome (Ozmotik Demiyelinizasyon Sendromu)">ODS</span>&#39;yi düşündürür; 2–6 gün sonra ortaya çıkar. Aşırı düzeltmede erken <span class="hl hl-drug" data-drug="desmopressin">desmopressin</span> ve %5 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> uygulanır, sıkı <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> takibi yapılır. <span class="hl hl-crit" data-term="nobet">Nöbet</span>/<span class="hl hl-crit" data-term="koma">komada</span> <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; semptomatik veya ciddi (&lt;125) yatış gerektirir. Taburcu asemptomatik, hafif, nedeni düzeltilmiş ve oral alımı iyi hastada düşünülür.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; <span class="hl hl-crit" data-term="nobet">nöbet</span>/<span class="hl hl-crit" data-term="koma">komada</span> hava yolu, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; <span class="hl hl-term" data-term="nobet">nöbette</span> <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span>, aspirasyon önlemi.</li>
+<li>Semptomatik/ciddi <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremide</span> %3 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">100–150 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 10–20 dakikada; semptom sürerse 1–2 kez yinele. İlk 1–2 saatte <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> artışı 4–6 mEq/L, 24 saatte ≤8–10, 48 saatte ≤18 mEq/L hedefle.</li>
+<li>Hipovolemikte %0.9 NaCl; hipervolemikte sıvı kısıtlaması + <span class="hl hl-drug" data-drug="diuretik">diüretik</span>; <span class="hl hl-term" data-term="siadh" data-abbr="SIADH = Syndrome of Inappropriate Antidiuretic Hormone (Uygunsuz Antidiüretik Hormon Sendromu)">SIADH</span>&#39;de sıvı kısıtlaması uygula.</li>
+<li>Adrenal yetmezlikte <span class="hl hl-drug" data-drug="hidrokortizon">hidrokortizon</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, hipotiroidide <span class="hl hl-drug" data-drug="levotiroksin">levotiroksin</span> başla; tiazid/<span class="hl hl-term" data-term="ssri" data-abbr="SSRI = Selective Serotonin Reuptake Inhibitor (Seçici Serotonin Geri Alım İnhibitörü)">SSRI</span>/karbamazepini kes.</li>
+<li>Aşırı düzeltmede (<span class="hl hl-term" data-term="disfaji">disfaji</span>, kuadriparezi, <span class="hl hl-crit" data-term="koma">koma</span>) <span class="hl hl-drug" data-drug="desmopressin">desmopressin</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">1–2 mcg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>/<span class="hl hl-route" data-term="sc" data-abbr="SC = subkutan (deri altı)">SC</span> + %5 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> ver.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> ilk 4–6 saatte 1–2 saatte bir, sonra 4–6 saatte bir; <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, nörolojik durum ve idrar çıkışı. <span class="hl hl-crit" data-term="nobet">Nöbet</span>/<span class="hl hl-crit" data-term="koma">koma</span>/<span class="hl hl-crit">solunum yetmezliği</span> veya semptomatik <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &lt;120&#39;de <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; aşırı düzeltmede nefroloji. Sevk/taburcu: semptomatik/ciddi veya <span class="hl hl-term" data-term="ods" data-abbr="ODS = Osmotic Demyelination Syndrome (Ozmotik Demiyelinizasyon Sendromu)">ODS</span> riskinde yatış; hafif asemptomatikte neden düzeltilip 24–72 saatte <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> kontrolüyle taburcu.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Acil durum:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; <span class="hl hl-crit" data-term="nobet">nöbet</span>/<span class="hl hl-crit" data-term="koma">komada</span> hava yolu ve monitör. %3 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">100–150 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 10–20 dakikada ver; semptomlar sürerse 2–3 kez tekrarlayabilirsin. İlk 1–2 saatte <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> artışı 4–6 mEq/L hedefle; nörolojik durumu ve idrar çıkışını izle.</li>
+<li><strong>Düzeltme sınırı:</strong> 24 saatte ≤8–10 mEq/L, 48 saatte ≤18 mEq/L. Aşırı düzeltmede <span class="hl hl-drug" data-drug="desmopressin">desmopressin</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">1–2 mcg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>/<span class="hl hl-route" data-term="sc" data-abbr="SC = subkutan (deri altı)">SC</span> ve %5 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> vererek <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>&#39;yı geri düşür.</li>
+<li><strong>Nedene yönelik:</strong> Hipovolemikte %0.9 NaCl; hipervolemikte sıvı kısıtlaması + <span class="hl hl-drug" data-drug="diuretik">diüretik</span>; <span class="hl hl-term" data-term="siadh" data-abbr="SIADH = Syndrome of Inappropriate Antidiuretic Hormone (Uygunsuz Antidiüretik Hormon Sendromu)">SIADH</span>&#39;de sıvı kısıtlaması. Adrenal yetmezlikte <span class="hl hl-drug" data-drug="hidrokortizon">hidrokortizon</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, hipotiroidide <span class="hl hl-drug" data-drug="levotiroksin">levotiroksin</span> başlat.</li>
+<li><strong>İlaçlar:</strong> Tiazid, <span class="hl hl-term" data-term="ssri" data-abbr="SSRI = Selective Serotonin Reuptake Inhibitor (Seçici Serotonin Geri Alım İnhibitörü)">SSRI</span> ve karbamazepini kes; potasyum ve <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>&#39;yi izle.</li>
+<li><strong>İzlem:</strong> <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>&#39;yı 1–2 saatte bir, sonra 4–6 saatte bir ölç; dirençli veya ciddi semptomatik hastada <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/nefroloji.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Beyin <span class="hl hl-term" data-term="odem">ödemi</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit">herniasyon</span>, ölüm.</li>
+<li>Hızlı düzeltmede osmotik demiyelinizasyon sendromu (<span class="hl hl-term" data-term="ods" data-abbr="ODS = Osmotic Demyelination Syndrome (Ozmotik Demiyelinizasyon Sendromu)">ODS</span>): <span class="hl hl-term" data-term="disfaji">disfaji</span>, kuadriparezi, <span class="hl hl-crit" data-term="koma">koma</span>.</li>
+<li>Prognoz: erken düzeltmeyle iyi; ciddi semptomatik <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> ve <span class="hl hl-term" data-term="ods" data-abbr="ODS = Osmotic Demyelination Syndrome (Ozmotik Demiyelinizasyon Sendromu)">ODS</span>&#39;de sekel yüksek.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Serum <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> 1–2 saatte bir, sonra 4–6 saatte bir; <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, düzeltme hızı.</li>
+<li>Yatış: semptomatik/ ciddi (&lt;125), <span class="hl hl-crit" data-term="nobet">nöbet</span>/ <span class="hl hl-crit" data-term="koma">koma</span>, <span class="hl hl-term" data-term="ods" data-abbr="ODS = Osmotic Demyelination Syndrome (Ozmotik Demiyelinizasyon Sendromu)">ODS</span> riski.</li>
+<li>Taburcu: asemptomatik, hafif, neden düzeltilmiş, oral alım iyi.</li>
+<li>Konsültasyon: nefroloji/ endokrinoloji, nöroloji.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; <span class="hl hl-crit" data-term="nobet">nöbet</span>/<span class="hl hl-crit" data-term="koma">komada</span> hava yolu, monitör; %3 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">100–150 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 10–20 dakikada (ilk 1–2 saatte <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> 4–6 mEq/L artış), gerekirse tekrar; düzeltme 24 saatte ≤8–10, 48 saatte ≤18 mEq/L; hipovolemikte %0.9 NaCl; hipervolemikte sıvı kısıtlaması+<span class="hl hl-drug" data-drug="diuretik">diüretik</span>; <span class="hl hl-term" data-term="siadh" data-abbr="SIADH = Syndrome of Inappropriate Antidiuretic Hormone (Uygunsuz Antidiüretik Hormon Sendromu)">SIADH</span>&#39;de sıvı kısıtlaması; adrenal yetmezlikte <span class="hl hl-drug" data-drug="hidrokortizon">hidrokortizon</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, hipotiroidide <span class="hl hl-drug" data-drug="levotiroksin">levotiroksin</span>; tiazid/<span class="hl hl-term" data-term="ssri" data-abbr="SSRI = Selective Serotonin Reuptake Inhibitor (Seçici Serotonin Geri Alım İnhibitörü)">SSRI</span>/<span class="hl hl-drug" data-drug="karbamazepin">karbamazepin</span> kesilir.</li>
+<li>Yatış: semptomatik <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &lt;125 mEq/L, <span class="hl hl-crit" data-term="nobet">nöbet</span>/<span class="hl hl-crit" data-term="koma">koma</span>/<span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-term" data-term="ods" data-abbr="ODS = Osmotic Demyelination Syndrome (Ozmotik Demiyelinizasyon Sendromu)">ODS</span> riski, ciddi hipovolemik/hipervolemik bozukluk, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama, adrenal/hipotiroidi krizi, 24 saatte <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> artışı &gt;8–10 mEq/L.</li>
+<li>Hedefler: 24 saatte 4–8 mEq/L (ciddi semptomda ilk 1–2 saatte 4–6, toplam 24 saatte ≤8–10), 48 saatte ≤18 mEq/L; semptom gerilemesi, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> açık, <span class="hl hl-crit" data-term="nobet">nöbet</span> yok, idrar çıkışı &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>; <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> ilk 4–6 saatte 1–2 saatte bir, sonra 4–6 saatte bir.</li>
+<li>Kritik: <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="koma">koma</span>, <span class="hl hl-crit">solunum yetmezliği</span>, semptomatik <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &lt;120 mEq/L → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; aşırı düzeltmede <span class="hl hl-term" data-term="ods" data-abbr="ODS = Osmotic Demyelination Syndrome (Ozmotik Demiyelinizasyon Sendromu)">ODS</span> (<span class="hl hl-term" data-term="disfaji">disfaji</span>, kuadriparezi, <span class="hl hl-crit" data-term="koma">koma</span>) → <span class="hl hl-drug" data-drug="desmopressin">desmopressin</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">1–2 mcg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>/<span class="hl hl-route" data-term="sc" data-abbr="SC = subkutan (deri altı)">SC</span> + %5 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span>, nefroloji.</li>
+<li>Konsültasyon: nefroloji/endokrinoloji, nöroloji.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: asemptomatik, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> ≥130 mEq/L stabilize (veya hastanın bazal değeri), neden düzeltilmiş, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> sıvı/alım iyi, ilaç ayarı yapılmış, kontrol planı çizilmiş.</li>
+<li>Reçete: nedene yönelik (tiazid/<span class="hl hl-term" data-term="ssri" data-abbr="SSRI = Selective Serotonin Reuptake Inhibitor (Seçici Serotonin Geri Alım İnhibitörü)">SSRI</span> kesilmesi, sıvı kısıtlaması, tuz tableti, <span class="hl hl-drug" data-drug="hidrokortizon">hidrokortizon</span>/<span class="hl hl-drug" data-drug="levotiroksin">levotiroksin</span>); yavaş düzeltme sürdürülür; ilaç listesi gözden geçirilir ve aileye uyarılar verilir.</li>
+<li>Kontrol: 24–72 saatte <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>; <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="bulanti">bulantı</span>/<span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, kas kramplarında acil; <span class="hl hl-term" data-term="odem">ödem</span>, kilo artışı ve idrar çıkışı takibi; tekrarlayan <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremide</span> nefroloji.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-adrenal_kriz.html"><small>← Önceki</small><span>Adrenal Kriz</span></a><a class="pg next" href="h-hipernatremi.html"><small>Sonraki →</small><span>Hipernatremi</span></a></nav>
+  <p class="back-cat"><a href="kat-endokrin.html">← Endokrin ve Metabolik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

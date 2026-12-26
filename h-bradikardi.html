@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Semptomatik Bradikardi ve AV Blok • Acil Hekimliği</title>
+<meta name="description" content="Semptomatik Bradikardi ve AV Blok: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#be123c">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-kardiyovaskuler.html">Kardiyovasküler Aciller</a><span>/</span><span>Semptomatik Bradikardi ve AV Blok</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-kardiyovaskuler.html" style="--cat:#be123c"><span>🫀</span>Kardiyovasküler Aciller</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Semptomatik Bradikardi ve AV Blok</h1>
+      <p class="d-aka">Bradikardi; AV blok; ileti bozukluğu; yüksek dereceli AV blok</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-term" data-term="iskemik agri">iskemik ağrı</span> veya akut <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliğiyle</span> birlikte <span class="hl hl-term" data-term="bradikardi">bradikardi</span>: atropini hazırla ve transkutanöz pacing için gecikme; yüksek dereceli <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blokta</span> pacing öne geçer.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Kalp hızı &lt;50/dk (veya semptom yapan &lt;60/dk); <span class="hl hl-term" data-term="sinus bradikardisi">sinüs bradikardisi</span>, <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span> veya kaçış ritmi. Semptom varsa acildir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="yorgunluk">Yorgunluk</span>, <span class="hl hl-term" data-term="bas donmesi">baş dönmesi</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>; asemptomatik olabilir.</li>
+<li><span class="hl hl-term" data-term="nabiz">Nabız</span> yavaş; <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="soguk cilt">soğuk cilt</span>, <span class="hl hl-term" data-term="raller">raller</span>, juguler ven nabzı.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İlaçlar: <span class="hl hl-drug" data-drug="beta blokor">beta blokör</span>, <span class="hl hl-term" data-term="ccb" data-abbr="CCB = Calcium Channel Blocker (Kalsiyum Kanal Blokörü)">CCB</span>, <span class="hl hl-drug" data-drug="digoksin">digoksin</span>, <span class="hl hl-drug" data-drug="amiodaron">amiodaron</span>, <span class="hl hl-drug" data-drug="klonidin">klonidin</span>.</li>
+<li>İnferior <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">MI</span>, <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span>, hipotiroidi, <span class="hl hl-term" data-term="hipotermi">hipotermi</span>, kafa içi basınç artışı, Lyme, dejeneratif ileti hastalığı.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Vital, <span class="hl hl-term" data-term="bilinc">bilinç</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>; <span class="hl hl-term" data-term="nabiz">nabız</span>, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> (ortostatik), <span class="hl hl-term" data-term="kalp sesleri">kalp sesleri</span>, <span class="hl hl-term" data-term="jvd" data-abbr="JVD = Juguler ven distansiyonu (boyun toplardamarı dolgunluğu)">JVD</span>, <span class="hl hl-term" data-term="raller">raller</span>, <span class="hl hl-term" data-term="odem">ödem</span>, perfüzyon.</li>
+<li><span class="hl hl-term" data-term="senkop">Senkop</span>/travma, <span class="hl hl-term" data-term="hipotermi">hipotermi</span>, <span class="hl hl-term" data-term="fokal norolojik defisit">fokal nörolojik defisit</span>, <span class="hl hl-crit" data-term="sok">şok</span> bulguları.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Vazovagal <span class="hl hl-term" data-term="senkop">senkop</span>: prodrom, <span class="hl hl-term" data-term="terleme">terleme</span>, kısa süreli.</li>
+<li>İlaç/toksik: <span class="hl hl-drug" data-drug="beta blokor">beta blokör</span>, <span class="hl hl-term" data-term="ccb" data-abbr="CCB = Calcium Channel Blocker (Kalsiyum Kanal Blokörü)">CCB</span>, <span class="hl hl-drug" data-drug="digoksin">digoksin</span>; ilaç düzeyi.</li>
+<li><span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">Hiperkalemi</span>: sivri T, <span class="hl hl-term" data-term="qrs genislemesi" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu; &gt;120 ms geniş)">QRS genişlemesi</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> yüksekliği.</li>
+<li>Mobitz <span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span>/tam blok: pacing endikasyonu; hipotiroidi/<span class="hl hl-term" data-term="hipotermi">hipotermide</span> <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, ısı.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span>, <span class="hl hl-drug" data-drug="digoksin">digoksin</span> düzeyi, kan gazı, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>.<br>Beklenen: <span class="hl hl-term" data-term="sinus bradikardisi">Sinüs bradikardisi</span>, 1. derece <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span> (<span class="hl hl-term" data-term="pr" data-abbr="PR = PR aralığı (EKG'de P dalgası başından QRS başına kadar süre)">PR</span> &gt;200 <span class="hl hl-term" data-term="ms" data-abbr="MS = Multiple Sclerosis (Multipl Skleroz)">ms</span>), Mobitz I/<span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span>, <span class="hl hl-term" data-term="tam av blok" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık arası ileti)">tam AV blok</span>; <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>/ilaç/tiroid etyolojisi.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>:</strong> <span class="hl hl-term" data-term="sinus bradikardisi">Sinüs bradikardisi</span>, 1. derece <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span> (<span class="hl hl-term" data-term="pr" data-abbr="PR = PR aralığı (EKG'de P dalgası başından QRS başına kadar süre)">PR</span> &gt;200 <span class="hl hl-term" data-term="ms" data-abbr="MS = Multiple Sclerosis (Multipl Skleroz)">ms</span>), Mobitz I/<span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span> veya <span class="hl hl-term" data-term="tam av blok" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık arası ileti)">tam AV blok</span> ayırt edilir. Mobitz <span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span>, tam blok, geniş <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span> veya inferior <span class="hl hl-term" data-term="st elevasyonu" data-abbr="ST = EKG'de S dalgası sonu–T dalgası başı arası segment (ST yükselmesi)">ST elevasyonunda</span> <span class="hl hl-drug" data-drug="atropin">atropin</span> yanıtı düşüktür; transkutanöz pacing hazırla. <span class="hl hl-term" data-term="qt uzamasi" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi; uzaması sıklıkla &gt;440-460 ms)">QT uzaması</span> ve sivri T <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemiyi</span> düşündürür.</li>
+<li><strong><span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>:</strong> <span class="hl hl-crit">K &gt;6,5</span> veya <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliği (sivri T, <span class="hl hl-term" data-term="qrs genislemesi" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu; &gt;120 ms geniş)">QRS genişlemesi</span>) acil kalsiyum + <span class="hl hl-drug" data-drug="insulin">insülin</span>/glukoz + <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span> gerektirir. <span class="hl hl-term" data-term="hipokalsemi">Hipokalsemi</span>/<span class="hl hl-term" data-term="hipomagnezemi">hipomagnezemi</span> iletiyi bozar; düzeltme pacing ihtiyacını azaltır.</li>
+<li><strong><span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span>, <span class="hl hl-drug" data-drug="digoksin">digoksin</span> düzeyi:</strong> Hipotiroidi (yüksek <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>) veya inferior <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">MI</span>/miyokard iskemisi (<span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span>) geri dönüşümlü nedendir; normal <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> iskemiyi tam dışlamaz. <span class="hl hl-drug" data-drug="digoksin">Digoksin</span> &gt;2 <span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">ng</span>/mL toksisite → <span class="hl hl-term" data-term="fab" data-abbr="Fab = Fragment Antigen-Binding (Antijen Bağlayan Parça; digoksin panzehiri)">Fab</span> düşünülür.</li>
+<li><strong>Kan gazı, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>:</strong> <span class="hl hl-crit" data-term="hipoksi">Hipoksi</span>, <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span>, asidoz ve laktat <span class="hl hl-term" data-term="hipoperfuzyon">hipoperfüzyonu</span> gösterir; <span class="hl hl-term" data-term="anemi">anemi</span>, kanama veya <span class="hl hl-term" data-term="sepsis">sepsis</span> altta yatan neden olabilir. Elektrolitler ve ilaç listesi tekrar gözden geçirilir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik + <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>: semptomatik <span class="hl hl-term" data-term="bradikardi">bradikardi</span> (<span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;50-60/dk), Mobitz <span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span>, <span class="hl hl-term" data-term="tam av blok" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık arası ileti)">tam AV blok</span>. <span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, iskemi, <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span> aciliyet belirler.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> Semptom yok, <span class="hl hl-term" data-term="skb" data-abbr="SKB = Sistolik Kan Basıncı (Systolic Blood Pressure)">SKB</span> ≥90, <span class="hl hl-term" data-term="bilinc">bilinç</span> açık, perfüzyon ve idrar yeterliyse kararlıdır → izlem ve neden araştırma. <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SKB &lt;90</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-term" data-term="iskemik agri">iskemik ağrı</span>, akut <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span>/<span class="hl hl-term" data-term="odem">ödem</span> veya <span class="hl hl-term" data-term="oliguri">oligüri</span> varsa kararsızdır → <span class="hl hl-drug" data-drug="atropin">atropin</span> ve pacing hazırlığı. Mobitz <span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span> ve <span class="hl hl-term" data-term="tam av blok" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık arası ileti)">tam AV blokta</span> <span class="hl hl-drug" data-drug="atropin">atropin</span> yanıtı zayıftır, pacing öne alınır.</li>
+<li><strong>Kriter / <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ayrıntısı:</strong> Semptomatik <span class="hl hl-term" data-term="bradikardi">bradikardi</span> <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;50-60/dk. <span class="hl hl-term" data-term="pr" data-abbr="PR = PR aralığı (EKG'de P dalgası başından QRS başına kadar süre)">PR</span> &gt;200 <span class="hl hl-term" data-term="ms" data-abbr="MS = Multiple Sclerosis (Multipl Skleroz)">ms</span> birinci derece blok; Mobitz I&#39;de <span class="hl hl-term" data-term="pr" data-abbr="PR = PR aralığı (EKG'de P dalgası başından QRS başına kadar süre)">PR</span> giderek uzar, ardından <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span> düşer (genelde selim); Mobitz <span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span>&#39;de <span class="hl hl-term" data-term="pr" data-abbr="PR = PR aralığı (EKG'de P dalgası başından QRS başına kadar süre)">PR</span> sabitken ani <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span> düşer (pacing endikasyonu); <span class="hl hl-term" data-term="tam av blok" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık arası ileti)">tam AV blokta</span> P ve <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span> bağımsızdır, kaçış ritmi genişse daha ciddidir. <span class="hl hl-term" data-term="sinus bradikardisi">Sinüs bradikardisinde</span> her <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span> öncesi P vardır; ilaç, <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span> ve inferior <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">MI</span> ara.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Vazovagal <span class="hl hl-term" data-term="senkop">senkop</span> (prodrom, kısa süre, hızlı düzelme); <span class="hl hl-drug" data-drug="beta blokor">beta blokör</span>/<span class="hl hl-term" data-term="ccb" data-abbr="CCB = Calcium Channel Blocker (Kalsiyum Kanal Blokörü)">CCB</span>/<span class="hl hl-drug" data-drug="digoksin">digoksin</span> toksisitesi; <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span> (sivri T, <span class="hl hl-term" data-term="qrs genislemesi" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu; &gt;120 ms geniş)">QRS genişlemesi</span>); hipotiroidi, <span class="hl hl-term" data-term="hipotermi">hipotermi</span>, artmış kafa içi basıncı (Cushing triadı); inferior <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">MI</span> (<span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span>, <span class="hl hl-term" data-term="iii" data-abbr="III = Roman numeral 3 (Roma rakamı 3; evre/sınıf 3)">III</span>, aVF <span class="hl hl-term" data-term="st elevasyonu" data-abbr="ST = EKG'de S dalgası sonu–T dalgası başı arası segment (ST yükselmesi)">ST elevasyonu</span>); Lyme ve dejeneratif ileti hastalığı; <span class="hl hl-term" data-term="nabiz">nabız</span> yokluğu/ölçüm hatası.</li>
+<li><strong>Tedavi / özel durumlar:</strong> <span class="hl hl-drug" data-drug="atropin">Atropin</span> <span class="hl hl-dose" data-abbr="mg = miligram">1 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, 3-5 dk&#39;da bir (max <span class="hl hl-dose" data-abbr="mg = miligram">3 mg</span>); yanıtsa transkutanöz pacing (sedasyon), <span class="hl hl-drug" data-drug="dopamin">dopamin</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">5-20 mcg/kg/dk</span> veya <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">2-10 mcg/dk</span>. <span class="hl hl-drug" data-drug="beta blokor">Beta blokör</span>/<span class="hl hl-term" data-term="ccb" data-abbr="CCB = Calcium Channel Blocker (Kalsiyum Kanal Blokörü)">CCB</span>&#39;de kalsiyum veya <span class="hl hl-drug" data-drug="glukagon">glukagon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1-5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; <span class="hl hl-drug" data-drug="digoksin">digoksin</span> <span class="hl hl-term" data-term="fab" data-abbr="Fab = Fragment Antigen-Binding (Antijen Bağlayan Parça; digoksin panzehiri)">Fab</span>; <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemide</span> kalsiyum, <span class="hl hl-drug" data-drug="insulin">insülin</span>+glukoz, <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span>. Yüksek dereceli blokta geçici/transvenöz pacing; ilaç düzeyi, elektrolit ve <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> kontrol edilir.</li>
+<li><strong>İzlem / kötüleşme:</strong> Kalp hızı, ritim, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span>, idrar, perfüzyon ve <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> tekrarı; 5-10 dk&#39;lık aralıklarla vital. <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;40, geniş <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span> kaçış ritmi, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de <span class="hl hl-term" data-term="qrs genislemesi" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu; &gt;120 ms geniş)">QRS genişlemesi</span> veya pause uzaması kötüleşmedir → pacing/kardiyoloji.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> (<span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span> ise), <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, 12 derivasyon <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; ilaç, <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span>, inferior <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">MI</span>, hipotiroidi ve <span class="hl hl-term" data-term="hipotermi">hipotermiyi</span> ara.</li>
+<li><span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, iskemi veya akut <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span> varsa <span class="hl hl-drug" data-drug="atropin">atropin</span> <span class="hl hl-dose" data-abbr="mg = miligram">1 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, 3-5 dakikada bir (max <span class="hl hl-dose" data-abbr="mg = miligram">3 mg</span>).</li>
+<li>Yanıt yoksa veya yüksek dereceli <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blokta</span> (Mobitz <span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span>, tam blok) beklemeden transkutanöz pacing (göğüsten elektriksel uyarı) hazırla; sedasyon/analjezi ver. Alternatif <span class="hl hl-drug" data-drug="dopamin">dopamin</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">5-20 mcg/kg/dk</span> veya <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">2-10 mcg/dk</span> <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>.</li>
+<li><span class="hl hl-drug" data-drug="beta blokor">Beta blokör</span>/kalsiyum kanal bloköründe kalsiyum veya <span class="hl hl-drug" data-drug="glukagon">glukagon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1-5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; digoksinde <span class="hl hl-drug" data-drug="antidot">antidot</span>; <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemide</span> kalsiyum, <span class="hl hl-drug" data-drug="insulin">insülin</span>+glukoz, <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span>. Dirençli blokta geçici/transvenöz pacing için kardiyoloji.</li>
+<li>Acilde izlem: kalp hızı, ritim, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span> ve idrar; <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> tekrarı. <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;40, geniş <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span> kaçış ritmi, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="senkop">senkop</span> veya <span class="hl hl-term" data-term="qrs genislemesi" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu; &gt;120 ms geniş)">QRS genişlemesinde</span> pacing/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Sevk/taburcu: yüksek dereceli blok, semptomatik <span class="hl hl-term" data-term="bradikardi">bradikardi</span> veya pacing ihtiyacı yatırılır; asemptomatik ve nedeni düzeltilmiş hastanın devamı taburcu planında (başlık 10).</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong><span class="hl hl-drug" data-drug="atropin">Atropin</span>:</strong> Monitör ve <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol açıkken <span class="hl hl-dose" data-abbr="mg = miligram">1 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> bolus, 2-3 dk&#39;da etki beklenir; 3-5 dk&#39;da bir tekrarla, toplam max <span class="hl hl-dose" data-abbr="mg = miligram">3 mg</span>. Yanıt yoksa gecikme; <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span>, ritim ve <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> izle. Mobitz <span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span>/tam blokta yanıt düşük olabilir.</li>
+<li><strong>Transkutanöz pacing:</strong> <span class="hl hl-drug" data-drug="atropin">Atropin</span> yanıtsızsa veya yüksek dereceli blokta; sedasyon/analjezi (<span class="hl hl-drug" data-drug="midazolam">midazolam</span>, <span class="hl hl-drug" data-drug="fentanil">fentanil</span>), pedler ön-arka göğüse yapıştırılır, hız 60-80/dk başlanır. Akım, elektriksel yakalama ve <span class="hl hl-term" data-term="nabiz">nabız</span> alınana kadar artırılır; yakalama eşiğinin %10-20 üstünde ayarlanır, ritim ve <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> izlenir.</li>
+<li><strong>İnfüzyonlar:</strong> <span class="hl hl-drug" data-drug="dopamin">Dopamin</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">5-20 mcg/kg/dk</span> veya <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">2-10 mcg/dk</span> pompa ile; periferik büyük vene, ekstravazasyon takibi.</li>
+<li><strong>Nedene özgü:</strong> <span class="hl hl-drug" data-drug="beta blokor">Beta blokör</span>/<span class="hl hl-term" data-term="ccb" data-abbr="CCB = Calcium Channel Blocker (Kalsiyum Kanal Blokörü)">CCB</span>&#39;de kalsiyum veya <span class="hl hl-drug" data-drug="glukagon">glukagon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1-5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; <span class="hl hl-drug" data-drug="digoksin">digoksin</span> <span class="hl hl-term" data-term="fab" data-abbr="Fab = Fragment Antigen-Binding (Antijen Bağlayan Parça; digoksin panzehiri)">Fab</span>; <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemide</span> <span class="hl hl-drug" data-drug="kalsiyum glukonat">kalsiyum glukonat</span>, <span class="hl hl-drug" data-drug="insulin">insülin</span>+glukoz, <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span> <span class="hl hl-route" data-abbr="Nebül = nebülizatörle (solukla birlikte) verme">nebül</span>; dirençli blokta geçici/transvenöz pacing.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="senkop">Senkop</span>/düşme, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, iskemi, <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span>, arrest; pacing komplikasyonları.</li>
+<li>Prognoz: geri dönüşümlü neden düzelirse iyi; <span class="hl hl-term" data-term="tam av blok" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık arası ileti)">tam AV blok</span>, geniş <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span> ve yapısal hastalıkta pacing kurtarıcı.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Yanıt: kalp hızı, ritim, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span>, semptomlar, idrar; <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> tekrarı.</li>
+<li>Yatış: yüksek dereceli <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blok</span>, semptomatik <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, pacing ihtiyacı.</li>
+<li>Taburcu: asemptomatik, geri dönüşümlü neden yok, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de ciddi ileti yok ve takip varsa.</li>
+<li>Konsültasyon: kardiyoloji (pacing); ilaç toksisitesinde toksikoloji.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acil: monitör, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ≤10 dk, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> (<span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>), <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; yüksek dereceli <span class="hl hl-term" data-term="av blok" data-abbr="AV blok = Atriyoventriküler Blok (iletim kesintisi)">AV blokta</span> pacing hazırlığı. <span class="hl hl-drug" data-drug="atropin">Atropin</span> <span class="hl hl-dose" data-abbr="mg = miligram">1 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, 3-5 dk&#39;da bir (max <span class="hl hl-dose" data-abbr="mg = miligram">3 mg</span>); Mobitz <span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span>/tam blokta yanıt düşük olabilir.</li>
+<li>Yanıt yoksa transkutanöz pacing; <span class="hl hl-drug" data-drug="dopamin">dopamin</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">5-20 mcg/kg/dk</span> veya <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">2-10 mcg/dk</span>. <span class="hl hl-drug" data-drug="beta blokor">Beta blokör</span>/<span class="hl hl-term" data-term="ccb" data-abbr="CCB = Calcium Channel Blocker (Kalsiyum Kanal Blokörü)">CCB</span>: kalsiyum veya <span class="hl hl-drug" data-drug="glukagon">glukagon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1-5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; <span class="hl hl-drug" data-drug="digoksin">digoksin</span> <span class="hl hl-term" data-term="fab" data-abbr="Fab = Fragment Antigen-Binding (Antijen Bağlayan Parça; digoksin panzehiri)">Fab</span>; <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemide</span> kalsiyum, <span class="hl hl-drug" data-drug="insulin">insülin</span>+glukoz, <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span>.</li>
+<li>Yatış: semptomatik <span class="hl hl-term" data-term="bradikardi">bradikardi</span> (<span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;50/dk + <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, iskemi, akut <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">HF</span>), Mobitz <span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span>, <span class="hl hl-term" data-term="tam av blok" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık arası ileti)">tam AV blok</span>, geniş <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span> kaçış ritmi, geçici pacing ihtiyacı, ilaç toksisitesi → telemetri/servis/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> 60-100/dk, <span class="hl hl-term" data-term="skb" data-abbr="SKB = Sistolik Kan Basıncı (Systolic Blood Pressure)">SKB</span> &gt;90, <span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span> ≥65, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94, <span class="hl hl-term" data-term="bilinc">bilinç</span> açık, idrar &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>; sürekli <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>/telemetri.</li>
+<li>Kritik/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;40/dk, <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SKB &lt;90</span>, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, geniş <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span>, <span class="hl hl-term" data-term="tam av blok" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık arası ileti)">tam AV blok</span> + <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, asistoli → transvenöz pacing/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; kalıcı pacing veya arrest riski koroner <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> ≥50-60/dk, semptomsuz, <span class="hl hl-term" data-term="skb" data-abbr="SKB = Sistolik Kan Basıncı (Systolic Blood Pressure)">SKB</span> &gt;90, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de Mobitz <span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span>/<span class="hl hl-term" data-term="tam av blok" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık arası ileti)">tam AV blok</span> yok, geri dönüşümlü neden düzeltilmiş, 4-6 saat stabil ve oral alım var.</li>
+<li>Reçete: neden düzeltildiyse özel antiaritmik gerekmez; <span class="hl hl-drug" data-drug="beta blokor">beta blokör</span>/<span class="hl hl-term" data-term="ccb" data-abbr="CCB = Calcium Channel Blocker (Kalsiyum Kanal Blokörü)">CCB</span> dozunu azalt veya kes; hipotiroidide <span class="hl hl-drug" data-drug="levotiroksin">levotiroksin</span>; <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemide</span> potasyum bağlayıcı; ilaç listesini gözden geçir.</li>
+<li>Kontrol: 24-72 saatte kardiyoloji; 1-2 haftada Holter, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, elektrolit; kalıcı pacing endikasyonu veya tekrarlayan <span class="hl hl-term" data-term="senkop">senkop</span> varsa elektrofizyoloji.</li>
+<li>Uyarılar: <span class="hl hl-term" data-term="bas donmesi">baş dönmesi</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="carpinti">çarpıntı</span>, düşme → acil; <span class="hl hl-term" data-term="nabiz">nabız</span> &lt;50/dk veya düzensizlikte erken başvuru; ilaçları kendi başına değiştirme.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-vt_vf.html"><small>← Önceki</small><span>Ventriküler Taşikardi ve Ventriküler Fibrilasyon</span></a><a class="pg next" href="h-akut_kalp_yetmezligi.html"><small>Sonraki →</small><span>Akut Kalp Yetmezliği ve Pulmoner Ödem</span></a></nav>
+  <p class="back-cat"><a href="kat-kardiyovaskuler.html">← Kardiyovasküler Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

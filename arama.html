@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ara • Acil Hekimliği</title>
+<meta name="description" content="Tüm acil hastalıklarda genel arama." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+<script src="assets/acil-search.js" defer></script>
+</head>
+<body class="search-page-body" style="--accent:#0f766e">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="search-page">
+  <div class="search-head">
+    <h1>Tüm acillerde ara</h1>
+    <form class="big-search" id="searchForm" action="arama.html" method="get" role="search">
+      <span aria-hidden="true">⌕</span>
+      <input type="search" id="searchInput" name="q" placeholder="Hastalık, belirti, ilaç veya order ara…" autofocus autocomplete="off" />
+      <button type="submit">Ara</button>
+    </form>
+    <p class="search-help">Hastalık, ilaç, kısaltma veya birden fazla belirti yazabilirsin. <strong>2–3 belirti</strong> yazarsan tam eşleşenlerin yanında “şu belirti eksik ama bu da olabilir” listesi ayrı gösterilir. İlaç markası (ör. <em>Parol</em>), kısaltma (ör. <em>qSOFA</em>) veya doz (ör. <em>0,5 mg adrenalin</em>) ters arama için de kullanılabilir.</p>
+    <div class="search-examples" aria-label="Örnek aramalar">
+      <span>Örnek:</span>
+      <button type="button" class="qchip" data-q="koah atak">koah atak</button>
+      <button type="button" class="qchip" data-q="ateş karın ağrısı kusma">ateş karın ağrısı kusma</button>
+      <button type="button" class="qchip" data-q="göğüs ağrısı nefes darlığı terleme">göğüs ağrısı nefes darlığı terleme</button>
+      <button type="button" class="qchip" data-q="baş ağrısı ateş ense sertliği">baş ağrısı ateş ense sertliği</button>
+      <button type="button" class="qchip" data-q="qSOFA">qSOFA</button>
+      <button type="button" class="qchip" data-q="Parol">Parol</button>
+      <button type="button" class="qchip" data-q="0,5 mg adrenalin">0,5 mg adrenalin</button>
+    </div>
+    <p class="search-meta" id="searchMeta"></p>
+  </div>
+  <div id="searchResults" class="search-results"></div>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Akut Üveit • Acil Hekimliği</title>
+<meta name="description" content="Akut Üveit: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#047857">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-kbb_goz.html">KBB (Kulak-Burun-Boğaz) ve Göz Acilleri</a><span>/</span><span>Akut Üveit</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-kbb_goz.html" style="--cat:#047857"><span>👁️</span>KBB (Kulak-Burun-Boğaz) ve Göz Acilleri</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Akut Üveit</h1>
+      <p class="d-aka">Akut anterior üveit; iritis; iridosiklit; üveit</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-term" data-term="fotofobi">Fotofobi</span> + hipopiyon, <span class="hl hl-term" data-term="gorme">görme</span> azalması, sineşi veya Behçet bulguları (<span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span>/genital ülser, <span class="hl hl-term" data-term="cilt">cilt</span> lezyonu): oftalmoloji acil; korneal enfeksiyon dışlanmadan <span class="hl hl-drug" data-drug="steroid">steroid</span> başlama.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Üveal dokunun (iris, siliyer cisim, koroid) iltihabı; acilde sıklıkla akut anterior üveit (iritis/iridosiklit) görülür, <span class="hl hl-term" data-term="hla-b27" data-abbr="HLA-B27 = Human Leukocyte Antigen B27 (İnsan Lökosit Antijeni B27)">HLA-B27</span> veya sistemik hastalıklarla birlikte olabilir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="fotofobi">Fotofobi</span>, künt/zonklayıcı <span class="hl hl-term" data-term="agri">ağrı</span> (hareketle artabilir), bulanık <span class="hl hl-term" data-term="gorme">görme</span>, <span class="hl hl-term" data-term="kizariklik">kızarıklık</span>, sulanma.</li>
+<li><span class="hl hl-term" data-term="pupil">Pupil</span> küçük/düzensiz olabilir (posterior sineşi); ciddi olguda <span class="hl hl-term" data-term="gorme">görme</span> belirgin azalır, hipopiyon izlenir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Benzer atak, <span class="hl hl-term" data-term="hla-b27" data-abbr="HLA-B27 = Human Leukocyte Antigen B27 (İnsan Lökosit Antijeni B27)">HLA-B27</span>/ankilozan spondilit, psöriatik <span class="hl hl-term" data-term="artrit">artrit</span>, inflamatuar bağırsak hastalığı, reaktif <span class="hl hl-term" data-term="artrit">artrit</span>.</li>
+<li>Behçet (<span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span>/genital ülser, üveit), sarkoidoz, tüberküloz, sifiliz, Lyme, <span class="hl hl-term" data-term="hsv" data-abbr="HSV = Herpes Simplex Virus (Herpes Simpleks Virüsü)">HSV</span>/<span class="hl hl-term" data-term="cmv" data-abbr="CMV = Cytomegalovirus (Sitomegalovirüs)">CMV</span>, ilaç (rifabutin, bifosfonat), travma/cerrahi.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Limbus çevresi <span class="hl hl-term" data-term="kizariklik">kızarıklık</span> (siliyer injeksiyon), ön kamarada hücre/flare, hipopiyon, <span class="hl hl-term" data-term="pupil">pupil</span> şekli/gerginliği.</li>
+<li><span class="hl hl-term" data-term="gorme">Görme</span>, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, göz hareketleriyle <span class="hl hl-term" data-term="agri">ağrı</span>; fundus (vitrit, retina lezyonu).</li>
+<li>Sistemik: oral aft, genital ülser, <span class="hl hl-term" data-term="cilt">cilt</span> lezyonu, <span class="hl hl-term" data-term="artrit">artrit</span>, <span class="hl hl-term" data-term="lenfadenopati">lenfadenopati</span>, kardiyak/pulmoner bulgu.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Akut açı kapanması glokomu: <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> belirgin yüksek, orta geniş fikse <span class="hl hl-term" data-term="pupil">pupil</span>, <span class="hl hl-term" data-term="korneal odem">korneal ödem</span>, <span class="hl hl-term" data-term="kusma">kusma</span>.</li>
+<li>Enfeksiyöz keratit: floresein defekt, infiltrat/hipopiyon, kontakt lens.</li>
+<li>Endoftalmi: göz cerrahisi/travma, çok düşük <span class="hl hl-term" data-term="gorme">görme</span>, vitrit, şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>.</li>
+<li>Konjonktivit: <span class="hl hl-term" data-term="gorme">görme</span>/<span class="hl hl-term" data-term="pupil">pupil</span> normal, <span class="hl hl-term" data-term="agri">ağrı</span> yok.</li>
+<li>Sklerit: morumsu nodül, şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>, hareketle artar.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: slit-lamp, <span class="hl hl-term" data-term="gorme">görme</span>, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, fundus; ilk atakta <span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="hla-b27" data-abbr="HLA-B27 = Human Leukocyte Antigen B27 (İnsan Lökosit Antijeni B27)">HLA-B27</span>, sifiliz serolojisi, Lyme, <span class="hl hl-term" data-term="tbc" data-abbr="TBC = Tuberculosis (Tüberküloz)">TBC</span> (<span class="hl hl-term" data-term="igra" data-abbr="IGRA = Interferon-Gamma Release Assay (İnterferon-Gama Salınım Testi)">IGRA</span>/<span class="hl hl-term" data-term="ppd" data-abbr="PPD = Purified Protein Derivative (Saflaştırılmış Protein Türevi; tüberkülin deri testi)">PPD</span>, akciğer grafisi), <span class="hl hl-term" data-term="ace" data-abbr="ACE = Angiotensin-Converting Enzyme (Anjiyotensin Dönüştürücü Enzim)">ACE</span>.</li>
+<li>Ciddi/atipik olguda akciğer grafisi, sakroiliak <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> ve enfeksiyon konsültasyonu (göz hekimi önerisiyle).</li>
+<li>Beklenen: ön kamarada hücre/flare, sineşi, hipopiyon; sistemik tarama çoğunlukla normal.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Slit-lamp (ön kamara hücre/flare, hipopiyon):</strong> Tanının temeli; <span class="hl hl-term" data-term="sun" data-abbr="SUN = Standardization of Uveitis Nomenclature (Üveit Terminolojisinin Standartlaştırılması)">SUN</span> sınıflamasıyla hücre derecesi (0-4+) tedavi yoğunluğunu belirler. Hipopiyon, fibrinoz eksüda veya yoğun hücre agresif tedavi ve acil oftalmoloji gerektirir; korneal enfeksiyon dışlanmadan <span class="hl hl-drug" data-drug="steroid">steroid</span> başlanmaz.</li>
+<li><strong><span class="hl hl-term" data-term="gorme">Görme</span> keskinliği, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, <span class="hl hl-term" data-term="pupil">pupil</span>:</strong> <span class="hl hl-term" data-term="gorme kaybi">Görme kaybı</span>, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> yüksekliği (trabekülit/<span class="hl hl-drug" data-drug="steroid">steroid</span>) ve düzensiz <span class="hl hl-term" data-term="pupil">pupil</span> (posterior sineşi) komplikasyonu gösterir; fundus vitrit/retina tutulumu için bakılır.</li>
+<li><strong><span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>:</strong> İlk atakta sistemik enflamasyonu tarar; yüksekse sarkoidoz, Behçet veya sistemik vaskülit yönlendirir. Çoğu idiyopatik anterior üveitte normaldir; normal değerler ilişkili sistemik hastalığı dışlamaz.</li>
+<li><strong><span class="hl hl-term" data-term="hla-b27" data-abbr="HLA-B27 = Human Leukocyte Antigen B27 (İnsan Lökosit Antijeni B27)">HLA-B27</span>, sifiliz, Lyme, <span class="hl hl-term" data-term="tbc" data-abbr="TBC = Tuberculosis (Tüberküloz)">TBC</span> (<span class="hl hl-term" data-term="igra" data-abbr="IGRA = Interferon-Gamma Release Assay (İnterferon-Gama Salınım Testi)">IGRA</span>/<span class="hl hl-term" data-term="ppd" data-abbr="PPD = Purified Protein Derivative (Saflaştırılmış Protein Türevi; tüberkülin deri testi)">PPD</span>, akciğer grafisi), <span class="hl hl-term" data-term="ace" data-abbr="ACE = Angiotensin-Converting Enzyme (Anjiyotensin Dönüştürücü Enzim)">ACE</span>:</strong> Tekrarlayan, bilateral veya atipik/ posterior üveitte istenir; pozitiflik etyolojiyi belirler. <span class="hl hl-term" data-term="hla-b27" data-abbr="HLA-B27 = Human Leukocyte Antigen B27 (İnsan Lökosit Antijeni B27)">HLA-B27</span> taşıyıcılığı tek başına ankilozan spondilit tanısı değildir; <span class="hl hl-term" data-term="tbc" data-abbr="TBC = Tuberculosis (Tüberküloz)">TBC</span> şüphesinde <span class="hl hl-drug" data-drug="steroid">steroid</span> öncesi göz hekimiyle profilaksi değerlendirilir.</li>
+<li><strong>Sakroiliak <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> / toraks <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>:</strong> Klinik şüpheye göre seçilir; sakroiliak <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> aktif sakroiliiti, toraks <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> sarkoidoz veya tüberkülozu gösterir, her olguda gerekmez.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik tanı: slit-lamp ile ön kamarada hücre ve flare; <span class="hl hl-term" data-term="sun" data-abbr="SUN = Standardization of Uveitis Nomenclature (Üveit Terminolojisinin Standartlaştırılması)">SUN</span> sınıflaması ile lokalizasyon, başlangıç ve seyir. Sistemik etyoloji klinik bulgulara göre araştırılır.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Hafif / ağır ayrımı:</strong> Hipopiyon, <span class="hl hl-term" data-term="gorme">görme</span> keskinliğinde belirgin azalma, şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>/<span class="hl hl-term" data-term="fotofobi">fotofobi</span>, sineşi veya <span class="hl hl-term" data-term="pupil">pupil</span> düzensizliği, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> yükselmesi, Behçet bulguları (<span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span>/genital ülser, <span class="hl hl-term" data-term="cilt">cilt</span> lezyonu), sistemik tutulum veya immünsüpresyon varsa aynı gün oftalmoloji acil değerlendirmesi ve gerekirse yatış gerekir. Hafif anterior hücre/flare, <span class="hl hl-term" data-term="gorme">görme</span> normal veya hafif etkilenmiş ve sistemik bulgu yoksa 24-48 saat içinde oftalmoloji planlanır.</li>
+<li><strong>Kriter / slit-lamp ayrıntısı:</strong> Ön kamarada hücre ve flare tanıyı koyar; <span class="hl hl-term" data-term="sun" data-abbr="SUN = Standardization of Uveitis Nomenclature (Üveit Terminolojisinin Standartlaştırılması)">SUN</span> sınıflaması lokalizasyon, başlangıç ve seyri tanımlar. Hipopiyon ≥1 mm ciddi hastalık göstergesidir. <span class="hl hl-term" data-term="pupil">Pupil</span> küçük ve düzensiz olabilir; sineşi gelişimi izlenir. Tanıda asıl hedef enfeksiyöz keratit, endoftalmi ve posterior segment tutulumunu dışlamaktır. Sistemik etyoloji (<span class="hl hl-term" data-term="hla-b27" data-abbr="HLA-B27 = Human Leukocyte Antigen B27 (İnsan Lökosit Antijeni B27)">HLA-B27</span>, Behçet, sarkoidoz, <span class="hl hl-term" data-term="tbc" data-abbr="TBC = Tuberculosis (Tüberküloz)">TBC</span>, sifiliz, Lyme) klinik bulgu varsa araştırılır.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Akut açı kapanması glokomunda <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> çok yüksek, <span class="hl hl-term" data-term="pupil">pupil</span> orta geniş/fikse ve <span class="hl hl-term" data-term="korneal odem">korneal ödem</span> vardır. Enfeksiyöz keratitte floresein defekti, infiltrat, hipopiyon ve kontakt lens öyküsü bulunur; <span class="hl hl-drug" data-drug="steroid">steroid</span> başlanırsa durum kötüleşir. Endoftalmi göz cerrahisi/travma sonrası çok düşük <span class="hl hl-term" data-term="gorme">görme</span>, vitrit ve şiddetli <span class="hl hl-term" data-term="agri">ağrıyla</span> seyreder. Konjonktivitte <span class="hl hl-term" data-term="gorme">görme</span>/<span class="hl hl-term" data-term="pupil">pupil</span> normal ve <span class="hl hl-term" data-term="agri">ağrı</span> yoktur. Sklerit morumsu nodül ve derin <span class="hl hl-term" data-term="agri">ağrıyla</span> ayrılır. İlaç öyküsü (rifabutin, bifosfonat) sorgulanır.</li>
+<li><strong>Tedavi ayrıntıları / özel durumlar:</strong> <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">Topikal</span> <span class="hl hl-drug" data-drug="prednizolon">prednizolon</span> asetat %1 yoğun başlanır (örn. saatte <span class="hl hl-dose">1 damla</span>, göz hekimi planıyla azaltılır); enfeksiyon dışlanmadan <span class="hl hl-drug" data-drug="steroid">steroid</span> başlanmaz. Sikloplejik (siklopentolat %1 2-<span class="hl hl-dose">3×1</span> veya <span class="hl hl-drug" data-drug="atropin">atropin</span>) <span class="hl hl-term" data-term="agri">ağrıyı</span> azaltır ve sineşiyi önler. Hipopiyon, ciddi posterior tutulum veya Behçet&#39;te sistemik <span class="hl hl-drug" data-drug="steroid">steroid</span>/immünsüpresif kararı göz hekiminindir. <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">Topikal</span> <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>&#39;in yeri tartışmalıdır. Sifiliz, <span class="hl hl-term" data-term="tbc" data-abbr="TBC = Tuberculosis (Tüberküloz)">TBC</span>, <span class="hl hl-term" data-term="hsv" data-abbr="HSV = Herpes Simplex Virus (Herpes Simpleks Virüsü)">HSV</span>/<span class="hl hl-term" data-term="cmv" data-abbr="CMV = Cytomegalovirus (Sitomegalovirüs)">CMV</span> gibi enfeksiyöz nedenlerde hedefe yönelik tedavi gerekir.</li>
+<li><strong>İzlem / kötüleşme işaretleri:</strong> Hücre/flare 2-7 gün arayla, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> ve <span class="hl hl-term" data-term="gorme">görme</span> her kontrolde; <span class="hl hl-drug" data-drug="steroid">steroid</span> azaltılırken <span class="hl hl-term" data-term="rebound">rebound</span> aranır. Hipopiyon artışı, <span class="hl hl-term" data-term="gorme">görme</span> azalması, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> yükselmesi, yeni sineşi veya sistemik tutulum bulgusu → acil oftalmoloji. Behçet ve immünsüprese hastalar daha sık izlenir. Taburculukta damla planı yazılı verilir ve 2-3 günde kontrol planlanır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; aynı gün oftalmoloji: <span class="hl hl-term" data-term="gorme">görme</span>, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, <span class="hl hl-term" data-term="pupil">pupil</span>, slit-lamp ile hücre/flare, hipopiyon, sineşi ve fundus.</li>
+<li>Korneal enfeksiyonu (floresein defekt, infiltrat, kontakt lens) dışla; dışlanmadan <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">topikal</span> <span class="hl hl-drug" data-drug="steroid">steroid</span> başlama.</li>
+<li><span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">Topikal</span> <span class="hl hl-drug" data-drug="prednizolon">prednizolon</span> asetat %1 yoğun başla (örn. saatte <span class="hl hl-dose">1 damla</span>, göz hekimi planıyla); siklopentolat %1 2-<span class="hl hl-dose">3×1</span> veya <span class="hl hl-drug" data-drug="atropin">atropin</span> ile <span class="hl hl-term" data-term="agri">ağrıyı</span> azalt, sineşiyi önle.</li>
+<li>Hipopiyon, <span class="hl hl-term" data-term="gorme">görme</span> azalması veya sistemik tutulumda sistemik <span class="hl hl-drug" data-drug="steroid">steroid</span>/immünsüpresif göz hekimi kararıyla; enfeksiyöz nedeni araştır.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="gorme">görme</span>, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, hücre/flare ve <span class="hl hl-term" data-term="agri">ağrı</span>; hipopiyon artışı, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> &gt;30 mmHg, <span class="hl hl-term" data-term="gorme">görme</span> düşüşü veya <span class="hl hl-term" data-term="ates">ateş</span>/oral aftta acil oftalmoloji. Sevk/taburcu: <span class="hl hl-term" data-term="agri">ağrı</span>/<span class="hl hl-term" data-term="fotofobi">fotofobi</span> gerilemiş ve oral alım iyiyse taburcu; hipopiyon, belirgin <span class="hl hl-term" data-term="gorme kaybi">görme kaybı</span>, sistemik tutulum veya immünsüpresyonda yatış.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Tanı:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; aynı gün oftalmoloji. <span class="hl hl-term" data-term="gorme">Görme</span>, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, <span class="hl hl-term" data-term="pupil">pupil</span>, slit-lamp ile ön kamarada hücre/flare, hipopiyon, sineşi; fundus muayenesi. Korneal enfeksiyonu (floresein defekt, infiltrat, kontakt lens) dışla.</li>
+<li><strong><span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">Topikal</span> <span class="hl hl-drug" data-drug="steroid">steroid</span>:</strong> <span class="hl hl-drug" data-drug="prednizolon">Prednizolon</span> asetat %1 damlayı göz hekimi planıyla yoğun başla (örn. saatte <span class="hl hl-dose">1 damla</span>, gündüz); yanıta göre 1-2 haftada azalt. Korneal enfeksiyon dışlanmadan <span class="hl hl-drug" data-drug="steroid">steroid</span> verme; <span class="hl hl-drug" data-drug="steroid">steroid</span> yanıtı için <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>&#39;u izle.</li>
+<li><strong>Sikloplejik:</strong> Siklopentolat %1 2-<span class="hl hl-dose">3×1</span> veya <span class="hl hl-drug" data-drug="atropin">atropin</span> %1 günde 1-2 kez; <span class="hl hl-term" data-term="agri">ağrıyı</span> azaltır, posterior sineşiyi önler; akut glokomda kontrendike.</li>
+<li><strong>Ek tedavi:</strong> <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">Topikal</span> <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> tartışmalı; hipopiyon/ciddi olguda sistemik <span class="hl hl-drug" data-drug="steroid">steroid</span>/immünsüpresif göz hekimi kararıyla. Enfeksiyöz neden (sifiliz, <span class="hl hl-term" data-term="tbc" data-abbr="TBC = Tuberculosis (Tüberküloz)">TBC</span>, <span class="hl hl-term" data-term="hsv" data-abbr="HSV = Herpes Simplex Virus (Herpes Simpleks Virüsü)">HSV</span>/<span class="hl hl-term" data-term="cmv" data-abbr="CMV = Cytomegalovirus (Sitomegalovirüs)">CMV</span>, endoftalmi) varsa hedefe yönelik tedavi.</li>
+<li><strong>İzlem:</strong> Hücre/flare, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> ve <span class="hl hl-term" data-term="gorme">görme</span> 2-7 gün arayla; ilk atakta sistemik tarama (<span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, <span class="hl hl-term" data-term="hla-b27" data-abbr="HLA-B27 = Human Leukocyte Antigen B27 (İnsan Lökosit Antijeni B27)">HLA-B27</span>, seroloji, akciğer grafisi).</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Anterior/posterior sineşi, sekonder glokom, katarakt, band keratopati, makula <span class="hl hl-term" data-term="odem">ödemi</span>.</li>
+<li>Kronik/tekrarlayan üveit, <span class="hl hl-term" data-term="gorme kaybi">görme kaybı</span>, sistemik hastalığa bağlı organ tutulumu.</li>
+<li>Prognoz: erken/ düzenli tedaviyle iyi; hipopiyon, Behçet, tekrarlayan atak ve sistemik tutulumda kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Hücre/flare 2-7 gün arayla; <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, <span class="hl hl-term" data-term="gorme">görme</span>; <span class="hl hl-drug" data-drug="steroid">steroid</span> yanıta göre azaltılır.</li>
+<li>Yatış: genellikle ayaktan; hipopiyon, ciddi <span class="hl hl-term" data-term="gorme">görme</span> azalması, sistemik tutulum veya immünsüpresyonda yatış.</li>
+<li>Taburcu: <span class="hl hl-term" data-term="agri">ağrı</span>/<span class="hl hl-term" data-term="fotofobi">fotofobi</span> gerilemiş, <span class="hl hl-drug" data-drug="steroid">steroid</span>/sikloplejik planı ve 2-3 günde göz kontrolü; sistemik tarama planlanır.</li>
+<li>Konsültasyon: acil oftalmoloji, romatoloji/immünoloji, enfeksiyon hastalıkları.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; aynı gün oftalmoloji; slit-lamp, <span class="hl hl-term" data-term="gorme">görme</span>, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span>, fundus; korneal enfeksiyon dışlanmadan <span class="hl hl-drug" data-drug="steroid">steroid</span> başlama; <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">topikal</span> <span class="hl hl-drug" data-drug="prednizolon">prednizolon</span> asetat %1 yoğun başla (örn. saatte <span class="hl hl-dose">1 damla</span>, göz hekimi planıyla azalt); sikloplejik (siklopentolat %1 2-<span class="hl hl-dose">3×1</span> veya <span class="hl hl-drug" data-drug="atropin">atropin</span>); hipopiyon/ciddi olguda sistemik <span class="hl hl-drug" data-drug="steroid">steroid</span>/immünsüpresif göz hekimi kararıyla; enfeksiyöz neden (sifiliz, <span class="hl hl-term" data-term="tbc" data-abbr="TBC = Tuberculosis (Tüberküloz)">TBC</span>, <span class="hl hl-term" data-term="hsv" data-abbr="HSV = Herpes Simplex Virus (Herpes Simpleks Virüsü)">HSV</span>/<span class="hl hl-term" data-term="cmv" data-abbr="CMV = Cytomegalovirus (Sitomegalovirüs)">CMV</span>, endoftalmi) varsa hedefe yönelik tedavi.</li>
+<li>Yatış: genellikle ayaktan; hipopiyon, belirgin <span class="hl hl-term" data-term="gorme">görme</span> azalması, ciddi <span class="hl hl-term" data-term="agri">ağrı</span>/<span class="hl hl-term" data-term="fotofobi">fotofobi</span>, sistemik tutulum (Behçet, sarkoidoz, <span class="hl hl-term" data-term="tbc" data-abbr="TBC = Tuberculosis (Tüberküloz)">TBC</span>, sifiliz), immünsüpresyon, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama, endoftalmi şüphesi → servis; endoftalmi veya kontrolsüz sistemik hastalık → ilgili branş/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Hedefler: ön kamarada hücre/flare 2-7 günde geriliyor; <span class="hl hl-term" data-term="gorme">görme</span> bazal/iyileşiyor; <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> 10-21 mmHg (<span class="hl hl-drug" data-drug="steroid">steroid</span> yanıtı yükselebilir); <span class="hl hl-term" data-term="pupil">pupil</span> yuvarlak/sineşi yok; <span class="hl hl-term" data-term="agri">ağrı</span>/<span class="hl hl-term" data-term="fotofobi">fotofobi</span> azalıyor; ilk atakta <span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="hla-b27" data-abbr="HLA-B27 = Human Leukocyte Antigen B27 (İnsan Lökosit Antijeni B27)">HLA-B27</span>, sifiliz serolojisi, Lyme, <span class="hl hl-term" data-term="tbc" data-abbr="TBC = Tuberculosis (Tüberküloz)">TBC</span> (<span class="hl hl-term" data-term="igra" data-abbr="IGRA = Interferon-Gamma Release Assay (İnterferon-Gama Salınım Testi)">IGRA</span>/<span class="hl hl-term" data-term="ppd" data-abbr="PPD = Purified Protein Derivative (Saflaştırılmış Protein Türevi; tüberkülin deri testi)">PPD</span>, <span class="hl hl-term" data-term="pa" data-abbr="PA = Posteroanterior (Arka-Ön Grafi)">PA</span> akciğer), <span class="hl hl-term" data-term="ace" data-abbr="ACE = Angiotensin-Converting Enzyme (Anjiyotensin Dönüştürücü Enzim)">ACE</span>.</li>
+<li>Kritik: hipopiyon artışı, <span class="hl hl-term" data-term="gorme">görme</span> parmak sayma/ışık hissi düzeyi, <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> &gt;30 mmHg, vitrit/retina tutulumu, endoftalmi (<span class="hl hl-term" data-term="agri">ağrı</span> artışı, <span class="hl hl-term" data-term="gorme">görme</span> çok düşük), menenjit/Behçet nöro bulgusu → acil oftalmoloji, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tedavi.</li>
+<li>Konsültasyon: oftalmoloji, romatoloji/immünoloji, enfeksiyon hastalıkları, <span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">iç</span> hastalıkları.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: <span class="hl hl-term" data-term="agri">ağrı</span>/<span class="hl hl-term" data-term="fotofobi">fotofobi</span> gerilemiş, oral alım iyi, <span class="hl hl-drug" data-drug="steroid">steroid</span>/sikloplejik planı yazılmış, 2-3 günde göz kontrolü planlı, sistemik tarama başlatılmış.</li>
+<li>Reçete: <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">topikal</span> <span class="hl hl-drug" data-drug="prednizolon">prednizolon</span> asetat %1 göz hekimi planına göre (sık dozdan kademeli azaltma), siklopentolat %1 2-<span class="hl hl-dose">3×1</span>, suni gözyaşı, gerekirse <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> analjezi; sistemik <span class="hl hl-drug" data-drug="steroid">steroid</span>/immünsüpresif yalnız göz hekimi/romatoloji planıyla.</li>
+<li>Kontrol: 2-3 günde oftalmoloji; hücre/flare 2-7 gün arayla; <span class="hl hl-drug" data-drug="steroid">steroid</span> boyunca <span class="hl hl-term" data-term="iop" data-abbr="IOP = Göz içi basıncı (intraoküler basınç)">IOP</span> ve katarakt takibi; sistemik tarama sonuçlarıyla romatoloji/enfeksiyon kontrolü.</li>
+<li>Uyarılar: <span class="hl hl-term" data-term="gorme">görme</span> azalması, <span class="hl hl-term" data-term="agri">ağrı</span>/<span class="hl hl-term" data-term="fotofobi">fotofobi</span> artışı, ışık etrafında halka, <span class="hl hl-term" data-term="kirmizi goz">kırmızı göz</span> artışı, <span class="hl hl-term" data-term="ates">ateş</span>/oral aft/genital ülser/eklem <span class="hl hl-term" data-term="agri">ağrısı</span> → başvuru.</li>
+<li>Kısıt: <span class="hl hl-term" data-term="gorme">görme</span>/<span class="hl hl-term" data-term="fotofobi">fotofobi</span> düzelene kadar araç kullanma; kontakt lens kullanma; <span class="hl hl-drug" data-drug="steroid">steroid</span> damlada el hijyeni ve kapak basısı.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-akut_glokom.html"><small>← Önceki</small><span>Akut Açı Kapanması Glokomu</span></a><a class="pg next" href="h-hiphema.html"><small>Sonraki →</small><span>Hiphema</span></a></nav>
+  <p class="back-cat"><a href="kat-kbb_goz.html">← KBB (Kulak-Burun-Boğaz) ve Göz Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

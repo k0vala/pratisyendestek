@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Paralitik İleus • Acil Hekimliği</title>
+<meta name="description" content="Paralitik İleus: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#9a3412">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-cerrahi.html">Cerrahi Aciller</a><span>/</span><span>Paralitik İleus</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-cerrahi.html" style="--cat:#9a3412"><span>🏥</span>Cerrahi Aciller</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Paralitik İleus</h1>
+      <p class="d-aka">Fonksiyonel (adinamik) ileus; postoperatif ileus; kolon psödobstrüksiyonu</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Mekanik obstrüksiyon/<span class="hl hl-term" data-term="strangulasyon">strangülasyonla</span> karışabilir: kolik <span class="hl hl-term" data-term="agri">ağrı</span>, yüksek <span class="hl hl-term" data-term="barsak sesleri">barsak sesleri</span>, <span class="hl hl-term" data-term="ates">ateş</span>/<span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="lokositoz">lökositoz</span> veya <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>&#39;de geçiş noktası varsa <span class="hl hl-term" data-term="paralitik ileus">paralitik ileus</span> tanısından çıkılır; neden düzeltilmeden taburcu etme.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Mekanik engel olmaksızın barsak motilitesinin azalması; postoperatif, metabolik, elektrolit veya ilaç kaynaklı. Mekanik obstrüksiyondan ayrılması kritiktir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Yaygın, sürekli, hafif-orta şişkinlik; kolik değil. <span class="hl hl-term" data-term="bulanti">Bulantı</span>, <span class="hl hl-term" data-term="kusma">kusma</span> geç/az, gaz-gaita yok veya az.</li>
+<li><span class="hl hl-term" data-term="distansiyon">Distansiyon</span>; <span class="hl hl-term" data-term="ates">ateş</span> genellikle yok; postoperatif iyileşme uzar.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Son cerrahi, yatış; <span class="hl hl-term" data-term="agri">ağrı</span> kolik <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">mi</span> yaygın <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">mı</span>?</li>
+<li><span class="hl hl-drug" data-drug="opioid">Opioid</span>, <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> kanal blokörü, <span class="hl hl-drug" data-drug="klonidin">klonidin</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>; <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span>/<span class="hl hl-term" data-term="hipomagnezemi">hipomagnezemi</span>, diyabet, <span class="hl hl-term" data-term="uremi">üremi</span>, hipotiroidi, <span class="hl hl-term" data-term="sepsis">sepsis</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Yaygın <span class="hl hl-term" data-term="distansiyon">distansiyon</span>, timpanik <span class="hl hl-term" data-term="perkusyon">perküsyon</span>, <span class="hl hl-term" data-term="barsak sesleri">barsak sesleri</span> azalmış/kaybolmuş.</li>
+<li>Hafif yaygın <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>; <span class="hl hl-term" data-term="defans">defans</span>/<span class="hl hl-term" data-term="rebound">rebound</span> veya lokalize şiddetli <span class="hl hl-term" data-term="agri">ağrı</span> yok (varsa mekanik/iskemi); <span class="hl hl-term" data-term="ates">ateş</span>/<span class="hl hl-term" data-term="tasikardi">taşikardi</span> beklenmez.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Mekanik obstrüksiyon: kolik <span class="hl hl-term" data-term="agri">ağrı</span>, erken/bol <span class="hl hl-term" data-term="kusma">kusma</span>, yüksek sesler, <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>&#39;de geçiş noktası, adezyon/fıtık öyküsü.</li>
+<li>Ogilvie: kolon <span class="hl hl-term" data-term="distansiyon">distansiyonu</span> (çekum &gt;10 cm), yatan/yandaş hasta; mekanik neden yok.</li>
+<li>Erken postoperatif obstrüksiyon: kolik/keskin <span class="hl hl-term" data-term="agri">ağrı</span>; <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ayırt eder.</li>
+<li>Gastroenterit: <span class="hl hl-term" data-term="ishal">ishal</span>/kramp; <span class="hl hl-term" data-term="apse">apse</span>: <span class="hl hl-term" data-term="ates">ateş</span>, lokalize <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, P, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, glukoz, laktat; batın grafisi, şüphede batın-pelvis <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>.</li>
+<li>Beklenen: <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span>, <span class="hl hl-term" data-term="hipomagnezemi">hipomagnezemi</span>, <span class="hl hl-term" data-term="metabolik alkaloz">metabolik alkaloz</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> artışı; <span class="hl hl-term" data-term="lokositoz">lökositoz</span> hafif/normal.</li>
+<li>Grafi: yaygın gaz <span class="hl hl-term" data-term="distansiyon">distansiyonu</span>, hava-sıvı seviyeleri; <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>&#39;de geçiş noktası yok (mekanik dışlar).</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Laktat + kan gazı:</strong> Normal veya hafif yükseklik <span class="hl hl-term" data-term="ileus">ileusa</span> uygun; belirgin yükselme (&gt;2 mmol/L) ve asidoz iskemi/<span class="hl hl-term" data-term="strangulasyon">strangülasyon</span> lehine → <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ve cerrahi değerlendirme. <span class="hl hl-term" data-term="metabolik alkaloz">Metabolik alkaloz</span> <span class="hl hl-term" data-term="kusma">kusma</span>/<span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">NG</span> uyumludur.</li>
+<li><strong><span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, P:</strong> <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">Hipokalemi</span>/<span class="hl hl-term" data-term="hipomagnezemi">hipomagnezemi</span> barsak motilitesini baskılar, tablonun nedenidir; <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> &lt;3,0 veya <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span> &lt;1,5 hemen replase edilir. <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">Hiponatremi</span>/<span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span> düzeltilir.</li>
+<li><strong><span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> + glukoz:</strong> <span class="hl hl-term" data-term="dehidratasyon">Dehidratasyon</span>/prerenal azotemi, <span class="hl hl-term" data-term="hiperglisemi" data-abbr="Glukoz = kan şekeri; hiperglisemi = yüksek kan şekeri">hiperglisemi</span> (<span class="hl hl-term" data-term="dka" data-abbr="DKA = Diabetic Ketoacidosis (Diyabetik Ketoasidoz)">DKA</span>/<span class="hl hl-term" data-term="hhs" data-abbr="HHS = Hyperosmolar Hyperglycemic State (Hiperozmolar Hiperglisemik Durum)">HHS</span>) ve <span class="hl hl-term" data-term="uremi">üremi</span> <span class="hl hl-term" data-term="ileus">ileus</span> nedenidir; düzeltilmeden <span class="hl hl-term" data-term="ileus">ileus</span> açılmaz.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span> + <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>:</strong> Normal/hafif <span class="hl hl-term" data-term="lokositoz">lökositoz</span> beklenir; belirgin <span class="hl hl-term" data-term="lokositoz">lökositoz</span>, sola kayma, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> yüksekliği ve <span class="hl hl-term" data-term="ates">ateş</span> mekanik obstrüksiyon/<span class="hl hl-term" data-term="apse">apse</span>/<span class="hl hl-term" data-term="perforasyon">perforasyonu</span> düşündürür.</li>
+<li><strong>Grafi + <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>:</strong> Grafide yaygın gaz <span class="hl hl-term" data-term="distansiyon">distansiyonu</span>, hava-sıvı seviyeleri, çekum &gt;10 cm / kolon &gt;6 cm (Ogilvie); <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>&#39;de geçiş noktası olmaması mekanik obstrüksiyonu dışlar. Normal lab <span class="hl hl-term" data-term="paralitik ileus">paralitik ileusu</span> destekler, mekanik obstrüksiyonu dışlamaz; ayrım klinik ve görüntülemeyle konur.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik tanı + mekanik obstrüksiyonun görüntüleme ile dışlanması. Postoperatif <span class="hl hl-term" data-term="ileus">ileus</span>: gaz-gaita ve beslenme toleransının uzun gecikmesi. Psödobstrüksiyon: kolon çapı &gt;6 cm (çekum &gt;10 cm), geçiş noktası yok.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / ağırlık ayrımı:</strong> Tanı, mekanik obstrüksiyonun görüntülemeyle dışlanmasıyla konur. Ağırlaşma/cerrahi gerektiren: yaygın <span class="hl hl-term" data-term="peritonit">peritonit</span>, <span class="hl hl-term" data-term="ates">ateş</span> &gt;38, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat ≥2</span>, belirgin <span class="hl hl-term" data-term="lokositoz">lökositoz</span>, <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>, <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>&#39;de geçiş noktası veya iskemi bulgusu → <span class="hl hl-term" data-term="paralitik ileus">paralitik ileus</span> tanısından çıkılır. Yatış: <span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">NG</span> veya <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamayan, elektrolit bozukluğu, psödobstrüksiyon, <span class="hl hl-term" data-term="sepsis">sepsis</span> veya uzamış postoperatif <span class="hl hl-term" data-term="ileus">ileus</span>. Hafif postoperatif <span class="hl hl-term" data-term="ileus">ileus</span>; erken mobilizasyon, <span class="hl hl-drug" data-drug="opioid">opioid</span> azaltımı ve elektrolit düzeltilmesiyle izlenebilir.</li>
+<li><strong>Süre ve nedenler:</strong> Postoperatif fizyolojik <span class="hl hl-term" data-term="ileus">ileus</span>: ince barsak 0-24 sa, mide 24-48 sa, kolon 48-72 sa; &gt;3-5 gün uzamış <span class="hl hl-term" data-term="ileus">ileus</span> sayılır. Düzeltilebilir nedenler: <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span>, <span class="hl hl-term" data-term="hipomagnezemi">hipomagnezemi</span>, <span class="hl hl-drug" data-drug="opioid">opioid</span>, <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span>, <span class="hl hl-drug" data-drug="kalsiyum kanal blokoru">kalsiyum kanal blokörü</span>, <span class="hl hl-drug" data-drug="klonidin">klonidin</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>, <span class="hl hl-term" data-term="uremi">üremi</span>, diyabet, hipotiroidi, hareketsizlik. <span class="hl hl-drug" data-drug="opioid">Opioid</span> ilişkili <span class="hl hl-term" data-term="ileus">ileus</span> klasiktir; doz azaltmak veya naloksem/enterik <span class="hl hl-drug" data-drug="nalokson">nalokson</span> gibi seçenekler cerrahi ile birlikte değerlendirilir.</li>
+<li><strong>Ogilvie / psödobstrüksiyon:</strong> Kolon çapı &gt;6 cm, çekum &gt;10-12 cm; <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>&#39;de geçiş noktası yok. <span class="hl hl-term" data-term="sepsis">Sepsis</span>, cerrahi, <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">MI</span>, <span class="hl hl-drug" data-drug="opioid">opioid</span> ve elektrolit bozukluğu eşlik edebilir. Çekum &gt;12 cm veya birkaç gün süren <span class="hl hl-term" data-term="distansiyon">distansiyonda</span> <span class="hl hl-term" data-term="perforasyon">perforasyon</span> riski artar. Mekanik kolon obstrüksiyonu (tümör, volvulus) <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ile dışlanmadan bu tanı konmaz.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Mekanik obstrüksiyon (kolik <span class="hl hl-term" data-term="agri">ağrı</span>, yüksek sonor <span class="hl hl-term" data-term="barsak sesleri">barsak sesleri</span>, erken/bol <span class="hl hl-term" data-term="kusma">kusma</span>, geçiş noktası), erken postoperatif obstrüksiyon (keskin kolik), anastomoz kaçağı/<span class="hl hl-term" data-term="apse">apse</span> (<span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, lokal <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, <span class="hl hl-term" data-term="lokositoz">lökositoz</span>), gastroenterit (<span class="hl hl-term" data-term="ishal">ishal</span>, kramp), pankreatit (lipaz). Psödobstrüksiyonda <span class="hl hl-term" data-term="defans">defans</span>, <span class="hl hl-term" data-term="ates">ateş</span> ve laktat yoktur; varsa iskemi/<span class="hl hl-term" data-term="perforasyon">perforasyon</span> araştırılır.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Nedeni düzelt (KCl, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>), motilite baskılayıcıları kes/azalt, <span class="hl hl-term" data-term="npo" data-abbr="NPO = Nil Per Os (Ağızdan Hiçbir Şey Verme)">NPO</span> + <span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">NG</span>, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı, idrar takibi; erken mobilizasyon, sakız çiğneme, <span class="hl hl-drug" data-drug="opioid">opioid</span> tasarrufu. Ogilvie: <span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span> tüp ve neden düzeltme; uygun hastada <span class="hl hl-drug" data-drug="neostigmin">neostigmin</span> <span class="hl hl-dose" data-abbr="mg = miligram">2 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yavaş (monitör; mekanik obstrüksiyon, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, bronkospazm, <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">MI</span> kontrendike), yanıtsızsa kolonoskopik dekompresyon/cerrahi. Rutin <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> yok.</li>
+<li><strong>İzlem / kötüleşme:</strong> Batın muayenesi, <span class="hl hl-term" data-term="barsak sesleri">barsak sesleri</span>, gaz-gaita, <span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">NG</span> debisi, vital 4-6 saatte; <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>/<span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>/<span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> günlük. <span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="defans">defans</span>, laktat yükselmesi, gaz-gaita yokluğu ile <span class="hl hl-term" data-term="distansiyon">distansiyon</span> artışı kötüleşmedir → <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ile mekanik neden/iskemi ara. 48-72 saatte düzelme yoksa tekrar görüntüleme ve cerrahi konsültasyonu; <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tolerans, gaz-gaita ve <span class="hl hl-term" data-term="distansiyon">distansiyon</span> gerilemesi taburcu kriteridir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="npo" data-abbr="NPO = Nil Per Os (Ağızdan Hiçbir Şey Verme)">NPO</span>, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; izotonik sıvı, KCl/<span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span> replasmanı; <span class="hl hl-term" data-term="kusma">kusma</span>/<span class="hl hl-term" data-term="distansiyon">distansiyonda</span> <span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">NG</span> ve idrar takibi. <span class="hl hl-drug" data-drug="opioid">Opioid</span>, <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span>, <span class="hl hl-drug" data-drug="klonidin">klonidin</span> ve kalsiyum kanal blokörünü azalt/kes.</li>
+<li>Önce mekanik obstrüksiyonu dışla: kolik <span class="hl hl-term" data-term="agri">ağrı</span>, yüksek <span class="hl hl-term" data-term="barsak sesleri">barsak sesleri</span>, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="lokositoz">lökositoz</span>, laktat yükselmesi veya <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>&#39;de geçiş noktası varsa <span class="hl hl-term" data-term="paralitik ileus">paralitik ileus</span> tanısından çık, mekanik obstrüksiyon protokolüne geç ve genel cerrahi çağır.</li>
+<li>Postoperatif hastada erken mobilizasyon, <span class="hl hl-drug" data-drug="opioid">opioid</span> tasarrufu, sakız; Ogilvie/psödobstrüksiyonda (çekum &gt;10 cm) <span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span> tüp, mekanik obstrüksiyon yoksa ve kontrendikasyon yoksa monitörlü ortamda <span class="hl hl-drug" data-drug="neostigmin">neostigmin</span> <span class="hl hl-dose" data-abbr="mg = miligram">2 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yavaş (<span class="hl hl-drug" data-drug="atropin">atropin</span> hazırda).</li>
+<li>Acilde izlem: batın muayenesi, <span class="hl hl-term" data-term="barsak sesleri">barsak sesleri</span>, <span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">NG</span> debisi ve vital 4–6 saatte, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>/<span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>/<span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> günlük; <span class="hl hl-term" data-term="distansiyon">distansiyon</span> artışı, <span class="hl hl-term" data-term="defans">defans</span>, <span class="hl hl-term" data-term="ates">ateş</span>/<span class="hl hl-term" data-term="tasikardi">taşikardi</span>, laktat yükselmesi veya 48–72 saatte düzelme yokluğunda <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ve cerrahi. Sevk/taburcu: yatan/postoperatif, <span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">NG</span> gereken, elektrolit bozukluğu veya psödobstrüksiyon yatırılır; gaz-gaita, <span class="hl hl-term" data-term="distansiyon">distansiyon</span> gerilemesi, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tolerans ve neden düzelmişse taburcu (başlık 10).</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong><span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">NG</span> ve sıvı:</strong> <span class="hl hl-term" data-term="kusma">Kusma</span>/<span class="hl hl-term" data-term="distansiyon">distansiyonda</span> 16-18F <span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">NG</span> sonda yerleştir, <span class="hl hl-term" data-term="ph" data-abbr="pH = Potential of Hydrogen (asitlik-bazlık göstergesi)">pH</span>/aspirasyonla doğrula, 4 saatte bir ölç; <span class="hl hl-term" data-term="npo" data-abbr="NPO = Nil Per Os (Ağızdan Hiçbir Şey Verme)">NPO</span>, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, 0,9% NaCl/<span class="hl hl-term" data-term="rl" data-abbr="RL = Ringer Lactate (Ringer Laktat)">RL</span> ihtiyaca göre. İdrar takibi; vital ve batın muayenesi.</li>
+<li><strong>Elektrolit replasmanı:</strong> <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, P düzeylerine göre; KCl 20-40 mmol/L <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span> (saatte ≤<span class="hl hl-dose" data-abbr="mmol = milimol">10-20 mmol</span>, monitörlü, idrar çıkışı varsa), <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> <span class="hl hl-dose" data-abbr="g = gram">2-4 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yavaş. <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">Hipokalemi</span> ve <span class="hl hl-term" data-term="hipomagnezemi">hipomagnezemi</span> düzeltilmeden <span class="hl hl-term" data-term="ileus">ileus</span> geçmez.</li>
+<li><strong>İlaç düzenlemesi:</strong> <span class="hl hl-drug" data-drug="opioid">Opioid</span>, <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span>, <span class="hl hl-drug" data-drug="klonidin">klonidin</span>, <span class="hl hl-drug" data-drug="kalsiyum kanal blokoru">kalsiyum kanal blokörü</span> gibi motilite baskılayıcıları azalt veya kes. Postoperatif hastada erken mobilizasyon, sakız çiğneme, <span class="hl hl-drug" data-drug="opioid">opioid</span> tasarrufu; tolere edince <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> sıvı başla.</li>
+<li><strong>Ogilvie protokolü:</strong> <span class="hl hl-route" data-abbr="Rektal = makattan">Rektal</span> tüp tak; düzelmezse monitörlü ortamda <span class="hl hl-drug" data-drug="neostigmin">neostigmin</span> <span class="hl hl-dose" data-abbr="mg = miligram">2 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yavaş (<span class="hl hl-term" data-term="tasikardi">taşikardi</span>, bronkospazm, mekanik obstrüksiyonda kontrendike); <span class="hl hl-drug" data-drug="atropin">atropin</span> hazırda tut. 30-60 dk yanıt izlenir; yanıtsızsa kolonoskopik dekompresyon veya cerrahi.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Aspirasyon <span class="hl hl-term" data-term="pnomoni">pnömonisi</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, elektrolit bozukluğu, uzamış yatış; psödobstrüksiyonda çekum <span class="hl hl-term" data-term="perforasyon">perforasyonu</span>/<span class="hl hl-term" data-term="sepsis">sepsis</span>.</li>
+<li>Prognoz: neden düzeltilirse 24-72 saatte düzelir; mekanik obstrüksiyonun atlanması veya düzeltilmeyen ilaç/elektrolit kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="distansiyon">Distansiyon</span>, <span class="hl hl-term" data-term="barsak sesleri">barsak sesleri</span>, gaz-gaita, <span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">NG</span>, vital; <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>/<span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>/<span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> günlük; yanıt: gaz-gaita, <span class="hl hl-term" data-term="distansiyon">distansiyon</span> azalması, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tolerans; 48-72 saatte düzelme yoksa <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>.</li>
+<li>Yatış: yatan/postoperatif, <span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">NG</span> veya elektrolit bozukluğu; psödobstrüksiyon/<span class="hl hl-term" data-term="sepsis">sepsis</span>.</li>
+<li>Taburcu: gaz-gaita, <span class="hl hl-term" data-term="distansiyon">distansiyon</span> gerilemesi, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tolerans, neden düzeltilmiş.</li>
+<li>Konsültasyon: genel cerrahi, gastroenteroloji, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="npo" data-abbr="NPO = Nil Per Os (Ağızdan Hiçbir Şey Verme)">NPO</span>, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı, <span class="hl hl-term" data-term="kusma">kusma</span>/<span class="hl hl-term" data-term="distansiyon">distansiyonda</span> <span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">NG</span>, idrar takibi; <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, P düzelt; <span class="hl hl-drug" data-drug="opioid">opioid</span>, <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span>, <span class="hl hl-drug" data-drug="klonidin">klonidin</span> ve kalsiyum kanal blokörünü azalt/kes.</li>
+<li>Mekanik obstrüksiyon/<span class="hl hl-term" data-term="strangulasyon">strangülasyon</span> (kolik <span class="hl hl-term" data-term="agri">ağrı</span>, yüksek <span class="hl hl-term" data-term="barsak sesleri">barsak sesleri</span>, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="lokositoz">lökositoz</span>, laktat, <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>&#39;de geçiş noktası) varsa <span class="hl hl-term" data-term="ileus">ileus</span> tanısından çık, mekanik obstrüksiyon protokolüne geç.</li>
+<li>Yatış: yatan/postoperatif hasta, <span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">NG</span> gerektiren, elektrolit bozukluğu veya psödobstrüksiyon (çekum &gt;10 cm) → servis; <span class="hl hl-term" data-term="sepsis">sepsis</span>, <span class="hl hl-term" data-term="perforasyon">perforasyon</span>, <span class="hl hl-crit" data-term="sok">şok</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Tedavi: neden düzeltildikten sonra postoperatif hastada erken mobilizasyon, <span class="hl hl-drug" data-drug="opioid">opioid</span> tasarrufu, sakız; Ogilvie&#39;de <span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span> tüp, uygunsa <span class="hl hl-drug" data-drug="neostigmin">neostigmin</span> <span class="hl hl-dose" data-abbr="mg = miligram">2 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (mekanik obstrüksiyon, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, bronkospazm kontrendike), yanıtsızsa kolonoskopik dekompresyon/cerrahi.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> &gt;3,5 mEq/L, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span> &gt;1,8 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> 135-145 mEq/L, <span class="hl hl-term" data-term="barsak sesleri">barsak seslerinin</span> dönmesi, gaz-gaita, <span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">NG</span> azalması, idrar ≥0,5 mL/kg/sa, laktat &lt;2.</li>
+<li>Kritik: çekum &gt;10 cm veya hızla artan <span class="hl hl-term" data-term="distansiyon">distansiyon</span>, <span class="hl hl-term" data-term="ates">ateş</span> + <span class="hl hl-term" data-term="lokositoz">lökositoz</span> + <span class="hl hl-crit" data-term="laktat yuksekligi">laktat &gt;2</span>, <span class="hl hl-term" data-term="peritonit">peritonit</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> &lt;3, 48-72 saatte düzelme yok → <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/cerrahi.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: gaz-gaita, <span class="hl hl-term" data-term="distansiyon">distansiyon</span> gerilemesi, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tolerans, elektrolitler normal, neden düzeltilmiş, afebril.</li>
+<li>Reçete: rutin <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> gerekmez; <span class="hl hl-drug" data-drug="opioid">opioid</span> yerine <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>/<span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> tercih et, gerekirse osmotik laksatif; <span class="hl hl-term" data-term="ppi" data-abbr="PPI = Proton Pump Inhibitor (Proton Pompa İnhibitörü)">PPI</span> varsa kes.</li>
+<li>Diyet: yumuşak diyetten normal diyete geçiş, sık az porsiyon, bol sıvı, lif; <span class="hl hl-drug" data-drug="opioid">opioid</span> kullanımından kaçın.</li>
+<li>Kontrol: 48-72 saatte veya semptomlara göre; gaz-gaita yokluğu, artan <span class="hl hl-term" data-term="distansiyon">distansiyon</span>, <span class="hl hl-term" data-term="kusma">kusma</span>, şiddetli kolik <span class="hl hl-term" data-term="agri">ağrı</span> → acil.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-mekanik_barsak_obstruksiyonu.html"><small>← Önceki</small><span>Mekanik Barsak Obstrüksiyonu</span></a><a class="pg next" href="h-strangule_herni.html"><small>Sonraki →</small><span>Strangüle Herni</span></a></nav>
+  <p class="back-cat"><a href="kat-cerrahi.html">← Cerrahi Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

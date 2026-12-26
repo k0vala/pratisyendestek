@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>İntraabdominal Apse • Acil Hekimliği</title>
+<meta name="description" content="İntraabdominal Apse: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#9a3412">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-cerrahi.html">Cerrahi Aciller</a><span>/</span><span>İntraabdominal Apse</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-cerrahi.html" style="--cat:#9a3412"><span>🏥</span>Cerrahi Aciller</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>İntraabdominal Apse</h1>
+      <p class="d-aka">Karın içi apse; periapendiküler/perikolesistik/pelvik apse; subfrenik apse</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Batın cerrahisi sonrası 5-7. günde iyileşmeyen <span class="hl hl-term" data-term="ates">ateş</span> + <span class="hl hl-term" data-term="tasikardi">taşikardi</span> + <span class="hl hl-term" data-term="lokositoz">lökositoz</span> veya <span class="hl hl-crit" data-term="septik sok">septik şok</span>: intraabdominal <span class="hl hl-term" data-term="apse">apseyi</span> düşün, <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> çek ve drenajı geciktirme.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Karın içi veya retroperitoneal sınırlı iltihabi koleksiyon; sıklıkla apandisit, divertikülit, <span class="hl hl-term" data-term="perforasyon">perforasyon</span>, cerrahi veya travma sonrası. Tedavi drenaj ve antibiyotiktir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Günler-haftalar içinde <span class="hl hl-term" data-term="ates">ateş</span>, titreme, <span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span>, <span class="hl hl-term" data-term="halsizlik">halsizlik</span>; <span class="hl hl-term" data-term="bulanti">bulantı</span>, <span class="hl hl-term" data-term="ileus">ileus</span>, diyare (pelvik <span class="hl hl-term" data-term="apse">apse</span>).</li>
+<li>Önceki cerrahi/atak sonrası iyileşememe; yüzeyel <span class="hl hl-term" data-term="apse">apse</span> lokal <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>/<span class="hl hl-term" data-term="kizariklik">kızarıklık</span>, derin <span class="hl hl-term" data-term="apse">apse</span> silik.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Geçirilmiş batın cerrahisi, apandisit/divertikülit/<span class="hl hl-term" data-term="perforasyon">perforasyon</span>, travma, Crohn.</li>
+<li><span class="hl hl-term" data-term="ates">Ateş</span> süresi/paterni, kilo kaybı; <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> yanıtı; immünsüpresyon, diyabet, <span class="hl hl-drug" data-drug="steroid">steroid</span>, tüberküloz; pankreatit (psödokist).</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="takipne">takipne</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span> bulguları.</li>
+<li>Lokal <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, <span class="hl hl-term" data-term="kitle">kitle</span>, <span class="hl hl-term" data-term="distansiyon">distansiyon</span>, hipoaktif sesler; pelvik <span class="hl hl-term" data-term="apse">apsede</span> <span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span> <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>; subfrenikte omuz <span class="hl hl-term" data-term="agri">ağrısı</span>, bazal <span class="hl hl-term" data-term="ral">ral</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Cerrahi alan enfeksiyonu: <span class="hl hl-term" data-term="yara">yara</span> <span class="hl hl-term" data-term="kizariklik">kızarıklık</span>/<span class="hl hl-term" data-term="akinti">akıntı</span>; <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> karın içi koleksiyonu ayırır.</li>
+<li>Tümör/<span class="hl hl-term" data-term="hematom">hematom</span>: <span class="hl hl-term" data-term="ates">ateş</span>/<span class="hl hl-term" data-term="lokositoz">lökositoz</span> yok; kontrastlı <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>.</li>
+<li>Pankreatik psödokist: pankreatit öyküsü, amilaz yüksekliği.</li>
+<li><span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">Alt</span> solunum yolu/ampiyem: <span class="hl hl-term" data-term="oksuruk">öksürük</span>, <span class="hl hl-term" data-term="dispne">dispne</span>; pyelonefrit: <span class="hl hl-term" data-term="dizuri">dizüri</span>, idrar bulgusu.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, elektrolit, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, glukoz, laktat; kan ve dren kültürü, idrar.</li>
+<li>Beklenen: <span class="hl hl-term" data-term="lokositoz">lökositoz</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> yüksekliği, <span class="hl hl-term" data-term="anemi">anemi</span>/<span class="hl hl-term" data-term="trombositoz">trombositoz</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat yüksekliği</span>; kültürde barsak florası.</li>
+<li>Kontrastlı batın-pelvis <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>: koleksiyonun yeri, boyutu, duvarı, gazı; yüzeyel/pelvik için <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span> + <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>:</strong> <span class="hl hl-term" data-term="lokositoz">Lökositoz</span>/sola kayma ve <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> yüksekliği koleksiyonu destekler; <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> düşüşü tedavi yanıtını gösterir, normal <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> küçük/geç <span class="hl hl-term" data-term="apse">apseyi</span> dışlamaz.</li>
+<li><strong>Laktat:</strong> &gt;2 mmol/L <span class="hl hl-term" data-term="sepsis">sepsis</span>/<span class="hl hl-term" data-term="apse">apse</span> rüptürü/<span class="hl hl-term" data-term="peritonit">peritonit</span> uyarısı → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> ve acil drenaj değerlendirmesi; normal laktat sınırlı <span class="hl hl-term" data-term="apse">apseyi</span> dışlamaz.</li>
+<li><strong>Elektrolit, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, glukoz:</strong> <span class="hl hl-term" data-term="kusma">Kusma</span>/diyare ile <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span>, prerenal azotemi; <span class="hl hl-term" data-term="hiperglisemi" data-abbr="Glukoz = kan şekeri; hiperglisemi = yüksek kan şekeri">hiperglisemi</span> kontrolsüz diyabet/<span class="hl hl-drug" data-drug="steroid">steroid</span> kaynaklı, <span class="hl hl-term" data-term="sepsis">sepsis</span> seyrini ağırlaştırır, glukoz hedefi ~180 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL.</li>
+<li><strong>Kan ve dren kültürü + idrar:</strong> <span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span> öncesi 2 set kan kültürü, drenajda pürülan mayi kültürü (barsak florası) antibiyotiği daraltır; negatif kültür <span class="hl hl-term" data-term="apse">apseyi</span> dışlamaz. İdrarda lökosit/eritrosit komşu enflamasyon veya piyelonefrit.</li>
+<li><strong>Kontrastlı batın-pelvis <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> + <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>:</strong> Kontrast tutan duvarlı, sıvı ± gaz içeren koleksiyon; &gt;3–4 cm veya septik <span class="hl hl-term" data-term="apse">apse</span> perkütan drenaj endikasyonu, küçük asemptomatik izlem. <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> yüzeyel/pelvik <span class="hl hl-term" data-term="apse">apse</span> ve drenaj kılavuzu.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik şüphe + kontrastlı <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>&#39;de sınırlı, kontrast tutan koleksiyon veya <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>. <span class="hl hl-term" data-term="ates">Ateş</span> + <span class="hl hl-term" data-term="lokositoz">lökositoz</span> + lokalizasyon tanıyı destekler. Kesin kanıt drenajda pürülan mayi.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Hafif / ağır ayrımı:</strong> Hafif: <span class="hl hl-term" data-term="ates">ateş</span> &lt;38,5, <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> ≥90, <span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">TA</span> &lt;110, laktat &lt;2, <span class="hl hl-term" data-term="lokositoz">lökositoz</span> hafif, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tolerans var, lokal <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span> → <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> + drenaj planı, seçilmiş küçük koleksiyonda ayaktan izlem. Ağır/septik: <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>, <span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">TA</span> ≥120, <span class="hl hl-term" data-term="takipne">takipne</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat ≥2</span>, <span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span>, yaygın <span class="hl hl-term" data-term="peritonit">peritonit</span>/<span class="hl hl-crit" data-term="sok">şok</span>, immünsüpresyon veya kontrolsüz diyabet → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, geniş spektrumlu <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> ve geciktirilmiş drenaj yok. Postoperatif 5-7. günde iyileşmeyen <span class="hl hl-term" data-term="ates">ateş</span> + <span class="hl hl-term" data-term="tasikardi">taşikardi</span> + <span class="hl hl-term" data-term="lokositoz">lökositoz</span> <span class="hl hl-term" data-term="apse">apse</span> uyarısıdır.</li>
+<li><strong>Tanı ve görüntüleme:</strong> Kontrastlı batın-pelvis <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> (portal venöz faz) koleksiyonun yeri, boyutu, duvarı, gazı, septasyonu ve komşuluğunu gösterir; yüzeyel/pelvik <span class="hl hl-term" data-term="apse">apse</span> ve gebede <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> tercih edilir. <span class="hl hl-term" data-term="ates">Ateş</span> + <span class="hl hl-term" data-term="lokositoz">lökositoz</span> + lokalizasyon tanıyı destekler; kesin kanıt drenajda pürülan mayidir. Kan ve <span class="hl hl-term" data-term="apse">apse</span> kültürü (aerob-anaerob, mantar) alınır. Subfrenik <span class="hl hl-term" data-term="apse">apse</span> omuz <span class="hl hl-term" data-term="agri">ağrısı</span>/bazal <span class="hl hl-term" data-term="ral">ral</span>, pelvik <span class="hl hl-term" data-term="apse">apse</span> <span class="hl hl-term" data-term="ishal">ishal</span>/tenezm/<span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span> <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, periapendiküler <span class="hl hl-term" data-term="apse">apse</span> sağ <span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">alt</span> kadran, perikolesistik <span class="hl hl-term" data-term="apse">apse</span> sağ üst kadran bulguları verir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Cerrahi alan enfeksiyonu/<span class="hl hl-term" data-term="yara">yara</span> <span class="hl hl-term" data-term="apse">apsesi</span> (yüzeyel, <span class="hl hl-term" data-term="kizariklik">kızarıklık</span>/<span class="hl hl-term" data-term="akinti">akıntı</span>), tümör veya <span class="hl hl-term" data-term="hematom">hematom</span> (<span class="hl hl-term" data-term="ates">ateş</span>/<span class="hl hl-term" data-term="lokositoz">lökositoz</span> yok, <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> farklı), pankreatik psödokist (pankreatit öyküsü, amilaz yüksek, duvar kalın), ampiyem veya bazal <span class="hl hl-term" data-term="pnomoni">pnömoni</span> (<span class="hl hl-term" data-term="oksuruk">öksürük</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, akciğer grafisi), pyelonefrit (<span class="hl hl-term" data-term="dizuri">dizüri</span>, idrar bulgusu), altta yatan apandisit/divertikülit. <span class="hl hl-drug" data-drug="steroid">Steroid</span> veya immünsüprese hastada <span class="hl hl-term" data-term="ates">ateş</span> ve <span class="hl hl-term" data-term="lokositoz">lökositoz</span> silik olabilir.</li>
+<li><strong>Tedavi ayrıntıları:</strong> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı, elektrolit/glukoz; <span class="hl hl-term" data-term="sepsis">sepsis</span> varsa 1 saat içinde <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>: <span class="hl hl-drug" data-drug="piperasilin-tazobaktam">piperasilin-tazobaktam</span> <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span> 6-8 saatte bir veya <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> 2 g/gün + <span class="hl hl-drug" data-drug="metronidazol">metronidazol</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> 8 saatte bir; ağır/nozokomiyal hastada <span class="hl hl-drug" data-drug="meropenem">meropenem</span> + <span class="hl hl-drug" data-drug="vankomisin">vankomisin</span>. Drenaj: &gt;3-4 cm veya septik <span class="hl hl-term" data-term="apse">apsede</span> perkütan kateter; yüzeyel <span class="hl hl-term" data-term="apse">apse</span> insizyon-drenaj; multiloküler/pelvik veya başarısız drenaj → cerrahi. Kültüre göre daralt; süre 7-14 gün, kaynak kontrolüne göre. <span class="hl hl-term" data-term="apse">Apse</span> rüptürü/ampiyem acil cerrahi gerektirir.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="ates">Ateş</span> ve vital 4-6 saatte; lökosit/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> 48-72 saatte; dren miktarı ve karakteri. <span class="hl hl-term" data-term="ates">Ateşin</span> sürmesi, lökosit/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> yükselmesi, dren azalmasına karşın klinik bozulma, yeni <span class="hl hl-term" data-term="peritonit">peritonit</span> → drenaj yetersizliği/<span class="hl hl-crit">rüptür</span>; <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> tekrarı ve cerrahi. Dren, koleksiyon kaybolunca çekilir; taburcu afebril 24-48 saat, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tolerans ve <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> düşüşüyle.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; sıvı, elektrolit/glukoz düzeltme, <span class="hl hl-term" data-term="ates">ateş</span> ve analjezi kontrolü; kontrastlı batın-pelvis <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> (veya <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>) ile koleksiyonun yeri ve boyutu.</li>
+<li><span class="hl hl-term" data-term="sepsis">Sepsis</span> varsa ilk doz <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>: <span class="hl hl-drug" data-drug="piperasilin-tazobaktam">piperasilin-tazobaktam</span> <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> + <span class="hl hl-drug" data-drug="metronidazol">metronidazol</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; ağır/nozokomiyal hastada <span class="hl hl-drug" data-drug="meropenem">meropenem</span> + <span class="hl hl-drug" data-drug="vankomisin">vankomisin</span> (idame başlık 10).</li>
+<li><blockquote>
+<p>3–4 cm veya septik <span class="hl hl-term" data-term="apse">apsede</span> girişimsel radyolojiyle perkütan kateter drenajı; yüzeyel <span class="hl hl-term" data-term="apse">apse</span> insizyon-drenaj; çokloküler, pelvik veya başarısız drenajda genel cerrahi. <span class="hl hl-term" data-term="ates">Ateş</span>, vital, dren miktarı/karakteri ve batın muayenesini izle; lökosit/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> 48–72 saatte.</p>
+</blockquote>
+</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="ates">ateş</span> sürmesi, laktat artışı, dren azalmasına karşın klinik bozulma veya yeni <span class="hl hl-term" data-term="peritonit">peritonitte</span> drenaj yetersizliği/<span class="hl hl-crit">rüptür</span> düşün, <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> tekrarı ve cerrahi. Sevk/taburcu: septik/<span class="hl hl-term" data-term="apse">apse</span> hastaları yatırılır; küçük asemptomatik koleksiyon ayaktan izlenebilir; afebril 24–48 saat, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tolerans, dren çekilmiş ve <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> düşüşteyse taburcu (başlık 10).</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Destek ve <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>:</strong> 18G <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, monitör; <span class="hl hl-term" data-term="npo" data-abbr="NPO = Nil Per Os (Ağızdan Hiçbir Şey Verme)">NPO</span>, 0,9% NaCl/<span class="hl hl-term" data-term="rl" data-abbr="RL = Ringer Lactate (Ringer Laktat)">RL</span> ihtiyaca göre; <span class="hl hl-term" data-term="ates">ateş</span> için <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>, analjezi. <span class="hl hl-term" data-term="sepsis">Sepsis</span> varsa 1 saat içinde <span class="hl hl-drug" data-drug="piperasilin-tazobaktam">piperasilin-tazobaktam</span> <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span> 8 saatte bir veya <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-dose">1×1</span> + <span class="hl hl-drug" data-drug="metronidazol">metronidazol</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> 8 saatte bir; ağır/nozokomiyalde <span class="hl hl-drug" data-drug="meropenem">meropenem</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> 8 saatte bir + <span class="hl hl-drug" data-drug="vankomisin">vankomisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">15-20 mg/kg</span>.</li>
+<li><strong>Perkütan drenaj:</strong> &gt;3-4 cm veya septik <span class="hl hl-term" data-term="apse">apse</span>: koagülasyon kontrolü, onam; <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>/<span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> eşliğinde <span class="hl hl-term" data-term="cilt">cilt</span> antisepsisi + lokal anestezi, 18G iğne ile aspirasyon, ardından 8-10F pigtail kateter yerleştirilir; pü kültür (aerob/anaerob) ve Gram&#39;a gönderilir.</li>
+<li><strong>Yüzeyel <span class="hl hl-term" data-term="apse">apse</span> insizyon-drenaj:</strong> <span class="hl hl-term" data-term="fluktuasyon">Fluktuasyon</span> noktasından, <span class="hl hl-term" data-term="cilt">cilt</span> çizgilerine uygun insizyon; <span class="hl hl-term" data-term="apse">apse</span> boşaltılır, septalar açılır; kültür alınır, yumuşak dren konur, günlük pansuman.</li>
+<li><strong>Takip:</strong> Kateter debisi izlenir; debi &lt;%10-20 mL/günde ve koleksiyon kaybolunca çekilir. Kültüre göre <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> 7-14 gün; çokloküler/pelvik/başarısızsa cerrahi drenaj.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="sepsis">Sepsis</span>/<span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-crit">çoklu organ yetmezliği</span>, ölüm; <span class="hl hl-term" data-term="apse">apse</span> rüptürü → yaygın <span class="hl hl-term" data-term="peritonit">peritonit</span>.</li>
+<li>Enterokütan fistül, <span class="hl hl-term" data-term="ileus">ileus</span>, tekrarlayan <span class="hl hl-term" data-term="apse">apse</span>, plevral ampiyem.</li>
+<li>Prognoz: erken drenajla iyi; gecikme, immünsüpresyon ve <span class="hl hl-term" data-term="sepsis">sepsis</span> kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, vital, lökosit/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> 48-72 saatte, dren miktarı, batın muayenesi; yanıt: <span class="hl hl-term" data-term="ates">ateş</span>/<span class="hl hl-term" data-term="lokositoz">lökositoz</span> düşmesi, drenin azalması; koleksiyon kaybolunca dren çekilir.</li>
+<li>Yatış: septik/<span class="hl hl-term" data-term="apse">apse</span> hastaları; küçük asemptomatik koleksiyonlar ayaktan takip.</li>
+<li>Taburcu: afebril 24-48 saat, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tolerans, dren çekilmiş, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> düşüşü.</li>
+<li>Konsültasyon: genel cerrahi, girişimsel radyoloji, enfeksiyon, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı, elektrolit/glukoz düzeltme, <span class="hl hl-term" data-term="ates">ateş</span> kontrolü, analjezi; kontrastlı batın-pelvis <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> veya <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> ile koleksiyonun yeri/boyutu.</li>
+<li><span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span>: <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="piperasilin-tazobaktam">piperasilin-tazobaktam</span> <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span> 6-8 saatte bir veya <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> 2 g/gün + <span class="hl hl-drug" data-drug="metronidazol">metronidazol</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> 8 saatte bir; ağır/nozokomiyalde <span class="hl hl-drug" data-drug="meropenem">meropenem</span> + <span class="hl hl-drug" data-drug="vankomisin">vankomisin</span>; kültüre göre daralt.</li>
+<li>Drenaj: &gt;3-4 cm veya septik <span class="hl hl-term" data-term="apse">apsede</span> perkütan kateter (girişimsel radyoloji); yüzeyel <span class="hl hl-term" data-term="apse">apse</span> insizyon-drenaj; çokloküler, pelvik veya başarısız drenajda cerrahi; pürülan mayiden kültür.</li>
+<li>Yatış: septik/<span class="hl hl-term" data-term="apse">apse</span> hastaları servise; <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span> &lt;65, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat &gt;2</span>-4, <span class="hl hl-crit">bilinç değişikliği</span>, solunum/renal yetmezlik, <span class="hl hl-crit">rüptür</span>, kontrolsüz <span class="hl hl-term" data-term="sepsis">sepsis</span>.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="ates">ateş</span> &lt;38 °C, idrar ≥0,5 mL/kg/sa, <span class="hl hl-term" data-term="lokositoz">lökositoz</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> düşüşü (48-72 saatte), laktat &lt;2, glukoz 140-180 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, dren miktarında azalma, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tolerans.</li>
+<li>Kritik: <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, laktat artışı, yeni <span class="hl hl-crit">organ yetmezliği</span>, dren içeriğinde barsak/safra, artan batın <span class="hl hl-term" data-term="hassasiyet">hassasiyeti</span>, <span class="hl hl-term" data-term="ates">ateş</span> ≥38,5 °C inatçı → <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ve kaçak araştır.</li>
+<li>Dren/<span class="hl hl-term" data-term="yara">yara</span>: çıkış yeri <span class="hl hl-term" data-term="kizariklik">kızarıklık</span>/sızıntı yok, miktar azalıyor; koleksiyon kaybolunca dren çekilir; kaynak odak (apandisit, divertikülit, <span class="hl hl-term" data-term="perforasyon">perforasyon</span>) tedavi edilir.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: afebril 24-48 saat, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tolerans, dren çekilmiş, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/lökosit düşüşte, <span class="hl hl-term" data-term="agri">ağrı</span> kontrolü, <span class="hl hl-term" data-term="yara">yara</span> temiz.</li>
+<li>Reçete: kültüre göre toplam 7-14 gün <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> (<span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span> veya <span class="hl hl-drug" data-drug="siprofloksasin">siprofloksasin</span> + <span class="hl hl-drug" data-drug="metronidazol">metronidazol</span>), analjezik, gerekirse <span class="hl hl-term" data-term="ppi" data-abbr="PPI = Proton Pump Inhibitor (Proton Pompa İnhibitörü)">PPI</span>; <span class="hl hl-term" data-term="yara">yara</span> pansumanı.</li>
+<li>Diyet: normal diyet, bol sıvı, lif; diyabet varsa glukoz kontrolü.</li>
+<li>Kontrol: 48-72 saat ve 7-10 gün; altta yatan odağın (apandisit, divertikülit vb.) elektif tedavisi planlanır; <span class="hl hl-term" data-term="ates">ateş</span>, artan <span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span>, dren sızıntısı, <span class="hl hl-term" data-term="kusma">kusma</span> → acil.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-peptik_ulser_perforasyonu.html"><small>← Önceki</small><span>Peptik Ülser Perforasyonu</span></a><a class="pg next" href="h-akut_divertikulit.html"><small>Sonraki →</small><span>Akut Divertikülit</span></a></nav>
+  <p class="back-cat"><a href="kat-cerrahi.html">← Cerrahi Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

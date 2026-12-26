@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Solunum Acilleri • Acil Hekimliği</title>
+<meta name="description" content="Astım, KOAH, pnömoni, pnömotoraks ve solunum yetmezliği." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="category-page" style="--accent:#0369a1">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><span>Solunum Acilleri</span></nav>
+  <header class="cat-head" style="--cat:#0369a1">
+    <span class="cat-ico big" aria-hidden="true">🫁</span>
+    <div>
+      <h1>Solunum Acilleri</h1>
+      <p>Astım, KOAH, pnömoni, pnömotoraks ve solunum yetmezliği.</p>
+      <small>10 hastalık</small>
+    </div>
+  </header>
+  <div class="dis-grid"><a class="dis-card" href="h-astim.html">
+      <span class="dis-top"><span class="urgent urgent-red">KIRMIZI</span><span class="dis-aka">Astım atağı; astım alevlenmesi; akut bronkospazm</span></span>
+      <span class="dis-name">Akut Astım Atağı</span>
+      <span class="dis-flag">Sessiz göğüs, tek kelime konuşma, siyanoz, yorgunluk veya bilinç değişikliği hayatı tehdit eden ataktır; PaCO₂ normali bile uyarıcıdır, entübasyon hazırlığı yap.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-koah.html">
+      <span class="dis-top"><span class="urgent urgent-yellow">SARI</span><span class="dis-aka">Kronik obstrüktif akciğer hastalığı alevlenmesi; AECOPD</span></span>
+      <span class="dis-name">KOAH Alevlenmesi</span>
+      <span class="dis-flag">Bilinç bulanıklığı, uyuklama, yardımcı kas yorgunluğu veya pH &lt;7,25: NIV/entübasyon gereken ağır asidoz; yüksek akım O₂ hiperkapniyi derinleştirir, hedef SpO₂ %88–92.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-pnomoni.html">
+      <span class="dis-top"><span class="urgent urgent-yellow">SARI</span><span class="dis-aka">TKP; community-acquired pneumonia (CAP)</span></span>
+      <span class="dis-name">Toplum Kökenli Pnömoni</span>
+      <span class="dis-flag">SpO₂ &lt;%92, hipotansiyon, RR ≥30, konfüzyon veya CURB-65 ≥3: sepsis/YB değerlendirmesi; genç hastada bile hipoksemi ve laktat yüksekliğini hafife alma.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-spontan_pnomotoraks.html">
+      <span class="dis-top"><span class="urgent urgent-yellow">SARI</span><span class="dis-aka">SP; primer veya sekonder spontan pnömotoraks</span></span>
+      <span class="dis-name">Spontan Pnömotoraks</span>
+      <span class="dis-flag">Hipotansiyon, trakeal deviasyon veya JVD eklenirse tansiyon pnömotoraks gelişmiştir: görüntüleme beklemeden iğne dekompresyonu; sekonder pnömotoraksta küçük bile yatış.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-tansiyon_pnomotoraks.html">
+      <span class="dis-top"><span class="urgent urgent-red">KIRMIZI</span><span class="dis-aka">Tansiyon pnömotoraks; hipertansif pnömotoraks; TPX</span></span>
+      <span class="dis-name">Tansiyon Pnömotoraks</span>
+      <span class="dis-flag">Hipotansiyon + tek taraflı sessiz hemitoraks + trakeal deviasyon: tanı klinik, grafiyi beklemeden iğne dekompresyonu; sonrasında mutlaka tüp torakostomi.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-hemoptizi.html">
+      <span class="dis-top"><span class="urgent urgent-yellow">SARI</span><span class="dis-aka">Kanlı balgam; masif hemoptizi; pulmoner kanama</span></span>
+      <span class="dis-name">Hemoptizi</span>
+      <span class="dis-flag">Masif hemoptizi (&gt;100 mL/saat veya &gt;500 mL/24 saat) ya da gaz değişimini/hemodinamiyi bozan kanama: kanayan tarafa yatır, hava yolunu koru, erken entübasyon ve girişimsel radyoloji/bronkoskopi çağır.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-solunum_yetmezligi.html">
+      <span class="dis-top"><span class="urgent urgent-red">KIRMIZI</span><span class="dis-aka">ASV; hipoksemik/hiperkapnik solunum yetmezliği; tip 1/2 solunum yetmezliği</span></span>
+      <span class="dis-name">Akut Solunum Yetmezliği</span>
+      <span class="dis-flag">Sessiz göğüs, bradipne, paradoksal solunum, bilinç değişikliği veya O₂'ye rağmen SpO₂ &lt;%90: entübasyonu geciktirme; PaCO₂ artışı ve pH düşüşü yorgunluk işaretidir.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-ards.html">
+      <span class="dis-top"><span class="urgent urgent-red">KIRMIZI</span><span class="dis-aka">ARDS; akut respiratuar distres sendromu; akut akciğer hasarı</span></span>
+      <span class="dis-name">Akut Respiratuar Distres Sendromu (ARDS)</span>
+      <span class="dis-flag">O₂'ye rağmen düzelmeyen hipoksemi, bilateral infiltrasyon ve P/F ≤300: tanıyı geciktirme, PEEP ≥5 ile değerlendir ve erken YB'ye yatır; kardiyojenik ödemle karıştırma.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-tuberkuloz.html">
+      <span class="dis-top"><span class="urgent urgent-yellow">SARI</span><span class="dis-aka">TB; verem; M. tuberculosis enfeksiyonu</span></span>
+      <span class="dis-name">Tüberküloz</span>
+      <span class="dis-flag">&gt;2–3 hafta öksürük + gece terlemesi/kilo kaybı/hemoptizi: ilk dakikada hava yolu izolasyonu (N95, negatif basınç odası) ve balgam ARB/NAAT; immünsüprese ve gebede menenjit/miliyer TB'yi atlama.</span>
+      <span class="dis-go">Aç →</span>
+    </a><a class="dis-card" href="h-influenza_covid.html">
+      <span class="dis-top"><span class="urgent urgent-yellow">SARI</span><span class="dis-aka">Grip; SARS-CoV-2 enfeksiyonu; COVID-19; influenza</span></span>
+      <span class="dis-name">İnfluenza ve COVID-19</span>
+      <span class="dis-flag">SpO₂ &lt;%92, RR ≥30, hipotansiyon, bilinç değişikliği veya ilerleyen dispne: viral pnömoni/ARDS/sepsis değerlendir; sessiz hipoksemi olabilir, riskli hastada antiviral/steroid penceresini kaçırma.</span>
+      <span class="dis-go">Aç →</span>
+    </a></div>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

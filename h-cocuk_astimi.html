@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Çocukta Akut Astım • Acil Hekimliği</title>
+<meta name="description" content="Çocukta Akut Astım: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#be185d">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-pediatri.html">Pediatrik Aciller</a><span>/</span><span>Çocukta Akut Astım</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-pediatri.html" style="--cat:#be185d"><span>🧸</span>Pediatrik Aciller</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Çocukta Akut Astım</h1>
+      <p class="d-aka">Çocukta astım atağı; akut bronkospazm</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-term" data-term="sessiz gogus">Sessiz göğüs</span>, <span class="hl hl-crit" data-term="siyanoz">siyanoz</span>, <span class="hl hl-term" data-term="yorgunluk">yorgunluk</span>, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>/uykuya eğilim, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, refrakter <span class="hl hl-crit" data-term="hipoksi">hipoksi</span> hayatı tehdit eder; <span class="hl hl-term" data-term="entubasyon">entübasyon</span>/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> hazır.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Çocukta hava yolu inflamasyonu zemininde akut bronkospazm, <span class="hl hl-term" data-term="odem">ödem</span> ve mukus tıkanmasıyla gelişen obstrüktif atak; şiddet hızla kötüleşebilir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="hisilti">Hışıltı</span>, gece/<span class="hl hl-term" data-term="saba" data-abbr="SABA = Short-Acting Beta-2 Agonist (Kısa Etkili Beta-2 Agonist)">sabaha</span> karşı <span class="hl hl-term" data-term="oksuruk">öksürük</span>, <span class="hl hl-term" data-term="takipne">takipne</span>, nefes darlığı, konuşamama.</li>
+<li>Ağır: dinlenimde <span class="hl hl-term" data-term="retraksiyon">retraksiyon</span>, <span class="hl hl-term" data-term="inleme">inleme</span>, <span class="hl hl-crit" data-term="siyanoz">siyanoz</span>, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>/uykuya eğilim, <span class="hl hl-term" data-term="sessiz gogus">sessiz göğüs</span>, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Astım tanısı, önceki ataklar/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/<span class="hl hl-term" data-term="entubasyon">entübasyon</span>, kontrolör ve <span class="hl hl-term" data-term="saba" data-abbr="SABA = Short-Acting Beta-2 Agonist (Kısa Etkili Beta-2 Agonist)">SABA</span> kullanımı, tetikleyici (viral <span class="hl hl-term" data-term="usye" data-abbr="ÜSYE = Üst Solunum Yolu Enfeksiyonu (upper respiratory tract infection)">ÜSYE</span>, alerjen).</li>
+<li>Atopi, alerji, yabancı cisim/aspirasyon olasılığı, aile öyküsü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span>, <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, konuşma, <span class="hl hl-term" data-term="bilinc">bilinç</span>, <span class="hl hl-term" data-term="retraksiyon">retraksiyon</span>, <span class="hl hl-term" data-term="hisilti">hışıltı</span>, <span class="hl hl-term" data-term="sessiz gogus">sessiz göğüs</span>, <span class="hl hl-crit" data-term="siyanoz">siyanoz</span>.</li>
+<li>≥5 yaşta <span class="hl hl-term" data-term="pef" data-abbr="PEF = Peak Expiratory Flow (Zirve Ekspiratuar Akım Hızı)">PEF</span>; ağırda <span class="hl hl-term" data-term="yorgunluk">yorgunluk</span>, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, <span class="hl hl-crit">bilinç değişikliği</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Bronşiyolit: &lt;2 yaş, viral prodrom, bronkodilatöre sınırlı yanıt.</li>
+<li>Yabancı cisim: <span class="hl hl-crit">ani başlangıç</span>, tek taraflı <span class="hl hl-term" data-term="hisilti">hışıltı</span>, <span class="hl hl-term" data-term="ates">ateş</span> yok.</li>
+<li><span class="hl hl-term" data-term="pnomoni">Pnömoni</span>: <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="ral">ral</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, infiltrat.</li>
+<li><span class="hl hl-crit" data-term="anafilaksi">Anafilaksi</span>: <span class="hl hl-term" data-term="urtiker">ürtiker</span>/<span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: pulse oksimetre, kan gazı (ağır/yanıt yok; <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span> <span class="hl hl-term" data-term="yorgunluk">yorgunluk</span> göstergesi), akciğer grafisi (ilk atak/<span class="hl hl-term" data-term="ates">ateş</span>/fokal bulgu/pnömotoraks/yabancı cisim).<br>Beklenen: hiperinflasyon/<span class="hl hl-term" data-term="atel">atelektazi</span>; erken <span class="hl hl-term" data-term="solunum alkalozu">solunum alkalozu</span>, ağırda asidoz; normal grafi astımı dışlamaz.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Pulse oksimetre:</strong> <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%95 hafif atakla uyumlu; %91–95 orta, &lt;%91–92 veya <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> ihtiyacı ağır atak ve yatış düşündürür. Tedaviye rağmen <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%92</span> kalan çocuk <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/<span class="hl hl-term" data-term="entubasyon">entübasyon</span> açısından değerlendirilir.</li>
+<li><strong>Kan gazı:</strong> Ağır veya tedaviye yanıtsız atakta alınır. Erken beklenen respiratuar alkalozdur; yorulan çocukta <span class="hl hl-term" data-term="paco2" data-abbr="PaCO2 = Arteriyel Karbondioksit Parsiyel Basıncı (kandaki CO2 basıncı)">PaCO2</span>’nin “normalleşmesi” kötüleşme, <span class="hl hl-term" data-term="paco2" data-abbr="PaCO2 = Arteriyel Karbondioksit Parsiyel Basıncı (kandaki CO2 basıncı)">PaCO2</span> &gt;45 mmHg ve asidoz solunum yetmezliğidir → <span class="hl hl-term" data-term="entubasyon">entübasyon</span> hazırlığı.</li>
+<li><strong>Akciğer grafisi:</strong> Rutin değildir; ilk atak, <span class="hl hl-term" data-term="ates">ateş</span>, fokal bulgu, pnömotoraks şüphesi veya yabancı cisimde alınır. Hiperinflasyon ve diyafram düzleşmesi astımı destekler; pnömotoraks veya konsolidasyon tedaviyi değiştirir. Normal grafi astımı dışlamaz.</li>
+<li><strong>Spirometri (≥6 yaş):</strong> Atak döneminde değil, stabil dönemde yapılır; <span class="hl hl-term" data-term="fev1" data-abbr="FEV1 = Forced Expiratory Volume in 1 Second (zorlu ekspirasyonun 1. saniyesindeki hacim)">FEV1</span>/<span class="hl hl-term" data-term="fvc" data-abbr="FVC = Forced Vital Capacity (Zorlu Vital Kapasite)">FVC</span> &lt;0,75–0,80 ve bronkodilatör sonrası <span class="hl hl-term" data-term="fev1" data-abbr="FEV1 = Forced Expiratory Volume in 1 Second (zorlu ekspirasyonun 1. saniyesindeki hacim)">FEV1</span>’de ≥%12 (veya ≥<span class="hl hl-dose" data-abbr="mL = mililitre">200 mL</span>) artış astımı destekler. Normal spirometri astımı dışlamaz.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik tanı: tekrarlayan <span class="hl hl-term" data-term="hisilti">hışıltı</span>/<span class="hl hl-term" data-term="oksuruk">öksürük</span>/nefes darlığı ve geri dönüşümlü obstrüksiyon. ≥6 yaşta spirometride bronkodilatör sonrası belirgin <span class="hl hl-term" data-term="fev1" data-abbr="FEV1 = Forced Expiratory Volume in 1 Second (zorlu ekspirasyonun 1. saniyesindeki hacim)">FEV1</span> artışı destekler; &lt;6 yaşta tanı klinik.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Hafif / orta / ağır ayrımı:</strong> <span class="hl hl-term" data-term="pram" data-abbr="PRAM = Pediatric Respiratory Assessment Measure (pediatrik solunum değerlendirme ölçeği)">PRAM</span> gibi skorlar (<span class="hl hl-term" data-term="retraksiyon">retraksiyon</span>, <span class="hl hl-term" data-term="oskultasyon">oskültasyon</span>, solunum işi, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>) şiddeti standartlaştırır: düşük puan hafif, orta puan orta, yüksek puan ağır atak. Klinikte hafif-orta atakta cümle kurabilme, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> %90–94, <span class="hl hl-term" data-term="retraksiyon">retraksiyon</span> ve <span class="hl hl-term" data-term="tasipne">taşipne</span>; ağır atakta tek kelime konuşma, dinlenimde <span class="hl hl-term" data-term="retraksiyon">retraksiyon</span>, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &gt;125–140, <span class="hl hl-term" data-term="pef" data-abbr="PEF = Peak Expiratory Flow (Zirve Ekspiratuar Akım Hızı)">PEF</span> &lt;%50 veya yanıt vermeyen <span class="hl hl-term" data-term="hisilti">hışıltı</span> vardır. <span class="hl hl-term" data-term="sessiz gogus">Sessiz göğüs</span>, <span class="hl hl-crit" data-term="siyanoz">siyanoz</span>, <span class="hl hl-term" data-term="yorgunluk">yorgunluk</span>, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>/uykuya eğilim ve <span class="hl hl-term" data-term="pef" data-abbr="PEF = Peak Expiratory Flow (Zirve Ekspiratuar Akım Hızı)">PEF</span> &lt;%33 hayatı tehdit eder; <span class="hl hl-term" data-term="entubasyon">entübasyon</span> ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> hazırlanır.</li>
+<li><strong>Tanı / ayırıcı tuzaklar:</strong> ≥6 yaşta spirometride bronkodilatör sonrası <span class="hl hl-term" data-term="fev1" data-abbr="FEV1 = Forced Expiratory Volume in 1 Second (zorlu ekspirasyonun 1. saniyesindeki hacim)">FEV1</span> artışı, &lt;6 yaşta klinik yanıt tanıyı destekler. İlk atakta, <span class="hl hl-term" data-term="ates">ateşle</span> gelen veya fokal bulgusu olan çocukta <span class="hl hl-term" data-term="pnomoni">pnömoni</span>, yabancı cisim, bronşiyolit ve <span class="hl hl-term" data-term="kkh" data-abbr="KKH = Konjenital Kalp Hastalığı (Doğuştan Kalp Hastalığı)">KKH</span> düşünülür; <span class="hl hl-crit">ani başlangıç</span> + <span class="hl hl-term" data-term="urtiker">ürtiker</span> <span class="hl hl-term" data-term="anafilaksi">anafilakside</span>, tek taraflı <span class="hl hl-term" data-term="hisilti">hışıltı</span> yabancı cisimde aranır. Kan gazında erken dönemde <span class="hl hl-term" data-term="solunum alkalozu">solunum alkalozu</span> beklenir; <span class="hl hl-term" data-term="pco2" data-abbr="pCO2 = Partial Pressure of Carbon Dioxide (karbondioksit basıncı)">pCO2</span> normalleşmesi veya yükselmesi tükenme habercisi olabilir, “normal” kan gazına güvenilmez.</li>
+<li><strong>Tedavi ayrıntıları:</strong> <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> hedefi <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> %94–98; <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,15 mg/kg</span> <span class="hl hl-route" data-abbr="Nebül = nebülizatörle (solukla birlikte) verme">nebül</span> (min 2,5, max <span class="hl hl-dose" data-abbr="mg = miligram">5 mg</span>) + <span class="hl hl-drug" data-drug="ipratropium">ipratropium</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,25 mg</span> (&lt;20 kg) / <span class="hl hl-dose" data-abbr="mg = miligram">0,5 mg</span> (≥20 kg) ilk 1 saatte 20 dakikada bir ×3. <span class="hl hl-drug" data-drug="prednizolon">Prednizolon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg/kg/gün</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">40 mg</span>) 3–5 gün; <span class="hl hl-term" data-term="kusma">kusmada</span> <span class="hl hl-drug" data-drug="metilprednizolon">metilprednizolon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">125 mg</span>). Ağır/refrakter atakta <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> <span class="hl hl-dose" data-abbr="mg = miligram">25–50 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="g = gram">2 g</span>, yavaş); yanıt yoksa <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Rutin <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> ve sedatif verilmez.</li>
+<li><strong>İzlem / taburculuk:</strong> <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span>, <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span>, <span class="hl hl-term" data-term="retraksiyon">retraksiyon</span> ve ≥5 yaşta <span class="hl hl-term" data-term="pef" data-abbr="PEF = Peak Expiratory Flow (Zirve Ekspiratuar Akım Hızı)">PEF</span> 1–2 saatte bir izlenir; <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> düşüşü, <span class="hl hl-term" data-term="sessiz gogus">sessiz göğüs</span>, <span class="hl hl-term" data-term="yorgunluk">yorgunluk</span> veya <span class="hl hl-term" data-term="pef" data-abbr="PEF = Peak Expiratory Flow (Zirve Ekspiratuar Akım Hızı)">PEF</span>’in kötüleşmesi acil müdahale gerektirir. Taburculuk için oda havasında <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥94, <span class="hl hl-term" data-term="saba" data-abbr="SABA = Short-Acting Beta-2 Agonist (Kısa Etkili Beta-2 Agonist)">SABA</span> ihtiyacının 4 saatten seyrekleşmesi, <span class="hl hl-term" data-term="pef" data-abbr="PEF = Peak Expiratory Flow (Zirve Ekspiratuar Akım Hızı)">PEF</span> &gt;%70 ve oral alımın iyi olması gerekir; <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="steroid">steroid</span>, inhaler tekniği, yazılı eylem planı ve 2–7 gün içinde kontrol verilir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ol>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> (<span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> hedefi %94–98), ağır atakta <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol <span class="hl hl-term" data-term="ac" data-abbr="AC = Alternating Current (Alternatif akım); AC grafi = Akciğer grafisi (Chest X-ray)">aç</span>.</li>
+<li><span class="hl hl-drug" data-drug="salbutamol">Salbutamol</span> <span class="hl hl-route" data-abbr="Nebül = nebülizatörle (solukla birlikte) verme">nebül</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,15 mg/kg</span> (min 2,5, max <span class="hl hl-dose" data-abbr="mg = miligram">5 mg</span>) + <span class="hl hl-drug" data-drug="ipratropium">ipratropium</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,25 mg</span> (&lt;20 kg)/<span class="hl hl-dose" data-abbr="mg = miligram">0,5 mg</span> (≥20 kg), 20 dakikada bir 3 kez.</li>
+<li><span class="hl hl-drug" data-drug="prednizolon">Prednizolon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg/kg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> ilk doz (max <span class="hl hl-dose" data-abbr="mg = miligram">40 mg</span>) veya <span class="hl hl-term" data-term="kusma">kusmada</span> <span class="hl hl-drug" data-drug="metilprednizolon">metilprednizolon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">125 mg</span>); devamı başlık 10.</li>
+<li>Ağır/refrakter atakta <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> <span class="hl hl-dose" data-abbr="mg = miligram">25–50 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="g = gram">2 g</span>); <span class="hl hl-term" data-term="yorgunluk">yorgunluk</span>, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, <span class="hl hl-crit" data-term="apne">apne</span> veya refrakter <span class="hl hl-term" data-term="hipoksi">hipokside</span> entübe et; <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> rutin değil.<br><strong>Acilde izlem:</strong> <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span>, <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span>, <span class="hl hl-term" data-term="retraksiyon">retraksiyon</span> ve <span class="hl hl-term" data-term="pef" data-abbr="PEF = Peak Expiratory Flow (Zirve Ekspiratuar Akım Hızı)">PEF</span>&#39;i (%70 hedefi) 1–2 saatte bir değerlendir; <span class="hl hl-term" data-term="sessiz gogus">sessiz göğüs</span>, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span> (<span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>&#39;ye rağmen), <span class="hl hl-term" data-term="pco2" data-abbr="pCO2 = Partial Pressure of Carbon Dioxide (karbondioksit basıncı)">pCO2</span> &gt;50–60 mmHg, <span class="hl hl-term" data-term="bradikardi">bradikardi</span> veya <span class="hl hl-term" data-term="bilinc">bilinç</span> değişikliğinde <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye yükselt. Sevk/taburcu: <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> ihtiyacı, <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span> ihtiyacının 3–4 saatten sık olması, <span class="hl hl-term" data-term="pef" data-abbr="PEF = Peak Expiratory Flow (Zirve Ekspiratuar Akım Hızı)">PEF</span> &lt;%70, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama veya orta-ağır <span class="hl hl-term" data-term="retraksiyon">retraksiyonda</span> yatış; oda havasında <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94, <span class="hl hl-term" data-term="saba" data-abbr="SABA = Short-Acting Beta-2 Agonist (Kısa Etkili Beta-2 Agonist)">SABA</span> ihtiyacı &gt;4 saatte, <span class="hl hl-term" data-term="pef" data-abbr="PEF = Peak Expiratory Flow (Zirve Ekspiratuar Akım Hızı)">PEF</span> &gt;%70 ve oral alım iyiyse taburcu.</li>
+</ol>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>İlk stabilizasyon:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> ile <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> %94–98 arası; ağır atakta <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol <span class="hl hl-term" data-term="ac" data-abbr="AC = Alternating Current (Alternatif akım); AC grafi = Akciğer grafisi (Chest X-ray)">aç</span>, glukoz, elektrolit ve kan gazı al.</li>
+<li><strong><span class="hl hl-route" data-abbr="Nebülizasyon = nebülizatörle solutma">Nebülizasyon</span> (ilk 1 saat):</strong> <span class="hl hl-drug" data-drug="salbutamol">Salbutamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,15 mg/kg</span> (min <span class="hl hl-dose" data-abbr="mg = miligram">2,5 mg</span>, max <span class="hl hl-dose" data-abbr="mg = miligram">5 mg</span>) + <span class="hl hl-drug" data-drug="ipratropium">ipratropium</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,25 mg</span> (&lt;20 kg) veya <span class="hl hl-dose" data-abbr="mg = miligram">0,5 mg</span> (≥20 kg) %0,9 NaCl ile <span class="hl hl-dose" data-abbr="mL = mililitre">3 mL</span>&#39;e tamamla; 6–8 L/dk <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> ile 10–15 dk <span class="hl hl-route" data-abbr="Nebülize = nebülizatörle solutma">nebülize</span> et, 20 dk&#39;da bir 3 kez uygula. Her uygulama sonrası <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span>, <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> ve <span class="hl hl-term" data-term="retraksiyon">retraksiyonu</span> değerlendir; <span class="hl hl-term" data-term="tasikardi">taşikardi</span>/<span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span> için izle. 5 yaş üstünde <span class="hl hl-term" data-term="pef" data-abbr="PEF = Peak Expiratory Flow (Zirve Ekspiratuar Akım Hızı)">PEF</span> takip et (hedef &gt;%70).</li>
+<li><strong><span class="hl hl-drug" data-drug="kortikosteroid">Kortikosteroid</span>:</strong> <span class="hl hl-drug" data-drug="prednizolon">Prednizolon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg/kg/gün</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">40 mg</span>) 3–5 gün; kusamıyorsa <span class="hl hl-drug" data-drug="metilprednizolon">metilprednizolon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">125 mg</span>) 6–12 saatte bir, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alınca <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>&#39;ya geç.</li>
+<li><strong>Ağır/refrakter:</strong> <span class="hl hl-drug" data-drug="magnezyum sulfat">Magnezyum sülfat</span> <span class="hl hl-dose" data-abbr="mg = miligram">25–50 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="g = gram">2 g</span>) 20 dk&#39;da yavaş <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span> (<span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> ve yan etki izle); yanıtsızlıkta <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> ile <span class="hl hl-term" data-term="entubasyon">entübasyon</span> hazırlığı. <span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span> rutin verme.</li>
+<li><strong>Taburcu planı:</strong> <span class="hl hl-drug" data-drug="inhale kortikosteroid">İnhale kortikosteroid</span>, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="steroid">steroid</span>, yazılı eylem planı ve 2–7 gün içinde kontrol.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="hipoksi">Hipoksik</span> <span class="hl hl-crit">solunum yetmezliği</span>, pnömotoraks, <span class="hl hl-term" data-term="atel">atelektazi</span>, arrest; <span class="hl hl-term" data-term="tasikardi">taşikardi</span>/<span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span>/laktik asidoz.</li>
+<li>Prognoz: uygun tedaviyle iyi; önceki <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/<span class="hl hl-term" data-term="entubasyon">entübasyon</span>, ağır atak, kötü sosyal destek risklidir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>/<span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span>/<span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span>/<span class="hl hl-term" data-term="retraksiyon">retraksiyon</span>/<span class="hl hl-term" data-term="pef" data-abbr="PEF = Peak Expiratory Flow (Zirve Ekspiratuar Akım Hızı)">PEF</span> (%70 hedefi) 1–2 saatte bir; ağırda kan gazı.</li>
+<li>Yatış: orta-ağır atak/<span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> ihtiyacı/<span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama/<span class="hl hl-term" data-term="pef" data-abbr="PEF = Peak Expiratory Flow (Zirve Ekspiratuar Akım Hızı)">PEF</span> &lt;%70.</li>
+<li>Taburcu: oda havası <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥94%, <span class="hl hl-term" data-term="saba" data-abbr="SABA = Short-Acting Beta-2 Agonist (Kısa Etkili Beta-2 Agonist)">SABA</span> &gt;4 saatte, <span class="hl hl-term" data-term="pef" data-abbr="PEF = Peak Expiratory Flow (Zirve Ekspiratuar Akım Hızı)">PEF</span> &gt;%70, oral alım iyi; 2–7 gün kontrol.</li>
+<li>Konsültasyon: çocuk göğüs/alerji; ağırda <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acil/servis: <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> (<span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> hedefi %94–98); <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span> <span class="hl hl-route" data-abbr="Nebül = nebülizatörle (solukla birlikte) verme">nebül</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,15 mg/kg</span> (min 2,5, max <span class="hl hl-dose" data-abbr="mg = miligram">5 mg</span>) + <span class="hl hl-drug" data-drug="ipratropium">ipratropium</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,25 mg</span> (&lt;20 kg)/<span class="hl hl-dose" data-abbr="mg = miligram">0,5 mg</span> (≥20 kg), 20 dk&#39;da bir ×3; <span class="hl hl-drug" data-drug="prednizolon">prednizolon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg/kg/gün</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">40 mg</span>) veya <span class="hl hl-drug" data-drug="metilprednizolon">metilprednizolon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; yanıtsızda <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> <span class="hl hl-dose" data-abbr="mg = miligram">25–50 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="g = gram">2 g</span>).</li>
+<li>Yatış: <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> ihtiyacı (<span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%94</span>), <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span> ihtiyacının 3–4 saatte birden sık olması, ≥5 yaşta <span class="hl hl-term" data-term="pef" data-abbr="PEF = Peak Expiratory Flow (Zirve Ekspiratuar Akım Hızı)">PEF</span> &lt;%70, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama, orta-ağır <span class="hl hl-term" data-term="retraksiyon">retraksiyon</span>, tekrarlayan gece semptomu veya sosyal destek yetersizliği.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-term" data-term="sessiz gogus">sessiz göğüs</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>&#39;ye rağmen <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, <span class="hl hl-term" data-term="pco2" data-abbr="pCO2 = Partial Pressure of Carbon Dioxide (karbondioksit basıncı)">pCO2</span> &gt;50–60 mmHg veya artış, <span class="hl hl-term" data-term="yorgunluk">yorgunluk</span>/uykuya eğilim, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>/<span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, refrakter bronkospazm, <span class="hl hl-crit" data-term="apne">apne</span> → <span class="hl hl-term" data-term="entubasyon">entübasyon</span>.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥94 (ağırda %94–98), <span class="hl hl-term" data-term="pef" data-abbr="PEF = Peak Expiratory Flow (Zirve Ekspiratuar Akım Hızı)">PEF</span> &gt;%70, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;160/dk (yaşa göre), <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> azalması, tam cümle konuşma, <span class="hl hl-term" data-term="retraksiyon">retraksiyon</span> yok; 1–2 saatte bir değerlendirme.</li>
+<li>Kritik: <span class="hl hl-term" data-term="sessiz gogus">sessiz göğüs</span>, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, <span class="hl hl-term" data-term="pco2" data-abbr="pCO2 = Partial Pressure of Carbon Dioxide (karbondioksit basıncı)">pCO2</span> artışı, <span class="hl hl-crit" data-term="apne">apne</span>, <span class="hl hl-crit">bilinç değişikliği</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; çocuk göğüs/alerji konsültasyonu.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: oda havasında <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥94, <span class="hl hl-term" data-term="saba" data-abbr="SABA = Short-Acting Beta-2 Agonist (Kısa Etkili Beta-2 Agonist)">SABA</span> ihtiyacı &gt;4 saatte bir, ≥5 yaşta <span class="hl hl-term" data-term="pef" data-abbr="PEF = Peak Expiratory Flow (Zirve Ekspiratuar Akım Hızı)">PEF</span> &gt;%70, oral alım iyi, en az 1 saat stabil ve <span class="hl hl-term" data-term="retraksiyon">retraksiyon</span> yok.</li>
+<li>Reçete: <span class="hl hl-drug" data-drug="prednizolon">prednizolon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg/kg/gün</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">40 mg</span>) toplam 3–5 gün; <span class="hl hl-term" data-term="saba" data-abbr="SABA = Short-Acting Beta-2 Agonist (Kısa Etkili Beta-2 Agonist)">SABA</span> inhaler ihtiyaca göre; kontrolör <span class="hl hl-term" data-term="ics" data-abbr="ICS = Inhaled Corticosteroid (İnhale Kortikosteroid)">ICS</span> başlanır/dozu artırılır; yazılı eylem planı ve inhaler teknik eğitimi verilir.</li>
+<li>Kontrol: 2–7 gün içinde pediatri/çocuk göğüs; uyarı: gece semptomu, <span class="hl hl-term" data-term="saba" data-abbr="SABA = Short-Acting Beta-2 Agonist (Kısa Etkili Beta-2 Agonist)">SABA</span> &gt;4 saatte ihtiyacı, konuşamama, <span class="hl hl-term" data-term="retraksiyon">retraksiyon</span>, morarma veya <span class="hl hl-term" data-term="ates">ateşte</span> acil.</li>
+<li>Ebeveyn eğitimi: tetikleyicilerden (sigara dumanı, alerjen, viral enfeksiyon) kaçınma, ilaç uyumu, grip aşısı ve eylem planına göre erken müdahale.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-epiglottit.html"><small>← Önceki</small><span>Akut Epiglottit</span></a><a class="pg next" href="h-atesli_nobet.html"><small>Sonraki →</small><span>Ateşli Nöbet</span></a></nav>
+  <p class="back-cat"><a href="kat-pediatri.html">← Pediatrik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

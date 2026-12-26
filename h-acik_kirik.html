@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Açık Kırık • Acil Hekimliği</title>
+<meta name="description" content="Açık Kırık: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#9a3412">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-travma.html">Travma Acilleri</a><span>/</span><span>Açık Kırık</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-travma.html" style="--cat:#9a3412"><span>🩹</span>Travma Acilleri</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Açık Kırık</h1>
+      <p class="d-aka">Bileşik kırık; Gustilo-Anderson açık kırık</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-term" data-term="acik kirik">Açık kırık</span> cerrahi acildir: ilk 1 saat içinde <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> + tetanoz + steril örtü; <span class="hl hl-term" data-term="norovaskuler">nörovasküler</span> defisit varsa acil redüksiyon.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-term" data-term="kirik">Kırık</span> ucun <span class="hl hl-term" data-term="cilt">cilt</span> bütünlüğünü bozup dış ortamla temas ettiği <span class="hl hl-term" data-term="yara">yaralanma</span>; Gustilo-Anderson tip I–<span class="hl hl-term" data-term="iiic" data-abbr="IIIC = Gustilo-Anderson type IIIC (Gustilo-Anderson tip IIIC açık kırık; vasküler yaralanma)">IIIC</span> (<span class="hl hl-term" data-term="iiic" data-abbr="IIIC = Gustilo-Anderson type IIIC (Gustilo-Anderson tip IIIC açık kırık; vasküler yaralanma)">IIIC</span>: vasküler <span class="hl hl-term" data-term="yara">yaralanma</span>).</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Açık <span class="hl hl-term" data-term="yara">yara</span>, <span class="hl hl-term" data-term="kirik">kırık</span> ucu görünmesi, kanama, <span class="hl hl-term" data-term="deformite">deformite</span>, <span class="hl hl-term" data-term="sislik">şişlik</span>.</li>
+<li><span class="hl hl-term" data-term="agri">Ağrı</span>; aktif hareket/<span class="hl hl-term" data-term="duyu kaybi">duyu kaybı</span>, <span class="hl hl-term" data-term="distal nabiz">distal nabız</span> kaybı.</li>
+<li>Kirlenme, ezilme, yüksek enerjili <span class="hl hl-term" data-term="yara">yaralanma</span>; eşlik eden travma.</li>
+<li>Gecikmiş başvuruda enfeksiyon bulguları.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Mekanizma (düşük/yüksek enerji, <span class="hl hl-term" data-term="ates">ateşli</span> silah, tarım makinesi), <span class="hl hl-term" data-term="yara">yaralanma</span> zamanı.</li>
+<li>Kirlenme türü (toprak, hayvan dışkısı, deniz suyu).</li>
+<li>Tetanoz durumu, diyabet, periferik damar hastalığı, sigara.</li>
+<li>Önceki <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>/<span class="hl hl-term" data-term="atel">atelleme</span>, sevk süresi.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="yara">yara</span> boyutu, kirlenme, <span class="hl hl-term" data-term="kirik">kırık</span> ucu, <span class="hl hl-term" data-term="cilt">cilt</span> kaybı.</li>
+<li><span class="hl hl-term" data-term="distal nabiz">Distal nabızlar</span>, <span class="hl hl-term" data-term="kapiller dolum">kapiller dolum</span>, <span class="hl hl-term" data-term="motor">motor</span>/sensör fonksiyon.</li>
+<li><span class="hl hl-term" data-term="kompartman">Kompartman</span> riski: orantısız <span class="hl hl-term" data-term="agri">ağrı</span>, gerginlik, <span class="hl hl-term" data-term="pasif germede agri">pasif germede ağrı</span>, <span class="hl hl-term" data-term="parestezi">parestezi</span>.</li>
+<li>Eşlik eden <span class="hl hl-term" data-term="yara">yaralanmalar</span>, pelvis <span class="hl hl-term" data-term="stabilite">stabilitesi</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Kapalı <span class="hl hl-term" data-term="kirik">kırık</span>: <span class="hl hl-term" data-term="cilt">cilt</span> bütünlüğü korunmuş.</li>
+<li>Yüzeysel <span class="hl hl-term" data-term="laserasyon">laserasyon</span>: <span class="hl hl-term" data-term="kirik">kırıkla</span> ilişkisiz <span class="hl hl-term" data-term="cilt">cilt</span> <span class="hl hl-term" data-term="yara">yarası</span>.</li>
+<li><span class="hl hl-crit" data-term="kompartman sendromu">Kompartman sendromu</span>: orantısız <span class="hl hl-term" data-term="agri">ağrı</span>, gerginlik, <span class="hl hl-term" data-term="parestezi">parestezi</span>.</li>
+<li>Damar <span class="hl hl-term" data-term="yara">yaralanması</span>: <span class="hl hl-term" data-term="nabiz kaybi">nabız kaybı</span>, soğuk/soluk ekstremite.</li>
+<li>Enfeksiyonlu <span class="hl hl-term" data-term="yara">yara</span>: pürülan <span class="hl hl-term" data-term="akinti">akıntı</span>, <span class="hl hl-term" data-term="ates">ateş</span>, gecikme.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: ekstremite X-ray iki yön + komşu eklem, gerekirse <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>; damar defisiti → <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> anjiyografi/Doppler; <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, koagülasyon, glukoz, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, grup.<br>Beklenen: <span class="hl hl-term" data-term="kirik">kırık</span> hattı, yabancı cisim, gaz; damar <span class="hl hl-term" data-term="yara">yaralanmasında</span> ekstravazasyon/oklüzyon; <span class="hl hl-term" data-term="anemi">anemi</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliği. Rutin <span class="hl hl-term" data-term="yara">yara</span> kültürü gerekmez.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Ekstremite iki yönlü grafi + komşu eklem:</strong> <span class="hl hl-term" data-term="kirik">Kırık</span> hattı, deplasman, yabancı cisim ve gaz görülür; komşu eklem tutulumu ve eşlik eden <span class="hl hl-term" data-term="kirik">kırıklar</span> değerlendirilir; gerekirse <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> çekilir.</li>
+<li><strong>Damar defisiti varsa <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> anjiyografi/Doppler:</strong> <span class="hl hl-term" data-term="nabiz kaybi">Nabız kaybı</span> ve soğuk soluk ekstremitede vasküler <span class="hl hl-term" data-term="yara">yaralanma</span> (Gustilo <span class="hl hl-term" data-term="iiic" data-abbr="IIIC = Gustilo-Anderson type IIIC (Gustilo-Anderson tip IIIC açık kırık; vasküler yaralanma)">IIIC</span>) ekstravazasyon/oklüzyonla gösterilir; acil damar cerrahisi gerekir.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, koagülasyon, glukoz, grup:</strong> Kan kaybı, <span class="hl hl-term" data-term="koagulopati">koagülopati</span> ve <span class="hl hl-term" data-term="anemi">anemi</span> değerlendirilir; transfüzyon hazırlığı yapılır; glukoz ve eşlik eden travma kontrol edilir.</li>
+<li><strong><span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>:</strong> Yüksekliği <span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyoliz</span>/ezilme <span class="hl hl-term" data-term="yara">yaralanmasını</span> gösterir; idrar çıkışı <span class="hl hl-dose" data-abbr="mL = mililitre">1–2 mL/kg/saat</span> hedeflenir, gerekirse fasyotomi yapılır.</li>
+<li><strong><span class="hl hl-term" data-term="yara">Yara</span> kültürü:</strong> Rutin önerilmez; görüntüleme ve Gustilo evresine göre ilk 1 saatte <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> ve tetanoz proflaksisi uygulanır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik: <span class="hl hl-term" data-term="kirik">kırık</span> + <span class="hl hl-term" data-term="cilt">cilt</span> bütünlüğü bozukluğu. Gustilo-Anderson: I (&lt;1 cm, temiz), <span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span> (1–10 cm), <span class="hl hl-term" data-term="iiia" data-abbr="IIIA = Gustilo-Anderson type IIIA (Gustilo-Anderson tip IIIA açık kırık)">IIIA</span> (geniş/kontamine, örtü yeterli), <span class="hl hl-term" data-term="iiib" data-abbr="IIIB = Gustilo-Anderson type IIIB (Gustilo-Anderson tip IIIB açık kırık)">IIIB</span> (örtü yetersiz, flap), <span class="hl hl-term" data-term="iiic" data-abbr="IIIC = Gustilo-Anderson type IIIC (Gustilo-Anderson tip IIIC açık kırık; vasküler yaralanma)">IIIC</span> (vasküler <span class="hl hl-term" data-term="yara">yaralanma</span>).</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> <span class="hl hl-term" data-term="norovaskuler">Nörovasküler</span> defisit (<span class="hl hl-term" data-term="distal nabiz">distal nabız</span> kaybı, soğuk/soluk ekstremite, <span class="hl hl-term" data-term="motor">motor</span>-<span class="hl hl-term" data-term="duyu kaybi">duyu kaybı</span>), <span class="hl hl-crit" data-term="kompartman sendromu">kompartman sendromu</span> (orantısız <span class="hl hl-term" data-term="agri">ağrı</span>, gerginlik, <span class="hl hl-term" data-term="pasif germede agri">pasif germede ağrı</span>, <span class="hl hl-term" data-term="parestezi">parestezi</span>) veya ciddi kanama acil cerrahi gerektirir. <span class="hl hl-term" data-term="kirik">Kırık</span> tipi de belirleyicidir: Gustilo-Anderson I–<span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span> düşük risk; <span class="hl hl-term" data-term="iiib" data-abbr="IIIB = Gustilo-Anderson type IIIB (Gustilo-Anderson tip IIIB açık kırık)">IIIB</span>/<span class="hl hl-term" data-term="iiic" data-abbr="IIIC = Gustilo-Anderson type IIIC (Gustilo-Anderson tip IIIC açık kırık; vasküler yaralanma)">IIIC</span> (vasküler <span class="hl hl-term" data-term="yara">yaralanma</span>) yüksek risk. <span class="hl hl-term" data-term="agri">Ağrısı</span> kontrol altında, distal <span class="hl hl-term" data-term="norovaskuler">nörovasküler</span> muayenesi normal tip I <span class="hl hl-term" data-term="yara">yara</span> kararlı sayılır ama yine de cerrahi acildir.</li>
+<li><strong>Kriter / skor ayrıntısı:</strong> Gustilo-Anderson: I (&lt;1 cm, temiz), <span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span> (1–10 cm, orta kontaminasyon), <span class="hl hl-term" data-term="iiia" data-abbr="IIIA = Gustilo-Anderson type IIIA (Gustilo-Anderson tip IIIA açık kırık)">IIIA</span> (geniş/kontamine, yumuşak doku örtüsü yeterli), <span class="hl hl-term" data-term="iiib" data-abbr="IIIB = Gustilo-Anderson type IIIB (Gustilo-Anderson tip IIIB açık kırık)">IIIB</span> (örtü yetersiz, flap/kas gerekli), <span class="hl hl-term" data-term="iiic" data-abbr="IIIC = Gustilo-Anderson type IIIC (Gustilo-Anderson tip IIIC açık kırık; vasküler yaralanma)">IIIC</span> (damar <span class="hl hl-term" data-term="yara">yaralanması</span>, revaskülarizasyon gerekir). Sınıflama çoğunlukla <span class="hl hl-term" data-term="debridman">debridmandan</span> sonra kesinleşir; tip I sanılan lezyon <span class="hl hl-term" data-term="iii" data-abbr="III = Roman numeral 3 (Roma rakamı 3; evre/sınıf 3)">III</span>&#39;e yükselebilir. Rutin <span class="hl hl-term" data-term="yara">yara</span> kültürü gerekmez; kirlenme türü (toprak, hayvan dışkısı, deniz suyu) <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> seçimini etkiler. İki yönlü X-ray + komşu eklem; damar defisitinde <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> anjiyografi/Doppler.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Kapalı <span class="hl hl-term" data-term="kirik">kırık</span>, <span class="hl hl-term" data-term="kirik">kırıkla</span> ilişkisiz yüzeysel <span class="hl hl-term" data-term="laserasyon">laserasyon</span>, <span class="hl hl-crit" data-term="kompartman sendromu">kompartman sendromu</span>, damar <span class="hl hl-term" data-term="yara">yaralanması</span> ve gecikmiş enfeksiyon (pürülan <span class="hl hl-term" data-term="akinti">akıntı</span>, <span class="hl hl-term" data-term="ates">ateş</span>) ayrılır. <span class="hl hl-term" data-term="acik kirik">Açık kırıkta</span> <span class="hl hl-crit" data-term="kompartman sendromu">kompartman sendromu</span> daha az görülse de olabilir; <span class="hl hl-term" data-term="agri">ağrı</span> değerlendirmenin merkezindedir. Diyabet, periferik damar hastalığı, sigara ve gecikmiş sevk prognozu kötüleştirir.</li>
+<li><strong>Tedavi ayrıntıları:</strong> İlk 1 saatte <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>: <span class="hl hl-drug" data-drug="sefazolin">sefazolin</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> (I–<span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span>); <span class="hl hl-term" data-term="iii" data-abbr="III = Roman numeral 3 (Roma rakamı 3; evre/sınıf 3)">III</span>/kontamine: <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> + <span class="hl hl-drug" data-drug="metronidazol">metronidazol</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> veya <span class="hl hl-drug" data-drug="piperasilin-tazobaktam">piperasilin-tazobaktam</span> <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span>. Tetanoz; steril salinli gazlı bez, <span class="hl hl-term" data-term="atel">atel</span>, <span class="hl hl-term" data-term="kirik">kırık</span> ucunu geri itme; kanama kontrolü (basınç/<span class="hl hl-term" data-term="turnike">turnike</span>). <span class="hl hl-term" data-term="norovaskuler">Nörovasküler</span> defisitte hemen redüksiyon + damar cerrahisi. Acil <span class="hl hl-term" data-term="debridman">debridman</span>, irrigasyon, stabilizasyon; <span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyolizde</span> idrar hedefi <span class="hl hl-dose" data-abbr="mL = mililitre">1–2 mL/kg/saat</span>.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="norovaskuler">Nörovasküler</span> muayene 1–2 saatte bir (ilk 24 saat); <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="kompartman">kompartman</span> bulguları ve pansuman izlenir. <span class="hl hl-term" data-term="nabiz kaybi">Nabız kaybı</span>, artan <span class="hl hl-term" data-term="agri">ağrı</span> veya <span class="hl hl-term" data-term="parestezi">parestezi</span> acil fasyotomi/cerrahi gerektirir. Tüm <span class="hl hl-term" data-term="acik kirik">açık kırıklar</span> yatırılır; osteomiyelit, gazlı <span class="hl hl-term" data-term="gangren">gangren</span> ve kaynamama geç dönemde takip edilir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; hayatı tehdit eden <span class="hl hl-term" data-term="yara">yaralanmayı</span> öncele. <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, analjezi (<span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="opioid">opioid</span>/<span class="hl hl-drug" data-drug="ketamin">ketamin</span>), tetanoz.</li>
+<li>Kanama kontrolü: basınçlı pansuman, gerekirse <span class="hl hl-term" data-term="turnike">turnike</span>. Steril salinli gazlı bez ve <span class="hl hl-term" data-term="atel">atel</span>; <span class="hl hl-term" data-term="kirik">kırık</span> ucunu geri itme.</li>
+<li><span class="hl hl-term" data-term="norovaskuler">Nörovasküler</span> defisit varsa hemen redüksiyon yap, <span class="hl hl-term" data-term="distal nabiz">distal nabız</span>/<span class="hl hl-term" data-term="duyu">duyuyu</span> yeniden değerlendir; damar cerrahisi.</li>
+<li><span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span> ilk 1 saatte: <span class="hl hl-drug" data-drug="sefazolin">sefazolin</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (tip I–<span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span>); kontamine/tip <span class="hl hl-term" data-term="iii" data-abbr="III = Roman numeral 3 (Roma rakamı 3; evre/sınıf 3)">III</span>: <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> + <span class="hl hl-drug" data-drug="metronidazol">metronidazol</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-drug" data-drug="piperasilin-tazobaktam">piperasilin-tazobaktam</span> <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>.</li>
+<li>Sıvı/kan, ısıtma; <span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyolizde</span> idrar hedefi <span class="hl hl-dose" data-abbr="mL = mililitre">1–2 mL/kg/saat</span>. Acil <span class="hl hl-term" data-term="debridman">debridman</span>, irrigasyon ve stabilizasyon.</li>
+<li><strong>Acilde izlem:</strong> <span class="hl hl-term" data-term="norovaskuler">Nörovasküler</span> muayene ve <span class="hl hl-term" data-term="agri">ağrıyı</span> 1–2 saatte bir, <span class="hl hl-term" data-term="kompartman">kompartman</span> bulgularını ve pansumanı izle. <span class="hl hl-term" data-term="nabiz kaybi">Nabız kaybı</span>, artan <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="parestezi">parestezi</span> → acil fasyotomi/cerrahi. Sevk/taburcu: tüm <span class="hl hl-term" data-term="acik kirik">açık kırıklar</span> ortopediye yatırılır; yalnız postoperatif stabil, uyumlu hasta taburcu edilebilir.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>İlk stabilizasyon:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; hayatı tehdit eden <span class="hl hl-term" data-term="yara">yaralanma</span> önce; <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, analjezi (<span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="opioid">opioid</span>/<span class="hl hl-drug" data-drug="ketamin">ketamin</span>).</li>
+<li><strong>Kanama kontrolü:</strong> Basınçlı pansuman, gerekirse proksimal <span class="hl hl-term" data-term="turnike">turnike</span>; <span class="hl hl-term" data-term="yara">yara</span> steril salinli gazlı bezle kapatılır, <span class="hl hl-term" data-term="atel">atel</span> uygulanır; <span class="hl hl-term" data-term="kirik">kırık</span> ucu geri itilmez.</li>
+<li><strong><span class="hl hl-term" data-term="norovaskuler">Nörovasküler</span> defisit:</strong> <span class="hl hl-term" data-term="acik kirik">Açık kırıkta</span> <span class="hl hl-term" data-term="nabiz">nabız</span>/<span class="hl hl-term" data-term="duyu kaybi">duyu kaybı</span> varsa hemen redüksiyon yapılır, <span class="hl hl-term" data-term="distal nabiz">distal nabız</span> ve nörolojik muayene tekrarlanır; vasküler defisitte damar cerrahisi.</li>
+<li><strong><span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span> ve tetanoz:</strong> İlk 1 saat içinde <span class="hl hl-drug" data-drug="sefazolin">sefazolin</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (Tip I–<span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span>); kontamine/Tip <span class="hl hl-term" data-term="iii" data-abbr="III = Roman numeral 3 (Roma rakamı 3; evre/sınıf 3)">III</span>&#39;te <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> + <span class="hl hl-drug" data-drug="metronidazol">metronidazol</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-drug" data-drug="piperasilin-tazobaktam">piperasilin-tazobaktam</span> <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; tetanoz proflaksisi.</li>
+<li><strong>Sıvı ve cerrahi:</strong> Sıvı/kan, ısıtma; <span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyolizde</span> idrar hedefi <span class="hl hl-dose" data-abbr="mL = mililitre">1–2 mL/kg/saat</span>. Acil <span class="hl hl-term" data-term="debridman">debridman</span> + irrigasyon + eksternal/<span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">iç</span> fiksasyon; gerekirse fasyotomi.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Enfeksiyon, gazlı <span class="hl hl-term" data-term="gangren">gangren</span>, <span class="hl hl-crit" data-term="kompartman sendromu">kompartman sendromu</span>, <span class="hl hl-term" data-term="norovaskuler">nörovasküler</span> hasar, <span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyoliz</span>, tromboemboli; geç dönemde osteomiyelit, kaynamama, malunion, amputasyon.<br>Prognoz: erken <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>/<span class="hl hl-term" data-term="debridman">debridman</span> ve tip I–<span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span> iyi; <span class="hl hl-term" data-term="iiib" data-abbr="IIIB = Gustilo-Anderson type IIIB (Gustilo-Anderson tip IIIB açık kırık)">IIIB</span>/<span class="hl hl-term" data-term="iiic" data-abbr="IIIC = Gustilo-Anderson type IIIC (Gustilo-Anderson tip IIIC açık kırık; vasküler yaralanma)">IIIC</span>, gecikme, kirlenme, diyabet kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="norovaskuler">Nörovasküler</span> muayene 1–2 saatte bir (ilk 24 saat), <span class="hl hl-term" data-term="agri">ağrı</span> ve <span class="hl hl-term" data-term="kompartman">kompartman</span> bulguları; pansuman.</li>
+<li>Yatış: tüm <span class="hl hl-term" data-term="acik kirik">açık kırıklar</span>.</li>
+<li>Taburcu: yalnızca postoperatif stabil, uyumlu hasta; genellikle edilmez.</li>
+<li>Konsültasyon: ortopedi (acil), damar cerrahisi (<span class="hl hl-term" data-term="iiic" data-abbr="IIIC = Gustilo-Anderson type IIIC (Gustilo-Anderson tip IIIC açık kırık; vasküler yaralanma)">IIIC</span>), plastik cerrahi, enfeksiyon.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, steril salinli gazlı bez, <span class="hl hl-term" data-term="atel">atel</span>, kanama kontrolü; <span class="hl hl-term" data-term="kirik">kırık</span> ucunu geri itme; <span class="hl hl-term" data-term="norovaskuler">nörovasküler</span> defisit varsa hemen redüksiyon; tetanoz.</li>
+<li><span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span> ilk 1 saatte: <span class="hl hl-drug" data-drug="sefazolin">sefazolin</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (tip I–<span class="hl hl-term" data-term="ii" data-abbr="II = Roman numeral 2 (Roma rakamı 2; evre/sınıf 2)">II</span>); <span class="hl hl-term" data-term="iii" data-abbr="III = Roman numeral 3 (Roma rakamı 3; evre/sınıf 3)">III</span>/kontamine: <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> + <span class="hl hl-drug" data-drug="metronidazol">metronidazol</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-drug" data-drug="piperasilin-tazobaktam">piperasilin-tazobaktam</span> <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; acil <span class="hl hl-term" data-term="debridman">debridman</span>, irrigasyon, stabilizasyon.</li>
+<li>Yatış: tüm <span class="hl hl-term" data-term="acik kirik">açık kırıklar</span> ortopedi servisi; <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: çoklu travma, <span class="hl hl-crit" data-term="sok">şok</span>, yüksek enerjili ezilme/<span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyoliz</span>, damar <span class="hl hl-term" data-term="yara">yaralanması</span> (<span class="hl hl-term" data-term="iiic" data-abbr="IIIC = Gustilo-Anderson type IIIC (Gustilo-Anderson tip IIIC açık kırık; vasküler yaralanma)">IIIC</span>), <span class="hl hl-crit" data-term="kompartman sendromu">kompartman sendromu</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="agri">ağrı</span> skoru &lt;4, <span class="hl hl-term" data-term="distal nabiz">distal nabız</span>/<span class="hl hl-term" data-term="kapiller dolum">kapiller dolum</span>, idrar &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span> (<span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyolizde</span> 1–2), <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> ≥7–8 g/dL, laktat &lt;2, <span class="hl hl-term" data-term="ates">ateş</span> &lt;38°C.</li>
+<li><span class="hl hl-term" data-term="kompartman">Kompartman</span>: orantısız <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="pasif germede agri">pasif germede ağrı</span>, <span class="hl hl-term" data-term="parestezi">parestezi</span> → acil fasyotomi; <span class="hl hl-term" data-term="norovaskuler">nörovasküler</span> muayene ilk 24 saat 1–2 saatte bir.</li>
+<li>Kritik: <span class="hl hl-term" data-term="distal nabiz">distal nabız</span> kaybı, soğuk/soluk ekstremite, <span class="hl hl-term" data-term="kompartman">kompartman</span> bulguları, gazlı <span class="hl hl-term" data-term="gangren">gangren</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> &gt;5000, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> → acil cerrahi/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Konsültasyon: ortopedi (acil), damar cerrahisi (<span class="hl hl-term" data-term="iiic" data-abbr="IIIC = Gustilo-Anderson type IIIC (Gustilo-Anderson tip IIIC açık kırık; vasküler yaralanma)">IIIC</span>), plastik cerrahi, enfeksiyon.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: yalnızca postoperatif stabil, <span class="hl hl-term" data-term="yara">yara</span> temiz, <span class="hl hl-term" data-term="agri">ağrı</span> kontrol altında, oral alım iyi, pansuman ve sosyal uyumu olan hasta; genellikle yatırılır.</li>
+<li>Reçete: <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> (<span class="hl hl-drug" data-drug="sefaleksin">sefaleksin</span> veya <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span>) 5–7 gün; <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> ± <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>, kısa süreli <span class="hl hl-drug" data-drug="opioid">opioid</span>; risk değerlendirmesine göre <span class="hl hl-term" data-term="dvt" data-abbr="DVT = Deep Vein Thrombosis (derin ven trombozu)">DVT</span> profilaksisi; tetanoz tamamlanması.</li>
+<li><span class="hl hl-term" data-term="yara">Yara</span> bakımı: ilk pansuman 48 saatte, sonra günde bir; ıslatma yok; dren varsa takip; <span class="hl hl-term" data-term="atel">atel</span>/eksternal fiksatör bakımı eğitimi.</li>
+<li>Kontrol: 48–72 saatte <span class="hl hl-term" data-term="yara">yara</span>, 1–2 haftada ortopedi; grafiler; dikişler 10–14 günde; 6–12 hafta kaynama takibi.</li>
+<li>Geri dönüş: <span class="hl hl-term" data-term="ates">ateş</span> &gt;38°C, <span class="hl hl-term" data-term="yara">yara</span> <span class="hl hl-term" data-term="akinti">akıntısı</span>/<span class="hl hl-term" data-term="kizariklik">kızarıklık</span>, artan <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="kompartman">kompartman</span> belirtileri, ekstremitede uyuşma/soğuma → acil.</li>
+<li>Kısıt: yük verme kısıtı, sigara bırakma, araç kullanımı hekim onayına bağlı.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-pelvik_kirik.html"><small>← Önceki</small><span>Pelvik Kırık</span></a><a class="pg next" href="h-yanik.html"><small>Sonraki →</small><span>Yanık</span></a></nav>
+  <p class="back-cat"><a href="kat-travma.html">← Travma Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

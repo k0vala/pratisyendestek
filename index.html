@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Acil Hekimliği</title>
+<meta name="description" content="Pratisyen hekim için acil hastalıklar rehberi; her hastalık tanı, klinik, anamnez, fizik, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem başlıklarıyla." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="home-page" style="--accent:#0f766e">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="home">
+  <section class="home-top">
+    <h1>Acil Hekimliği</h1>
+    <p class="home-sub">230 acil hastalık • 19 branş • her hastalık 10 başlık</p>
+    <form class="big-search" action="arama.html" method="get" role="search">
+      <span aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Hastalık, belirti, ilaç veya order ara…" autofocus autocomplete="off" />
+      <button type="submit">Ara</button>
+    </form>
+    <div class="home-links">
+      <a href="arama.html">Tüm acilleri listele</a>
+      <a href="siklik.html">Sıklığa göre sıralı liste</a>
+      <a href="kat-cerrahi.html">Cerrahi Aciller</a>
+      <a href="kat-kardiyovaskuler.html">Kardiyovasküler</a>
+      <a href="kat-toksikoloji.html">Zehirlenmeler</a>
+      <a href="triyaj.html">🩺 Semptom triyajı</a>
+    </div>
+    <p class="home-kbd-hint">Hızlı ipucu: <kbd>Ctrl</kbd>+<kbd>K</kbd> komut paleti · <kbd>?</kbd> kısayol yardımı · <kbd>/</kbd> arama</p>
+  </section>
+
+  <section class="home-sec home-tools">
+    <h2>Araçlar</h2>
+    <div class="tool-grid">
+      <a class="tool-card" href="hesaplamalar.html" style="--tc:#0d9488">
+        <span class="tool-ico" aria-hidden="true">🧮</span>
+        <span class="tool-name">Klinik hesaplamalar</span>
+        <span class="tool-desc">GKS, qSOFA, CURB-65, NEWS2, CHA₂DS₂-VASc, HAS-BLED, Wells, Alvarado, LRINEC, BISAP, MELD-Na, QTc, Parkland ve daha fazlası. Terim kartlarının içinden de hesaplanır.</span>
+        <span class="tool-go">Aç →</span>
+      </a>
+      <a class="tool-card" href="doz-hesaplama.html" style="--tc:#7c3aed">
+        <span class="tool-ico" aria-hidden="true">💉</span>
+        <span class="tool-name">Acil doz hesaplama</span>
+        <span class="tool-desc">Kilo gir; mg/kg doz, maksimum doz ve hacim hesaplansın. Kaynaklı ilaç kartları (ERC, AHA PALS, NICE/BNF, WHO).</span>
+        <span class="tool-go">Aç →</span>
+      </a>
+      <a class="tool-card" href="triyaj.html" style="--tc:#b45309">
+        <span class="tool-ico" aria-hidden="true">🩺</span>
+        <span class="tool-name">Semptom triyaj sihirbazı</span>
+        <span class="tool-desc">Hasta bilgilerini tek kutuya yaz; yaş/vital bulgular çıkarılır, kırmızı bayraklar ve olası ön tanılar sıralanır. Fotoğraf ekleyebilirsin.</span>
+        <span class="tool-go">Aç →</span>
+      </a>
+      <a class="tool-card" href="terimler.html" style="--tc:#0f766e">
+        <span class="tool-ico" aria-hidden="true">📖</span>
+        <span class="tool-name">Terim & kısaltma kartları</span>
+        <span class="tool-desc">1.365 terim, kısaltma, klinik bulgu, EKG ve işlem kartı; klinik kategori ve öncelik sırasına göre aranabilir, renklendirilmiş içerikle açılır.</span>
+        <span class="tool-go">Aç →</span>
+      </a>
+      <button class="tool-card tool-btn" type="button" data-open-shortcuts style="--tc:#0369a1">
+        <span class="tool-ico" aria-hidden="true">⌨️</span>
+        <span class="tool-name">Klavye kısayolları</span>
+        <span class="tool-desc">Ctrl+K komut paleti, / arama, ? yardım, 1–0 başlık atlama, [ ] hastalık değiştirme ve tüm kullanım ipuçları.</span>
+        <span class="tool-go">Göster →</span>
+      </button>
+    </div>
+    <p class="home-offline-note">📴 Site çevrimdışı kullanılabilir: ilk açılıştan sonra internet olmadan da çalışır. <button type="button" class="link-btn" data-open-offline>Çevrimdışı kullanım / uygulamayı yükle</button></p>
+  </section>
+
+  <section class="home-sec">
+    <h2>Kategoriler</h2>
+    <div class="cat-grid">
+    <a class="cat-card" href="kat-kritik.html" style="--cat:#b42318">
+      <span class="cat-ico" aria-hidden="true">🚨</span>
+      <span class="cat-name">Kritik ve Genel Aciller</span>
+      <span class="cat-count">3 hastalık</span>
+      <span class="cat-desc">Anafilaksi, şok ve bilinç bozukluğu gibi tüm branşları ilgilendiren hayati durumlar.</span>
+      <span class="cat-go">Aç →</span>
+    </a>
+    <a class="cat-card" href="kat-kardiyovaskuler.html" style="--cat:#be123c">
+      <span class="cat-ico" aria-hidden="true">🫀</span>
+      <span class="cat-name">Kardiyovasküler Aciller</span>
+      <span class="cat-count">16 hastalık</span>
+      <span class="cat-desc">Göğüs ağrısı, ritim bozuklukları, kalp yetmezliği, aort ve pulmoner damar acilleri.</span>
+      <span class="cat-go">Aç →</span>
+    </a>
+    <a class="cat-card" href="kat-solunum.html" style="--cat:#0369a1">
+      <span class="cat-ico" aria-hidden="true">🫁</span>
+      <span class="cat-name">Solunum Acilleri</span>
+      <span class="cat-count">10 hastalık</span>
+      <span class="cat-desc">Astım, KOAH, pnömoni, pnömotoraks ve solunum yetmezliği.</span>
+      <span class="cat-go">Aç →</span>
+    </a>
+    <a class="cat-card" href="kat-norolojik.html" style="--cat:#4338ca">
+      <span class="cat-ico" aria-hidden="true">🧠</span>
+      <span class="cat-name">Nörolojik Aciller</span>
+      <span class="cat-count">13 hastalık</span>
+      <span class="cat-desc">İnme, kanama, nöbet, baş ağrısı, vertigo ve nöromusküler aciller.</span>
+      <span class="cat-go">Aç →</span>
+    </a>
+    <a class="cat-card" href="kat-gastrointestinal.html" style="--cat:#b45309">
+      <span class="cat-ico" aria-hidden="true">🍽️</span>
+      <span class="cat-name">Gastrointestinal Aciller</span>
+      <span class="cat-count">8 hastalık</span>
+      <span class="cat-desc">Üst/alt GIS kanaması, gastroenterit, kolit, hepatit ve karaciğer acilleri.</span>
+      <span class="cat-go">Aç →</span>
+    </a>
+    <a class="cat-card" href="kat-cerrahi.html" style="--cat:#9a3412">
+      <span class="cat-ico" aria-hidden="true">🏥</span>
+      <span class="cat-name">Cerrahi Aciller</span>
+      <span class="cat-count">19 hastalık</span>
+      <span class="cat-desc">Akut batın, obstruksiyon, perforasyon, iskemi ve cerrahi enfeksiyonlar.</span>
+      <span class="cat-go">Aç →</span>
+    </a>
+    <a class="cat-card" href="kat-endokrin.html" style="--cat:#0f766e">
+      <span class="cat-ico" aria-hidden="true">🧬</span>
+      <span class="cat-name">Endokrin ve Metabolik Aciller</span>
+      <span class="cat-count">13 hastalık</span>
+      <span class="cat-desc">DKA, HHS, hipoglisemi, tiroid, adrenal ve elektrolit acilleri.</span>
+      <span class="cat-go">Aç →</span>
+    </a>
+    <a class="cat-card" href="kat-renal.html" style="--cat:#0e7490">
+      <span class="cat-ico" aria-hidden="true">💧</span>
+      <span class="cat-name">Renal ve Ürolojik Aciller</span>
+      <span class="cat-count">10 hastalık</span>
+      <span class="cat-desc">Akut böbrek hasarı, üriner enfeksiyon, taş, retansiyon ve diyaliz acilleri.</span>
+      <span class="cat-go">Aç →</span>
+    </a>
+    <a class="cat-card" href="kat-enfeksiyon.html" style="--cat:#c2410c">
+      <span class="cat-ico" aria-hidden="true">🦠</span>
+      <span class="cat-name">Enfeksiyon Acilleri</span>
+      <span class="cat-count">14 hastalık</span>
+      <span class="cat-desc">Sepsis, menenjit, nötröpenik ateş, cilt enfeksiyonları, zoonozlar ve profilaksiler.</span>
+      <span class="cat-go">Aç →</span>
+    </a>
+    <a class="cat-card" href="kat-travma.html" style="--cat:#9a3412">
+      <span class="cat-ico" aria-hidden="true">🩹</span>
+      <span class="cat-name">Travma Acilleri</span>
+      <span class="cat-count">10 hastalık</span>
+      <span class="cat-desc">Birincil değerlendirme, kafa, omurga, toraks, batın, pelvis, yanık ve elektrik travması.</span>
+      <span class="cat-go">Aç →</span>
+    </a>
+    <a class="cat-card" href="kat-toksikoloji.html" style="--cat:#6d28d9">
+      <span class="cat-ico" aria-hidden="true">🧪</span>
+      <span class="cat-name">Toksikoloji ve Zehirlenmeler</span>
+      <span class="cat-count">21 hastalık</span>
+      <span class="cat-desc">İlaç, toksin, gaz, alkol, mantar ve ısırık zehirlenmeleri; antidotlar.</span>
+      <span class="cat-go">Aç →</span>
+    </a>
+    <a class="cat-card" href="kat-cevresel.html" style="--cat:#15803d">
+      <span class="cat-ico" aria-hidden="true">🌡️</span>
+      <span class="cat-name">Çevresel Aciller</span>
+      <span class="cat-count">9 hastalık</span>
+      <span class="cat-desc">Hipotermi, sıcak çarpması, boğulma, dalış ve yükseklik acilleri.</span>
+      <span class="cat-go">Aç →</span>
+    </a>
+    <a class="cat-card" href="kat-pediatri.html" style="--cat:#be185d">
+      <span class="cat-ico" aria-hidden="true">🧸</span>
+      <span class="cat-name">Pediatrik Aciller</span>
+      <span class="cat-count">14 hastalık</span>
+      <span class="cat-desc">Yenidoğan ateşi, çocuk sepsis, solunum, nöbet, dehidratasyon ve çocuk istismarı.</span>
+      <span class="cat-go">Aç →</span>
+    </a>
+    <a class="cat-card" href="kat-kadin_dogum.html" style="--cat:#7e22ce">
+      <span class="cat-ico" aria-hidden="true">🤰</span>
+      <span class="cat-name">Kadın Doğum Acilleri</span>
+      <span class="cat-count">15 hastalık</span>
+      <span class="cat-desc">Erken gebelik, hipertansif bozukluklar, kanamalar, preterm doğum ve postpartum aciller.</span>
+      <span class="cat-go">Aç →</span>
+    </a>
+    <a class="cat-card" href="kat-psikiyatri.html" style="--cat:#334155">
+      <span class="cat-ico" aria-hidden="true">🧩</span>
+      <span class="cat-name">Psikiyatrik Aciller</span>
+      <span class="cat-count">12 hastalık</span>
+      <span class="cat-desc">Ajitasyon, intihar, psikoz, yoksunluk, deliryum ve ilaç yan etkileri.</span>
+      <span class="cat-go">Aç →</span>
+    </a>
+    <a class="cat-card" href="kat-ortopedi.html" style="--cat:#1d4ed8">
+      <span class="cat-ico" aria-hidden="true">🦴</span>
+      <span class="cat-name">Ortopedik Aciller</span>
+      <span class="cat-count">16 hastalık</span>
+      <span class="cat-desc">Çıkıklar, kırıklar, ayak bileği, Aşil, bel ağrısı, cauda equina, septik artrit ve gut.</span>
+      <span class="cat-go">Aç →</span>
+    </a>
+    <a class="cat-card" href="kat-kbb_goz.html" style="--cat:#047857">
+      <span class="cat-ico" aria-hidden="true">👁️</span>
+      <span class="cat-name">KBB (Kulak-Burun-Boğaz) ve Göz Acilleri</span>
+      <span class="cat-count">14 hastalık</span>
+      <span class="cat-desc">Epistaksis, üst hava yolu enfeksiyonları, işitme kaybı, göz travması ve akut görme kaybı.</span>
+      <span class="cat-go">Aç →</span>
+    </a>
+    <a class="cat-card" href="kat-dis_deri.html" style="--cat:#92400e">
+      <span class="cat-ico" aria-hidden="true">🦷</span>
+      <span class="cat-name">Diş ve Dermatoloji Acilleri</span>
+      <span class="cat-count">7 hastalık</span>
+      <span class="cat-desc">Diş abseleri, diş avülsiyonu, ciddi ilaç döküntüleri, ürtiker, anjiyoödem ve zoster.</span>
+      <span class="cat-go">Aç →</span>
+    </a>
+    <a class="cat-card" href="kat-yesil.html" style="--cat:#15803d">
+      <span class="cat-ico" aria-hidden="true">✅</span>
+      <span class="cat-name">Yeşil Alan ve Minör Aciller</span>
+      <span class="cat-count">6 hastalık</span>
+      <span class="cat-desc">Minör yara, küçük yanık, böcek ısırığı, ÜSYE, dismenore ve impetigo.</span>
+      <span class="cat-go">Aç →</span>
+    </a></div>
+  </section>
+
+  <section class="home-sec">
+    <h2>Sık kullanılanlar</h2>
+    <div class="pop-list"><a class="pop-chip" href="h-anafilaksi.html" style="--cat:#b42318"><span class="pop-dot"></span>Anafilaksi</a><a class="pop-chip" href="h-stemi.html" style="--cat:#be123c"><span class="pop-dot"></span>ST Elevasyonlu Miyokard İnfarktüsü (STEMI)</a><a class="pop-chip" href="h-iskemik_inme.html" style="--cat:#4338ca"><span class="pop-dot"></span>Akut İskemik İnme</a><a class="pop-chip" href="h-sepsis.html" style="--cat:#c2410c"><span class="pop-dot"></span>Sepsis ve Septik Şok</a><a class="pop-chip" href="h-travmali_hasta.html" style="--cat:#9a3412"><span class="pop-dot"></span>Travmalı Hasta ve Hemorajik Şok</a><a class="pop-chip" href="h-akut_pankreatit.html" style="--cat:#9a3412"><span class="pop-dot"></span>Akut Pankreatit</a><a class="pop-chip" href="h-mekanik_barsak_obstruksiyonu.html" style="--cat:#9a3412"><span class="pop-dot"></span>Mekanik Barsak Obstrüksiyonu</a><a class="pop-chip" href="h-akut_apandisit.html" style="--cat:#9a3412"><span class="pop-dot"></span>Akut Apandisit</a><a class="pop-chip" href="h-dka.html" style="--cat:#0f766e"><span class="pop-dot"></span>Diyabetik Ketoasidoz (DKA)</a><a class="pop-chip" href="h-astim.html" style="--cat:#0369a1"><span class="pop-dot"></span>Akut Astım Atağı</a><a class="pop-chip" href="h-preeklampsi.html" style="--cat:#7e22ce"><span class="pop-dot"></span>Preeklampsi</a><a class="pop-chip" href="h-kalca_kirigi.html" style="--cat:#1d4ed8"><span class="pop-dot"></span>Kalça Kırığı</a></div>
+  </section>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

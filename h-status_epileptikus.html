@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Status Epileptikus • Acil Hekimliği</title>
+<meta name="description" content="Status Epileptikus: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#4338ca">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-norolojik.html">Nörolojik Aciller</a><span>/</span><span>Status Epileptikus</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-norolojik.html" style="--cat:#4338ca"><span>🧠</span>Nörolojik Aciller</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Status Epileptikus</h1>
+      <p class="d-aka">SE; status epileptik; epileptik status</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-crit" data-term="nobet">Nöbet</span> ≥5 dk sürüyor veya <span class="hl hl-term" data-term="bilinc">bilinç</span> açılmadan tekrarlıyorsa tanıyı bekleme: hemen <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span>; 10 dk içinde ikinci basamak antiepileptik başlamazsa refrakterleşir.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>≥5 dakika süren ya da <span class="hl hl-term" data-term="bilinc">bilinç</span> açılmadan tekrarlayan <span class="hl hl-term" data-term="nobet">nöbetler</span>; konvülsif veya non-konvülsif. Gecikme nöronal hasarı artırır.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Konvülsif: tonik-klonik <span class="hl hl-term" data-term="kasilma">kasılmalar</span>, <span class="hl hl-crit">bilinç kaybı</span>, dil ısırma, idrar kaçırma, <span class="hl hl-crit" data-term="siyanoz">siyanoz</span>.</li>
+<li>Uzun sürede <span class="hl hl-term" data-term="kasilma">kasılmalar</span> azalır ama <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span>&#39;de sürer; non-konvülsif: <span class="hl hl-term" data-term="bilinc">bilinç</span> düşüklüğü, göz deviasyonu, hafif seğirmeler; <span class="hl hl-crit" data-term="koma">komada</span> <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-crit" data-term="nobet">Nöbet</span> süresi, bilinen epilepsi, antiepileptik uyumu/son doz, alkol/ilaç yoksunluğu, doz aşımı; uykusuzluk, enfeksiyon, gebelik, travma, inme.</li>
+<li><span class="hl hl-term" data-term="dm" data-abbr="DM = Diabetes Mellitus (Şeker Hastalığı)">DM</span>, böbrek/karaciğer hastalığı, <span class="hl hl-term" data-term="hiv" data-abbr="HIV = Human Immunodeficiency Virus (İnsan Bağışıklık Yetmezliği Virüsü)">HIV</span>, kanser, <span class="hl hl-term" data-term="eklampsi">eklampsi</span>; ilaçlar (izoniyazid, <span class="hl hl-term" data-term="tca" data-abbr="TCA = Tricyclic Antidepressant (Trisiklik Antidepresan)">TCA</span>, <span class="hl hl-drug" data-drug="teofilin">teofilin</span>), toksin.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, hava yolu, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O₂</span>, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, glukoz; <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, travma, <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>.</li>
+<li><span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="pupil">pupil</span>, göz deviasyonu, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, dil ısırma, Todd parezi; aspirasyon/<span class="hl hl-crit" data-term="hipoksi">hipoksi</span>. Refrakterde <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="hipertermi">hipertermi</span>, asidoz.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Psikojenik <span class="hl hl-crit" data-term="nobet">nöbet</span>: gözler kapalı, asenkron hareket, direnç, postiktal dönem yok, <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span> normal.</li>
+<li><span class="hl hl-term" data-term="senkop">Senkop</span>: prodrom, kısa süreli, hızlı düzelme.</li>
+<li><span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span>: düşük glukoz, düzelir.</li>
+<li>İntrakraniyal kanama/travma: <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: glukoz, kan gazı, elektrolit (<span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>), <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, laktat, toksikoloji, antiepileptik düzeyi, kranial <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>; refrakterde <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span>.</li>
+<li>Beklenen: laktat/<span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliği, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>/<span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span>/<span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>; <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>&#39;de lezyon veya normal; <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span>&#39;de epileptiform aktivite.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Glukoz:</strong> &lt;70 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> <span class="hl hl-crit" data-term="nobet">nöbet</span> nedenidir; %10 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> ile düzeltilir ve <span class="hl hl-crit" data-term="nobet">nöbet</span> durur.</li>
+<li><strong>Elektrolit (<span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>):</strong> <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">Hiponatremi</span> (&lt;125), <span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span>, <span class="hl hl-term" data-term="hipomagnezemi">hipomagnezemi</span> ve <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span> düzeltilir; kritik bozukluk <span class="hl hl-term" data-term="nobet">nöbeti</span> uzatır.</li>
+<li><strong>Kan gazı/laktat/<span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>:</strong> Uzun <span class="hl hl-term" data-term="nobet">nöbette</span> laktat ve <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yükselir; <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> belirgin yüksekliği <span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyoliz</span>/<span class="hl hl-term" data-term="abh" data-abbr="ABH = Akut Böbrek Hasarı (böbrek işlevinin ani gerilemesi; AKI)">ABH</span> riski → sıvı ve böbrek takibi. Asidoz <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span> ve <span class="hl hl-crit" data-term="nobet">nöbet</span> süresiyle ilişkilidir.</li>
+<li><strong>Kranial <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>:</strong> Kanama, travma, tümör, inme veya <span class="hl hl-term" data-term="apse">apseyi</span> gösterir; <span class="hl hl-term" data-term="ates">ateş</span>/travma/antikoagülanda acil <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>. <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> 24 saat sonra lezyonları daha duyarlı saptar.</li>
+<li><strong><span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span> (refrakter):</strong> Non-konvülsif <span class="hl hl-crit" data-term="status epileptikus">status epileptikus</span> tanısı; 20–60 dk&#39;da refrakterlik ve tedavi derinleştirme kararı. Toksikoloji/antiepileptik düzeyi neden ve uyumsuzluğu gösterir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik: ≥5 dk süren konvülsif <span class="hl hl-crit" data-term="nobet">nöbet</span> veya <span class="hl hl-term" data-term="bilinc">bilinç</span> açılmadan 2+ <span class="hl hl-crit" data-term="nobet">nöbet</span>. Zaman: 5. dk <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span>, 10–20. dk ikinci basamak. Refrakter <span class="hl hl-term" data-term="se" data-abbr="SE = Status Epilepticus (Status Epileptikus)">SE</span>: iki basamak tedaviye direnç (~30–60 dk).</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> ≥5 dk süren <span class="hl hl-crit" data-term="nobet">nöbet</span> veya <span class="hl hl-term" data-term="bilinc">bilinç</span> açılmadan tekrarlayan <span class="hl hl-crit" data-term="nobet">nöbet</span>. İki basamak tedaviye dirençli (yaklaşık 30–60 dk) refrakter <span class="hl hl-term" data-term="se" data-abbr="SE = Status Epilepticus (Status Epileptikus)">SE</span> → <span class="hl hl-term" data-term="entubasyon">entübasyon</span>/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> ve <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span>. <span class="hl hl-crit" data-term="hipoksi">Hipoksi</span>, aspirasyon, <span class="hl hl-term" data-term="hipertermi">hipertermi</span>, laktik asidoz, <span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyoliz</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> ve <span class="hl hl-crit">bilinç değişikliği</span> kötüleşme işaretidir; nonkonvülsif <span class="hl hl-term" data-term="se" data-abbr="SE = Status Epilepticus (Status Epileptikus)">SE</span> yalnız <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span> ile yakalanır.</li>
+<li><strong>Kriter / zaman ayrıntısı:</strong> 0–5 dk <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span>, 5–20 dk ikinci basamak, 20–60 dk refrakter <span class="hl hl-term" data-term="se" data-abbr="SE = Status Epilepticus (Status Epileptikus)">SE</span>. Konvülsiyonlar azalsa bile elektriksel aktivite sürebilir; <span class="hl hl-term" data-term="koma">komadaki</span> hastada <span class="hl hl-term" data-term="bilinc">bilinç</span> neden açılmıyorsa <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span>. Gecikme nöronal hasarı artırır; altta <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>, <span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span>, intoksikasyon (izoniyazid, <span class="hl hl-term" data-term="tca" data-abbr="TCA = Tricyclic Antidepressant (Trisiklik Antidepresan)">TCA</span>), kafa travması, kanama, menenjit, gebelik/<span class="hl hl-term" data-term="eklampsi">eklampsi</span> ara.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Psikojenik <span class="hl hl-crit" data-term="nobet">nöbet</span> (gözler kapalı, asenkron hareket, <span class="hl hl-term" data-term="agri">ağrıya</span> yanıt, postiktal yok), <span class="hl hl-term" data-term="senkop">senkop</span> (kısa, hızlı düzelme), <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, intrakraniyal kanama/travma, <span class="hl hl-term" data-term="eklampsi">eklampsi</span>, <span class="hl hl-term" data-term="sss" data-abbr="SSS = Santral Sinir Sistemi (Central Nervous System)">SSS</span> enfeksiyonu, aşırı doz/ilaç yoksunluğu.</li>
+<li><strong>Tedavi ayrıntıları:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, yan yatış, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O₂</span>, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, glukoz. 0–5 dk: <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,1 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">4 mg</span>), 5–10 dk&#39;da bir tekrarlanabilir; <span class="hl hl-drug" data-drug="diazepam">diazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>/<span class="hl hl-term" data-term="pr" data-abbr="PR = PR aralığı (EKG'de P dalgası başından QRS başına kadar süre)">PR</span> alternatif. 5–20 dk ikinci basamak (biri): levetiracetam <span class="hl hl-dose" data-abbr="mg = miligram">60 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span>), <span class="hl hl-drug" data-drug="fosfenitoin">fosfenitoin</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span>/kg <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">150 mg</span> <span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span>/dk), <span class="hl hl-drug" data-drug="valproat">valproat</span> <span class="hl hl-dose" data-abbr="mg = miligram">40 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="g = gram">3 g</span>; karaciğer/gebelikte dikkat). 20–60 dk: <span class="hl hl-term" data-term="entubasyon">entübasyon</span>, <span class="hl hl-drug" data-drug="midazolam">midazolam</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,2 mg/kg</span> bolus + <span class="hl hl-dose" data-abbr="mg = miligram">0,05–2 mg/kg/saat</span> veya <span class="hl hl-drug" data-drug="propofol">propofol</span>/<span class="hl hl-drug" data-drug="tiyopental">tiyopental</span>, sürekli <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span>. Neden: <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> → %10 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span>; <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> → %3 NaCl; <span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span> → <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> glukonat; izoniyazid → piridoksin; <span class="hl hl-term" data-term="eklampsi">eklampsi</span> → <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO₄</span>; menenjit → <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span>+<span class="hl hl-drug" data-drug="vankomisin">vankomisin</span>+<span class="hl hl-drug" data-drug="asiklovir">asiklovir</span>; gebelikte tiamin+<span class="hl hl-drug" data-drug="dekstroz">dekstroz</span>.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-crit" data-term="nobet">Nöbet</span> sıklığı/süresi, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="pupil">pupil</span>, vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span>, glukoz; refrakterde sürekli <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span>. <span class="hl hl-crit" data-term="nobet">Nöbet</span> aktivitesinin sürmesi, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="hipertermi">hipertermi</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span> veya aspirasyon tedaviyi derinleştirir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>: yan yatır, aspirasyonu önle, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O₂</span>, monitör, glukoz ve <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; <span class="hl hl-crit" data-term="nobet">nöbet</span> süresini kaydet, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> ve elektrolit nedenini ara.</li>
+<li>0–5 dk: <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,1 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">4 mg</span>), 5–10 dk&#39;da bir tekrarla; <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol yoksa <span class="hl hl-drug" data-drug="midazolam">midazolam</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span>.</li>
+<li>5–20 dk ikinci basamak (birini seç): levetiracetam <span class="hl hl-dose" data-abbr="mg = miligram">60 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span>), <span class="hl hl-drug" data-drug="fosfenitoin">fosfenitoin</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span>/kg <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">150 mg</span> <span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span>/dk) veya <span class="hl hl-drug" data-drug="valproat">valproat</span> <span class="hl hl-dose" data-abbr="mg = miligram">40 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="g = gram">3 g</span>); <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> izle.</li>
+<li>20–60 dk refrakter: entübe et, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye al; <span class="hl hl-drug" data-drug="midazolam">midazolam</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,2 mg/kg</span> bolus yap, <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span> ve idame <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;de başlık 10&#39;da, sürekli <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span>. Neden: <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> → <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span>, izoniyazid → piridoksin, <span class="hl hl-term" data-term="eklampsi">eklampsi</span> → <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO₄</span>, menenjit → <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> + <span class="hl hl-drug" data-drug="asiklovir">asiklovir</span>.</li>
+<li>Acilde izlem: <span class="hl hl-crit" data-term="nobet">Nöbet</span> sıklığı/süresi, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="pupil">pupil</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span>, vital ve glukozu izle; &gt;5 dk süren <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span> açılmaması, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-term" data-term="hipertermi">hipertermi</span> veya <span class="hl hl-term" data-term="hipotansiyon">hipotansiyonda</span> <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> sevki. Sevk/taburcu: tüm status hastaları <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> veya nöroloji yatışına sevk edilir; acil taburcu edilmez.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>0–5 dk:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; yan yatış, aspirasyon, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O₂</span>, monitör, glukoz, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol. <span class="hl hl-drug" data-drug="lorazepam">Lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,1 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">4 mg</span>) yavaş puşe (1–2 dk); 5–10 dk&#39;da bir tekrarlanabilir. <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol yoksa <span class="hl hl-drug" data-drug="midazolam">midazolam</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span>.</li>
+<li><strong>5–20 dk ikinci basamak:</strong> Birini seç: levetiracetam <span class="hl hl-dose" data-abbr="mg = miligram">60 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span>, 10–15 dk <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>); <span class="hl hl-drug" data-drug="fosfenitoin">fosfenitoin</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span>/kg <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">150 mg</span> <span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span>/dk); <span class="hl hl-drug" data-drug="valproat">valproat</span> <span class="hl hl-dose" data-abbr="mg = miligram">40 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="g = gram">3 g</span>, yavaş <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>). <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">İnfüzyon</span> hattı <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span>/glukoz ile yıkanır, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> izlenir.</li>
+<li><strong>Refrakter (20–60 dk):</strong> <span class="hl hl-term" data-term="entubasyon">Entübasyon</span>, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, sürekli <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span>. <span class="hl hl-drug" data-drug="midazolam">Midazolam</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,2 mg/kg</span> bolus, ardından <span class="hl hl-dose" data-abbr="mg = miligram">0,05–2 mg/kg/saat</span> <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>; <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> izlemi. Dirençli olguda <span class="hl hl-drug" data-drug="tiyopental">tiyopental</span>/<span class="hl hl-drug" data-drug="propofol">propofol</span>.</li>
+<li><strong>Neden tedavisi:</strong> <span class="hl hl-drug" data-drug="izoniazid">İzoniazid</span> → piridoksin (1 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/<span class="hl hl-dose" data-abbr="mg = miligram">1 mg</span> <span class="hl hl-term" data-term="inh" data-abbr="INH = Isoniazid (izoniazid; tüberküloz ilacı H)">INH</span> dozu); <span class="hl hl-term" data-term="eklampsi">eklampsi</span> → <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO₄</span> <span class="hl hl-dose" data-abbr="g = gram">4–6 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> + 1–2 g/saat; menenjit → <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> + <span class="hl hl-drug" data-drug="asiklovir">asiklovir</span>.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="hipoksi">Hipoksik</span>/iskemik nöronal hasar, aspirasyon <span class="hl hl-term" data-term="pnomoni">pnömonisi</span>, <span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyoliz</span>/<span class="hl hl-term" data-term="akut bobrek hasari">akut böbrek hasarı</span>, <span class="hl hl-term" data-term="hipertermi">hipertermi</span>, aritmi/arrest.</li>
+<li>Geç: epilepsi, nörolojik/kognitif sekel.</li>
+<li>Prognoz: süre uzadıkça ve anoksik/yapısal ensefalopati varsa kötü; mortalite %10–30.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-crit" data-term="nobet">Nöbet</span> sıklığı/süresi, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="pupil">pupil</span>, vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span>, glukoz; refrakterde sürekli <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span>.</li>
+<li>Yatış: tüm status hastaları <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> veya nöroloji; refrakter <span class="hl hl-term" data-term="se" data-abbr="SE = Status Epilepticus (Status Epileptikus)">SE</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Taburcu: <span class="hl hl-crit" data-term="nobet">nöbet</span> kontrolü, <span class="hl hl-term" data-term="bilinc">bilinç</span> tam, neden belirlenmiş, antiepileptik başlanmış; 1–2 haftada nöroloji kontrolü.</li>
+<li>Konsültasyon: nöroloji, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, nöroşirürji, kadın doğum.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, yan yatır, aspirasyon önlemi, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, glukoz, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; <span class="hl hl-crit" data-term="nobet">nöbet</span> süresi kaydı; 0–5 dk <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,1 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">4 mg</span>), 5–10 dk&#39;da tekrarlanabilir; <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yoksa <span class="hl hl-drug" data-drug="midazolam">midazolam</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span>.</li>
+<li>5–20 dk ikinci basamak: levetiracetam <span class="hl hl-dose" data-abbr="mg = miligram">60 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span>), <span class="hl hl-drug" data-drug="fosfenitoin">fosfenitoin</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span>/kg <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">150 mg</span> <span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span>/dk) veya <span class="hl hl-drug" data-drug="valproat">valproat</span> <span class="hl hl-dose" data-abbr="mg = miligram">40 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="g = gram">3 g</span>); <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>/<span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>/<span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span> düzeltilir; izoniyazid → piridoksin, <span class="hl hl-term" data-term="eklampsi">eklampsi</span> → <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> + <span class="hl hl-drug" data-drug="labetalol">labetalol</span>.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/refrakter: 20–60 dk&#39;da dirençli <span class="hl hl-crit" data-term="nobet">nöbet</span> → <span class="hl hl-term" data-term="entubasyon">entübasyon</span>, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; <span class="hl hl-drug" data-drug="midazolam">midazolam</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,2 mg/kg</span> bolus + <span class="hl hl-dose" data-abbr="mg = miligram">0,05–2 mg/kg/saat</span> <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>, vazopressör, sürekli <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span>; süper-refrakter (&gt;24 saat) → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; tüm status hastaları <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> veya nöroloji yatışı.</li>
+<li>Hedefler/izlem: <span class="hl hl-crit" data-term="nobet">nöbet</span> durması (klinik + <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span>), <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> açılması, vital stabil, glukoz 70–180 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, laktat/<span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> düşüşü, elektrolit normal; kritik: &gt;5 dk süren <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span> açılmadan tekrarlayan <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>/aspirasyon, <span class="hl hl-term" data-term="hipertermi">hipertermi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyoliz</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; konsültasyon: nöroloji, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/anestezi, nöroşirürji, kadın doğum, nefroloji, toksikoloji.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: <span class="hl hl-crit" data-term="nobet">nöbet</span> kontrolü (≥24 saat <span class="hl hl-term" data-term="nobet">nöbetsiz</span>), <span class="hl hl-term" data-term="bilinc">bilinç</span> tam açık, neden belirlenmiş ve düzeltilmiş, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> antiepileptik başlanmış ve tolere ediliyor, vital/elektrolit/glukoz stabil, yutma güvenli.</li>
+<li>Reçete: idame antiepileptik (levetiracetam <span class="hl hl-dose" data-abbr="mg = miligram">500–1000 mg</span> <span class="hl hl-dose">2×1</span> veya <span class="hl hl-drug" data-drug="valproat">valproat</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">2×1</span>, neden ve kiloya göre); yoksunluk/epilepsi nedenine yönelik tedavi; alkol/ilaç kesilmesi planı; kurtarma ilacı eğitimi (<span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span>/bukkal <span class="hl hl-drug" data-drug="midazolam">midazolam</span>).</li>
+<li>Kontrol: 1–2 hafta içinde nöroloji; <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> sonuçlarına göre plan; uyku düzeni, alkol kısıtı, ilaç uyumu; sürücülük/banyo güvenliği; <span class="hl hl-crit" data-term="nobet">nöbet</span> &gt;5 dk veya tekrarlarsa 112; gebelik planı olanlarda kadın doğum/nöroloji danışması.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-subaraknoid_kanama.html"><small>← Önceki</small><span>Subaraknoid Kanama</span></a><a class="pg next" href="h-ilk_nobet.html"><small>Sonraki →</small><span>İlk Nöbet</span></a></nav>
+  <p class="back-cat"><a href="kat-norolojik.html">← Nörolojik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

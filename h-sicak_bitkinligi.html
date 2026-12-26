@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sıcak Bitkinliği • Acil Hekimliği</title>
+<meta name="description" content="Sıcak Bitkinliği: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#15803d">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-cevresel.html">Çevresel Aciller</a><span>/</span><span>Sıcak Bitkinliği</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-cevresel.html" style="--cat:#15803d"><span>🌡️</span>Çevresel Aciller</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Sıcak Bitkinliği</h1>
+      <p class="d-aka">Heat exhaustion; ısı bitkinliği</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> &lt;40°C ve <span class="hl hl-term" data-term="sss" data-abbr="SSS = Santral Sinir Sistemi (Central Nervous System)">SSS</span> normal olmalı; <span class="hl hl-crit" data-term="bilinc bulanikligi">bilinç bulanıklığı</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span> veya &gt;40°C varsa <span class="hl hl-term" data-term="sicak carpmasi">sıcak çarpması</span> kabul et.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Sıcak maruziyetiyle oluşan hacim ve elektrolit kaybı; merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> genellikle 38–40°C altında, <span class="hl hl-term" data-term="sss" data-abbr="SSS = Santral Sinir Sistemi (Central Nervous System)">SSS</span> disfonksiyonu yoktur.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Yoğun <span class="hl hl-term" data-term="terleme">terleme</span>, <span class="hl hl-term" data-term="halsizlik">halsizlik</span>, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="bas donmesi">baş dönmesi</span>, <span class="hl hl-term" data-term="bulanti">bulantı</span>/<span class="hl hl-term" data-term="kusma">kusma</span>.</li>
+<li><span class="hl hl-term" data-term="tasikardi">Taşikardi</span>, <span class="hl hl-term" data-term="ortostatik hipotansiyon">ortostatik hipotansiyon</span>, hafif <span class="hl hl-term" data-term="ates">ateş</span> (&lt;40°C), kas krampları.</li>
+<li><span class="hl hl-term" data-term="bilinc">Bilinç</span> açık; <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>/<span class="hl hl-term" data-term="ataksi">ataksi</span> yok; belirgin <span class="hl hl-term" data-term="terleme">terleme</span> ve susuzluk.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Sıcak/nemli ortamda egzersiz/çalışma, güneş, yetersiz sıvı alımı.</li>
+<li>Alkol, kafein, <span class="hl hl-drug" data-drug="diuretik">diüretik</span>, <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span>, <span class="hl hl-drug" data-drug="antihistaminik">antihistaminik</span>; <span class="hl hl-term" data-term="kusma">kusma</span>/<span class="hl hl-term" data-term="ishal">ishal</span>.</li>
+<li>Yaş, kronik hastalık (kalp, böbrek, diyabet), gebelik, obezite.</li>
+<li>Semptom süresi, idrar miktarı/rengi, <span class="hl hl-term" data-term="sogutma">soğutma</span> ve sıvı öyküsü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="bilinc">Bilinç</span> açık, oryante; merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> &lt;40°C (<span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span> tercih).</li>
+<li>Sıcak, nemli, terli <span class="hl hl-term" data-term="cilt">cilt</span>; mukozalar kuru.</li>
+<li><span class="hl hl-term" data-term="tasikardi">Taşikardi</span>, hafif <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, ortostatik <span class="hl hl-term" data-term="nabiz">nabız</span> artışı; <span class="hl hl-term" data-term="tasipne">taşipne</span>.</li>
+<li>Kas krampları; nörolojik muayene normal.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="sicak carpmasi">Sıcak çarpması</span>: &gt;40°C + <span class="hl hl-term" data-term="sss" data-abbr="SSS = Santral Sinir Sistemi (Central Nervous System)">SSS</span> disfonksiyonu.</li>
+<li><span class="hl hl-term" data-term="dehidratasyon">Dehidratasyon</span>/<span class="hl hl-term" data-term="hipovolemik sok">hipovolemik şok</span>: ağır kayıp, kollaps, <span class="hl hl-crit">bilinç değişikliği</span>.</li>
+<li>Egzersiz ilişkili <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>: <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>; sodyum düşük.</li>
+<li>Viral enfeksiyon: <span class="hl hl-term" data-term="ates">ateş</span>, myalji, daha uzun seyir.</li>
+<li>Karbonmonoksit: <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, kapalı ortam, <span class="hl hl-term" data-term="cohb" data-abbr="COHb = Carboxyhemoglobin (karboksihemoglobin)">COHb</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: elektrolit (<span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>), <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/kreatinin, glukoz, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, kan gazı, laktat; gerekirse idrar yoğunluğu, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>.<br>Beklenen: hemokonsantrasyon, <span class="hl hl-term" data-term="hipernatremi" data-abbr="Na = Sodyum; hipernatremi = serum Na yüksekliği">hipernatremi</span> veya <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>, <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/kreatinin yükselmesi; <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> hafif yüksek olabilir; belirgin <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliği <span class="hl hl-term" data-term="sicak carpmasi">sıcak çarpmasını</span> düşündürür.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Elektrolit (<span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>), glukoz:</strong> Hemokonsantrasyonla <span class="hl hl-term" data-term="hipernatremi" data-abbr="Na = Sodyum; hipernatremi = serum Na yüksekliği">hipernatremi</span> veya sulandırma/egzersizle <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> görülür; semptomatik <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremide</span> (<span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>/<span class="hl hl-crit" data-term="nobet">nöbet</span>) %3 NaCl verilir, sodyum hızlı düzeltilmez; <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span> ve <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> düzeltilir.</li>
+<li><strong><span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/kreatinin:</strong> <span class="hl hl-term" data-term="dehidratasyon">Dehidratasyon</span> ve prerenal <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> gösterir; <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/kreatinin oranı artışı sıvı açığını destekler; belirgin yükseklik <span class="hl hl-term" data-term="sicak carpmasi">sıcak çarpması</span>/<span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> lehine değerlendirilir.</li>
+<li><strong><span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, laktat ve kan gazı:</strong> Hafif <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliği efor/miyalji; belirgin <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliği (&gt;5× normal) veya laktat/asidoz <span class="hl hl-term" data-term="sicak carpmasi">sıcak çarpması</span> ve <span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyoliz</span> lehine yorumlanır. Kan gazı <span class="hl hl-term" data-term="asit">asit</span>-baz durumunu gösterir.</li>
+<li><strong>İdrar yoğunluğu ve <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>:</strong> Yüksek idrar dansitesi <span class="hl hl-term" data-term="dehidratasyon">dehidratasyonu</span> destekler; <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> veya aritmiyi araştırır. Merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> &lt;40°C ve <span class="hl hl-term" data-term="sss" data-abbr="SSS = Santral Sinir Sistemi (Central Nervous System)">SSS</span> normal olmalıdır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik: sıcak maruziyeti + <span class="hl hl-term" data-term="terleme">terleme</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="halsizlik">halsizlik</span> ve merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> &lt;40°C + <span class="hl hl-term" data-term="sss" data-abbr="SSS = Santral Sinir Sistemi (Central Nervous System)">SSS</span> normal. <span class="hl hl-term" data-term="sicak carpmasi">Sıcak çarpmasından</span> ayrımı <span class="hl hl-term" data-term="bilinc">bilinç</span> durumu ve <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> belirler.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / ağırlık ayrımı:</strong> Merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> &lt;40°C ve <span class="hl hl-term" data-term="sss" data-abbr="SSS = Santral Sinir Sistemi (Central Nervous System)">SSS</span> normal ise <span class="hl hl-term" data-term="sicak bitkinligi">sıcak bitkinliği</span>; <span class="hl hl-crit" data-term="bilinc bulanikligi">bilinç bulanıklığı</span>, <span class="hl hl-term" data-term="ataksi">ataksi</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span> veya &gt;40°C varsa <span class="hl hl-term" data-term="sicak carpmasi">sıcak çarpması</span> kabul edilir ve acil <span class="hl hl-term" data-term="sogutma">soğutma</span> protokolüne geçilir. <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">Oral</span> alamama, tekrarlayan <span class="hl hl-term" data-term="kusma">kusma</span>, belirgin <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>/<span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span>, renal yetmezlik, yaşlı/kronik hastalık ve inatçı <span class="hl hl-term" data-term="ortostatik hipotansiyon">ortostatik hipotansiyon</span> yatış gerektirir.</li>
+<li><strong>Kriter / skor ayrıntısı:</strong> Tanı kliniktir: sıcak maruziyeti + <span class="hl hl-term" data-term="terleme">terleme</span>, <span class="hl hl-term" data-term="halsizlik">halsizlik</span>, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="ortostatik hipotansiyon">ortostatik hipotansiyon</span> + <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> &lt;40°C + nörolojik muayene normal. <span class="hl hl-route" data-abbr="Rektal = makattan">Rektal</span> <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> tercih edilir. Laboratuvarda hemokonsantrasyon, <span class="hl hl-term" data-term="hipernatremi" data-abbr="Na = Sodyum; hipernatremi = serum Na yüksekliği">hipernatremi</span> veya <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> (egzersiz ilişkili <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> riski), <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/kreatinin yükselmesi; <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> hafif yükselebilir. Belirgin <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliği, <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> bulguları veya transaminaz yükselmesi <span class="hl hl-term" data-term="sicak carpmasi">sıcak çarpmasını</span> düşündürür. <span class="hl hl-term" data-term="bilinc">Bilinç</span> tekrar kontrol edilmelidir; <span class="hl hl-term" data-term="yorgunluk">yorgunluk</span> sanılan hasta <span class="hl hl-term" data-term="sicak carpmasi">sıcak çarpması</span> olabilir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> <span class="hl hl-term" data-term="sicak carpmasi">Sıcak çarpması</span> (&gt;40°C + <span class="hl hl-term" data-term="sss" data-abbr="SSS = Santral Sinir Sistemi (Central Nervous System)">SSS</span> disfonksiyonu), <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>/<span class="hl hl-term" data-term="hipovolemik sok">hipovolemik şok</span> (kollaps, <span class="hl hl-crit">bilinç değişikliği</span>), egzersiz ilişkili <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> (<span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, düşük sodyum), viral enfeksiyon (<span class="hl hl-term" data-term="ates">ateş</span>, myalji, uzun seyir), karbonmonoksit (kapalı ortam, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="cohb" data-abbr="COHb = Carboxyhemoglobin (karboksihemoglobin)">COHb</span>) ve <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>. <span class="hl hl-drug" data-drug="antikolinerjik">Antikolinerjik</span> ilaçlar <span class="hl hl-term" data-term="terleme">terlemeyi</span> azaltır; yüksek nem <span class="hl hl-term" data-term="terleme">terlemeyle</span> soğumayı engeller.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Serin/gölgeli ortam, yatır, giysileri gevşet, bacakları yükselt; fan, ıslak havlu ve buz ile dış <span class="hl hl-term" data-term="sogutma">soğutma</span> (hedef &lt;38°C). <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">Oral</span> elektrolitli/tuzlu sıvı (<span class="hl hl-term" data-term="bilinc">bilinç</span> açık ve kusmuyorsa; <span class="hl hl-term" data-term="hipotoni">hipotonik</span> sıvıdan kaçın); <span class="hl hl-term" data-term="kusma">kusma</span> veya <span class="hl hl-term" data-term="bilinc">bilinç</span> değişikliğinde <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> %0,9 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">500–1000 mL</span>, yanıta göre titre. Semptomatik <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> tedavi edilir, <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span> dikkatle düzeltilir; antipiretik gerekmez, tetikleyici ilaçlar kesilir.</li>
+<li><strong>İzlem / kötüleşme:</strong> Vital, <span class="hl hl-term" data-term="bilinc">bilinç</span>, <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> ve idrar çıkışı 30–60 dk&#39;da bir; elektrolit ve renal fonksiyon izlenir. <span class="hl hl-term" data-term="sss" data-abbr="SSS = Santral Sinir Sistemi (Central Nervous System)">SSS</span> bozulması veya <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> &gt;40°C <span class="hl hl-term" data-term="sicak carpmasi">sıcak çarpması</span> algoritmasına geçişi gerektirir. Oral alım ve idrar normale dönünce taburcu edilir; sıcak maruziyetinden kaçınma, sıvı ve giysi önerileri verilir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li>Serin/gölgeli ortam, yatır, giysileri gevşet, bacakları yükselt; <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör. <span class="hl hl-term" data-term="bilinc">Bilinç</span>, <span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span> <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> ve nörolojik muayene.</li>
+<li>Aktif dış <span class="hl hl-term" data-term="sogutma">soğutma</span>: fan, ıslak havlu, buz; <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> &lt;38°C&#39;ye indir. Antipiretik gerekmez; tetikleyici ilaçları kes, antiemetik ver.</li>
+<li><span class="hl hl-term" data-term="bilinc">Bilinç</span> açık ve kusmuyorsa <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> elektrolitli/tuzlu sıvı (<span class="hl hl-term" data-term="hipotoni">hipotonikten</span> kaçın). <span class="hl hl-term" data-term="bulanti">Bulantı</span>, <span class="hl hl-term" data-term="kusma">kusma</span> veya <span class="hl hl-term" data-term="bilinc">bilinç</span> değişikliğinde %0,9 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">500–1000 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, yanıta göre titre.</li>
+<li>Semptomatik <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> ve <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemiyi</span> dikkatle düzelt; kas kramplarına nazik germe.</li>
+<li><strong>Acilde izlem:</strong> Vital, <span class="hl hl-term" data-term="bilinc">bilinç</span>, <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> ve idrar çıkışını 30–60 dakikada bir; elektrolit ve renal fonksiyon. <span class="hl hl-term" data-term="sicaklik">Sıcaklık</span>&gt;40°C veya <span class="hl hl-term" data-term="sss" data-abbr="SSS = Santral Sinir Sistemi (Central Nervous System)">SSS</span> disfonksiyonu (<span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-term" data-term="ataksi">ataksi</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>) → <span class="hl hl-term" data-term="sicak carpmasi">sıcak çarpması</span> protokolü/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Sevk/taburcu: semptomsuz, <span class="hl hl-term" data-term="sicaklik">sıcaklık</span>&lt;38°C, oral alım ve idrar normal, elektrolit/renal normal → taburcu; <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamayan, <span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>/<span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, yaşlı/komorbid veya &gt;40°C → yatış.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Ortam ve ilk bakı:</strong> Serin/gölgeli ortama alınır, yatırılır; giysiler gevşetilir, bacaklar yükseltilir; <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör.</li>
+<li><strong>Dış <span class="hl hl-term" data-term="sogutma">soğutma</span>:</strong> Fan, ıslak havlu ve buz uygulaması; hedef merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> &lt;38°C, aşırı <span class="hl hl-term" data-term="sogutma">soğutmadan</span> kaçınılır.</li>
+<li><strong>Sıvı:</strong> <span class="hl hl-term" data-term="bilinc">Bilinç</span> açık ve kusmuyorsa elektrolitli/tuzlu <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> sıvı (<span class="hl hl-term" data-term="hipotoni">hipotonik</span> sıvı verilmez); <span class="hl hl-term" data-term="bulanti">bulantı</span>, <span class="hl hl-term" data-term="kusma">kusma</span> veya <span class="hl hl-term" data-term="bilinc">bilinç</span> değişikliğinde %0,9 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">500–1000 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yanıta göre titre edilir.</li>
+<li><strong>Elektrolit ve belirti:</strong> Semptomatik <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> ve <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span> tedavi edilir; kas kramplarına nazik germe; antipiretik gerekmez; antiemetik verilir, tetikleyici ilaçlar kesilir.</li>
+<li><strong>İzlem:</strong> Vital, <span class="hl hl-term" data-term="bilinc">bilinç</span> ve <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> izlenir; &gt;40°C veya <span class="hl hl-term" data-term="sss" data-abbr="SSS = Santral Sinir Sistemi (Central Nervous System)">SSS</span> bozukluğu gelişirse <span class="hl hl-term" data-term="sicak carpmasi">sıcak çarpması</span> protokolüne geçilir.</li>
+<li><strong>Takip:</strong> Vital, <span class="hl hl-term" data-term="bilinc">bilinç</span>, <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> ve idrar çıkışı 30–60 dakikada bir; elektrolit ve renal fonksiyon kontrol edilir.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Genellikle geri dönüşümlü; sıvı/elektrolit düzeltilmezse <span class="hl hl-term" data-term="sicak carpmasi">sıcak çarpması</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremik</span> <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, kollaps.<br>Prognoz: erken <span class="hl hl-term" data-term="sogutma">soğutma</span> ve sıvıyla tam iyileşme; yaşlı/kronik hastada altta yatan hastalık seyri etkiler.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Vital, <span class="hl hl-term" data-term="bilinc">bilinç</span>, merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span>, idrar çıkışı; 30–60 dk&#39;da bir yanıt; elektrolit/renal fonksiyon.</li>
+<li><span class="hl hl-term" data-term="sss" data-abbr="SSS = Santral Sinir Sistemi (Central Nervous System)">SSS</span> bozulur veya &gt;40°C olursa <span class="hl hl-term" data-term="sicak carpmasi">sıcak çarpması</span> algoritması.</li>
+<li>Yatış: <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamayan, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>/<span class="hl hl-crit" data-term="nobet">nöbet</span>, renal yetmezlik, yaşlı/kronik hastalık, &gt;40°C.</li>
+<li>Taburcu: semptomsuz, oral alım/idrar normal, stabil vital; sıcak maruziyetinden kaçınma eğitimi.</li>
+<li>Konsültasyon: <span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">iç</span> hastalıkları/geriatri; <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> sadece ilerlemede.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: serin/gölgeli ortam, giysileri gevşet, bacakları yükselt, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör; <span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span> <span class="hl hl-term" data-term="sicaklik">sıcaklık</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span> ve nörolojik muayene.</li>
+<li>Dış <span class="hl hl-term" data-term="sogutma">soğutma</span>: fan, ıslak havlu, buz; <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> &lt;38°C hedefle; antipiretik gerekmez.</li>
+<li>Sıvı: <span class="hl hl-term" data-term="bilinc">bilinç</span> açık ve kusmuyorsa <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> elektrolitli/tuzlu sıvı; <span class="hl hl-term" data-term="bulanti">bulantı</span>, <span class="hl hl-term" data-term="kusma">kusma</span> veya <span class="hl hl-term" data-term="bilinc">bilinç</span> değişikliğinde %0,9 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">500–1000 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, yanıta göre titre; <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremiden</span> kaçın (özellikle egzersizde).</li>
+<li>Yatış: <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamayan, <span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> (&lt;130 mEq/L veya semptomatik), <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span>, <span class="hl hl-term" data-term="kreatinin yuksekligi">kreatinin yüksekliği</span>/<span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, yaşlı/kronik hastalık, &gt;40°C, <span class="hl hl-term" data-term="bilinc">bilinç</span> bozulması, eşlik eden enfeksiyon.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> &lt;38°C, <span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span> ≥65, idrar &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> 135–145, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> 3,5–5,2, glukoz 100–180, laktat &lt;2, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> hafif yüksekliği gerileyen.</li>
+<li>Kritik: &gt;40°C veya <span class="hl hl-term" data-term="sss" data-abbr="SSS = Santral Sinir Sistemi (Central Nervous System)">SSS</span> disfonksiyonu (<span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-term" data-term="ataksi">ataksi</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>), <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &lt;125 veya &gt;155, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> &lt;2,5 veya &gt;5,5, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> &gt;5000, idrar &lt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span> → <span class="hl hl-term" data-term="sicak carpmasi">sıcak çarpması</span> protokolü/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Konsültasyon: <span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">iç</span> hastalıkları/geriatri; <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> yalnızca ilerleme veya kritik değerlerde.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: semptomsuz, semptomlar 1–2 saatte gerilemiş, <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> &lt;38°C, vital stabil, oral alım ve idrar normal, elektrolit/renal fonksiyon normal veya hafif bozukluk düzelmiş, sosyal destek mevcut.</li>
+<li>Reçete: özel reçete gerekmez; gerekiyorsa <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> rehidratasyon solüsyonu; tetikleyici ilaç (<span class="hl hl-drug" data-drug="diuretik">diüretik</span>, <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span>) düzenlemesi; kas kramplarına germe.</li>
+<li>Eğitim: sıcak hava uyarısı, bol sıvı, tuz alımı, serin saatlerde egzersiz, hafif giysi, alkol yok.</li>
+<li>Kontrol: 24–48 saatte; <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>/<span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> ve kreatinin kontrolü; yaşlı/kalp hastasında ilaç gözden geçirme.</li>
+<li>Geri dönüş: <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="kusma">kusma</span>, inatçı <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, kas <span class="hl hl-term" data-term="agri">ağrısı</span>/koyu idrar, bayılma, <span class="hl hl-term" data-term="ates">ateş</span> &gt;38,5°C → acil.</li>
+<li>Kısıt: 24–48 saat sıcakta ağır efor/spor yok; <span class="hl hl-term" data-term="bas donmesi">baş dönmesi</span> geçince araç kullanımı.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-sicak_carpmasi.html"><small>← Önceki</small><span>Sıcak Çarpması</span></a><a class="pg next" href="h-bogulma.html"><small>Sonraki →</small><span>Boğulma</span></a></nav>
+  <p class="back-cat"><a href="kat-cevresel.html">← Çevresel Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

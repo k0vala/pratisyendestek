@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kafa Travması • Acil Hekimliği</title>
+<meta name="description" content="Kafa Travması: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#9a3412">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-travma.html">Travma Acilleri</a><span>/</span><span>Kafa Travması</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-travma.html" style="--cat:#9a3412"><span>🩹</span>Travma Acilleri</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Kafa Travması</h1>
+      <p class="d-aka">Kranyal travma; hafif/orta/ağır kafa travması; TBI</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüşü</span>, <span class="hl hl-term" data-term="anizokori">anizokori</span> veya <span class="hl hl-term" data-term="fokal norolojik defisit">fokal nörolojik defisit</span> <span class="hl hl-crit">herniasyon</span> uyarısıdır; erken <span class="hl hl-term" data-term="entubasyon">entübasyon</span>, kranial <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ve nöroşirürji.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Başın mekanik kuvvetine bağlı beyin hasarı; <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> 13–15 hafif, 9–12 orta, ≤8 ağır. İkincil <span class="hl hl-crit" data-term="hipoksi">hipoksi</span> ve <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> önlenir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="bas agrisi">Baş ağrısı</span>, amnezi, <span class="hl hl-term" data-term="kusma">kusma</span>; hafif travmada muayene normal olabilir.</li>
+<li>Ağır: <span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, düşen <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>.</li>
+<li>Baziler <span class="hl hl-term" data-term="kirik">kırık</span>: rakun gözü, Battle <span class="hl hl-term" data-term="ekimoz">ekimozu</span>, <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> <span class="hl hl-term" data-term="rinore">rinore</span>/otore, hemotimpanum.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Mekanizma, <span class="hl hl-crit">bilinç kaybı</span> süresi, amnezi.</li>
+<li><span class="hl hl-drug" data-drug="antikoagulan">Antikoagülan</span>/<span class="hl hl-drug" data-drug="antiplatelet">antiplatelet</span>, epilepsi, alkol, önceki kafa travması.</li>
+<li>Yaş uçları; çocukta <span class="hl hl-term" data-term="pecarn" data-abbr="PECARN = Pediatric Emergency Care Applied Research Network (Pediatrik Acil Bakım Araştırma Ağı)">PECARN</span> ve istismar, yaşlıda düşük eşik.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="pupiller">pupiller</span> (<span class="hl hl-term" data-term="anizokori">anizokori</span>, <span class="hl hl-term" data-term="isik refleksi">ışık refleksi</span>), lateralizasyon, <span class="hl hl-crit" data-term="nobet">nöbet</span>.</li>
+<li><span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span> ve <span class="hl hl-term" data-term="hipoksi">hipoksiyi</span> ara (ikincil hasar).</li>
+<li>Kafa derisi, yüz, servikal omurga; <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> kaçağı.</li>
+<li>Kırmızı bayraklar: <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüşü</span>, 2+ <span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, depres <span class="hl hl-term" data-term="kirik">kırık</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span>: düşük glukoz, düzelir.</li>
+<li>Entoksikasyon: toksikoloji, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> değişken.</li>
+<li>Postiktal durum: <span class="hl hl-crit" data-term="nobet">nöbet</span> öyküsü.</li>
+<li><span class="hl hl-term" data-term="senkop">Senkop</span>: <span class="hl hl-crit">bilinç kaybı</span> travmadan önce.</li>
+<li>İntraserebral kanama (<span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span>): <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: endikasyonda kranial <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>; servikal <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/grafi, yüz <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>; glukoz, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>/koagülasyon, elektrolit, kan gazı, toksikoloji, <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>.<br>Beklenen: epidural/subdural/parankimal <span class="hl hl-term" data-term="hematom">hematom</span>, <span class="hl hl-term" data-term="kontuzyon">kontüzyon</span>, <span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="kirik">kırık</span>, orta hat şifti. <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> seçimi Kanadalı <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> Kuralı/<span class="hl hl-term" data-term="pecarn" data-abbr="PECARN = Pediatric Emergency Care Applied Research Network (Pediatrik Acil Bakım Araştırma Ağı)">PECARN</span> ile.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Kranial <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>:</strong> Kanadalı <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> Kuralı (<span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;15</span> 2 saat sonra, açık/depres <span class="hl hl-term" data-term="kirik">kırık</span>, taban kırığı, ≥2 <span class="hl hl-term" data-term="kusma">kusma</span>, yaş ≥65, amnezi &gt;30 dk, tehlikeli mekanizma) veya çocukta <span class="hl hl-term" data-term="pecarn" data-abbr="PECARN = Pediatric Emergency Care Applied Research Network (Pediatrik Acil Bakım Araştırma Ağı)">PECARN</span> endikasyonuyla çekilir. Epidural/subdural/parankimal <span class="hl hl-term" data-term="hematom">hematom</span>, <span class="hl hl-term" data-term="kontuzyon">kontüzyon</span>, <span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="kirik">kırık</span> ve orta hat şifti aranır; antikoagülanda eşik düşüktür, 4–6 saatte tekrar düşünülür.</li>
+<li><strong>Servikal <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/grafi ve yüz <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>:</strong> Mekanizma veya <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span> varsa servikal <span class="hl hl-term" data-term="yara">yaralanma</span> araştırılır; yüz kırığında Le Fort/zigoma değerlendirilir. <span class="hl hl-term" data-term="nexus" data-abbr="NEXUS = National Emergency X-Radiography Utilization Study (Acil Serviste Görüntüleme Kullanımı Çalışması)">NEXUS</span>/Kanada kuralları uyanık hastada uygulanır.</li>
+<li><strong>Glukoz, elektrolit, kan gazı:</strong> <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> ve <span class="hl hl-term" data-term="hipoksi">hipoksiyi</span> dışlar; <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> ≥110 mmHg, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94 hedeflenir.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>/koagülasyon, toksikoloji, <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>:</strong> <span class="hl hl-drug" data-drug="antikoagulan">Antikoagülan</span>/<span class="hl hl-drug" data-drug="antiplatelet">antiplatelet</span> kullanımında <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>/<span class="hl hl-term" data-term="aks" data-abbr="AKS = Acute Coronary Syndrome (Akut Koroner Sendrom; kompartmanda Akut Kompartman Sendromu)">aks</span> ve tersine çevirme planı yapılır; <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span> kafa içi kanamayı ağırlaştırır; alkol/ilaç ve gebelik yönetimi değiştirir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Kanadalı <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> Kuralı (<span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;15</span> 2 saat sonra, açık/depres <span class="hl hl-term" data-term="kirik">kırık</span>, taban kırığı, <span class="hl hl-term" data-term="kusma">kusma</span> ≥2, yaş ≥65, amnezi &gt;30 dk, tehlikeli mekanizma) yetişkinde <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> endikasyonu; çocukta <span class="hl hl-term" data-term="pecarn" data-abbr="PECARN = Pediatric Emergency Care Applied Research Network (Pediatrik Acil Bakım Araştırma Ağı)">PECARN</span>. Ağır <span class="hl hl-term" data-term="tbi" data-abbr="TBI = Traumatic Brain Injury (Travmatik Beyin Hasarı)">TBI</span>: <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span>.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> 13–15 hafif, 9–12 orta, ≤8 ağır; <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüşü</span>, <span class="hl hl-term" data-term="anizokori">anizokori</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> ve Cushing triadı (<span class="hl hl-term" data-term="hipertansiyon">hipertansiyon</span> + <span class="hl hl-term" data-term="bradikardi">bradikardi</span> + düzensiz solunum) <span class="hl hl-crit">herniasyon</span> = acil. <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;110</span> veya <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;94</span> ikincil hasarı ağırlaştırır. <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> 15, normal <span class="hl hl-term" data-term="pupiller">pupiller</span> ve <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> olmaması hafif/stabil kabul edilir.</li>
+<li><strong>Kriter / skor ayrıntısı:</strong> Kanadalı <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> Kuralı: <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;15</span> (2 saat sonra), açık/deprese <span class="hl hl-term" data-term="kirik">kırık</span>, baziler <span class="hl hl-term" data-term="kirik">kırık</span>, <span class="hl hl-term" data-term="kusma">kusma</span> ≥2, yaş ≥65, amnezi &gt;30 dk, tehlikeli mekanizma → <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>. <span class="hl hl-term" data-term="pecarn" data-abbr="PECARN = Pediatric Emergency Care Applied Research Network (Pediatrik Acil Bakım Araştırma Ağı)">PECARN</span> çocukta 2 yaş altı ve üstü ayrı değerlendirilir; &lt;2 yaşta skalp <span class="hl hl-term" data-term="hematom">hematomu</span> dışında önemli mekanizma, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;15</span>, <span class="hl hl-crit">bilinç değişikliği</span>; ≥2 yaşta <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;15</span>, <span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-term" data-term="kusma">kusma</span>, şiddetli <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, tehlikeli mekanizma. Ağır <span class="hl hl-term" data-term="tbi" data-abbr="TBI = Traumatic Brain Injury (Travmatik Beyin Hasarı)">TBI</span> tanısı <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span>&#39;dir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Kafa travması sanılan <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, entoksikasyon (alkol/<span class="hl hl-drug" data-drug="opioid">opioid</span>), postiktal dönem ve <span class="hl hl-term" data-term="senkop">senkop</span> (travmadan önce <span class="hl hl-crit">bilinç kaybı</span>) dışlanmalı. <span class="hl hl-drug" data-drug="antikoagulan">Antikoagülan</span> kullanan yaşlıda <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> normal olsa bile geç intrakraniyal kanama gelişebilir; bu hastalarda <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> eşiği düşüktür.</li>
+<li><strong>Tedavi ayrıntıları:</strong> <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span> veya hava yolu korunamıyorsa erken <span class="hl hl-term" data-term="entubasyon">entübasyon</span>; hedef <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94, normokapni (<span class="hl hl-term" data-term="paco2" data-abbr="PaCO2 = Arteriyel Karbondioksit Parsiyel Basıncı (kandaki CO2 basıncı)">PaCO2</span> 35–40), normoglisemi, normotermi. Herniasyonda baş 30°, <span class="hl hl-drug" data-drug="mannitol">mannitol</span> <span class="hl hl-dose" data-abbr="g = gram">0,5–1 g/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya %3 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">100–250 mL</span> ve acil nöroşirürji. <span class="hl hl-crit" data-term="nobet">Nöbet</span> için <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span>, ağır <span class="hl hl-term" data-term="tbi" data-abbr="TBI = Traumatic Brain Injury (Travmatik Beyin Hasarı)">TBI</span>&#39;da 7 gün profilaksi (levetiirasetam veya <span class="hl hl-drug" data-drug="fenitoin">fenitoin</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg/kg</span> yükleme). Warfarin → <span class="hl hl-term" data-term="pcc" data-abbr="PCC = Prothrombin Complex Concentrate (Protrombin Kompleks Konsantresi)">PCC</span> + <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> vitamini; <span class="hl hl-term" data-term="doac" data-abbr="DOAC = Direct Oral Anticoagulant (Doğrudan Oral Antikoagülan)">DOAC</span> → <span class="hl hl-term" data-term="spesi" data-abbr="sPESI = Simplified Pulmonary Embolism Severity Index (basitleştirilmiş PE indeksi)">spesifik</span> <span class="hl hl-drug" data-drug="antidot">antidot</span>.</li>
+<li><strong>İzlem / kötüleşme:</strong> İlk saatlerde <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> ve <span class="hl hl-term" data-term="pupil">pupil</span> 15–30 dk&#39;da bir; sodyum (<span class="hl hl-term" data-term="siadh" data-abbr="SIADH = Syndrome of Inappropriate Antidiuretic Hormone (Uygunsuz Antidiüretik Hormon Sendromu)">SIADH</span>), <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ve <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> takip edilir. <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>&#39;de 2 puan düşüş, yeni <span class="hl hl-term" data-term="anizokori">anizokori</span> veya yeni <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> acil <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ve nöroşirürji gerektirir. <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> normal hafif travmada 4–6 saat gözlem yeterlidir; <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span> veya güvenilir refakatçi yokluğunda yatış düşünülür.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, servikal stabilizasyon, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> (<span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94), monitör; <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> ≥110 tut. <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span>, hava yolu korunamıyor veya aspirasyon riski varsa erken <span class="hl hl-term" data-term="entubasyon">entübasyon</span>.</li>
+<li><span class="hl hl-crit">Herniasyon</span> bulgusu (<span class="hl hl-term" data-term="anizokori">anizokori</span>, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüşü</span>, Cushing triadı): baş 30°, <span class="hl hl-drug" data-drug="mannitol">mannitol</span> <span class="hl hl-dose" data-abbr="g = gram">0,5–1 g/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya %3 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">100–250 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; acil nöroşirürji.</li>
+<li><span class="hl hl-crit" data-term="nobet">Nöbet</span>: <span class="hl hl-drug" data-drug="midazolam">midazolam</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> veya <span class="hl hl-drug" data-drug="diazepam">diazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>. <span class="hl hl-drug" data-drug="antikoagulan">Antikoagülan</span> kullanımına göre <span class="hl hl-term" data-term="pcc" data-abbr="PCC = Prothrombin Complex Concentrate (Protrombin Kompleks Konsantresi)">PCC</span>/<span class="hl hl-drug" data-drug="antidot">antidot</span>; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span> ve <span class="hl hl-term" data-term="ates">ateşi</span> düzelt.</li>
+<li><strong>Acilde izlem:</strong> <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> ve <span class="hl hl-term" data-term="pupiller">pupiller</span> ilk saatlerde 15–30 dakikada bir, vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, kan şekeri. <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>&#39;de 2 puan düşüş, yeni <span class="hl hl-term" data-term="anizokori">anizokori</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span> → acil <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ve nöroşirürji. Sevk/taburcu: <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> 15, normal <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/nöroloji ve 4–6 saat stabilse refakatçiyle taburcu; <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS&lt;15</span>, patolojik <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> veya güvenilir refakatçi yoksa yatış.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Hava yolu ve solunum:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, servikal stabilizasyon; <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94 için <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>. <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span>, hava yolu korunamıyor veya aspirasyon riski varsa preoksijenasyon sonrası erken <span class="hl hl-term" data-term="entubasyon">entübasyon</span>; <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüşü</span> ve <span class="hl hl-term" data-term="anizokori">anizokori</span> nöroşirürji uyarısıdır.</li>
+<li><strong>Hedefler:</strong> <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> ≥110 mmHg, normokapni, normoglisemi, normotermi; <span class="hl hl-crit" data-term="hipoksi">hipoksi</span> ve <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> ikincil hasarı artırır.</li>
+<li><strong><span class="hl hl-crit">Herniasyon</span> yönetimi:</strong> Baş 30° yükseltilir, boyun nötral; <span class="hl hl-drug" data-drug="mannitol">mannitol</span> <span class="hl hl-dose" data-abbr="g = gram">0,5–1 g/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya %3 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">100–250 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> bolus, acil nöroşirürji konsültasyonu. <span class="hl hl-term" data-term="entubasyon">Entübasyonda</span> tüp yeri kapnografi ile doğrulanır.</li>
+<li><strong><span class="hl hl-crit" data-term="nobet">Nöbet</span>:</strong> <span class="hl hl-drug" data-drug="benzodiazepin">Benzodiazepin</span> (<span class="hl hl-drug" data-drug="midazolam">midazolam</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> veya <span class="hl hl-drug" data-drug="diazepam">diazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>) ile kırılır; ağır <span class="hl hl-term" data-term="tbi" data-abbr="TBI = Traumatic Brain Injury (Travmatik Beyin Hasarı)">TBI</span>&#39;da 7 gün profilaksi: <span class="hl hl-drug" data-drug="levetirasetam">levetirasetam</span> <span class="hl hl-dose" data-abbr="mg = miligram">500–1000 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 12 saatte bir veya <span class="hl hl-drug" data-drug="fenitoin">fenitoin</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yükleme (<span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> izlemi, yavaş <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>).</li>
+<li><strong><span class="hl hl-drug" data-drug="antikoagulan">Antikoagülan</span> ve cerrahi:</strong> Antikoagülana göre <span class="hl hl-drug" data-drug="antidot">antidot</span>/<span class="hl hl-term" data-term="pcc" data-abbr="PCC = Prothrombin Complex Concentrate (Protrombin Kompleks Konsantresi)">PCC</span>; analjezi. Epidural/subdural <span class="hl hl-term" data-term="hematom">hematom</span>, depres <span class="hl hl-term" data-term="kirik">kırık</span> veya <span class="hl hl-term" data-term="kitle">kitle</span> etkili <span class="hl hl-term" data-term="kontuzyon">kontüzyonda</span> cerrahi.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-crit">Herniasyon</span>, beyin sapı basısı, erken <span class="hl hl-crit" data-term="nobet">nöbet</span>, serebral <span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="siadh" data-abbr="SIADH = Syndrome of Inappropriate Antidiuretic Hormone (Uygunsuz Antidiüretik Hormon Sendromu)">SIADH</span>, <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> fistülü; geç dönemde epilepsi, bilişsel bozukluk, kronik subdural <span class="hl hl-term" data-term="hematom">hematom</span>.<br>Prognoz: <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> ve <span class="hl hl-term" data-term="pupiller">pupiller</span> belirleyici; <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>/<span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> kötü; erken nöroşirürji düzeltir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> ve nörolojik muayene sık (ilk saatlerde 15–30 dk); <span class="hl hl-term" data-term="pupiller">pupiller</span>, vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, sodyum.</li>
+<li><span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> normal hafif travmada 4–6 saat gözlem; antikoagülanlarda eşik düşük.</li>
+<li>Yatış: <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüşü</span>, patolojik <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span>, refakatçi yokluğu.</li>
+<li>Taburcu: <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> 15, normal <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>, güvenilir refakatçi, yazılı kırmızı bayraklar.</li>
+<li>Konsültasyon: nöroşirürji (acil), travma cerrahisi/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, servikal stabilizasyon, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="pupiller">pupiller</span>; <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span> veya hava yolu korunamıyorsa erken <span class="hl hl-term" data-term="entubasyon">entübasyon</span>.</li>
+<li>İkincil hasar önleme: <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> ≥110, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94, <span class="hl hl-term" data-term="paco2" data-abbr="PaCO2 = Arteriyel Karbondioksit Parsiyel Basıncı (kandaki CO2 basıncı)">PaCO2</span> 35–45, glukoz 80–180, <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> 36–37°C.</li>
+<li><span class="hl hl-crit">Herniasyon</span>: baş 30°, <span class="hl hl-drug" data-drug="mannitol">mannitol</span> <span class="hl hl-dose" data-abbr="g = gram">0,5–1 g/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya %3 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">100–250 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, acil nöroşirürji; antikoagülanı tersine çevir.</li>
+<li>Yatış: <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;15</span> veya 2 puan düşüş, patolojik <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span>/<span class="hl hl-drug" data-drug="antiplatelet">antiplatelet</span>, 2+ <span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, bası kırığı, refakatçi yokluğu; 4–6 saat gözlem, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> 15–30 dk&#39;da bir.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span>, <span class="hl hl-term" data-term="entubasyon">entübasyon</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>/status, <span class="hl hl-crit">herniasyon</span> bulgusu, <span class="hl hl-term" data-term="kitle">kitle</span> etkili <span class="hl hl-term" data-term="hematom">hematom</span>, eşlik eden çoklu travma.</li>
+<li>Kritik: <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>&#39;de 2 puan düşüş, <span class="hl hl-term" data-term="anizokori">anizokori</span>, Cushing triadı, <span class="hl hl-term" data-term="pupiller">pupiller</span> kaybı, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span> → acil <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> + nöroşirürji.</li>
+<li>Ağır <span class="hl hl-term" data-term="tbi" data-abbr="TBI = Traumatic Brain Injury (Travmatik Beyin Hasarı)">TBI</span>&#39;da 7 gün <span class="hl hl-crit" data-term="nobet">nöbet</span> profilaksisi; nöroşirürji acil konsültasyonu, gerekirse travma cerrahisi.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> 15, normal nörolojik muayene, <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> normal veya endikasyon yok, 4–6 saat gözlem stabil, oral alım ve <span class="hl hl-term" data-term="agri">ağrı</span> kontrolü, evde 24 saat gözlem yapacak refakatçi.</li>
+<li>Reçete: <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> 6–8 saatte bir (max 3 g/gün); <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> kısa süreli; <span class="hl hl-drug" data-drug="steroid">steroid</span>/serebral <span class="hl hl-term" data-term="odem">ödem</span> profilaksisi yok; <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> kullanan hastada dönüş planı net.</li>
+<li>Kontrol: 24–72 saat içinde; dikiş/malzeme kontrolü; posttravmatik semptomlar açısından 2–4 hafta.</li>
+<li>Geri dönüş: tekrarlayan <span class="hl hl-term" data-term="kusma">kusma</span> (≥2), artan <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>/<span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, kol-bacak kuvvetsizliği, <span class="hl hl-term" data-term="konusma bozuklugu">konuşma bozukluğu</span>, <span class="hl hl-term" data-term="anizokori">anizokori</span>, <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> <span class="hl hl-term" data-term="rinore">rinore</span>/otore, <span class="hl hl-term" data-term="ates">ateş</span> → aynı gün acil.</li>
+<li>Kısıt: 24–48 saat araç kullanmama, dikkat gerektiren iş/spor yok, alkol yasak; 1 hafta istirahat.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-travmali_hasta.html"><small>← Önceki</small><span>Travmalı Hasta ve Hemorajik Şok</span></a><a class="pg next" href="h-spinal_kord_yaralanmasi.html"><small>Sonraki →</small><span>Spinal Kord Yaralanması</span></a></nav>
+  <p class="back-cat"><a href="kat-travma.html">← Travma Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

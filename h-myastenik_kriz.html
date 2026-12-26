@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Myastenik Kriz • Acil Hekimliği</title>
+<meta name="description" content="Myastenik Kriz: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#4338ca">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-norolojik.html">Nörolojik Aciller</a><span>/</span><span>Myastenik Kriz</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-norolojik.html" style="--cat:#4338ca"><span>🧠</span>Nörolojik Aciller</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Myastenik Kriz</h1>
+      <p class="d-aka">Myastenia gravis krizi; miyastenik kriz; MG krizi</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Hızlı ilerleyen solunum kası güçsüzlüğü, <span class="hl hl-term" data-term="ortopne">ortopne</span>, tek kelimeyle konuşamama, <span class="hl hl-term" data-term="yutma guclugu">yutma güçlüğü</span>/aspirasyon veya <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span> &lt;<span class="hl hl-dose" data-abbr="mL = mililitre">15–20 mL/kg</span>, <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span> -30 cmH₂O&#39;dan zayıf: erken <span class="hl hl-term" data-term="entubasyon">entübasyon</span> ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; geç kalma ölümcül.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Myastenia gravisli hastada solunum veya bulbar kasların güçsüzlüğüyle gelişen hayatı tehdit eden kriz; sıklıkla enfeksiyon, ilaç veya tedavi uyumsuzluğu tetikler.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Artan, kullanımla yorulan güçsüzlük; ptosis, <span class="hl hl-term" data-term="diplopi">diplopi</span>, yutma/çiğneme güçlüğü, disartri.</li>
+<li><span class="hl hl-term" data-term="dispne">Dispne</span>, <span class="hl hl-term" data-term="ortopne">ortopne</span>, yüksüz solunum, zayıf <span class="hl hl-term" data-term="oksuruk">öksürük</span>; aspirasyon, <span class="hl hl-crit" data-term="siyanoz">siyanoz</span>, uyuklama/<span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span>. <span class="hl hl-term" data-term="duyu">Duyu</span>, <span class="hl hl-term" data-term="pupil">pupil</span> ve refleksler normal.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Bilinen myastenia gravis, son <span class="hl hl-drug" data-drug="piridostigmin">piridostigmin</span> dozları, <span class="hl hl-drug" data-drug="steroid">steroid</span>/immünsüpresif değişiklikler; güçsüzlüğün hızı, yutma/solunum etkilenmesi.</li>
+<li>Tetikleyici: enfeksiyon (en sık), gebelik, doz atlama, yeni ilaçlar (aminoglikozid, florokinolon, magnezyum, <span class="hl hl-drug" data-drug="beta blokor">beta blokör</span>), timoma.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="takipne">Takipne</span>, <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, otonomik oynaklık; <span class="hl hl-term" data-term="yuzeysel solunum">yüzeysel solunum</span>, yardımcı kas, zayıf <span class="hl hl-term" data-term="oksuruk">öksürük</span>.</li>
+<li>Ptosis, <span class="hl hl-term" data-term="diplopi">diplopi</span>, fasiyal dipleji, disartri, <span class="hl hl-term" data-term="disfaji">disfaji</span>, boyun fleksör zayıflığı, proksimal/solunum kas güçsüzlüğü; refleksler, <span class="hl hl-term" data-term="duyu">duyu</span> ve <span class="hl hl-term" data-term="pupiller">pupiller</span> normal.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="gbs" data-abbr="GBS = Guillain-Barré Syndrome (Guillain-Barré Sendromu)">GBS</span>/Miller <span class="hl hl-term" data-term="fisher" data-abbr="Fisher = Fisher / modifiye Fisher subaraknoid kanama skoru">Fisher</span>: subakut ilerleme, <span class="hl hl-term" data-term="arefleksi">arefleksi</span>, <span class="hl hl-term" data-term="duyu">duyu</span> bulguları, <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> protein yüksek.</li>
+<li>Botulizm: <span class="hl hl-term" data-term="pupil">pupil</span> tutulumu, <span class="hl hl-term" data-term="agiz kurulugu">ağız kuruluğu</span>, gıda öyküsü.</li>
+<li>Lambert-Eaton: proksimal güçsüzlük, refleksler azalmış, tekrarlayan uyarımla güç artışı, küçük hücreli akciğer kanseri.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span>, <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span>/<span class="hl hl-term" data-term="mip" data-abbr="MIP = Maximal Inspiratory Pressure (Maksimal İnspiratuar Basınç)">MIP</span>, <span class="hl hl-term" data-term="mep" data-abbr="MEP = Motor Evoked Potential (Motor Uyarılmış Potansiyel)">MEP</span>, kan gazı; elektrolit (<span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>), glukoz, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; AChR/MuSK antikorları.</li>
+<li>Beklenen: düşük <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span>, zayıf <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span>, <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>/<span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span>; enfeksiyon/elektrolit bozukluğu; AChR antikoru pozitif.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span>, <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span>/<span class="hl hl-term" data-term="mip" data-abbr="MIP = Maximal Inspiratory Pressure (Maksimal İnspiratuar Basınç)">MIP</span>:</strong> <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span> &lt;<span class="hl hl-dose" data-abbr="mL = mililitre">15–20 mL/kg</span> veya <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span> -30 cmH₂O&#39;dan zayıf → <span class="hl hl-term" data-term="entubasyon">entübasyon</span> ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; 4–6 saatte bir seri ölçüm, düşüş trendi kritik belirleyicidir. <span class="hl hl-term" data-term="mep" data-abbr="MEP = Motor Evoked Potential (Motor Uyarılmış Potansiyel)">MEP</span> solunum kasındaki güçsüzlüğü doğrular.</li>
+<li><strong>Kan gazı:</strong> <span class="hl hl-term" data-term="paco2" data-abbr="PaCO2 = Arteriyel Karbondioksit Parsiyel Basıncı (kandaki CO2 basıncı)">PaCO₂</span> yükselişi ve <span class="hl hl-term" data-term="ph" data-abbr="pH = Potential of Hydrogen (asitlik-bazlık göstergesi)">pH</span> düşüşü solunum kası yorgunluğunu gösterir; gecikmeden <span class="hl hl-term" data-term="entubasyon">entübasyon</span> kararı verilir. <span class="hl hl-crit" data-term="hipoksemi">Hipoksemi</span> geç ve tehlikeli bulgudur.</li>
+<li><strong>Elektrolit (<span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>)/glukoz:</strong> <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">Hipokalemi</span>, <span class="hl hl-term" data-term="hipomagnezemi">hipomagnezemi</span>, <span class="hl hl-term" data-term="hiperkalsemi">hiperkalsemi</span> veya <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> güçsüzlüğü ağırlaştırır; magnezyum bu hastalarda kontrendikedir.</li>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>/<span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>/<span class="hl hl-term" data-term="bun-kr" data-abbr="BUN/Kr = BUN/Kreatinin Oranı (azotemi ayrımı)">BUN-Kr</span>:</strong> Aritmi, enfeksiyon kaynağı ve renal fonksiyon değerlendirilir; enfeksiyon en sık tetikleyicidir.</li>
+<li><strong>AChR/MuSK antikorları:</strong> Tanıyı destekler; seronegatif hastada MuSK pozitifliği bulbar/solunum tutulumunun ağırlığıyla ilişkilidir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik: myastenia gravis + artan bulbar/solunum kas güçsüzlüğü. <span class="hl hl-crit">Solunum yetmezliği</span>: <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span> &lt;<span class="hl hl-dose" data-abbr="mL = mililitre">15–20 mL/kg</span> veya <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span> -30 cmH₂O&#39;dan zayıf, <span class="hl hl-term" data-term="dispne">dispne</span>/<span class="hl hl-term" data-term="ortopne">ortopne</span>, <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span> veya güvenli yutmanın kaybı. <span class="hl hl-term" data-term="mgfa" data-abbr="MGFA = Myasthenia Gravis Foundation of America (Amerika Myasthenia Gravis Vakfı sınıflaması)">MGFA</span> sınıflaması.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span> &lt;<span class="hl hl-dose" data-abbr="mL = mililitre">15–20 mL/kg</span>, <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span> -30 cmH₂O&#39;dan zayıf, <span class="hl hl-term" data-term="ortopne">ortopne</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, tek kelimeyle konuşamama, <span class="hl hl-term" data-term="yutma guclugu">yutma güçlüğü</span>/aspirasyon veya <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span> → <span class="hl hl-term" data-term="entubasyon">entübasyon</span>/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Hızlı ilerleyen güçsüzlük, boyun fleksör zayıflığı, <span class="hl hl-term" data-term="yuzeysel solunum">yüzeysel solunum</span> ve otonomik oynaklık da kritiktir. <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span> normal, yutma güvenli ve stabil vitalde servis izlemi olabilir; tüm myastenik kriz hastaları <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye yakın izlenmelidir.</li>
+<li><strong>Kriter / tanı ayrıntısı:</strong> Bilinen myastenia gravis + artan, kullanımla yorulan solunum/bulbar kas güçsüzlüğü. En sık tetikleyici enfeksiyon, doz atlama, yeni ilaç (aminoglikozid, florokinolon, magnezyum, <span class="hl hl-drug" data-drug="beta blokor">beta blokör</span>), gebelik veya timomadır. <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span>/<span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span>/<span class="hl hl-term" data-term="mip" data-abbr="MIP = Maximal Inspiratory Pressure (Maksimal İnspiratuar Basınç)">MIP</span> yanında kan gazı bakılır; <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span> geç bulgudur. AChR antikoru pozitif olabilir; MuSK&#39;<span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">ta</span> bulbar/solunum tutulumu belirgindir. <span class="hl hl-term" data-term="mgfa" data-abbr="MGFA = Myasthenia Gravis Foundation of America (Amerika Myasthenia Gravis Vakfı sınıflaması)">MGFA</span> sınıflaması ve güvenli yutma değerlendirmesi kaydedilir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> <span class="hl hl-term" data-term="gbs" data-abbr="GBS = Guillain-Barré Syndrome (Guillain-Barré Sendromu)">GBS</span>/Miller <span class="hl hl-term" data-term="fisher" data-abbr="Fisher = Fisher / modifiye Fisher subaraknoid kanama skoru">Fisher</span> (subakut ilerleme, <span class="hl hl-term" data-term="arefleksi">arefleksi</span>, <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> protein yüksek), botulizm (<span class="hl hl-term" data-term="pupil">pupil</span> tutulumu, <span class="hl hl-term" data-term="agiz kurulugu">ağız kuruluğu</span>, gıda öyküsü), Lambert-Eaton (proksimal güçsüzlük, refleksler azalmış, tekrarlayan uyarımla güç artışı, <span class="hl hl-term" data-term="sclc" data-abbr="SCLC = Small Cell Lung Cancer (küçük hücreli akciğer kanseri)">SCLC</span>), kolinerjik kriz (aşırı <span class="hl hl-drug" data-drug="piridostigmin">piridostigmin</span>: sekresyon, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, <span class="hl hl-term" data-term="miyozis">miyozis</span>, fasikülasyon), kritik hastalık nöromiyopatisi.</li>
+<li><strong>Tedavi ayrıntıları:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="npo" data-abbr="NPO = Nil Per Os (Ağızdan Hiçbir Şey Verme)">NPO</span> (yutma güvenli değilse), <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O₂</span>, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol. <span class="hl hl-term" data-term="entubasyon">Entübasyonda</span> nöromusküler blokaja duyarlılık nedeniyle düşük doz. Tetikleyici tedavi: enfeksiyonda <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> veya <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span>; aminoglikozid/kinolon ve magnezyumdan kaçın; gebelikte <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> desteği. İmmünoterapi: <span class="hl hl-term" data-term="ivig" data-abbr="IVIG = Intravenous Immunoglobulin (İntravenöz İmmünoglobulin)">IVIG</span> 0,4 g/kg/gün ×5 gün veya <span class="hl hl-drug" data-drug="plazmaferez">plazmaferez</span> 5 seans, birlikte değil. <span class="hl hl-drug" data-drug="kortikosteroid">Kortikosteroid</span> nöroloji ile: <span class="hl hl-drug" data-drug="prednizolon">prednizolon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1 mg/kg/gün</span> veya <span class="hl hl-drug" data-drug="metilprednizolon">metilprednizolon</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>/gün, solunum takibiyle. <span class="hl hl-drug" data-drug="piridostigmin">Piridostigmin</span> dozu <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;de düzenlenir, aspirasyon riskinde geçici kesilir; <span class="hl hl-term" data-term="dvt" data-abbr="DVT = Deep Vein Thrombosis (derin ven trombozu)">DVT</span> profilaksisi, nutrisyon, fizyoterapi.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span>, <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span>, <span class="hl hl-term" data-term="mip" data-abbr="MIP = Maximal Inspiratory Pressure (Maksimal İnspiratuar Basınç)">MIP</span> 4–6 saatte bir; <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span>, kan gazı, <span class="hl hl-term" data-term="oksuruk">öksürük</span> gücü, yutma, vital ve <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>. Düşen <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span>, artan <span class="hl hl-term" data-term="paco2" data-abbr="PaCO2 = Arteriyel Karbondioksit Parsiyel Basıncı (kandaki CO2 basıncı)">PaCO₂</span>, uyuklama veya aspirasyon <span class="hl hl-term" data-term="entubasyon">entübasyon</span> geciktirilmeden <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye sevk nedenidir. Taburculukta solunum stabil, oral alım güvenli, immünoterapi planı hazır; 1–2 haftada nöroloji kontrolü.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>: hava yolu, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O₂</span>, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol ve <span class="hl hl-term" data-term="npo" data-abbr="NPO = Nil Per Os (Ağızdan Hiçbir Şey Verme)">NPO</span> (aspirasyon riski); <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span>, <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span>/<span class="hl hl-term" data-term="mip" data-abbr="MIP = Maximal Inspiratory Pressure (Maksimal İnspiratuar Basınç)">MIP</span> ölç, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="ortopne">ortopne</span>, tek kelime konuşma ve yutmayı değerlendir.</li>
+<li>Erken <span class="hl hl-term" data-term="entubasyon">entübasyon</span>: <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span> &lt;<span class="hl hl-dose" data-abbr="mL = mililitre">15–20 mL/kg</span>, <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span> -30 cmH₂O&#39;dan zayıf, <span class="hl hl-term" data-term="ortopne">ortopne</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, yutma kaybı, sekresyon temizleyememe veya <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span>. Nöromusküler blokaja duyarlılık nedeniyle düşük doz/<span class="hl hl-drug" data-drug="rokuronyum">roküronyum</span> kullan.</li>
+<li>Tetikleyiciyi tedavi et: enfeksiyonda <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> veya <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span>; aminoglikozid, kinolon ve magnezyumdan kaçın; gebelik/metabolik nedenleri araştır.</li>
+<li>İmmünoterapiyi (<span class="hl hl-term" data-term="ivig" data-abbr="IVIG = Intravenous Immunoglobulin (İntravenöz İmmünoglobulin)">IVIG</span> 0,4 g/kg/gün veya <span class="hl hl-drug" data-drug="plazmaferez">plazmaferez</span>) ve steroidi (<span class="hl hl-drug" data-drug="prednizolon">prednizolon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1 mg/kg/gün</span> veya <span class="hl hl-drug" data-drug="metilprednizolon">metilprednizolon</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>) nöroloji/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> ile başlat; geçici kötüleşme ve aspirasyon riskinde piridostigmini düzenle; devamı başlık 10&#39;da.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span>, <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span>/<span class="hl hl-term" data-term="mip" data-abbr="MIP = Maximal Inspiratory Pressure (Maksimal İnspiratuar Basınç)">MIP</span> 4–6 saatte bir; <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span>, kan gazı, <span class="hl hl-term" data-term="oksuruk">öksürük</span> gücü, yutma, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve vital. <span class="hl hl-term" data-term="paco2" data-abbr="PaCO2 = Arteriyel Karbondioksit Parsiyel Basıncı (kandaki CO2 basıncı)">PaCO₂</span> &gt;45, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂ &lt;%90</span>, düşen <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span> veya aspirasyon acil <span class="hl hl-term" data-term="entubasyon">entübasyon</span>/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> sevki nedenidir. Sevk/taburcu: tüm myastenik kriz hastaları <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye sevk edilir; taburcu edilmez.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Solunum ve <span class="hl hl-term" data-term="entubasyon">entübasyon</span>:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, <span class="hl hl-term" data-term="npo" data-abbr="NPO = Nil Per Os (Ağızdan Hiçbir Şey Verme)">NPO</span>; <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span>, <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span>/<span class="hl hl-term" data-term="mip" data-abbr="MIP = Maximal Inspiratory Pressure (Maksimal İnspiratuar Basınç)">MIP</span> 4–6 saatte bir. <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span> &lt;<span class="hl hl-dose" data-abbr="mL = mililitre">15–20 mL/kg</span>, <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span> zayıf, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="ortopne">ortopne</span> veya yutma kaybında erken <span class="hl hl-term" data-term="entubasyon">entübasyon</span>; nöromusküler blokaja duyarlılık nedeniyle düşük doz blokör (<span class="hl hl-drug" data-drug="rokuronyum">roküronyum</span>), kapnografi.</li>
+<li><strong>Tetikleyici:</strong> Enfeksiyonu tedavi et; aminoglikozid/kinolon ve magnezyumdan kaçın; <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> veya <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span> seç. Gebelik varsa kadın doğumla birlikte izle.</li>
+<li><strong>İmmünoterapi:</strong> <span class="hl hl-term" data-term="ivig" data-abbr="IVIG = Intravenous Immunoglobulin (İntravenöz İmmünoglobulin)">IVIG</span> 0,4 g/kg/gün ×5 gün (yavaş başla, tolere ettikçe hızlandır) veya <span class="hl hl-drug" data-drug="plazmaferez">plazmaferez</span> 5 seans (<span class="hl hl-dose" data-abbr="mL = mililitre">200–250 mL/kg</span>); birlikte verilmez.</li>
+<li><strong><span class="hl hl-drug" data-drug="kortikosteroid">Kortikosteroid</span> ve <span class="hl hl-drug" data-drug="piridostigmin">piridostigmin</span>:</strong> Nöroloji ile <span class="hl hl-drug" data-drug="prednizolon">prednizolon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1 mg/kg/gün</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> veya <span class="hl hl-drug" data-drug="metilprednizolon">metilprednizolon</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>/gün (30–60 dk <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>), kontrollü; <span class="hl hl-drug" data-drug="piridostigmin">piridostigmin</span> dozu <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;de düzenlenir, aspirasyon riskinde geçici kesilir.</li>
+<li><strong>Destek:</strong> <span class="hl hl-term" data-term="dvt" data-abbr="DVT = Deep Vein Thrombosis (derin ven trombozu)">DVT</span> proflaksisi, nutrisyon (<span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">NG</span>/<span class="hl hl-term" data-term="peg" data-abbr="PEG = Polyethylene Glycol / Percutaneous Endoscopic Gastrostomy (Polietilen Glikol / Perkütan Endoskopik Gastrostomi)">PEG</span>), fizyoterapi, basınç <span class="hl hl-term" data-term="yara">yarası</span> önleme; solunum kasları düzelene kadar izlem.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-crit">Solunum yetmezliği</span>/<span class="hl hl-term" data-term="entubasyon">entübasyon</span>, aspirasyon <span class="hl hl-term" data-term="pnomoni">pnömonisi</span>, <span class="hl hl-term" data-term="hipoksi">hipoksik</span>/<span class="hl hl-term" data-term="hiperkapni">hiperkapnik</span> beyin hasarı, aritmi, <span class="hl hl-term" data-term="dvt" data-abbr="DVT = Deep Vein Thrombosis (derin ven trombozu)">DVT</span>/<span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span>; tedavi yan etkileri.</li>
+<li>Prognoz: uygun tedaviyle mortalite düşük (%5); ileri yaş, hızlı progresyon, bulbar tutulum ve aspirasyon kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Solunum: <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span>, <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span>, <span class="hl hl-term" data-term="mip" data-abbr="MIP = Maximal Inspiratory Pressure (Maksimal İnspiratuar Basınç)">MIP</span> 4–6 saatte bir, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span>, kan gazı, <span class="hl hl-term" data-term="oksuruk">öksürük</span> gücü, yutma; vital, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>.</li>
+<li>Yatış: tüm hastalar <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span> &lt;<span class="hl hl-dose" data-abbr="mL = mililitre">20 mL/kg</span>, <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span> zayıf, bulbar/aspirasyon veya <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span> → <span class="hl hl-term" data-term="entubasyon">entübasyon</span>/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Taburcu: solunum stabil, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span> yeterli, oral alım güvenli, immünoterapi planı hazır; 1–2 haftada nöroloji kontrolü.</li>
+<li>Konsültasyon: nöroloji, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, göğüs cerrahisi.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, hava yolu, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, <span class="hl hl-term" data-term="npo" data-abbr="NPO = Nil Per Os (Ağızdan Hiçbir Şey Verme)">NPO</span> (aspirasyon riski), <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span>/<span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span>/<span class="hl hl-term" data-term="mip" data-abbr="MIP = Maximal Inspiratory Pressure (Maksimal İnspiratuar Basınç)">MIP</span> ve kan gazı 4–6 saatte bir; tüm myastenik kriz hastaları <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/yoğun bakım; <span class="hl hl-term" data-term="entubasyon">entübasyon</span>: <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span> &lt;<span class="hl hl-dose" data-abbr="mL = mililitre">15–20 mL/kg</span> veya <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span> -30 cmH2O&#39;dan zayıf, <span class="hl hl-term" data-term="dispne">dispne</span>/<span class="hl hl-term" data-term="ortopne">ortopne</span>, yutma kaybı, sekresyon temizleyememe, <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span>; nöromusküler blokaja duyarlılık (düşük doz).</li>
+<li>Tetikleyici/immünoterapi: enfeksiyon (aminoglikozid/kinolonlardan kaçın; <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span>, <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span>), metabolik bozukluk, tirotoksikoz, gebelik tedavi edilir; <span class="hl hl-term" data-term="ivig" data-abbr="IVIG = Intravenous Immunoglobulin (İntravenöz İmmünoglobulin)">IVIG</span> 0,4 g/kg/gün ×5 gün veya <span class="hl hl-drug" data-drug="plazmaferez">plazmaferez</span> 5 seans (bulbar/solunum tutulumunda tercih), birlikte değil; <span class="hl hl-drug" data-drug="steroid">steroid</span> nöroloji ile (<span class="hl hl-drug" data-drug="prednizolon">prednizolon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1 mg/kg/gün</span> veya <span class="hl hl-drug" data-drug="metilprednizolon">metilprednizolon</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>/gün), başlangıçta geçici kötüleşme riski; <span class="hl hl-drug" data-drug="piridostigmin">piridostigmin</span> dozu <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;de düzenlenir, aspirasyon riskinde geçici kesilir; magnezyum ve nöromusküler blokörlerden kaçın.</li>
+<li>İzlem/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span>, <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span>, <span class="hl hl-term" data-term="mip" data-abbr="MIP = Maximal Inspiratory Pressure (Maksimal İnspiratuar Basınç)">MIP</span> trendi, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, kan gazı, <span class="hl hl-term" data-term="oksuruk">öksürük</span> gücü, yutma, vital, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, elektrolit; kritik: <span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span> &lt;<span class="hl hl-dose" data-abbr="mL = mililitre">15–20 mL/kg</span>, <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span> zayıflıyor, <span class="hl hl-term" data-term="paco2" data-abbr="PaCO2 = Arteriyel Karbondioksit Parsiyel Basıncı (kandaki CO2 basıncı)">PaCO2</span> &gt;45, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, aspirasyon, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>/uyuklama, otonomik instabilite → acil <span class="hl hl-term" data-term="entubasyon">entübasyon</span>/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; refrakterde ek <span class="hl hl-drug" data-drug="plazmaferez">plazmaferez</span>/<span class="hl hl-term" data-term="ivig" data-abbr="IVIG = Intravenous Immunoglobulin (İntravenöz İmmünoglobulin)">IVIG</span>, immünsüpresif (azatiopürin, <span class="hl hl-drug" data-drug="rituksimab">rituksimab</span>); konsültasyon: nöroloji, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, göğüs cerrahisi (timoma), fizik tedavi, enfeksiyon.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: solunum stabil (<span class="hl hl-term" data-term="vc" data-abbr="VC = Vital Capacity (Vital Kapasite)">VC</span> &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">20 mL/kg</span>, <span class="hl hl-term" data-term="nif" data-abbr="NIF = Negative Inspiratory Force (Negatif İnspiratuar Güç)">NIF</span> güçlü), oda havasında <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> yeterli, oral alım güvenli, bulbar bulgular gerilemiş, tetikleyici düzeltilmiş, immünoterapi/idame planı yapılmış.</li>
+<li>Reçete: idame immünsüpresif planı (nöroloji kararıyla <span class="hl hl-drug" data-drug="prednizolon">prednizolon</span>, azatiopürin, <span class="hl hl-drug" data-drug="mikofenolat">mikofenolat</span> vb.); <span class="hl hl-drug" data-drug="piridostigmin">piridostigmin</span> dozu; kalsiyum/D vitamini, mide koruyucu, <span class="hl hl-term" data-term="pjp" data-abbr="PJP = Pneumocystis jirovecii Pneumonia (Pneumocystis jirovecii pnömonisi)">PJP</span> profilaksisi (<span class="hl hl-drug" data-drug="steroid">steroid</span> dozuna göre); kaçınılacak ilaç listesi (aminoglikozid, kinolon, magnezyum).</li>
+<li>Kontrol: 1–2 hafta içinde nöroloji; ilaç uyumu ve doz ayarı; nefes darlığı, <span class="hl hl-term" data-term="yutma guclugu">yutma güçlüğü</span>, ses değişikliği veya <span class="hl hl-term" data-term="saba" data-abbr="SABA = Short-Acting Beta-2 Agonist (Kısa Etkili Beta-2 Agonist)">sabah</span> güçsüzlüğünde acil başvuru; sıcak/enfeksiyon tetikleyicilerinden korunma, aşılar; gebelik planında danışma.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-gbs.html"><small>← Önceki</small><span>Guillain-Barré Sendromu</span></a><a class="pg next" href="kat-norolojik.html"><small>Kategori →</small><span>Nörolojik Aciller</span></a></nav>
+  <p class="back-cat"><a href="kat-norolojik.html">← Nörolojik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

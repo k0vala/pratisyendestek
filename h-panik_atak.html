@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Panik Atak • Acil Hekimliği</title>
+<meta name="description" content="Panik Atak: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#334155">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-psikiyatri.html">Psikiyatrik Aciller</a><span>/</span><span>Panik Atak</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-psikiyatri.html" style="--cat:#334155"><span>🧩</span>Psikiyatrik Aciller</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Panik Atak</h1>
+      <p class="d-aka">Panik bozukluk atağı; anksiyete atağı</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> İlk atak, yaş &gt;40 veya kardiyovasküler risk: <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span> + <span class="hl hl-term" data-term="dispne">dispne</span> ile <span class="hl hl-term" data-term="acs" data-abbr="ACS = Acute Coronary Syndrome (akut koroner sendrom)">ACS</span>/<span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span>/aritmi dışlanmalı; <span class="hl hl-term" data-term="panik">panik</span> tanısı dışlama tanısıdır.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Yoğun korku ve rahatsızlıkla seyreden, dakikalar içinde zirveye çıkan paroksismal <span class="hl hl-term" data-term="anksiyete">anksiyete</span> atağı; organik nedenler dışlandıktan sonra tanı konur.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Ani <span class="hl hl-term" data-term="carpinti">çarpıntı</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="terleme">terleme</span>, titreme, <span class="hl hl-term" data-term="bas donmesi">baş dönmesi</span>, <span class="hl hl-term" data-term="parestezi">parestezi</span>.</li>
+<li>Ölüm/kaçırma/delirme korkusu, ayrılma hissi, <span class="hl hl-term" data-term="bulanti">bulantı</span>; 10-20 dk&#39;da geriler, sonrasında bitkinlik olur.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Başlangıç ani <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">mi</span>, en yüksek şiddete ne kadar sürede ulaştı, daha önce benzer atak var <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">mı</span>; tetikleyici stres, kafein, uykusuzluk.</li>
+<li>Kardiyak, pulmoner, tiroid hastalığı; sempatomimetik/<span class="hl hl-drug" data-drug="steroid">steroid</span>/<span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span>; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Vital: <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, hafif <span class="hl hl-term" data-term="hipertansiyon">hipertansiyon</span>, <span class="hl hl-term" data-term="takipne">takipne</span>; <span class="hl hl-term" data-term="ates">ateş</span> ve <span class="hl hl-crit" data-term="hipoksi">hipoksi</span> beklenmez.</li>
+<li>Kardiyopulmoner <span class="hl hl-term" data-term="oskultasyon">oskültasyon</span>, nörolojik muayene; yeni <span class="hl hl-term" data-term="ufurum">üfürüm</span>, <span class="hl hl-term" data-term="ral">ral</span> veya <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> kırmızı bayraktır.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="acs" data-abbr="ACS = Acute Coronary Syndrome (akut koroner sendrom)">ACS</span>: <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliği, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> yüksekliği.</li>
+<li><span class="hl hl-term" data-term="pulmoner emboli">Pulmoner emboli</span>: <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span>/<span class="hl hl-term" data-term="ctpa" data-abbr="CTPA = Computed Tomography Pulmonary Angiography (BT Pulmoner Anjiyografi)">CTPA</span>.</li>
+<li>Aritmi: <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de hızlı/irregüler ritim, <span class="hl hl-crit">ani başlangıç</span>.</li>
+<li><span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span>/tirotoksikoz: glukoz, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>/<span class="hl hl-term" data-term="t4" data-abbr="T4 = Thyroxine (Tiroksin Hormonu)">T4</span> ile ayrılır.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: glukoz, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>; gerektiğinde <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span>, <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span>, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, elektrolit, toksikoloji, akciğer grafisi.</li>
+<li>Beklenen: <span class="hl hl-term" data-term="sinus tasikardisi">sinüs taşikardisi</span>, tetkikler normal; anormal bulgu organik nedene yönlendirir.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="kapiller glukoz">Kapiller glukoz</span> ve <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>:</strong> <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span> (&lt;60 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL) ve <span class="hl hl-crit" data-term="hipoksi">hipoksi</span> <span class="hl hl-term" data-term="panik">panik</span> benzeri tablo yapar; <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> glukoz/oksijenle düzelme tanıyı <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>/<span class="hl hl-term" data-term="hipoksi">hipoksiye</span> kaydırır. Normal değerler <span class="hl hl-term" data-term="panik">panik</span> atağı dışlamaz.</li>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>:</strong> <span class="hl hl-term" data-term="sinus tasikardisi">Sinüs taşikardisi</span> beklenir; aritmi, <span class="hl hl-term" data-term="st-t" data-abbr="ST-T = ST Segment and T Wave Changes (ST-T Dalga Değişiklikleri)">ST-T</span> değişikliği, <span class="hl hl-term" data-term="qtc" data-abbr="QTc = Kalp hızına göre düzeltilmiş QT aralığı">QTc</span> uzaması ve <span class="hl hl-term" data-term="qrs genislemesi" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu; &gt;120 ms geniş)">QRS genişlemesi</span> organik kardiyak nedeni gösterir. Normal <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> <span class="hl hl-term" data-term="acs" data-abbr="ACS = Acute Coronary Syndrome (akut koroner sendrom)">ACS</span> veya <span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span>’yi dışlamaz.</li>
+<li><strong><span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">Troponin</span>, <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span>:</strong> <span class="hl hl-term" data-term="gogus agrisi">Göğüs ağrısı</span> ve risk faktörlerinde <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> 0/1 saat algoritması uygulanır; yükselme veya dinamik değişim <span class="hl hl-term" data-term="acs" data-abbr="ACS = Acute Coronary Syndrome (akut koroner sendrom)">ACS</span>’yi gösterir. Yaşa göre düzeltilmiş <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span> düşük olasılıkta <span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span>’yi dışlar; yüksek/pozitifse <span class="hl hl-term" data-term="ctpa" data-abbr="CTPA = Computed Tomography Pulmonary Angiography (BT Pulmoner Anjiyografi)">CTPA</span> yapılır.</li>
+<li><strong><span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, elektrolit, toksikoloji:</strong> Hipertiroidi, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>/<span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span> ve stimülan/<span class="hl hl-term" data-term="alkol yoksunlugu">alkol yoksunluğu</span> araştırılır; anormallik organik nedene yönlendirir. Normal sonuçlar <span class="hl hl-term" data-term="panik">panik</span> bozukluk tanısını destekler <span class="hl hl-term" data-term="anca" data-abbr="ANCA = Antineutrophil Cytoplasmic Antibody (anti-nötrofil sitoplazmik antikor)">ancak</span> klinik dışlama esastır.</li>
+<li><strong>Akciğer grafisi:</strong> <span class="hl hl-crit" data-term="hipoksi">Hipoksi</span>, fokal muayene bulgusu veya <span class="hl hl-term" data-term="dispne">dispnede</span> <span class="hl hl-term" data-term="pnomoni">pnömoni</span>, pnömotoraks ve <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span> aranır; normal grafi <span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span> veya <span class="hl hl-term" data-term="panik">panik</span> dışlamaz.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-term" data-term="dsm-5" data-abbr="DSM-5 = Diagnostic and Statistical Manual of Mental Disorders, Fifth Edition (Ruhsal Bozuklukların Tanı El Kitabı, 5. baskı)">DSM-5</span>: dakikalar içinde zirveye ulaşan en az dört belirti (<span class="hl hl-term" data-term="carpinti">çarpıntı</span>, <span class="hl hl-term" data-term="terleme">terleme</span>, titreme, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="bogulma">boğulma</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="bulanti">bulantı</span>, <span class="hl hl-term" data-term="bas donmesi">baş dönmesi</span>, <span class="hl hl-term" data-term="parestezi">parestezi</span>, ölüm korkusu); organik nedenler dışlanır.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / tıbbi dışlama ayrımı:</strong> <span class="hl hl-term" data-term="panik">Panik</span> atak dakikalar içinde zirveye ulaşan yoğun korku ve ≥4 bedensel belirtiyle (<span class="hl hl-term" data-term="carpinti">çarpıntı</span>, <span class="hl hl-term" data-term="terleme">terleme</span>, titreme, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="bogulma">boğulma</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="bulanti">bulantı</span>, <span class="hl hl-term" data-term="bas donmesi">baş dönmesi</span>, <span class="hl hl-term" data-term="parestezi">parestezi</span>, ölüm/delirme korkusu) seyreder ve 10–20 dakikada geriler. İlk atak, 40 yaş üzeri, kardiyovasküler risk, eforla gelen veya <span class="hl hl-term" data-term="senkop">senkopla</span> seyreden atak; yeni <span class="hl hl-term" data-term="ufurum">üfürüm</span>, <span class="hl hl-term" data-term="ral">ral</span>, <span class="hl hl-term" data-term="fokal norolojik defisit">fokal nörolojik defisit</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="ates">ateş</span> veya <span class="hl hl-term" data-term="tasikardi">taşikardinin</span> eşlik etmesi kırmızı bayraktır ve organik neden araştırılır. <span class="hl hl-term" data-term="panik">Panik</span> tanısı dışlama tanısıdır; organik neden yoksa ve klinik tipikse psikiyatri değerlendirmesi yapılır.</li>
+<li><strong>Tetkik / ayırıcı tuzaklar:</strong> Glukoz, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ilk basamaktır; klinik şüpheye göre <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span>, <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span>, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, elektrolit, toksikoloji, akciğer grafisi istenir. <span class="hl hl-term" data-term="acs" data-abbr="ACS = Acute Coronary Syndrome (akut koroner sendrom)">ACS</span>’de <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliği ve <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> yüksekliği; <span class="hl hl-term" data-term="pulmoner emboli">pulmoner embolide</span> <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>; aritmide <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>’de hızlı/düzensiz ritim; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> glukozla; tirotoksikoz <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>/<span class="hl hl-term" data-term="t4" data-abbr="T4 = Thyroxine (Tiroksin Hormonu)">T4</span> ile ayrılır. Feokromositoma paroksismal <span class="hl hl-term" data-term="hipertansiyon">hipertansiyon</span>/<span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>/<span class="hl hl-term" data-term="terleme">terleme</span>; <span class="hl hl-term" data-term="serotonin sendromu">serotonin sendromu</span> ilaç öyküsü, <span class="hl hl-term" data-term="klonus">klonus</span> ve <span class="hl hl-term" data-term="hiperrefleksi">hiperrefleksi</span>; temporal lob <span class="hl hl-term" data-term="nobet">nöbeti</span> koku/otomatizma ve postiktal <span class="hl hl-term" data-term="konfuzyon">konfüzyonla</span> gelebilir. Hiperventilasyonla respiratuar alkaloz ve karpal <span class="hl hl-term" data-term="spazm">spazm</span> gelişebilir.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Sakin ortam, güven veren kısa ve net açıklama (atağın geçici ve tehlikeli olmadığı), nefes egzersizi ve gevşeme. Gereksiz <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="opioid">opioid</span>/<span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> ve rutin <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span> verilmez; kısa süreli <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg</span> <span class="hl hl-route" data-abbr="PO/IV = ağız yoluyla veya damar içi">PO/IV</span> veya alprazolam <span class="hl hl-dose" data-abbr="mg = miligram">0,5–1 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> seçili hastada düşünülebilir. Uzun dönemde <span class="hl hl-term" data-term="ssri" data-abbr="SSRI = Selective Serotonin Reuptake Inhibitor (Seçici Serotonin Geri Alım İnhibitörü)">SSRI</span> + bilişsel davranışçı terapi ve psikiyatri takibi; kafein, uyarıcı ve uykusuzluk tetikleyicileri kesilir.</li>
+<li><strong>İzlem / taburculuk:</strong> Semptomların gerilemesi, vital <span class="hl hl-term" data-term="stabilite">stabilitesi</span>, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> normal olması izlenir; 30–60 dakika gözlem yeterli olabilir. Yeni nörolojik/kardiyopulmoner bulgu, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="intihar riski">intihar riski</span> veya intoksikasyonda yatış; organik neden dışlandıysa, atak geçtiyse, güvenli refakatçi ve psikiyatri planı varsa taburcu.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ol>
+<li>Sakin ortam, yanına eşlik et, kısa ve net açıklama yap; atağın geçeceğini ve tehlikeli olmadığını anlat, nefes/gevşeme egzersizi göster.</li>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukoz</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ve <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; organik nedenleri dışla: <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-term" data-term="akut koroner sendrom">akut koroner sendrom</span>, <span class="hl hl-term" data-term="pulmoner emboli">pulmoner emboli</span>, aritmi, tirotoksikoz, intoksikasyon.</li>
+<li>Kısa süreli <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg</span> <span class="hl hl-route" data-abbr="PO/IV = ağız yoluyla veya damar içi">PO/IV</span> veya alprazolam <span class="hl hl-dose" data-abbr="mg = miligram">0,5–1 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> düşünülebilir; rutin <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span> verme, gereksiz <span class="hl hl-drug" data-drug="opioid">opioid</span>/<span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> verme.<br><strong>Acilde izlem:</strong> Semptomlar, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span>, <span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">TA</span> ve <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;yi en az 30–60 dakika izle; <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> yüksekliği/<span class="hl hl-term" data-term="st" data-abbr="ST = ST Segment (QRS ile T dalgası arası)">ST</span> değişikliği, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%92</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisit</span>, <span class="hl hl-term" data-term="senkop">senkop</span> veya <span class="hl hl-term" data-term="intihar dusuncesi">intihar düşüncesinde</span> kardiyoloji/nöroloji/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye yükselt. Sevk/taburcu: organik neden dışlandı, semptomlar geçti, 30–60 dakika stabil, vital normal ve güvenli refakatçi varsa taburcu; yeni nörolojik/kardiyopulmoner bulgu, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="intihar riski">intihar riski</span> veya refakatçi yoksa yatış.</li>
+</ol>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Yaklaşım:</strong> Sakin ortam, yanına biri, kısa ve net açıklama: “Bu bir <span class="hl hl-term" data-term="panik">panik</span> atağı, birkaç dakika içinde geçecek, tehlikeli değil.” Tartışma yok; hastanın nefesini yavaşlatmasına yardım et, refakatçi sağla.</li>
+<li><strong>Tıbbi dışlama:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, monitör, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukoz</span>; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, aritmi, <span class="hl hl-term" data-term="acs" data-abbr="ACS = Acute Coronary Syndrome (akut koroner sendrom)">ACS</span>/<span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span> ve tirotoksikozu dışla. Gereksiz <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="opioid">opioid</span>, <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> veya agresif girişim yapma.</li>
+<li><strong>Nefes ve gevşeme:</strong> 4 saniye al, 6–8 saniye ver biçiminde yavaş diyafragmatik nefes; 5–10 dk süreyle eşlik et, dikkati bedene yönlendir, soğuk su ile yüz yıkama düşünülebilir.</li>
+<li><strong>Kısa ilaç:</strong> <span class="hl hl-term" data-term="ajitasyon">Ajitasyon</span>/şiddetli semptomda <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg</span> <span class="hl hl-route" data-abbr="PO/IV = ağız yoluyla veya damar içi">PO/IV</span> veya alprazolam <span class="hl hl-dose" data-abbr="mg = miligram">0,5–1 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> tek doz düşünülebilir; rutin <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span> verme, bağımlılık riskini göz önünde tut.</li>
+<li><strong>Uzun dönem:</strong> <span class="hl hl-term" data-term="ssri" data-abbr="SSRI = Selective Serotonin Reuptake Inhibitor (Seçici Serotonin Geri Alım İnhibitörü)">SSRI</span> + psikoterapi (<span class="hl hl-term" data-term="kbt" data-abbr="KBT = Cognitive Behavioral Therapy (Bilişsel/Kognitif Davranışçı Terapi)">KBT</span>), psikiyatri takibi; kafein ve uyarıcıları kes. Semptomlar geçti, organik neden dışlandıktan sonra 30–60 dk izle; güvenli refakatçi ve randevu planla.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Hiperventilasyonla respiratuar alkaloz, <span class="hl hl-term" data-term="senkop">senkop</span>, fonksiyonel kardiyak/nörolojik semptomlar; atak tekrarları.</li>
+<li>Prognoz: erken tanı ve <span class="hl hl-term" data-term="kbt" data-abbr="KBT = Cognitive Behavioral Therapy (Bilişsel/Kognitif Davranışçı Terapi)">KBT</span> ile iyi; depresyon, madde kullanımı ve agorafobi kötüleştirir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Semptomlar geriledi <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">mi</span>, vital stabil <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">mi</span>, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> normal <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">mi</span>; 30-60 dk gözlemleyebilir.</li>
+<li>Yatış: organik neden belirlenemeyen yeni nörolojik/kardiyopulmoner bulgu, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="intihar riski">intihar riski</span>, intoksikasyon.</li>
+<li>Taburcu: organik neden dışlandı, semptomlar geçti, güvenli refakatçi ve psikiyatri takibi var.</li>
+<li>Konsültasyon: ilk atak/kardiyak riskte kardiyoloji; psikiyatri.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acil: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukoz</span>, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>; organik nedenleri dışla — ≥40 yaş veya kardiyovasküler riskle <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısında</span> <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span>/<span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, <span class="hl hl-term" data-term="dispne">dispne</span>/taşikaride <span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span> ve aritmi, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, tirotoksikoz, intoksikasyon araştırılır.</li>
+<li>Servis tedavisi: sakin ortam, yanına eşlik, atağın geçeceğine dair kısa net açıklama, nefes/gevşeme egzersizi; kısa süreli <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">1–2 mg</span> <span class="hl hl-route" data-abbr="PO/IV = ağız yoluyla veya damar içi">PO/IV</span> veya alprazolam <span class="hl hl-dose" data-abbr="mg = miligram">0,5–1 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> düşünülebilir, rutin <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span> değil; gereksiz <span class="hl hl-drug" data-drug="opioid">opioid</span>/<span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> verilmez.</li>
+<li>Yatış: organik neden belirlenemeyen yeni nörolojik/kardiyopulmoner bulgu, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="intihar riski">intihar riski</span>, intoksikasyon veya güvenli refakatçi yokluğu.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-term" data-term="akut koroner sendrom">akut koroner sendrom</span>, <span class="hl hl-term" data-term="pulmoner emboli">pulmoner emboli</span>, hayatı tehdit eden aritmi, <span class="hl hl-crit" data-term="anafilaksi">anafilaksi</span>, <span class="hl hl-term" data-term="hipoksemi">hipoksemik</span> <span class="hl hl-crit">solunum yetmezliği</span> veya hemodinamik instabilite.</li>
+<li>İzlem/hedef: en az 30–60 dk gözlem; hedef <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥95, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;100/dk, <span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">TA</span> normal, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> normal, semptomların gerilemesi; kritik: <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> yüksekliği/<span class="hl hl-term" data-term="st" data-abbr="ST = ST Segment (QRS ile T dalgası arası)">ST</span> değişikliği, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%92</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisit</span>, <span class="hl hl-term" data-term="senkop">senkop</span> veya <span class="hl hl-term" data-term="intihar dusuncesi">intihar düşüncesi</span>.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: organik neden dışlandı, semptomlar geçti ve 30–60 dk gözlem stabil, vital normal, <span class="hl hl-term" data-term="intihar riski">intihar riski</span> yok, güvenli refakatçi var, psikiyatri takibi planlı.</li>
+<li>Reçete: uzun dönem <span class="hl hl-term" data-term="ssri" data-abbr="SSRI = Selective Serotonin Reuptake Inhibitor (Seçici Serotonin Geri Alım İnhibitörü)">SSRI</span> (ör. <span class="hl hl-drug" data-drug="sertralin">sertralin</span>/escitalopram) psikiyatri önerisiyle + psikoterapi (<span class="hl hl-term" data-term="kbt" data-abbr="KBT = Cognitive Behavioral Therapy (Bilişsel/Kognitif Davranışçı Terapi)">KBT</span>); kısa süreli düşük doz <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span> yalnız gerekirse; kafein/uyarıcı kes; semptomatik <span class="hl hl-drug" data-drug="beta-blokor">beta-blokör</span> düşünülebilir.</li>
+<li>Kontrol: 1–2 hafta içinde psikiyatri; uyarı: <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="carpinti">çarpıntı</span>, <span class="hl hl-term" data-term="intihar dusuncesi">intihar düşüncesi</span> veya atak sıklığında artışta acil.</li>
+<li>Ebeveyn/yakın eğitimi: nefes ve gevşeme teknikleri, tetikleyici yönetimi, kafeini azaltma, kriz hattı.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-manik_epizod.html"><small>← Önceki</small><span>Manik Epizod</span></a><a class="pg next" href="h-alkol_yoksunlugu.html"><small>Sonraki →</small><span>Alkol Yoksunluğu ve Deliryum Tremens</span></a></nav>
+  <p class="back-cat"><a href="kat-psikiyatri.html">← Psikiyatrik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

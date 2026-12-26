@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Miksödem Koması • Acil Hekimliği</title>
+<meta name="description" content="Miksödem Koması: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#0f766e">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-endokrin.html">Endokrin ve Metabolik Aciller</a><span>/</span><span>Miksödem Koması</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-endokrin.html" style="--cat:#0f766e"><span>🧬</span>Endokrin ve Metabolik Aciller</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Miksödem Koması</h1>
+      <p class="d-aka">Ağır hipotiroidi koması; miksedem krizi</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-term" data-term="hipotermi">Hipotermi</span> + <span class="hl hl-term" data-term="bradikardi">bradikardi</span> + <span class="hl hl-crit">bilinç bozukluğu</span>/ <span class="hl hl-crit" data-term="koma">komada</span> hidrokortizonu levotiroksinden önce ver; <span class="hl hl-crit">solunum depresyonu</span> ve <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> riski nedeniyle <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Ağır hipotiroidinin <span class="hl hl-crit">bilinç bozukluğu</span>/ <span class="hl hl-crit" data-term="koma">koma</span> eşliğinde <span class="hl hl-term" data-term="hipotermi">hipotermi</span>, hipoventilasyon, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> ve <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemiyle</span> dekompanzasyonu.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="hipotermi">Hipotermi</span> (&lt;35°C), <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, hipoventilasyon/ <span class="hl hl-crit" data-term="apne">apne</span>, <span class="hl hl-term" data-term="stupor">stupor</span>/ <span class="hl hl-crit" data-term="koma">koma</span>.</li>
+<li>Periorbital nonpitting <span class="hl hl-term" data-term="odem">ödem</span>, dil büyümesi, kuru <span class="hl hl-term" data-term="cilt">cilt</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>/ <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>.</li>
+<li>Perikardiyal efüzyon, <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span>, <span class="hl hl-term" data-term="ileus">ileus</span>; tetikleyici (enfeksiyon, cerrahi, <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">MI</span>, sedatif).</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Bilinen hipotiroidi, <span class="hl hl-drug" data-drug="levotiroksin">levotiroksin</span> kesintisi, tiroid cerrahisi, Hashimoto, <span class="hl hl-drug" data-drug="amiodaron">amiodaron</span>/ <span class="hl hl-drug" data-drug="lityum">lityum</span>, hipofiz hastalığı.</li>
+<li><span class="hl hl-term" data-term="halsizlik">Halsizlik</span>, kilo artışı, soğuğa intolerans, <span class="hl hl-term" data-term="kabizlik">kabızlık</span>, ses kalınlaşması, <span class="hl hl-crit" data-term="bilinc bulanikligi">bilinç bulanıklığı</span>.</li>
+<li>Tetikleyici: enfeksiyon, sedatif/ <span class="hl hl-drug" data-drug="opioid">opioid</span>, travma, cerrahi, soğuk.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="hipotermi">Hipotermi</span>, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, <span class="hl hl-term" data-term="bradipne">bradipne</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>; <span class="hl hl-crit">solunum depresyonu</span>.</li>
+<li><span class="hl hl-term" data-term="stupor">Stupor</span>/ <span class="hl hl-crit" data-term="koma">koma</span>, <span class="hl hl-term" data-term="hiporefleksi">hiporefleksi</span>, nonpitting <span class="hl hl-term" data-term="odem">ödem</span>, dil büyümesi.</li>
+<li>Aritmi, perikardiyal effüzyon; <span class="hl hl-term" data-term="ileus">ileus</span>; <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>/ <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="sepsis">Sepsis</span>: <span class="hl hl-term" data-term="hipotermi">hipotermi</span>/ <span class="hl hl-term" data-term="ates">ateş</span>, laktat yüksek; <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> bak.</li>
+<li><span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span>/ <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> <span class="hl hl-term" data-term="koma">koması</span>: glukoz/ <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>.</li>
+<li><span class="hl hl-drug" data-drug="opioid">Opioid</span>/ sedatif: <span class="hl hl-term" data-term="pupil">pupil</span>, <span class="hl hl-crit">solunum depresyonu</span>; <span class="hl hl-drug" data-drug="nalokson">nalokson</span>.</li>
+<li><span class="hl hl-term" data-term="adrenal kriz">Adrenal kriz</span>: <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>, <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span>; kortizol düşük.</li>
+<li>Çevresel <span class="hl hl-term" data-term="hipotermi">hipotermi</span>: maruziyet, tiroid fonksiyonları normal.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, <span class="hl hl-term" data-term="st4" data-abbr="sT4 = Serbest T4 (serbest tiroksin)">sT4</span>, elektrolit (<span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>), glukoz, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, kortizol, kan gazı, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, akciğer grafisi, ekokardiyografi.</li>
+<li>Beklenen: <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> yüksek, <span class="hl hl-term" data-term="st4" data-abbr="sT4 = Serbest T4 (serbest tiroksin)">sT4</span> düşük (santralde <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> normal/ düşük), <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliği, <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>/ <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span>, perikardiyal efüzyon.</li>
+<li>Enfeksiyon taraması; adrenal yetmezlik ekarte edilmeli.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, <span class="hl hl-term" data-term="st4" data-abbr="sT4 = Serbest T4 (serbest tiroksin)">sT4</span>:</strong> <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> yüksek + <span class="hl hl-term" data-term="st4" data-abbr="sT4 = Serbest T4 (serbest tiroksin)">sT4</span> düşük primer hipotiroidi; santralde <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> normal/düşük. Sonuç beklenmeden <span class="hl hl-drug" data-drug="hidrokortizon">hidrokortizon</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> ardından <span class="hl hl-drug" data-drug="levotiroksin">levotiroksin</span> başlanır.</li>
+<li><strong>Elektrolit (<span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>), glukoz:</strong> <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">Hiponatremi</span> (&lt;130) ve <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> sık; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> → <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> düşükse dikkatli %0.9 NaCl. Hızlı <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> düzeltmesi <span class="hl hl-term" data-term="ods" data-abbr="ODS = Osmotic Demyelination Syndrome (Ozmotik Demiyelinizasyon Sendromu)">ODS</span> riski taşır.</li>
+<li><strong>Kortizol:</strong> Adrenal yetmezlik ekarte edilene kadar <span class="hl hl-drug" data-drug="hidrokortizon">hidrokortizon</span> levotiroksinden önce verilir.</li>
+<li><strong><span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, kan gazı, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>:</strong> <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliği miyopati/<span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyoliz</span>; kan gazında <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span> + <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span> <span class="hl hl-crit">solunum yetmezliği</span> → <span class="hl hl-term" data-term="entubasyon">entübasyon</span>. <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, <span class="hl hl-term" data-term="dusuk voltaj">düşük voltaj</span>, <span class="hl hl-term" data-term="qt uzamasi" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi; uzaması sıklıkla &gt;440-460 ms)">QT uzaması</span>.</li>
+<li><strong>Akciğer grafisi, <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>:</strong> Perikardiyal efüzyon/<span class="hl hl-crit">tamponad</span> ve <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span>; masif efüzyonda <span class="hl hl-term" data-term="perikardiyosentez">perikardiyosentez</span> gerekebilir. Batın grafisinde <span class="hl hl-term" data-term="ileus">ileus</span>.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik: ağır hipotiroidi + <span class="hl hl-crit" data-term="koma">koma</span> + <span class="hl hl-term" data-term="hipotermi">hipotermi</span> ve/ veya hipoventilasyon; <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>/ <span class="hl hl-term" data-term="st4" data-abbr="sT4 = Serbest T4 (serbest tiroksin)">sT4</span> ile doğrulanır. Hormon sonucu beklenmeden tedavi başlanır.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> <span class="hl hl-term" data-term="hipotermi">Hipotermi</span> &lt;35°C, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, hipoventilasyon/<span class="hl hl-crit" data-term="apne">apne</span>, <span class="hl hl-term" data-term="stupor">stupor</span> veya <span class="hl hl-crit" data-term="koma">koma</span> kararsız miksödem <span class="hl hl-term" data-term="koma">komasıdır</span>; <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, solunum desteği ve monitörizasyon gerekir. <span class="hl hl-term" data-term="hipotermi">Hipotermi</span> ve <span class="hl hl-crit" data-term="bilinc bulanikligi">bilinç bulanıklığı</span> olmadan yalnız ağır hipotiroidi bulguları olan hasta kararlıdır ve <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="levotiroksin">levotiroksin</span> ile ayaktan düzenlenebilir.</li>
+<li><strong>Kriter / laboratuvar ayrıntısı:</strong> Tanı kliniktir: ağır hipotiroidi + <span class="hl hl-crit" data-term="koma">koma</span> + <span class="hl hl-term" data-term="hipotermi">hipotermi</span> ve/veya hipoventilasyon. <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> yüksek, <span class="hl hl-term" data-term="st4" data-abbr="sT4 = Serbest T4 (serbest tiroksin)">sT4</span> düşüktür; santral hipotiroidide <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> normal veya düşük olabilir. <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">Hiponatremi</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliği, <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>/<span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span> ve perikardiyal efüzyon sık eşlik eder. Hormon sonucu beklenmeden tedavi başlanır; adrenal yetmezlik ekarte edilmeden <span class="hl hl-drug" data-drug="levotiroksin">levotiroksin</span> verilmemelidir.</li>
+<li><strong>Ayırıcı tanı tuzakları:</strong> <span class="hl hl-term" data-term="sepsis">Sepsis</span> de <span class="hl hl-term" data-term="hipotermi">hipotermi</span>/<span class="hl hl-term" data-term="ates">ateş</span> ve <span class="hl hl-term" data-term="laktat yuksekligi">laktat yüksekliğiyle</span> gelebilir; <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> bakılmadan ayrılmaz. <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span> ve <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> <span class="hl hl-term" data-term="koma">koması</span> kendi başına <span class="hl hl-crit">bilinç bozukluğu</span> yapar, glukoz/<span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> ile ayırılır. <span class="hl hl-drug" data-drug="opioid">Opioid</span>/sedatif zehirlenmesinde <span class="hl hl-term" data-term="pupil">pupil</span> ve <span class="hl hl-crit">solunum depresyonu</span> vardır, <span class="hl hl-drug" data-drug="nalokson">nalokson</span> yanıtı aranır. <span class="hl hl-term" data-term="adrenal kriz">Adrenal krizde</span> <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> + <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span> ve <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> öne çıkar, kortizol düşüktür.</li>
+<li><strong>Tedavi ayrıntıları / özel durumlar:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, ventilasyon desteği, monitör ve <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol. Pasif ısıtma yapılır, hızlı <span class="hl hl-term" data-term="aktif isitma">aktif ısıtmadan</span> kaçınılır. <span class="hl hl-drug" data-drug="hidrokortizon">Hidrokortizon</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir levotiroksinden önce verilir. <span class="hl hl-drug" data-drug="levotiroksin">Levotiroksin</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">200–400 mcg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yükleme (yaşlı/koroner hastalıkta <span class="hl hl-dose" data-abbr="mcg = mikrogram">50–100 mcg</span>), sonra 50–100 mcg/gün <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; seçili olguda <span class="hl hl-drug" data-drug="liyotironin">liyotironin</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">5–20 mcg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> eklenir. <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemide</span> <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremide</span> dikkatli %0,9 NaCl verilir; tetikleyici enfeksiyon, <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">MI</span> ve sedatif/opioidler araştırılıp kesilir.</li>
+<li><strong>İzlem / kötüleşme işaretleri:</strong> <span class="hl hl-term" data-term="sicaklik">Sıcaklık</span>, <span class="hl hl-term" data-term="nabiz">nabız</span>, tansiyon, <span class="hl hl-term" data-term="bilinc">bilinç</span>, glukoz, elektrolit ve kan gazı izlenir; kardiyak monitörizasyon ve <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> takibi yapılır. Yanıt genellikle 6–24 saatte başlar. <span class="hl hl-term" data-term="hipotansiyon">Hipotansiyonun</span> derinleşmesi, <span class="hl hl-crit" data-term="apne">apne</span>/hipoventilasyon, yeni aritmi, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> veya <span class="hl hl-crit">kardiyak tamponad</span> bulguları kötüleşmedir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; hipoventilasyonda mekanik ventilasyon, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; pasif battaniyeyle ısıt, hızlı <span class="hl hl-term" data-term="aktif isitma">aktif ısıtmadan</span> kaçın.</li>
+<li><span class="hl hl-drug" data-drug="hidrokortizon">Hidrokortizon</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (levotiroksinden önce) uygula, ardından <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir sürdür.</li>
+<li><span class="hl hl-drug" data-drug="levotiroksin">Levotiroksin</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">200–400 mcg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yükleme (yaşlı/koroner hastada <span class="hl hl-dose" data-abbr="mcg = mikrogram">50–100 mcg</span>), sonra 50–100 mcg/gün <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yavaş; seçili hastada <span class="hl hl-drug" data-drug="liyotironin">liyotironin</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">5–20 mcg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> eklenebilir.</li>
+<li><span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemide</span> %50 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> 25 g <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya %10 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> infüzyonu; <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremide</span> %0.9 NaCl&#39;yi dikkatli ver, 24 saatte ≤8–10 mEq/L düzeltme hedefle. <span class="hl hl-term" data-term="hipotansiyon">Hipotansiyonda</span> dikkatli sıvı, gerekirse vazopressör.</li>
+<li>Tetikleyici enfeksiyon/<span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">MI</span> tedavi et; sedatif ve opioidleri kes.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="sicaklik">sıcaklık</span>, vital ve <span class="hl hl-term" data-term="bilinc">bilinç</span> saatlik; glukoz/elektrolit/kan gazı 4–6 saatte bir, kardiyak monitör. <span class="hl hl-crit" data-term="apne">Apne</span>, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span>, <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> &lt;54, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> &lt;120/<span class="hl hl-crit" data-term="nobet">nöbet</span>, ağır <span class="hl hl-term" data-term="bradikardi">bradikardi</span>/aritmi veya tamponadda <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Sevk/taburcu: tüm miksödem <span class="hl hl-term" data-term="koma">koması</span> <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye yatırılır; acil tedavi sonrası idame planı başlık 10&#39;dadır.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Genel:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; hipoventilasyonda mekanik ventilasyon, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol. Pasif battaniyelerle ısıt; hızlı <span class="hl hl-term" data-term="aktif isitma">aktif ısıtmadan</span> kaçın, vücut sıcaklığı, vital ve glukozu saatlik izle.</li>
+<li><strong><span class="hl hl-drug" data-drug="hidrokortizon">Hidrokortizon</span>:</strong> Levotiroksinden önce <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, ardından <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir ver (adrenal yetmezliği ekarte edilene kadar).</li>
+<li><strong><span class="hl hl-drug" data-drug="levotiroksin">Levotiroksin</span>:</strong> <span class="hl hl-dose" data-abbr="mcg = mikrogram">200–400 mcg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yükleme (yaşlı/koroner hastada <span class="hl hl-dose" data-abbr="mcg = mikrogram">50–100 mcg</span>), sonra 50–100 mcg/gün <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yavaş uygula; seçili hastada <span class="hl hl-drug" data-drug="liyotironin">liyotironin</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">5–20 mcg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> eklenebilir.</li>
+<li><strong>Glukoz/<span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>:</strong> <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemide</span> %50 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> 25 g <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya %10 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> infüzyonu; <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremide</span> %0.9 NaCl&#39;yi dikkatli ver, 24 saatte ≤8–10 mEq/L düzeltme hedefle.</li>
+<li><strong>Tetikleyici:</strong> Enfeksiyon için <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>, <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">MI</span>/<span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span> tedavisi; sedatif/opioidleri kes. <span class="hl hl-term" data-term="hipotansiyon">Hipotansiyonda</span> dikkatli sıvı, gerekirse vazopressör başlat; hızlı sıvı yüklemesinden kaçın, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-crit">Solunum depresyonu</span>/ arrest, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>/ <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-crit" data-term="koma">koma</span>, ölüm.</li>
+<li><span class="hl hl-crit">Kardiyak tamponad</span>, aritmi, <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">MI</span>, <span class="hl hl-term" data-term="ileus">ileus</span>, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>.</li>
+<li>Prognoz: mortalite yüksek; erken tedavi belirleyici; ileri yaş, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> ve <span class="hl hl-crit" data-term="koma">koma</span> kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="sicaklik">Sıcaklık</span>, <span class="hl hl-term" data-term="nabiz">nabız</span>, tansiyon, <span class="hl hl-term" data-term="bilinc">bilinç</span>, glukoz, elektrolit, kan gazı; kardiyak monitörizasyon, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>.</li>
+<li>Yatış: tüm miksödem <span class="hl hl-term" data-term="koma">koması</span> <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; yanıt genellikle 6–24 saatte başlar.</li>
+<li>Taburcu: <span class="hl hl-term" data-term="bilinc">bilinç</span> açık, vital stabil, <span class="hl hl-term" data-term="hipotermi">hipotermi</span>/ <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> düzelmiş, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="levotiroksin">levotiroksin</span> düzenlenmiş.</li>
+<li>Konsültasyon: endokrinoloji, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, kardiyoloji.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; hava yolu ve ventilasyon desteği, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; pasif ısıtma (hızlı <span class="hl hl-term" data-term="aktif isitma">aktif ısıtmadan</span> kaçın); <span class="hl hl-drug" data-drug="hidrokortizon">hidrokortizon</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir (levotiroksinden önce); <span class="hl hl-drug" data-drug="levotiroksin">levotiroksin</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">200–400 mcg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yükleme (yaşlı/koroner hastada <span class="hl hl-dose" data-abbr="mcg = mikrogram">50–100 mcg</span>), sonra 50–100 mcg/gün <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; <span class="hl hl-drug" data-drug="liyotironin">liyotironin</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">5–20 mcg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> seçili; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemide</span> <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremide</span> dikkatli %0.9 NaCl; tetikleyici tedavi, sedatif/<span class="hl hl-drug" data-drug="opioid">opioid</span> kesilir.</li>
+<li>Yatış: tüm miksödem <span class="hl hl-term" data-term="koma">koması</span> <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye; <span class="hl hl-term" data-term="hipotermi">hipotermi</span> &lt;35°C, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, hipoventilasyon/<span class="hl hl-crit" data-term="apne">apne</span>, <span class="hl hl-crit" data-term="koma">koma</span>/<span class="hl hl-term" data-term="stupor">stupor</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>, perikardiyal efüzyon.</li>
+<li>Hedefler: vücut sıcaklığı kademeli &gt;35,5–36°C, <span class="hl hl-term" data-term="nabiz">nabız</span> 60–100/dk, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> &gt;%92, glukoz &gt;70 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> düşüşü 24 saatte ≤8–10 mEq/L, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> normal, <span class="hl hl-term" data-term="bilinc">bilinç</span> düzelmesi; saatlik <span class="hl hl-term" data-term="sicaklik">sıcaklık</span>/vital/<span class="hl hl-term" data-term="bilinc">bilinç</span>, 4–6 saatte glukoz/elektrolit/kan gazı, kardiyak monitör; yanıt 6–24 saatte başlar.</li>
+<li>Kritik: <span class="hl hl-crit" data-term="apne">apne</span>/<span class="hl hl-crit">solunum arresti</span>, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>/<span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> &lt;54 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> &lt;120 mEq/L veya <span class="hl hl-crit" data-term="nobet">nöbet</span>, ağır <span class="hl hl-term" data-term="bradikardi">bradikardi</span>/aritmi, <span class="hl hl-crit">tamponad</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, <span class="hl hl-term" data-term="entubasyon">entübasyon</span>, vazopressör.</li>
+<li>Konsültasyon: endokrinoloji, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, kardiyoloji.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: <span class="hl hl-term" data-term="bilinc">bilinç</span> açık, vital stabil, <span class="hl hl-term" data-term="hipotermi">hipotermi</span>/<span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>/<span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> düzelmiş, oral alım iyi, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="levotiroksin">levotiroksin</span> düzenlenmiş ve tetikleyici tedavi edilmiş.</li>
+<li>Reçete: <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="levotiroksin">levotiroksin</span> (<span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>&#39;dan <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> geçiş, doz endokrinoloji düzenler), <span class="hl hl-drug" data-drug="hidrokortizon">hidrokortizon</span> stres dozundan azaltma; sedatif/<span class="hl hl-drug" data-drug="opioid">opioid</span>/<span class="hl hl-drug" data-drug="amiodaron">amiodaron</span> gözden geçirilir; tetikleyici tedavi sürdürülür.</li>
+<li>Kontrol: 1–2 hafta içinde endokrinoloji; <span class="hl hl-crit" data-term="bilinc bulanikligi">bilinç bulanıklığı</span>, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, <span class="hl hl-term" data-term="hipotermi">hipotermi</span>, <span class="hl hl-term" data-term="odem">ödem</span> artışı, nefes darlığı, <span class="hl hl-term" data-term="kusma">kusma</span> veya <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamamada acil; ilaç uyumu ve tiroid paneli 4–6 haftada.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-tiroid_firtinasi.html"><small>← Önceki</small><span>Tiroid Fırtınası</span></a><a class="pg next" href="h-adrenal_kriz.html"><small>Sonraki →</small><span>Adrenal Kriz</span></a></nav>
+  <p class="back-cat"><a href="kat-endokrin.html">← Endokrin ve Metabolik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

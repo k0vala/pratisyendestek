@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Selülit • Acil Hekimliği</title>
+<meta name="description" content="Selülit: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#c2410c">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-enfeksiyon.html">Enfeksiyon Acilleri</a><span>/</span><span>Selülit</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-enfeksiyon.html" style="--cat:#c2410c"><span>🦠</span>Enfeksiyon Acilleri</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Selülit</h1>
+      <p class="d-aka">Yumuşak doku selüliti; erizipel (yüzeyel formu)</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-term" data-term="agri">Ağrı</span> ile muayene uyumsuzluğu, hızlı ilerleme, bül, <span class="hl hl-term" data-term="krepitasyon">krepitasyon</span> veya sistemik toksisite: <span class="hl hl-term" data-term="nekrotizan fasiit">nekrotizan fasiiti</span> düşün, acil cerrahi çağır.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Dermis ve <span class="hl hl-route" data-abbr="Subkutan = deri altına">subkutan</span> dokunun akut bakteriyel enfeksiyonu; genellikle streptokoklar (S. pyogenes) ve S. aureus. Erizipel daha yüzeyel ve keskin sınırlıdır.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Yayılan <span class="hl hl-term" data-term="eritem">eritem</span>, <span class="hl hl-term" data-term="odem">ödem</span>, ısı artışı, <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>; genellikle tek taraflı ve bacakta.</li>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, titreme, lenfanjit/<span class="hl hl-term" data-term="lenfadenopati">lenfadenopati</span>; yüz tutulumu acil.</li>
+<li>Erizipel: parlak kırmızı, kabarık, keskin sınırlı plak.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Kapı girişi: <span class="hl hl-term" data-term="yara">yara</span>, egzama, tinea pedis, ülser, enjeksiyon, <span class="hl hl-term" data-term="isirik">ısırık</span>.</li>
+<li>Risk: obezite, <span class="hl hl-term" data-term="odem">ödem</span>, venöz/lenfatik yetmezlik, diyabet, immünsüpresyon, önceki <span class="hl hl-term" data-term="selulit">selülit</span>.</li>
+<li>Başlangıç, yayılma hızı, <span class="hl hl-term" data-term="ates">ateş</span>; <span class="hl hl-term" data-term="mrsa" data-abbr="MRSA = Methicillin-Resistant Staphylococcus aureus (Metisiline Dirençli Staphylococcus aureus)">MRSA</span> riski, <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> öyküsü, alerji.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>; <span class="hl hl-term" data-term="eritem">eritem</span> sınırı, <span class="hl hl-term" data-term="sicaklik">sıcaklık</span>, <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, <span class="hl hl-term" data-term="odem">ödem</span>, lenfanjit.</li>
+<li>Bül, <span class="hl hl-term" data-term="nekroz">nekroz</span>, <span class="hl hl-term" data-term="krepitasyon">krepitasyon</span>, <span class="hl hl-term" data-term="fluktuasyon">fluktuasyon</span> (<span class="hl hl-term" data-term="apse">apse</span>) ara.</li>
+<li>Kırmızı bayrak: <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, hızlı ilerleme, <span class="hl hl-term" data-term="agri">ağrı</span>/muayene uyumsuzluğu, koyu <span class="hl hl-term" data-term="renk degisikligi">renk değişikliği</span>, gaz.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="dvt" data-abbr="DVT = Deep Vein Thrombosis (derin ven trombozu)">DVT</span>: unilateral <span class="hl hl-term" data-term="odem">ödem</span>/<span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="wells" data-abbr="Wells = Wells klinik olasılık skoru">Wells</span> skoru, <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span>, venöz <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>.</li>
+<li>Erizipel: keskin sınırlı, yüzeyel, parlak.</li>
+<li>Kontakt dermatit: kaşıntı, <span class="hl hl-term" data-term="ates">ateş</span> yok.</li>
+<li>Gout: eklem odaklı, ürik <span class="hl hl-term" data-term="asit">asit</span>, kristal.</li>
+<li><span class="hl hl-crit" data-term="nekrotizan fasiit">Nekrotizan fasiit</span>: <span class="hl hl-term" data-term="agri">ağrı</span> uyumsuz, büller, <span class="hl hl-term" data-term="krepitasyon">krepitasyon</span>, toksisite; <span class="hl hl-term" data-term="lrinec" data-abbr="LRINEC = Nekrotizan fasiit laboratuvar risk skoru">LRINEC</span>, cerrahi tanı.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: orta-şiddette <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, glukoz, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, laktat; sistemik/immünsüpresede kan kültürü.</li>
+<li><span class="hl hl-term" data-term="dvt" data-abbr="DVT = Deep Vein Thrombosis (derin ven trombozu)">DVT</span> şüphesinde venöz Doppler <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>; <span class="hl hl-term" data-term="apse">apsede</span> <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>; <span class="hl hl-term" data-term="nekrotizan fasiit">nekrotizan fasiitte</span> cerrahi değerlendirme.</li>
+<li>Beklenen: <span class="hl hl-term" data-term="lokositoz">lökositoz</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> ve <span class="hl hl-crit" data-term="laktat yuksekligi">laktat yüksekliği</span>.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span> ve <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>:</strong> Hafif vakada rutin gerekmez; <span class="hl hl-term" data-term="lokositoz">lökositoz</span> ve <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> yüksekliği orta-şiddetli enfeksiyon veya sistemik tutulumu destekler, normal olması <span class="hl hl-term" data-term="selulit">selüliti</span> dışlamaz.</li>
+<li><strong>Laktat:</strong> ≥2 mmol/L <span class="hl hl-term" data-term="sepsis">sepsis</span> yönünden değerlendirme, ≥4 mmol/L <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> ve agresif resüsitasyon gerektirir; normal laktat <span class="hl hl-term" data-term="nekrotizan fasiit">nekrotizan fasiiti</span> dışlamaz.</li>
+<li><strong>Glukoz ve <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>:</strong> Diyabet ve böbrek yetmezliği ağır seyir riskini artırır; <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> dozunu ve yatış kararını etkiler.</li>
+<li><strong>Kan kültürü:</strong> Sistemik toksisite veya immünsüpresyonda alınır; pozitiflik bakteriyemi/<span class="hl hl-term" data-term="sepsis">sepsis</span> anlamına gelir.</li>
+<li><strong>Venöz Doppler <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> / <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>:</strong> <span class="hl hl-term" data-term="dvt" data-abbr="DVT = Deep Vein Thrombosis (derin ven trombozu)">DVT</span>&#39;yi ve fluktuan <span class="hl hl-term" data-term="apse">apseyi</span> ayırır; Doppler negatifliği ve düşük <span class="hl hl-term" data-term="wells" data-abbr="Wells = Wells klinik olasılık skoru">Wells</span> skoru <span class="hl hl-term" data-term="dvt" data-abbr="DVT = Deep Vein Thrombosis (derin ven trombozu)">DVT</span>&#39;yi destekleyerek <span class="hl hl-term" data-term="selulit">selülit</span> olasılığını artırır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik: <span class="hl hl-term" data-term="eritem">eritem</span> + <span class="hl hl-term" data-term="odem">ödem</span> + ısı artışı + <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>. Hafif (<span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span>), orta (<span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>), ağır (<span class="hl hl-term" data-term="sepsis">sepsis</span>/immünsüprese). <span class="hl hl-term" data-term="lrinec" data-abbr="LRINEC = Nekrotizan fasiit laboratuvar risk skoru">LRINEC</span> skoru <span class="hl hl-term" data-term="nekrotizan fasiit">nekrotizan fasiiti</span> destekler, tanıyı geciktirmez.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / ağırlık ayrımı:</strong> <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat ≥2</span>, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;15</span>, hızlı yayılan <span class="hl hl-term" data-term="eritem">eritem</span>, <span class="hl hl-term" data-term="agri">ağrı</span>-muayene uyumsuzluğu, bül, <span class="hl hl-term" data-term="krepitasyon">krepitasyon</span> veya <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span> <span class="hl hl-crit" data-term="nekrotizan fasiit">nekrotizan fasiit</span>/<span class="hl hl-term" data-term="sepsis">sepsis</span> lehinedir; acil cerrahi ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> gerekir. Hafif <span class="hl hl-term" data-term="ates">ateşli</span>, vital stabil, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alabilen, sınırlı tutulum ayaktan tedavi edilebilir; yüz, el ve perine tutulumu ile immünsüprese/diyabetik hasta yatırılır.</li>
+<li><strong>Kriter / skor ayrıntısı:</strong> Tanı <span class="hl hl-term" data-term="eritem">eritem</span> + <span class="hl hl-term" data-term="odem">ödem</span> + ısı artışı + <span class="hl hl-term" data-term="hassasiyet">hassasiyetle</span> kliniktir; sınır işaretlenir. Erizipel yüzeyel, parlak kırmızı ve keskin sınırlıdır. <span class="hl hl-term" data-term="lrinec" data-abbr="LRINEC = Nekrotizan fasiit laboratuvar risk skoru">LRINEC</span> ≥6 <span class="hl hl-term" data-term="nekrotizan fasiit">nekrotizan fasiiti</span> destekler; düşük duyarlılığı cerrahi kararını geciktirmez. <span class="hl hl-term" data-term="apse">Apse</span> <span class="hl hl-term" data-term="fluktuasyon">fluktuasyon</span> ve <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> ile ayrılır; sistemik tutulumda <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, laktat, kan kültürü alınır.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> <span class="hl hl-term" data-term="dvt" data-abbr="DVT = Deep Vein Thrombosis (derin ven trombozu)">DVT</span> tek taraflı <span class="hl hl-term" data-term="odem">ödem</span> ve <span class="hl hl-term" data-term="agri">ağrıyla</span> gelir; <span class="hl hl-term" data-term="wells" data-abbr="Wells = Wells klinik olasılık skoru">Wells</span>, <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span> ve venöz <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> ile ayrılır. Kontakt dermatitte kaşıntı vardır, <span class="hl hl-term" data-term="ates">ateş</span> yoktur. Gut eklem odaklıdır; kristal bakılır. Staz dermatiti iki taraflı ve kroniktir. <span class="hl hl-term" data-term="nekrotizan fasiit">Nekrotizan fasiitte</span> <span class="hl hl-term" data-term="agri">ağrı</span> uyumsuzdur, büller ve <span class="hl hl-term" data-term="krepitasyon">krepitasyon</span> vardır. Lyme <span class="hl hl-term" data-term="eritem">eritema</span> migransı genişleyen halkadır, ısı/<span class="hl hl-term" data-term="agri">ağrı</span> siliktir.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Elevasyon, analjezi ve kapı girişi (tinea pedis, ülser) tedavi edilir. Hafif ayaktan: <span class="hl hl-drug" data-drug="sefaleksin">sefaleksin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">4×1</span> 5-7 gün veya <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span> 875/<span class="hl hl-dose" data-abbr="mg = miligram">125 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> 5-7 gün; pürülan/<span class="hl hl-term" data-term="mrsa" data-abbr="MRSA = Methicillin-Resistant Staphylococcus aureus (Metisiline Dirençli Staphylococcus aureus)">MRSA</span> şüphesinde <span class="hl hl-term" data-term="tmp-smx" data-abbr="TMP-SMX = Trimethoprim-Sulfamethoxazole (Trimetoprim-Sülfametoksazol)">TMP-SMX</span> <span class="hl hl-term" data-term="ds" data-abbr="DS = Double Strength (Çift Güçlü Doz; TMP-SMX DS)">DS</span> <span class="hl hl-dose">2×1</span>, <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-dose">2×1</span> veya <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">300-450 mg</span> <span class="hl hl-dose">3×1</span> eklenir. Orta/ağır: <span class="hl hl-drug" data-drug="sefazolin">sefazolin</span> <span class="hl hl-dose" data-abbr="g = gram">1-2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir + gerekirse <span class="hl hl-drug" data-drug="vankomisin">vankomisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">15-20 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8-12 saatte bir; geniş tutulumda <span class="hl hl-drug" data-drug="piperasilin-tazobaktam">piperasilin-tazobaktam</span> <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 6-8 saatte bir. Renal yetmezlikte doz ayarlanır; gebede <span class="hl hl-drug" data-drug="sefaleksin">sefaleksin</span>/<span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span> güvenli, <span class="hl hl-term" data-term="tmp-smx" data-abbr="TMP-SMX = Trimethoprim-Sulfamethoxazole (Trimetoprim-Sülfametoksazol)">TMP-SMX</span> ilk trimester/termde, <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> kontrendikedir.</li>
+<li><strong>İzlem / kötüleşme:</strong> Sınır çizimi, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="agri">ağrı</span> ve sistemik bulgular 24-48 saatte değerlendirilir; yanıt 48-72 saatte <span class="hl hl-term" data-term="eritem">eritem</span> ve <span class="hl hl-term" data-term="ates">ateşin</span> gerilemesidir. Sınırın ilerlemesi, bül/<span class="hl hl-term" data-term="krepitasyon">krepitasyon</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="agri">ağrı</span> artışı, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama veya <span class="hl hl-crit" data-term="laktat yuksekligi">laktat yüksekliği</span> kötüleşmedir; <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tedavi ve cerrahi değerlendirme gerekir. Taburcuda <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>, elevasyon ve 48-72 saatte kontrol planlanır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; <span class="hl hl-term" data-term="krepitasyon">krepitasyon</span>, bül, <span class="hl hl-term" data-term="agri">ağrı</span>-muayene uyumsuzluğu veya hızlı ilerlemede <span class="hl hl-crit" data-term="nekrotizan fasiit">nekrotizan fasiit</span>/<span class="hl hl-term" data-term="four" data-abbr="FOUR = Full Outline of UnResponsiveness (Tam Bilinçsizlik Değerlendirmesi; dört alt skor)">Fournier</span> düşün, acil cerrahi çağır.</li>
+<li>Ekstremiteyi elevate et, <span class="hl hl-term" data-term="eritem">eritem</span> sınırını kalemle işaretle ve fotoğrafla; analjezi, <span class="hl hl-term" data-term="yara">yara</span> bakımı, tetanoz durumunu değerlendir.</li>
+<li>Hafif/ayaktan: <span class="hl hl-drug" data-drug="sefaleksin">sefaleksin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">4×1</span> veya <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span> 875/<span class="hl hl-dose" data-abbr="mg = miligram">125 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> başla (idame başlık 10); pürülan/<span class="hl hl-term" data-term="mrsa" data-abbr="MRSA = Methicillin-Resistant Staphylococcus aureus (Metisiline Dirençli Staphylococcus aureus)">MRSA</span> şüphesinde <span class="hl hl-term" data-term="tmp-smx" data-abbr="TMP-SMX = Trimethoprim-Sulfamethoxazole (Trimetoprim-Sülfametoksazol)">TMP-SMX</span> <span class="hl hl-term" data-term="ds" data-abbr="DS = Double Strength (Çift Güçlü Doz; TMP-SMX DS)">DS</span> <span class="hl hl-dose">2×1</span>, <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-dose">2×1</span> veya <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">300–450 mg</span> <span class="hl hl-dose">3×1</span>.</li>
+<li>Orta/ağır: <span class="hl hl-drug" data-drug="sefazolin">sefazolin</span> <span class="hl hl-dose" data-abbr="g = gram">1–2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir ± <span class="hl hl-drug" data-drug="vankomisin">vankomisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">15–20 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8–12 saatte bir; gerekirse <span class="hl hl-drug" data-drug="piperasilin-tazobaktam">piperasilin-tazobaktam</span> <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 6–8 saatte bir. <span class="hl hl-term" data-term="apse">Apseyi</span> insizyon-drenaj et.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="eritem">eritem</span> sınırı 24 saatte; 48–72 saatte gerileme yoksa <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tedavi, görüntüleme ve <span class="hl hl-crit" data-term="nekrotizan fasiit">nekrotizan fasiit</span> araştır. <span class="hl hl-term" data-term="ates">Ateş</span> &gt;38°C, <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat ≥2</span>, hızlı yayılma, yüz/el/perine tutulumu, immünsüprese/diyabet veya <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamamada yatış; <span class="hl hl-crit" data-term="sok">şok</span>/<span class="hl hl-term" data-term="nekrotizan fasiit">nekrotizan fasiitte</span> <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Sevk/taburcu: <span class="hl hl-term" data-term="ates">ateşsiz</span>, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alan, <span class="hl hl-term" data-term="eritem">eritem</span> sınırı stabil, bül/<span class="hl hl-term" data-term="nekroz">nekroz</span> yoksa <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> reçete ve 48–72 saatte kontrol; kötüleşmede sevk.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Genel:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, vital; ekstremiteyi elevasyona al. <span class="hl hl-term" data-term="eritem">Eritem</span> sınırını işaretle, fotoğrafla, günlük takip et; <span class="hl hl-term" data-term="krepitasyon">krepitasyon</span>, bül veya <span class="hl hl-term" data-term="agri">ağrı</span>-muayene uyumsuzluğunda <span class="hl hl-crit" data-term="nekrotizan fasiit">nekrotizan fasiit</span> düşünüp acil cerrahi çağır.</li>
+<li><strong>Hafif/ayaktan:</strong> <span class="hl hl-drug" data-drug="sefaleksin">Sefaleksin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">4×1</span> 5-7 gün veya <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span> 875/<span class="hl hl-dose" data-abbr="mg = miligram">125 mg</span> <span class="hl hl-dose">2×1</span> 5-7 gün; yemekle ve bol su. Pürülan/<span class="hl hl-term" data-term="mrsa" data-abbr="MRSA = Methicillin-Resistant Staphylococcus aureus (Metisiline Dirençli Staphylococcus aureus)">MRSA</span> şüphesinde <span class="hl hl-term" data-term="tmp-smx" data-abbr="TMP-SMX = Trimethoprim-Sulfamethoxazole (Trimetoprim-Sülfametoksazol)">TMP-SMX</span> <span class="hl hl-term" data-term="ds" data-abbr="DS = Double Strength (Çift Güçlü Doz; TMP-SMX DS)">DS</span> <span class="hl hl-dose">2×1</span>, <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-dose">2×1</span> veya <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">300-450 mg</span> <span class="hl hl-dose">3×1</span>; uyumu yazılı anlat.</li>
+<li><strong>Orta/ağır:</strong> <span class="hl hl-drug" data-drug="sefazolin">Sefazolin</span> <span class="hl hl-dose" data-abbr="g = gram">1-2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-dose" data-abbr="mL = mililitre">100 mL</span> <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span>/30 dk 8 saatte bir; gerekirse <span class="hl hl-drug" data-drug="vankomisin">vankomisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">15-20 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8-12 saatte bir (60 dk üzeri) veya <span class="hl hl-drug" data-drug="piperasilin-tazobaktam">piperasilin-tazobaktam</span> <span class="hl hl-dose" data-abbr="g = gram">4,5 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 30 dk 6-8 saatte bir. Alerji ve ekstravazasyonu izle, hattı yıka.</li>
+<li><strong>Girişim:</strong> Fluktuan <span class="hl hl-term" data-term="apse">apsede</span> insizyon-drenaj; büyük <span class="hl hl-term" data-term="apse">apse</span>/<span class="hl hl-term" data-term="debridman">debridmanda</span> cerrahi.</li>
+<li><strong>Destek:</strong> Analjezi, <span class="hl hl-term" data-term="yara">yara</span> bakımı, tetanoz durumunu kontrol et; diyabet, <span class="hl hl-term" data-term="odem">ödem</span> ve venöz yetmezliği düzelt.</li>
+<li><strong>İzlem:</strong> 48-72 saatte <span class="hl hl-term" data-term="ates">ateş</span>/<span class="hl hl-term" data-term="eritem">eritem</span> gerilemesi; ilerliyorsa <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tedavi ve görüntüleme.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="apse">Apse</span>, lenfanjit, bakteriyemi/<span class="hl hl-term" data-term="sepsis">sepsis</span>, <span class="hl hl-crit" data-term="nekrotizan fasiit">nekrotizan fasiit</span>.</li>
+<li>Tekrarlayan <span class="hl hl-term" data-term="selulit">selülit</span>, lenfödem, ülser, skar; diyabette ağır seyir.</li>
+<li>Prognoz: hafif vakalarda iyi; sistemik toksisite, gecikme ve nekrotizan dönüşümde kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>24-48 saatte <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="eritem">eritem</span> sınırı; sınırı işaretle, fotoğrafla.</li>
+<li>Yanıt: 48-72 saatte <span class="hl hl-term" data-term="eritem">eritem</span> ve <span class="hl hl-term" data-term="ates">ateşin</span> gerilemesi; ilerliyorsa <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tedavi, görüntüleme, <span class="hl hl-crit" data-term="nekrotizan fasiit">nekrotizan fasiit</span> ara.</li>
+<li>Yatış: sistemik belirti, hızlı ilerleme, yüz/el/perine tutulumu, immünsüprese, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama.</li>
+<li>Taburcu: <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tedavi, 48-72 saatte kontrol; geri dönüş uyarıları (<span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="agri">ağrı</span>, bül, siyahlaşma).</li>
+<li>Konsültasyon: cerrahi/plastik, enfeksiyon.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: ekstremite elevasyonu, <span class="hl hl-term" data-term="eritem">eritem</span> sınırını işaretle; hafifse <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span>, orta/ağırda <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="sefazolin">sefazolin</span> <span class="hl hl-dose" data-abbr="g = gram">1–2 g</span> 8 saatte bir ± <span class="hl hl-drug" data-drug="vankomisin">vankomisin</span>; pürülan/<span class="hl hl-term" data-term="mrsa" data-abbr="MRSA = Methicillin-Resistant Staphylococcus aureus (Metisiline Dirençli Staphylococcus aureus)">MRSA</span> şüphesinde <span class="hl hl-term" data-term="tmp-smx" data-abbr="TMP-SMX = Trimethoprim-Sulfamethoxazole (Trimetoprim-Sülfametoksazol)">TMP-SMX</span>, <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> veya <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span>; <span class="hl hl-crit" data-term="nekrotizan fasiit">nekrotizan fasiit</span>/<span class="hl hl-term" data-term="four" data-abbr="FOUR = Full Outline of UnResponsiveness (Tam Bilinçsizlik Değerlendirmesi; dört alt skor)">Fournier</span> dışlanır (<span class="hl hl-term" data-term="agri">ağrı</span> uyumsuzluğu, bül, <span class="hl hl-term" data-term="krepitasyon">krepitasyon</span> → acil cerrahi).</li>
+<li>Yatış: <span class="hl hl-term" data-term="ates">ateş</span> &gt;38°C, <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat ≥2</span>, 24 saatte belirgin yayılma, yüz/el/perine tutulumu, immünsüprese/diyabet, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama, 24–48 saatte <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tedaviye yanıtsızlık.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="ates">ateş</span> &lt;38°C, <span class="hl hl-term" data-term="eritem">eritem</span> sınırının 48–72 saatte gerilemesi, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/lökosit düşüşü, laktat &lt;2.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-crit" data-term="septik sok">septik şok</span>, <span class="hl hl-crit" data-term="nekrotizan fasiit">nekrotizan fasiit</span> nedeniyle cerrahi <span class="hl hl-term" data-term="debridman">debridman</span>, <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span> veya ciddi komorbidite destabilizasyonu.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: <span class="hl hl-term" data-term="ates">ateşsiz</span>, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alabilen, vital stabil, <span class="hl hl-term" data-term="eritem">eritem</span> yayılmıyor, <span class="hl hl-term" data-term="agri">ağrı</span> kontrol altında, bül/<span class="hl hl-term" data-term="nekroz">nekroz</span> yok.</li>
+<li>Reçete: <span class="hl hl-drug" data-drug="sefaleksin">sefaleksin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">4×1</span> 5–7 gün veya <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span> 875/<span class="hl hl-dose" data-abbr="mg = miligram">125 mg</span> <span class="hl hl-dose">2×1</span> 5–7 gün; <span class="hl hl-term" data-term="mrsa" data-abbr="MRSA = Methicillin-Resistant Staphylococcus aureus (Metisiline Dirençli Staphylococcus aureus)">MRSA</span> şüphesinde <span class="hl hl-term" data-term="tmp-smx" data-abbr="TMP-SMX = Trimethoprim-Sulfamethoxazole (Trimetoprim-Sülfametoksazol)">TMP-SMX</span> <span class="hl hl-term" data-term="ds" data-abbr="DS = Double Strength (Çift Güçlü Doz; TMP-SMX DS)">DS</span> <span class="hl hl-dose">2×1</span> veya <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-dose">2×1</span> veya <span class="hl hl-drug" data-drug="klindamisin">klindamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">300–450 mg</span> <span class="hl hl-dose">3×1</span>; elevasyon, analjezi, kapı girişinin tedavisi.</li>
+<li>Kontrol: 48–72 saatte; <span class="hl hl-term" data-term="eritem">eritem</span> sınırı kalın kalemle işaretlenir, fotoğraflanır.</li>
+<li>Uyarılar: <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="agri">ağrı</span> artışı, hızlı yayılma, bül, <span class="hl hl-term" data-term="krepitasyon">krepitasyon</span>, koyu <span class="hl hl-term" data-term="renk degisikligi">renk değişikliği</span> → acil başvuru.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-notropenik_ates.html"><small>← Önceki</small><span>Nötröpenik Ateş</span></a><a class="pg next" href="h-deri_apsesi.html"><small>Sonraki →</small><span>Deri Apsesi</span></a></nav>
+  <p class="back-cat"><a href="kat-enfeksiyon.html">← Enfeksiyon Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

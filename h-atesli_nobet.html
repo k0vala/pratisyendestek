@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ateşli Nöbet • Acil Hekimliği</title>
+<meta name="description" content="Ateşli Nöbet: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#be185d">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-pediatri.html">Pediatrik Aciller</a><span>/</span><span>Ateşli Nöbet</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-pediatri.html" style="--cat:#be185d"><span>🧸</span>Pediatrik Aciller</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Ateşli Nöbet</h1>
+      <p class="d-aka">Febril nöbet; ateşle tetiklenen nöbet</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-crit" data-term="nobet">Nöbet</span> &gt;5 dk veya <span class="hl hl-term" data-term="bilinc">bilinç</span> açılmadan tekrarlıyorsa status; &lt;12 ay, fokal, ≥15 dk, tekrarlayan/postiktal <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> varsa menenjit ara.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>6 ay–5 yaşta <span class="hl hl-term" data-term="ates">ateşle</span> (≥38,0°C) tetiklenen, <span class="hl hl-term" data-term="sss" data-abbr="SSS = Santral Sinir Sistemi (Central Nervous System)">SSS</span> enfeksiyonu/metabolik bozukluk/afebril <span class="hl hl-crit" data-term="nobet">nöbet</span> öyküsü olmayan <span class="hl hl-crit" data-term="nobet">nöbet</span>.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateşle</span> ani <span class="hl hl-crit">bilinç kaybı</span>, jeneralize tonik-klonik <span class="hl hl-term" data-term="kasilma">kasılma</span>, <span class="hl hl-crit" data-term="siyanoz">siyanoz</span>.</li>
+<li>Basit: jeneralize, &lt;15 dk, tek, nörolojik muayene normal; kompleks: fokal, ≥15 dk, tekrarlayan/postiktal <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span> süresi, <span class="hl hl-crit" data-term="nobet">nöbet</span> süresi/fokalite, <span class="hl hl-term" data-term="bilinc">bilinç</span> dönüşü.</li>
+<li>Önceki <span class="hl hl-term" data-term="ates">ateşli</span>/afebril <span class="hl hl-crit" data-term="nobet">nöbet</span>, aile öyküsü, doğum travması/gelişim, <span class="hl hl-drug" data-drug="asi">aşı</span>, <span class="hl hl-term" data-term="ates">ateş</span> odağı, menenjit teması.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Vital, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span>/<span class="hl hl-term" data-term="avpu" data-abbr="AVPU = Alert, Voice, Pain, Unresponsive (Uyanık, Sese, Ağrıya, Yanıtsız)">AVPU</span>, nörolojik muayene (<span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="pupil">pupil</span>, <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>, <span class="hl hl-term" data-term="fontanel">fontanel</span>).</li>
+<li>Kafa travması, <span class="hl hl-term" data-term="petesi">peteşi</span>/<span class="hl hl-term" data-term="purpura">purpura</span>, hidrasyon, boğaz/kulak/akciğer.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Menenjit/ensefalit: toksik, <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>, <span class="hl hl-term" data-term="fontanel">fontanel</span> bombeliği, <span class="hl hl-term" data-term="purpura">purpura</span>.</li>
+<li>Basit <span class="hl hl-term" data-term="ates">ateşli</span> <span class="hl hl-crit" data-term="nobet">nöbet</span>: hızla normalleşme, odak yok.</li>
+<li><span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span>/elektrolit: glukoz/elektrolit anormalliği.</li>
+<li>Epilepsi: afebril <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span> anormalliği; zehirlenme/travma: öykü, fokal bulgu.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: glukoz, elektrolit, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, kan gazı; <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> (&lt;12 ay, menenjit bulgusu, kompleks); <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span> (atipik/afebril şüphe); kranial <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> (fokal, travma, uzun <span class="hl hl-crit">bilinç bozukluğu</span>).<br>Beklenen: <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>/<span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>/<span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span> veya normal; <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>&#39;de menenjit; basit <span class="hl hl-term" data-term="nobet">nöbette</span> görüntüleme normal.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Glukoz:</strong> <span class="hl hl-crit" data-term="nobet">Nöbet</span> anında bakılır; &lt;45–60 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> <span class="hl hl-crit" data-term="nobet">nöbet</span> nedenidir ve <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> dekstrozla acil düzeltilir. Normoglisemi metabolik nedenleri dışlamaz.</li>
+<li><strong>Elektrolitler (<span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>):</strong> <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">Hiponatremi</span> (&lt;130 mmol/L), <span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span> ve <span class="hl hl-term" data-term="hipomagnezemi">hipomagnezemi</span> araştırılır ve düzeltilir; <span class="hl hl-term" data-term="ates">ateşli</span> <span class="hl hl-term" data-term="nobet">nöbette</span> değerler sıklıkla normaldir ve normal sonuç tanıyı destekler.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> ve kan gazı:</strong> <span class="hl hl-term" data-term="lokositoz">Lökositoz</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> yükselmesi bakteriyel enfeksiyon veya menenjit lehine değerlendirilir; viral enfeksiyonda normal olabilir. Kan gazı uzamış <span class="hl hl-term" data-term="nobet">nöbette</span> geçici <span class="hl hl-crit" data-term="laktat yuksekligi">laktat yüksekliği</span> ve <span class="hl hl-term" data-term="metabolik asidoz">metabolik asidoz</span> gösterebilir.</li>
+<li><strong><span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>:</strong> &lt;12 ay (özellikle &lt;6 ay veya aşıları eksik), menenjit bulgusu, kompleks <span class="hl hl-crit" data-term="nobet">nöbet</span> veya uzamış <span class="hl hl-term" data-term="bilinc">bilinç</span> bozukluğunda yapılır; <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span>’<span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">ta</span> &gt;20–30 lökosit, protein artışı ve glukoz düşüklüğü menenjiti gösterir. Erken normal <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> bakteriyel menenjiti dışlamaz.</li>
+<li><strong><span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span> ve <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>:</strong> Basit <span class="hl hl-term" data-term="nobet">nöbette</span> rutin gerekmez; fokal <span class="hl hl-crit" data-term="nobet">nöbet</span>, travma, uzun <span class="hl hl-crit">bilinç bozukluğu</span> veya atipik/afebril <span class="hl hl-term" data-term="nobet">nöbette</span> <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> ve <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span> düşünülür. Görüntüleme <span class="hl hl-term" data-term="apse">apse</span>, kanama veya <span class="hl hl-term" data-term="kitle">kitleyi</span> gösterir; normal <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> menenjit/ensefaliti dışlamaz.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik tanı: 6 ay–5 yaş, <span class="hl hl-term" data-term="ates">ateş</span> (≥38,0°C), <span class="hl hl-crit" data-term="nobet">nöbet</span>; <span class="hl hl-term" data-term="sss" data-abbr="SSS = Santral Sinir Sistemi (Central Nervous System)">SSS</span> enfeksiyonu/metabolik bozukluk/afebril <span class="hl hl-crit" data-term="nobet">nöbet</span> yok. Basit: jeneralize, &lt;15 dk, tek; kompleks: fokal, ≥15 dk, tekrarlayan/postiktal <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Basit / kompleks ayrımı ve risk:</strong> Basit <span class="hl hl-term" data-term="ates">ateşli</span> <span class="hl hl-crit" data-term="nobet">nöbet</span>: 6 ay–5 yaş, <span class="hl hl-term" data-term="ates">ateş</span> ≥38,0°C, jeneralize tonik-klonik, &lt;15 dakika, 24 saatte tek ve postiktal dönemde nörolojik muayene normaldir; tekrarlama riski düşük kabul edilir. Kompleks: fokal, ≥15 dakika, 24 saatte ≥2 veya postiktal <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> vardır. &lt;12 ay ilk <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span> &gt;5 dakika, <span class="hl hl-term" data-term="bilinc">bilinç</span> açılmaması, <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>, <span class="hl hl-term" data-term="petesi">peteşi</span>/<span class="hl hl-term" data-term="purpura">purpura</span> veya <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span> menenjit/status yönünden kırmızı bayraktır.</li>
+<li><strong>Kriter / tetkik stratejisi:</strong> Tanı kliniktir; <span class="hl hl-term" data-term="ates">ateş</span> odağı aranır. Glukoz, elektrolit ve kan sayımı seçili hastada istenir; &lt;12 ay, menenjit bulgusu veya kompleks <span class="hl hl-term" data-term="nobet">nöbette</span> <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> değerlendirilir. <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span> ve görüntüleme yalnızca afebril <span class="hl hl-crit" data-term="nobet">nöbet</span> şüphesi, fokal bulgu, travma veya uzun <span class="hl hl-term" data-term="bilinc">bilinç</span> bozukluğunda düşünülür. Rutin kranial <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> her <span class="hl hl-term" data-term="ates">ateşli</span> <span class="hl hl-term" data-term="nobet">nöbette</span> <span class="hl hl-term" data-term="cekilme">çekilmez</span>.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Menenjit/ensefalitte <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>, <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>, <span class="hl hl-term" data-term="fontanel">fontanel</span> bombeliği ve uzun <span class="hl hl-crit">bilinç bozukluğu</span> vardır. <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> ve <span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span> <span class="hl hl-term" data-term="nobet">nöbeti</span> tetikleyebilir; kan alınmalıdır. Titreme/titanyik hareket <span class="hl hl-crit" data-term="nobet">nöbet</span> sanılabilir; <span class="hl hl-term" data-term="ates">ateşli</span> <span class="hl hl-crit" data-term="nobet">nöbet</span> geçiren çocukta zehirlenme, travma ve epilepsi de araştırılır. <span class="hl hl-crit" data-term="nobet">Nöbet</span> sonrası 30–60 dakikadan uzun <span class="hl hl-crit">bilinç bozukluğu</span> basit postiktal durum değildir.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Hava yolu, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör ve glukoz; &gt;5 dakikada <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,1 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">4 mg</span>), 5–10 dakikada bir bir kez tekrar. <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol yoksa <span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span> <span class="hl hl-drug" data-drug="diazepam">diazepam</span> düşünülebilir; aileye doğru ev dozunu öğret. <span class="hl hl-term" data-term="ates">Ateşe</span> <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">15 mg/kg</span> 4–6 saatte bir veya <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg/kg</span> 6–8 saatte bir (&lt;6 ay/<span class="hl hl-term" data-term="dehidratasyon">dehidratasyonda</span> kaçın). Uzun süreli profilaktik antiepileptik veya rutin profilaksi önerilmez.</li>
+<li><strong>İzlem / taburculuk:</strong> <span class="hl hl-term" data-term="bilinc">Bilinç</span> ve nörolojik muayene tam normalleşene kadar izlenir; basit <span class="hl hl-crit" data-term="nobet">nöbet</span>, tam uyanıklık, normal muayene ve oral alım varsa taburcu edilir. &lt;12 ay ilk <span class="hl hl-crit" data-term="nobet">nöbet</span>, kompleks özellik, status veya menenjit şüphesi yatış gerektirir. Aileye <span class="hl hl-crit" data-term="nobet">nöbet</span> süresi, güvenli pozisyon ve tekrar süresince erken başvuru anlatılır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ol>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukoz</span>; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemide</span> %10 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> <span class="hl hl-dose" data-abbr="mL = mililitre">2 mL/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>.</li>
+<li><span class="hl hl-crit" data-term="nobet">Nöbet</span> &gt;5 dakika sürerse <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,1 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">4 mg</span>); 5–10 dakikada bir en fazla 1 kez tekrar et.</li>
+<li><span class="hl hl-term" data-term="ates">Ateşe</span> <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">15 mg/kg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 4–6 saatte bir (max <span class="hl hl-dose" data-abbr="mg = miligram">60 mg/kg/gün</span>) veya <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg/kg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 6–8 saatte bir (max <span class="hl hl-dose" data-abbr="mg = miligram">40 mg/kg/gün</span>; &lt;6 ay ve <span class="hl hl-term" data-term="dehidratasyon">dehidratasyonda</span> verme).</li>
+<li>Menenjit şüphesinde <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> ve ampirik <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> başla; uzun süreli antiepileptik profilaksi verme.<br><strong>Acilde izlem:</strong> Vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span> ve nörolojik muayeneyi 1–2 saatte bir izle; postiktal dönem &gt;30–60 dakika sürer, fokal bulgu veya yeni <span class="hl hl-crit" data-term="nobet">nöbet</span> olursa status/menenjit araştırmasına geç. Sevk/taburcu: &lt;12 ay ilk <span class="hl hl-crit" data-term="nobet">nöbet</span>, kompleks <span class="hl hl-crit" data-term="nobet">nöbet</span>, status, menenjit şüphesi veya <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisitte</span> yatış/çocuk nöroloji; basit <span class="hl hl-crit" data-term="nobet">nöbet</span>, tam uyanıklık, normal muayene ve oral alım varsa taburcu.</li>
+</ol>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong><span class="hl hl-crit" data-term="nobet">Nöbet</span> sırasında:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; yan yatır, ağızda yabancı cisim arama, aspirasyondan koru, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> ve monitör; <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukoz</span> bak. <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemide</span> %10 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> <span class="hl hl-dose" data-abbr="mL = mililitre">2 mL/kg</span> <span class="hl hl-route" data-abbr="IV/IO = damar içi veya kemik içi">IV/IO</span>. <span class="hl hl-term" data-term="vital bulgular">Vital bulguları</span> izle ve <span class="hl hl-term" data-term="ates">ateşi</span> <span class="hl hl-term" data-term="ac" data-abbr="AC = Alternating Current (Alternatif akım); AC grafi = Akciğer grafisi (Chest X-ray)">aç</span>.</li>
+<li><strong>Uzun <span class="hl hl-crit" data-term="nobet">nöbet</span> (&gt;5 dk):</strong> <span class="hl hl-drug" data-drug="lorazepam">Lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,1 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">4 mg</span>) 1–2 dk&#39;da yavaş it; damar yolu yoksa <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span>/<span class="hl hl-route" data-term="io" data-abbr="IO = intraosseöz (kemik içi)">IO</span> düşün. 5–10 dk içinde durmazsa aynı dozu bir kez tekrarla; &gt;10 dk sürerse <span class="hl hl-crit" data-term="status epileptikus">status epileptikus</span> protokolüne geç.</li>
+<li><strong><span class="hl hl-term" data-term="ates">Ateş</span> kontrolü:</strong> <span class="hl hl-drug" data-drug="parasetamol">Parasetamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">15 mg/kg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 4–6 saatte bir (max <span class="hl hl-dose" data-abbr="mg = miligram">60 mg/kg/gün</span>) veya <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg/kg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 6–8 saatte bir (max <span class="hl hl-dose" data-abbr="mg = miligram">40 mg/kg/gün</span>; &lt;6 ay, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> veya böbrek yetmezliğinde <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> verme). Ilık uygulama; buzlu su veya alkolle ovma yok.</li>
+<li><strong>Menenjit şüphesi/endikasyon:</strong> &lt;12 ay, fokal <span class="hl hl-crit" data-term="nobet">nöbet</span>, &gt;15 dk, tekrarlayan <span class="hl hl-crit" data-term="nobet">nöbet</span> veya postiktal <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> varsa <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> yap ve kültür sonrası ampirik <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> başla (<span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> vb.); geciktirme.</li>
+<li><strong>Aile eğitimi:</strong> <span class="hl hl-term" data-term="ates">Ateşli</span> <span class="hl hl-term" data-term="nobet">nöbetin</span> tekrarlayabileceğini, basit <span class="hl hl-term" data-term="nobet">nöbette</span> uzun profilaksi gerekmediğini anlat; kırmızı bayrak ve acil başvuru bilgisi ver.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Tekrarlama ~%30, status, aspirasyon/<span class="hl hl-term" data-term="yara">yaralanma</span>, <span class="hl hl-term" data-term="hipoksi">hipoksik</span> hasar, menenjitin atlanması.</li>
+<li>Prognoz: basit <span class="hl hl-term" data-term="nobet">nöbette</span> mükemmel; kompleks/uzun <span class="hl hl-crit" data-term="nobet">nöbet</span> ve aile öyküsünde epilepsi riski hafif artar.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Vital/<span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>/<span class="hl hl-term" data-term="bilinc">bilinç</span>/nörolojik muayene; postiktal dönem &gt;30–60 dk sürerse status/menenjit araştır.</li>
+<li>Yatış: &lt;12 ay ilk <span class="hl hl-crit" data-term="nobet">nöbet</span>/kompleks/status/menenjit şüphesi.</li>
+<li>Taburcu: basit <span class="hl hl-crit" data-term="nobet">nöbet</span>/tam uyanıklık/normal nörolojik muayene/oral alım.</li>
+<li>Konsültasyon: çocuk nöroloji; status&#39;<span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">ta</span> <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acil: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukoz</span>; <span class="hl hl-crit" data-term="nobet">nöbet</span> &gt;5 dk ise <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,1 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">4 mg</span>), 5–10 dk&#39;da bir 1 kez tekrar; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemide</span> %10 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> <span class="hl hl-dose" data-abbr="mL = mililitre">2 mL/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; <span class="hl hl-term" data-term="ates">ateşe</span> <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">15 mg/kg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> veya <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg/kg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>.</li>
+<li>Yatış: &lt;12 ay ilk <span class="hl hl-crit" data-term="nobet">nöbet</span>, kompleks <span class="hl hl-crit" data-term="nobet">nöbet</span> (fokal, ≥15 dk, tekrarlayan veya postiktal <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>), status, menenjit şüphesi (<span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>, <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>, <span class="hl hl-term" data-term="fontanel">fontanel</span> bombeliği), <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> veya postiktal dönem &gt;30–60 dk.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: status &gt;30–60 dk, iki <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span> ve ikinci basamak tedaviye dirençli <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>, <span class="hl hl-crit" data-term="apne">apne</span>, aspirasyon veya <span class="hl hl-crit" data-term="sok">şok</span>.</li>
+<li>Hedefler: <span class="hl hl-crit" data-term="nobet">nöbet</span> kontrolü, <span class="hl hl-term" data-term="bilinc">bilinç</span> tam açık, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥94, <span class="hl hl-term" data-term="ates">ateş</span> &lt;38,5°C, glukoz/elektrolit normal, oral alım iyi; postiktal izlem 1–2 saatte bir vital ve nörolojik muayene.</li>
+<li>Kritik: <span class="hl hl-crit" data-term="nobet">nöbet</span> &gt;5 dk, tekrarlayan veya fokal <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="bilinc">bilincin</span> açılmaması, <span class="hl hl-crit">solunum depresyonu</span> → acil müdahale; menenjit şüphesinde <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> ve ampirik <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>, çocuk nöroloji konsültasyonu.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: basit <span class="hl hl-crit" data-term="nobet">nöbet</span>, tam uyanıklık, normal nörolojik muayene, oral alım iyi, <span class="hl hl-term" data-term="ates">ateş</span> kontrol altında ve ebeveyn eğitilmişse; <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>/menenjit endişesi kalmamış olmalı.</li>
+<li>Reçete: uzun süreli antiepileptik profilaksi yok; <span class="hl hl-term" data-term="ates">ateşe</span> <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">15 mg/kg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 4–6 saatte bir (max <span class="hl hl-dose" data-abbr="mg = miligram">60 mg/kg/gün</span>) veya <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg/kg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 6–8 saatte bir (max <span class="hl hl-dose" data-abbr="mg = miligram">40 mg/kg/gün</span>; &lt;6 ay ve <span class="hl hl-term" data-term="dehidratasyon">dehidratasyonda</span> kaçın).</li>
+<li>Kontrol: 24–48 saat içinde pediatri; uyarı: &gt;5 dk süren <span class="hl hl-crit" data-term="nobet">nöbet</span>, fokal bulgu, <span class="hl hl-term" data-term="bilinc">bilinç</span> açılmaması, tekrarlayan <span class="hl hl-crit" data-term="nobet">nöbet</span>, ≥5 gün <span class="hl hl-term" data-term="ates">ateş</span> veya <span class="hl hl-term" data-term="letarji">letarjide</span> acil.</li>
+<li>Ebeveyn eğitimi: <span class="hl hl-crit" data-term="nobet">nöbet</span> sırasında yan yatırma, ağza bir şey koymama, süre tutma, <span class="hl hl-term" data-term="ates">ateşi</span> düşürme ve <span class="hl hl-drug" data-drug="asi">aşı</span> takvimi.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-cocuk_astimi.html"><small>← Önceki</small><span>Çocukta Akut Astım</span></a><a class="pg next" href="h-cocuk_status_epileptikus.html"><small>Sonraki →</small><span>Çocukta Status Epileptikus</span></a></nav>
+  <p class="back-cat"><a href="kat-pediatri.html">← Pediatrik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

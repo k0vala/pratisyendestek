@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Akut Otitis Media • Acil Hekimliği</title>
+<meta name="description" content="Akut Otitis Media: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#047857">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-kbb_goz.html">KBB (Kulak-Burun-Boğaz) ve Göz Acilleri</a><span>/</span><span>Akut Otitis Media</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-kbb_goz.html" style="--cat:#047857"><span>👁️</span>KBB (Kulak-Burun-Boğaz) ve Göz Acilleri</a>
+        <span class="urgent urgent-green">YEŞİL</span>
+      </div>
+      <h1>Akut Otitis Media</h1>
+      <p class="d-aka">AOM; akut orta kulak iltihabı</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Retroauriküler <span class="hl hl-term" data-term="odem">ödem</span>/<span class="hl hl-term" data-term="hassasiyet">hassasiyet</span> (mastoidit), menenjizm, fasiyal felç veya <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>: komplikasyon; <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>, temporal kemik <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ve acil <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> gerekir.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Orta kulak boşluğunun akut enfeksiyonu; viral <span class="hl hl-term" data-term="usye" data-abbr="ÜSYE = Üst Solunum Yolu Enfeksiyonu (upper respiratory tract infection)">ÜSYE</span> sonrası bakteriyel süperenfeksiyon. Sık etkenler S. pneumoniae, H. influenzae, M. catarrhalis.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="kulak agrisi">Kulak ağrısı</span> (otalji), <span class="hl hl-term" data-term="ates">ateş</span>, huzursuzluk, gece ağlaması, iştahsızlık.</li>
+<li>İşitme azalması, dolgunluk; <span class="hl hl-term" data-term="perforasyon">perforasyonda</span> otore ve <span class="hl hl-term" data-term="agri">ağrıda</span> rahatlama.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Son 1 haftada viral <span class="hl hl-term" data-term="usye" data-abbr="ÜSYE = Üst Solunum Yolu Enfeksiyonu (upper respiratory tract infection)">ÜSYE</span>, kreş, ev içi sigara, biberonla yatar beslenme.</li>
+<li>Geçirilmiş <span class="hl hl-term" data-term="aom" data-abbr="AOM = Acute Otitis Media (akut orta kulak iltihabı)">AOM</span>, yüzme, alerji, immünsüpresyon, <span class="hl hl-drug" data-drug="asi">aşı</span> durumu, son 1 ay <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>; otoskopide timpanik membranda <span class="hl hl-term" data-term="eritem">eritem</span>, bombelenme, <span class="hl hl-term" data-term="isik refleksi">ışık refleksi</span> ve hareket azalması.</li>
+<li>Retroauriküler <span class="hl hl-term" data-term="odem">ödem</span>, kepçenin dışa itilmesi mastoidit lehine; <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span> ve nörolojik bulgu ara.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Otitis media with effüzyon: <span class="hl hl-term" data-term="ates">ateş</span>/<span class="hl hl-term" data-term="agri">ağrı</span> yok, hareket azalmış.</li>
+<li>Otitis eksterna: tragus <span class="hl hl-term" data-term="agri">ağrısı</span>, dış kulak yolu <span class="hl hl-term" data-term="odem">ödemi</span>.</li>
+<li>Viral <span class="hl hl-term" data-term="usye" data-abbr="ÜSYE = Üst Solunum Yolu Enfeksiyonu (upper respiratory tract infection)">ÜSYE</span>: timpan normal.</li>
+<li>Mastoidit: retroauriküler <span class="hl hl-term" data-term="odem">ödem</span>/<span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>; menenjit: <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: rutin tetkik gerekmez; tanı otoskopik.</li>
+<li>Komplike/otore olguda kulak kültürü, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>; mastoidit/menenjit şüphesinde temporal ve kraniyal <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>.</li>
+<li>Beklenen: bakteri üremesi; rutin tetkikler normal veya hafif <span class="hl hl-term" data-term="lokositoz">lökositoz</span>.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>:</strong> Komplike olmayan <span class="hl hl-term" data-term="aom" data-abbr="AOM = Acute Otitis Media (akut orta kulak iltihabı)">AOM</span>&#39;de rutin gerekmez, tedaviyi değiştirmez; normal veya hafif <span class="hl hl-term" data-term="lokositoz">lökositoz</span> beklenir. Belirgin <span class="hl hl-term" data-term="lokositoz">lökositoz</span>, <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span> veya <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span> <span class="hl hl-term" data-term="sepsis">sepsis</span>/komplikasyon açısından yatışı gerektirir.</li>
+<li><strong>Kulak kültürü:</strong> Yalnız otore, mastoidit veya refrakter olguda <span class="hl hl-term" data-term="akinti">akıntı</span>/timpanosentez örneğinden alınır; beklenen etkenler S. pneumoniae, H. influenzae, M. catarrhalis. Yüzeyden alınan kültür kontaminasyonla yanıltıcıdır.</li>
+<li><strong>Temporal kemik <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>:</strong> Retroauriküler <span class="hl hl-term" data-term="odem">ödem</span>, kepçe ayrılması (mastoidit), fasiyal felç veya labirentitte mastoid havalenmesinde kayıp, erozyon ve subperiosteal <span class="hl hl-term" data-term="apse">apse</span> aranır; cerrahi planı belirler, komplike olmayan <span class="hl hl-term" data-term="aom" data-abbr="AOM = Acute Otitis Media (akut orta kulak iltihabı)">AOM</span>&#39;de gerekmez.</li>
+<li><strong>Kraniyal <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> + <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> (<span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span>):</strong> Menenjizm, nörolojik bulgu veya dirençli <span class="hl hl-term" data-term="bas agrisi">baş ağrısında</span> epidural/subdural ampiyem, beyin <span class="hl hl-term" data-term="apse">apsesi</span> ve sinüs ven trombozu araştırılır; kontrastlı <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> venografi tercih edilir. Menenjit şüphesinde <span class="hl hl-term" data-term="kitle">kitlesel</span> etki dışlandıktan sonra <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> yapılır; <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span>&#39;<span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">ta</span> nötrofilik pleositoz, glukoz &lt;40 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL veya serumun %50&#39;sinden düşük, protein &gt;45 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL bakteriyel menenjiti destekler.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-term" data-term="aap" data-abbr="AAP = American Academy of Pediatrics (Amerikan Pediatri Akademisi)">AAP</span>: akut başlangıç (&lt;48 saat) + orta kulak efüzyonu (bombelenme, <span class="hl hl-term" data-term="isik refleksi">ışık refleksi</span> kaybı, hareket azalması, otore) + iltihap bulgusu (<span class="hl hl-term" data-term="eritem">eritem</span>, otalji); efüzyon zorunlu, üçlünün ikisi yeterli.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Hafif / ağır ayrımı:</strong> <span class="hl hl-term" data-term="ates">Ateş</span> ≥39°C, orta-şiddetli otalji, &gt;48 saat süren otalji, otore, bilateral tutulum, 6 aydan küçük bebek veya <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>/ağır hastalık yatış ve <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> gerektirir. &gt;24 ay, unilateral, <span class="hl hl-term" data-term="ates">ateş</span> &lt;39°C, hafif bulgulu çocukta 48-72 saat yakın gözlem seçenek olabilir. <span class="hl hl-term" data-term="toksik gorunum">Toksik görünüm</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, &lt;3 ay bebek → acil <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tedavi ve yatış.</li>
+<li><strong>Kriter / odoskopik ayrıntı:</strong> <span class="hl hl-term" data-term="aap" data-abbr="AAP = American Academy of Pediatrics (Amerikan Pediatri Akademisi)">AAP</span> tanımı: akut başlangıç (&lt;48 saat) + orta kulak efüzyonu (bombelenme, <span class="hl hl-term" data-term="isik refleksi">ışık refleksi</span> kaybı, hareket azalması, otore) + akut iltihap (<span class="hl hl-term" data-term="eritem">eritem</span>, otalji). Efüzyon zorunludur; diğer ikisinden biri eklenir. Yalnız timpan kızarıklığı tanı koydurmaz; ağlamış çocukta yanılgı sık.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Efüzyonlu otit (<span class="hl hl-term" data-term="ome" data-abbr="OME = Otitis Media with Effusion (efüzyonlu otitis media; seröz otit)">OME</span>) <span class="hl hl-term" data-term="ates">ateşsiz</span> ve otaljisizdir, timpan hareketi azalmış ama normal görünür. Otitis eksterna&#39;da tragus <span class="hl hl-term" data-term="agri">ağrısı</span> ve dış kulak yolu <span class="hl hl-term" data-term="odem">ödemi</span> vardır. Viral <span class="hl hl-term" data-term="usye" data-abbr="ÜSYE = Üst Solunum Yolu Enfeksiyonu (upper respiratory tract infection)">ÜSYE</span>&#39;de timpan normaldir. Mastoiditte retroauriküler <span class="hl hl-term" data-term="odem">ödem</span>/<span class="hl hl-term" data-term="hassasiyet">hassasiyet</span> ve kepçenin dışa itilmesi; menenjitte <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span> ve nörolojik bulgu aranır. Yabancı cisim çocukta tek taraflı kokulu <span class="hl hl-term" data-term="akinti">akıntı</span> yapar.</li>
+<li><strong>Tedavi ayrıntıları / özel durumlar:</strong> Analjezi ilk basamaktır: <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">15 mg/kg/doz</span> 4-6 saatte bir; gerekirse <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg/kg/doz</span>. <span class="hl hl-drug" data-drug="amoksisilin">Amoksisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">80-90 mg/kg/gün</span> 2-3 doz (yetişkin <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span>-<span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-dose">3×1</span>); bilateral/ağır, son 1 ayda <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> veya pürülan konjonktivit varsa <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span> <span class="hl hl-dose" data-abbr="mg = miligram">90 mg/kg/gün</span> 2 doz. Süre: &lt;2 yaş/ağır 10 gün, &gt;2 yaş hafif 5-7 gün. <span class="hl hl-drug" data-drug="penisilin">Penisilin</span> alerjisinde <span class="hl hl-drug" data-drug="sefuroksim">sefuroksim</span>/<span class="hl hl-drug" data-drug="azitromisin">azitromisin</span>; mastoiditte <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>, <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> ve drenaj.</li>
+<li><strong>İzlem / kötüleşme işaretleri:</strong> 48-72 saatte yanıt; <span class="hl hl-term" data-term="ates">ateş</span> ve otalji gerilemezse otoskopi tekrarı, tedavi değişikliği. Retroauriküler <span class="hl hl-term" data-term="sislik">şişlik</span>, fasiyal felç, şiddetli <span class="hl hl-term" data-term="vertigo">vertigo</span>, <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>, <span class="hl hl-crit">bilinç değişikliği</span> → komplikasyon; temporal kemik <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ve acil <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>. Persistan efüzyon işitme takibi gerektirir. Taburculukta analjezi planı ve 48-72 saat kontrolü.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; otoskopi ile timpanik membranı değerlendir (bombelenme, <span class="hl hl-term" data-term="eritem">eritem</span>, hareket azalması, otore); retroauriküler <span class="hl hl-term" data-term="odem">ödem</span>, kepçe itilmesi ve meningeal bulguları ara.</li>
+<li>Analjezi ilk sırada: <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">15 mg/kg/doz</span> (4-6 saatte bir), gerekirse <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg/kg/doz</span>.</li>
+<li><span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span> kararı: &lt;6 ay tümü; 6-24 ay bilateral veya ağır; &gt;24 ay <span class="hl hl-term" data-term="ates">ateş</span> ≥39°C, orta-şiddetli/48 saatten uzun otalji veya otorede.</li>
+<li><span class="hl hl-drug" data-drug="amoksisilin">Amoksisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">80-90 mg/kg/gün</span> (yetişkin <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span>-<span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-dose">3×1</span>); bilateral+ağır veya son 1 ayda antibiyotikte <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span> <span class="hl hl-dose" data-abbr="mg = miligram">90 mg/kg/gün</span>.</li>
+<li>Mastoidit bulgusunda <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>, temporal kemik <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ve acil <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="ates">ateş</span>, otalji ve oral alım; <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>, fasiyal felç, retroauriküler <span class="hl hl-term" data-term="odem">ödem</span> veya <span class="hl hl-term" data-term="toksik gorunum">toksik görünümde</span> acil <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>/pediatri. Sevk/taburcu: hafif, oral alım ve analjezi iyiyse taburcu; &lt;3 ay, <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> veya komplikasyonda yatış.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Otoskopi:</strong> Çocuğu anne kucağında oturt; 6 aydan küçükte kulağı posteroinferiora, büyükte posterosuperiora çek. En büyük otoskop spekulumunu yerleştir; timpanik membranı <span class="hl hl-term" data-term="inspeksiyon">inspeksiyonla</span> değerlendir (<span class="hl hl-term" data-term="eritem">eritem</span>, bombelenme, <span class="hl hl-term" data-term="isik refleksi">ışık refleksi</span> kaybı), pnömatik otoskopla hareketi izle; efüzyon (bombelenme + hareket azalması + otore) varsa tanı desteklenir. Retroauriküler <span class="hl hl-term" data-term="odem">ödem</span>, kepçe itilmesi (mastoidit) ve meningeal bulguyu her muayenede ara.</li>
+<li><strong>Analjezi ve <span class="hl hl-term" data-term="ates">ateş</span>:</strong> <span class="hl hl-drug" data-drug="parasetamol">Parasetamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">15 mg/kg/doz</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 4-6 saatte bir (günlük max <span class="hl hl-dose" data-abbr="mg = miligram">60 mg/kg</span>); yanıtsızsa <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg/kg/doz</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 6-8 saatte bir; yeterli sıvı.</li>
+<li><strong><span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span> kararı:</strong> &lt;6 ay tümü; 6-24 ay bilateral veya ağır; &gt;24 ay ağır (<span class="hl hl-term" data-term="ates">ateş</span> ≥39°C, orta-şiddetli/şiddetli otalji, &gt;48 saat, otore) → tedavi ver. Hafif &gt;24 ayda 48-72 saat izlem.</li>
+<li><strong><span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span> ve süre:</strong> <span class="hl hl-drug" data-drug="amoksisilin">Amoksisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">80-90 mg/kg/gün</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 2-3 doz (yetişkin <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span>-<span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-dose">3×1</span>); bilateral+ağır, son 1 ayda <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> veya pürülan konjonktivit varsa <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span> <span class="hl hl-dose" data-abbr="mg = miligram">90 mg/kg/gün</span> 2 doz. &lt;2 yaş/ağır 10 gün, &gt;2 yaş hafif 5-7 gün. Mastoidit: <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> + <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Mastoidit, fasiyal felç, labirentit, <span class="hl hl-term" data-term="isitme kaybi">işitme kaybı</span>, <span class="hl hl-term" data-term="perforasyon">perforasyon</span>, kronik otit.</li>
+<li>Menenjit, epidural/subdural ampiyem, beyin <span class="hl hl-term" data-term="apse">apsesi</span>, sinüs ven trombozu.</li>
+<li>Prognoz: uygun tedaviyle iyi; yenidoğan, immünsüprese ve gecikmiş olguda kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>48-72 saatte yanıt; yanıt yoksa otoskopi tekrarı ve tedavi değişikliği.</li>
+<li>Yatış: &lt;3 ay, <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>, komplikasyon, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tedavi, immünsüpresyon.</li>
+<li>Taburcu: oral alım/analjezi iyi, komplikasyon yok; 48-72 saatte kontrol, persistan efüzyonda işitme takibi.</li>
+<li>Konsültasyon: <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> (mastoidit, komplikasyon), pediatri.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: komplikasyon yoksa ayaktan tedavi; <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span> veya komplikasyonda <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> (<span class="hl hl-drug" data-drug="ampisilin">ampisilin</span>-<span class="hl hl-drug" data-drug="sulbaktam">sulbaktam</span> veya <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span>), <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı, analjezi/antipiretik.</li>
+<li>Yatış: &lt;3 ay, <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>/<span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tedavi gerektiren komplikasyon (mastoidit, fasiyal felç, meningizm), immünsüpresyon → servis; menenjit/intrakranial uzanım → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; mastoidit/menenjit şüphesinde temporal kemik ve kraniyal <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>, <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>, gerekiyorsa miyringotomi/drenaj.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="ates">ateş</span> 24-48 saatte &lt;38°C, oral alım/hidrasyon, <span class="hl hl-term" data-term="agri">ağrı</span> kontrolü, nörolojik bulgu yok, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> 48-72 saatte düşüş, otoskopik iyileşme 2-4 haftada.</li>
+<li>Kritik: <span class="hl hl-term" data-term="ates">ateş</span> &gt;39-40°C persistan, <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>, <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>, <span class="hl hl-crit" data-term="konvulziyon">konvülziyon</span>, <span class="hl hl-crit">bilinç değişikliği</span>, retroauriküler <span class="hl hl-term" data-term="odem">ödem</span>/abse, fasiyal felç, <span class="hl hl-term" data-term="sepsis">sepsis</span> → acil <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Konsültasyon: <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> (komplikasyon), pediatri, nöroşirürji (intrakranial uzanım).</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: oral alım ve analjezi iyi, komplikasyon yok, <span class="hl hl-term" data-term="ates">ateş</span> kontrol altında, aile eğitimi tamam.</li>
+<li>Reçete: <span class="hl hl-drug" data-drug="amoksisilin">amoksisilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">80-90 mg/kg/gün</span> 2-3 doz (yetişkin <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span>-<span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-dose">3×1</span>); bilateral+ağır, son 1 ayda <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> veya pürülan konjonktivit varsa <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span> <span class="hl hl-dose" data-abbr="mg = miligram">90 mg/kg/gün</span> 2 doz; süre &lt;2 yaş/ağır 10 gün, &gt;2 yaş hafif 5-7 gün; <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">15 mg/kg/doz</span> 4-6 saatte bir, gerekirse <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg/kg/doz</span>; hafif &gt;24 ayda 48-72 saat izlem.</li>
+<li>Kontrol: 48-72 saatte yanıt; düzelme yoksa tedavi değişikliği ve otore kültürü; 2-4 hafta persistan efüzyonda odyoloji.</li>
+<li>Uyarılar: kulak arkası <span class="hl hl-term" data-term="sislik">şişlik</span>/<span class="hl hl-term" data-term="kizariklik">kızarıklık</span>, <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>, yüz felci, inatçı <span class="hl hl-term" data-term="ates">ateş</span>/<span class="hl hl-term" data-term="kusma">kusma</span>, sersemlik → acil.</li>
+<li>Korunma: sigara dumanından kaçınma, yatarak biberon vermeme, <span class="hl hl-drug" data-drug="asi">aşı</span> ve el hijyeni.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-peritonsiller_apse.html"><small>← Önceki</small><span>Peritonsiller Apse</span></a><a class="pg next" href="h-ani_isitme_kaybi.html"><small>Sonraki →</small><span>Ani İşitme Kaybı</span></a></nav>
+  <p class="back-cat"><a href="kat-kbb_goz.html">← KBB (Kulak-Burun-Boğaz) ve Göz Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

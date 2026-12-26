@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Supraventriküler Taşikardi • Acil Hekimliği</title>
+<meta name="description" content="Supraventriküler Taşikardi: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#be123c">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-kardiyovaskuler.html">Kardiyovasküler Aciller</a><span>/</span><span>Supraventriküler Taşikardi</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-kardiyovaskuler.html" style="--cat:#be123c"><span>🫀</span>Kardiyovasküler Aciller</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Supraventriküler Taşikardi</h1>
+      <p class="d-aka">SVT; AVNRT; AVRT; odak atriyal taşikardi</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Düzenli dar <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span> <span class="hl hl-term" data-term="tasikardi">taşikardide</span> <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, iskemi, <span class="hl hl-term" data-term="akciger odemi">akciğer ödemi</span> veya <span class="hl hl-term" data-term="bilinc">bilinç</span> bozulması varsa vagal manevra/<span class="hl hl-drug" data-drug="adenozin">adenozin</span> beklemeden sedasyonla <span class="hl hl-term" data-term="senkronize kardiyoversiyon">senkronize kardiyoversiyon</span> yap; düzensiz geniş <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span>&#39;de <span class="hl hl-drug" data-drug="adenozin">adenozin</span> verme.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Atriyum veya <span class="hl hl-term" data-term="av" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık bağlantısı)">AV</span> düğümü kaynaklı, genellikle düzenli ve dar <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span>&#39;li hızlı ritim; akut semptom veya hemodinamik bozulma yapabilir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Ani başlayan <span class="hl hl-term" data-term="carpinti">çarpıntı</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="bas donmesi">baş dönmesi</span>, <span class="hl hl-term" data-term="senkop">senkop</span>; <span class="hl hl-term" data-term="poliuri">poliüri</span> olabilir.</li>
+<li><span class="hl hl-term" data-term="nabiz">Nabız</span> düzenli ve hızlı (150-250/dk); <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> varsa kararsızdır.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Başlangıç/bitiş ani <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">mı</span>, tetikleyici (kafein, alkol, efor, stres, ilaç), süre, tekrarlar.</li>
+<li>Yapısal kalp hastalığı, <span class="hl hl-term" data-term="wpw" data-abbr="WPW = Wolff-Parkinson-White sendromu (preeksitasyon)">WPW</span>/ablasyon, ilaçlar, gebelik, elektrolit bozukluğu.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Vital, <span class="hl hl-term" data-term="bilinc">bilinç</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, <span class="hl hl-term" data-term="nabiz">nabız</span> düzenliliği, kalp hızı, <span class="hl hl-term" data-term="raller">raller</span>, <span class="hl hl-term" data-term="jvd" data-abbr="JVD = Juguler ven distansiyonu (boyun toplardamarı dolgunluğu)">JVD</span>, perfüzyon.</li>
+<li>Kararsızlık: <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="iskemik agri">iskemik ağrı</span>, <span class="hl hl-term" data-term="akciger odemi">akciğer ödemi</span>, <span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-crit" data-term="sok">şok</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="sinus tasikardisi">Sinüs taşikardisi</span>: fizyolojik uyaran, düzenli <span class="hl hl-term" data-term="p dalgasi" data-abbr="P = Atriyal depolarizasyon dalgası">P dalgası</span>.</li>
+<li><span class="hl hl-term" data-term="atriyal flutter">Atriyal flutter</span>: testere dişi dalgalar, sıklıkla 150/dk 2:1 ileti.</li>
+<li><span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>: düzensiz R-R, P yok.</li>
+<li><span class="hl hl-term" data-term="vt" data-abbr="VT = Ventriküler Taşikardi (hızlı geniş QRS ritim)">VT</span>: geniş <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span>, <span class="hl hl-term" data-term="av disosiasyon" data-abbr="AV = Atriyoventriküler (P dalgaları ile QRS arasında bağımsızlık)">AV disosiasyon</span>; yapısal kalp hastalığı.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> (ritim değişince tekrar), <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, elektrolit, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span>, <span class="hl hl-drug" data-drug="digoksin">digoksin</span> düzeyi, <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>, <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>.<br>Beklenen: Dar <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span>, düzenli, hızlı ritim; <span class="hl hl-term" data-term="p dalgasi" data-abbr="P = Atriyal depolarizasyon dalgası">P dalgası</span> gizli/retrograd; <span class="hl hl-term" data-term="anemi">anemi</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, tirotoksikoz sekonder olabilir.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>:</strong> Düzenli, dar <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span> (&lt;120 <span class="hl hl-term" data-term="ms" data-abbr="MS = Multiple Sclerosis (Multipl Skleroz)">ms</span>) <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, sıklıkla 150–250/dk; <span class="hl hl-term" data-term="p dalgasi" data-abbr="P = Atriyal depolarizasyon dalgası">P dalgası</span> gizli/retrograd olabilir. Ritim düzelince veya değişince tekrar al; <span class="hl hl-term" data-term="delta dalgasi" data-abbr="Delta dalgası = WPW'de QRS başlangıcındaki yavaş yükselen ek defleksiyon">delta dalgası</span>/<span class="hl hl-term" data-term="preeksitasyon" data-abbr="Preeksitasyon = Ventrikülün normal iletim yolu dışından erken uyarılması (delta dalgası)">preeksitasyon</span> varsa <span class="hl hl-drug" data-drug="adenozin">adenozin</span> ve <span class="hl hl-term" data-term="av nod blokoru" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık bağlantısı/ileti)">AV nod blokörü</span> verme. <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span> &gt;120 <span class="hl hl-term" data-term="ms" data-abbr="MS = Multiple Sclerosis (Multipl Skleroz)">ms</span> ise <span class="hl hl-term" data-term="vt" data-abbr="VT = Ventriküler Taşikardi (hızlı geniş QRS ritim)">VT</span>&#39;yi dışla.</li>
+<li><strong>Elektrolit (<span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>), <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>:</strong> <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">Hipokalemi</span>/<span class="hl hl-term" data-term="hipomagnezemi">hipomagnezemi</span> aritmiyi sürdürür; hedef <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> 4–5, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span> &gt;2 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL. Kreatinin <span class="hl hl-drug" data-drug="adenozin">adenozin</span>/antiaritmik güvenliği ve böbrek yetmezliğini değerlendirir.</li>
+<li><strong><span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span>, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>:</strong> Tirotoksikoz, <span class="hl hl-term" data-term="anemi">anemi</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span> ve iskemiyi sekonder neden olarak araştırır; <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> yüksekliği hızlı <span class="hl hl-term" data-term="tasikardi">taşikardinin</span> iskemisi veya miyokardit olabilir, normal olması iskemiyi dışlamaz.</li>
+<li><strong><span class="hl hl-drug" data-drug="digoksin">Digoksin</span> düzeyi, <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>:</strong> <span class="hl hl-drug" data-drug="digoksin">Digoksin</span> kullanan hastada toksisiteyi değerlendir (terapötik 0,5–0,9 <span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">ng</span>/mL; &gt;2 <span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">ng</span>/mL toksik); doğurganlık çağı her kadında gebelik testi zorunludur ve tedavi seçimini değiştirir.</li>
+<li><strong><span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>:</strong> Yapısal kalp hastalığı, <span class="hl hl-term" data-term="ef" data-abbr="EF = Ejection Fraction (Ejeksiyon Fraksiyonu)">EF</span>, aksesuar yol/<span class="hl hl-term" data-term="wpw" data-abbr="WPW = Wolff-Parkinson-White sendromu (preeksitasyon)">WPW</span> ve trombüs araştırılır; kardiyak neden düşündüren veya tekrarlayan <span class="hl hl-term" data-term="svt" data-abbr="SVT = Supraventriküler Taşikardi (hızlı dar QRS ritim)">SVT</span>&#39;de ablasyon öncesi gerekir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>: düzenli, dar <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span> (&lt;120 <span class="hl hl-term" data-term="ms" data-abbr="MS = Multiple Sclerosis (Multipl Skleroz)">ms</span>) <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, genellikle 150-250/dk; <span class="hl hl-term" data-term="p dalgasi" data-abbr="P = Atriyal depolarizasyon dalgası">P dalgası</span> görünmeyebilir. Kararlı/kararsız ayrımı vital ve semptomlarla; kesin <span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">alt</span> tip elektrofizyoloji veya tedavi yanıtıyla.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> <span class="hl hl-term" data-term="skb" data-abbr="SKB = Sistolik Kan Basıncı (Systolic Blood Pressure)">SKB</span> ≥90, <span class="hl hl-term" data-term="bilinc">bilinç</span> açık, <span class="hl hl-term" data-term="iskemik agri">iskemik ağrı</span> ve <span class="hl hl-term" data-term="odem">ödemi</span> yoksa kararlıdır → vagal manevra, <span class="hl hl-drug" data-drug="adenozin">adenozin</span>. <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SKB &lt;90</span>, <span class="hl hl-term" data-term="iskemik gogus agrisi">iskemik göğüs ağrısı</span>, akut <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span>, <span class="hl hl-term" data-term="senkop">senkop</span> veya <span class="hl hl-crit" data-term="bilinc bulanikligi">bilinç bulanıklığı</span> varsa kararsızdır → sedasyonla <span class="hl hl-term" data-term="senkronize kardiyoversiyon">senkronize kardiyoversiyon</span> (bifazik 50-100 J); <span class="hl hl-drug" data-drug="adenozin">adenozin</span> bekletilmez.</li>
+<li><strong>Kriter / <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ayrıntısı:</strong> Düzenli, dar <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span> (&lt;120 <span class="hl hl-term" data-term="ms" data-abbr="MS = Multiple Sclerosis (Multipl Skleroz)">ms</span>), 150-250/dk <span class="hl hl-term" data-term="tasikardi">taşikardi</span>; <span class="hl hl-term" data-term="p dalgasi" data-abbr="P = Atriyal depolarizasyon dalgası">P dalgası</span> çoğu zaman gizli veya retrograddır. <span class="hl hl-drug" data-drug="adenozin">Adenozin</span> <span class="hl hl-term" data-term="av" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık bağlantısı)">AV</span> nodu geçici bloke eder; ritim düzelirse tanı <span class="hl hl-term" data-term="avnrt" data-abbr="AVNRT = Atrioventricular Nodal Reentrant Tachycardia (Atriyoventriküler Nodal Reentran Taşikardi)">AVNRT</span>/<span class="hl hl-term" data-term="avrt" data-abbr="AVRT = Atrioventricular Reentrant Tachycardia (Atriyoventriküler Reentran Taşikardi)">AVRT</span> yönündedir. Yavaşlayıp <span class="hl hl-term" data-term="p dalgasi" data-abbr="P = Atriyal depolarizasyon dalgası">P dalgası</span> ortaya çıkarsa atriyal <span class="hl hl-term" data-term="tasikardi">taşikardi</span>/flutter düşünülür. <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> yalnız semptom sırasında tanısaldır.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> <span class="hl hl-term" data-term="sinus tasikardisi">Sinüs taşikardisi</span> (<span class="hl hl-term" data-term="p dalgasi" data-abbr="P = Atriyal depolarizasyon dalgası">P dalgası</span>, altta hipovolemi, <span class="hl hl-term" data-term="ates">ateş</span>, tirotoksikoz, <span class="hl hl-term" data-term="anemi">anemi</span>); <span class="hl hl-term" data-term="atriyal flutter">atriyal flutter</span> 2:1 (~150/dk, testere dişi); <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span> (düzensiz R-R); <span class="hl hl-term" data-term="vt" data-abbr="VT = Ventriküler Taşikardi (hızlı geniş QRS ritim)">VT</span> (geniş <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span>, <span class="hl hl-term" data-term="av disosiasyon" data-abbr="AV = Atriyoventriküler (P dalgaları ile QRS arasında bağımsızlık)">AV disosiasyon</span>, füzyon atımı); artefakt. Düzensiz geniş <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span>&#39;de <span class="hl hl-drug" data-drug="adenozin">adenozin</span> verme.</li>
+<li><strong>Tedavi / özel durumlar:</strong> Önce <span class="hl hl-term" data-term="modifiye valsalva">modifiye Valsalva</span>; <span class="hl hl-term" data-term="ufurum">üfürüm</span> varsa karotid masajı yapılmaz. <span class="hl hl-drug" data-drug="adenozin">Adenozin</span> <span class="hl hl-dose" data-abbr="mg = miligram">6 mg</span> hızlı <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> + <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span> ile yıka; 1-2 dk sonra <span class="hl hl-dose" data-abbr="mg = miligram">12 mg</span>, yanıtsa <span class="hl hl-dose" data-abbr="mg = miligram">12 mg</span> tekrar. Refrakterde <span class="hl hl-drug" data-drug="diltiazem">diltiazem</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,25 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-drug" data-drug="verapamil">verapamil</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-drug" data-drug="metoprolol">metoprolol</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>. <span class="hl hl-term" data-term="wpw" data-abbr="WPW = Wolff-Parkinson-White sendromu (preeksitasyon)">WPW</span>&#39;de <span class="hl hl-term" data-term="av nod blokoru" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık bağlantısı/ileti)">AV nod blokörü</span> kontrendike. Gebelikte önce vagal manevra; bronkospazmda <span class="hl hl-drug" data-drug="adenozin">adenozin</span> dikkatli ve <span class="hl hl-drug" data-drug="beta blokor">beta blokör</span> öncesi sorgula.</li>
+<li><strong>İzlem / kötüleşme:</strong> Ritim, kalp hızı, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ve semptomlar; tedavi sonrası <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> tekrarı. <span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="odem">ödem</span>, yanıtsız veya tekrarlayan <span class="hl hl-term" data-term="tasikardi">taşikardi</span> kötüleşmedir → <span class="hl hl-term" data-term="kardiyoversiyon">kardiyoversiyon</span> ve kardiyoloji. <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, elektrolit, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span> ve <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span> planla.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, 12 derivasyon <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol. Kararsız (<span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, iskemi, <span class="hl hl-term" data-term="akciger odemi">akciğer ödemi</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span> bozulması): sedasyonla <span class="hl hl-term" data-term="senkronize kardiyoversiyon">senkronize kardiyoversiyon</span> (kalbi elektrikle normal ritme çevirme), bifazik 50-100 J; <span class="hl hl-drug" data-drug="adenozin">adenozin</span> bekleme.</li>
+<li>Kararlı: önce vagal manevra (<span class="hl hl-term" data-term="modifiye valsalva">modifiye Valsalva</span>); kalp <span class="hl hl-term" data-term="ufurum">üfürümü</span> varsa karotid masajı yapma.</li>
+<li><span class="hl hl-drug" data-drug="adenozin">Adenozin</span> <span class="hl hl-dose" data-abbr="mg = miligram">6 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> hızlı push, hemen <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span> ile yıka; 1-2 dakikada yanıt yoksa <span class="hl hl-dose" data-abbr="mg = miligram">12 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, gerekirse <span class="hl hl-dose" data-abbr="mg = miligram">12 mg</span> bir kez daha. Düzensiz geniş <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span>&#39;de <span class="hl hl-drug" data-drug="adenozin">adenozin</span> verme.</li>
+<li>İnatçı: <span class="hl hl-drug" data-drug="diltiazem">diltiazem</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,25 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-drug" data-drug="verapamil">verapamil</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-drug" data-drug="metoprolol">metoprolol</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; <span class="hl hl-term" data-term="wpw" data-abbr="WPW = Wolff-Parkinson-White sendromu (preeksitasyon)">WPW</span>&#39;de <span class="hl hl-term" data-term="av dugum blokoru" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık bağlantısı/ileti)">AV düğüm blokörü</span> verme, <span class="hl hl-term" data-term="kardiyoversiyon">kardiyoversiyona</span> geç.</li>
+<li>Acilde izlem: ritim, kalp hızı, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span> ve <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>; tedavi sonrası <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>. <span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="odem">ödem</span> veya tekrarlayan <span class="hl hl-term" data-term="tasikardi">taşikardide</span> <span class="hl hl-term" data-term="kardiyoversiyon">kardiyoversiyon</span>/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Sevk/taburcu: kararsız, tekrarlayan, <span class="hl hl-term" data-term="wpw" data-abbr="WPW = Wolff-Parkinson-White sendromu (preeksitasyon)">WPW</span> veya <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span> olan yatırılır; sinüs ritmi sağlanmış, 2-4 saat stabil hastanın devamı taburcu planında (başlık 10).</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong><span class="hl hl-term" data-term="modifiye valsalva">Modifiye Valsalva</span>:</strong> Yarı oturur pozisyonda, monitör ve <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol hazır; burun kapatılır, ağız kapalı, <span class="hl hl-dose" data-abbr="mL = mililitre">10 mL</span> enjektörün pistonu 15 sn boyunca üfletilir (~40 mmHg). Hemen yatırılıp bacaklar 45° kaldırılır ve 15 sn beklenir. Ritim/<span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> izlenir; karotis <span class="hl hl-term" data-term="ufurum">üfürümü</span> varsa karotis masajı yapılmaz.</li>
+<li><strong><span class="hl hl-drug" data-drug="adenozin">Adenozin</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> push:</strong> Antekübital büyük vene <span class="hl hl-dose" data-abbr="mg = miligram">6 mg</span> hızlı bolus (1-2 sn), hemen <span class="hl hl-dose" data-abbr="mL = mililitre">10 mL</span> <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span> ile yıka ve kolu yukarı kaldır. Yanıtsızsa 1-2 dk sonra <span class="hl hl-dose" data-abbr="mg = miligram">12 mg</span>, gerekirse <span class="hl hl-dose" data-abbr="mg = miligram">12 mg</span> bir kez daha. Sürekli <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> izle; geçici asistoli/<span class="hl hl-term" data-term="bradikardi">bradikardi</span>, yüzde kızarma ve göğüs sıkışması olabilir; astım ve <span class="hl hl-term" data-term="wpw" data-abbr="WPW = Wolff-Parkinson-White sendromu (preeksitasyon)">WPW</span>&#39;de dikkat.</li>
+<li><strong><span class="hl hl-term" data-term="kardiyoversiyon">Kardiyoversiyon</span>:</strong> Kararsız hastada sedasyonla bifazik 50-100 J senkronize <span class="hl hl-crit" data-term="sok">şok</span>.</li>
+<li><strong>Refrakter tedavi:</strong> <span class="hl hl-drug" data-drug="diltiazem">Diltiazem</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,25 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 2 dk&#39;da, <span class="hl hl-drug" data-drug="verapamil">verapamil</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-drug" data-drug="metoprolol">metoprolol</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ve ritim izle; <span class="hl hl-term" data-term="wpw" data-abbr="WPW = Wolff-Parkinson-White sendromu (preeksitasyon)">WPW</span>&#39;de <span class="hl hl-term" data-term="av nod blokoru" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık bağlantısı/ileti)">AV nod blokörü</span> verme.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, iskemi, akut <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span>, nadiren <span class="hl hl-crit" data-term="kardiyojenik sok">kardiyojenik şok</span>; tedavi komplikasyonları (<span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, bronkospazm).</li>
+<li>Prognoz: genellikle iyi; yapısal kalp hastalığı veya <span class="hl hl-term" data-term="wpw" data-abbr="WPW = Wolff-Parkinson-White sendromu (preeksitasyon)">WPW</span>&#39;de dikkat.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Yanıt: ritim, kalp hızı, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, semptomlar; tedavi sonrası <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>.</li>
+<li>Yatış: kararsız, tekrarlayan, <span class="hl hl-term" data-term="wpw" data-abbr="WPW = Wolff-Parkinson-White sendromu (preeksitasyon)">WPW</span>/<span class="hl hl-term" data-term="preeksitasyon" data-abbr="Preeksitasyon = Ventrikülün normal iletim yolu dışından erken uyarılması (delta dalgası)">preeksitasyon</span>, <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span>.</li>
+<li>Taburcu: stabil, ritim düzeldi, tetikleyici yok, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> normal ve kardiyoloji takibi varsa.</li>
+<li>Konsültasyon: kardiyoloji (ablasyon/elektrofizyoloji).</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acil: monitör, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ≤10 dk, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol. Kararsız (<span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, iskemi, <span class="hl hl-term" data-term="akciger odemi">akciğer ödemi</span>, <span class="hl hl-crit">bilinç değişikliği</span>) → sedasyonla <span class="hl hl-term" data-term="senkronize kardiyoversiyon">senkronize kardiyoversiyon</span> 50-100 J. Kararlı → <span class="hl hl-term" data-term="modifiye valsalva">modifiye Valsalva</span>; <span class="hl hl-term" data-term="ufurum">üfürümde</span> karotid masajı yapma.</li>
+<li><span class="hl hl-drug" data-drug="adenozin">Adenozin</span> <span class="hl hl-dose" data-abbr="mg = miligram">6 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> hızlı push + <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span> yıkama; 1-2 dk sonra <span class="hl hl-dose" data-abbr="mg = miligram">12 mg</span>, gerekirse <span class="hl hl-dose" data-abbr="mg = miligram">12 mg</span> tekrar. Refrakter: <span class="hl hl-drug" data-drug="diltiazem">diltiazem</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,25 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-drug" data-drug="metoprolol">metoprolol</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; <span class="hl hl-term" data-term="wpw" data-abbr="WPW = Wolff-Parkinson-White sendromu (preeksitasyon)">WPW</span>&#39;de <span class="hl hl-term" data-term="av nod blokoru" data-abbr="AV = Atriyoventriküler (kulakçık-karıncık bağlantısı/ileti)">AV nod blokörü</span> verme.</li>
+<li>Yatış: kalıcı/tekrarlayan <span class="hl hl-term" data-term="svt" data-abbr="SVT = Supraventriküler Taşikardi (hızlı dar QRS ritim)">SVT</span>, hemodinamik kararsızlık, iskemi veya <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span>, <span class="hl hl-term" data-term="wpw" data-abbr="WPW = Wolff-Parkinson-White sendromu (preeksitasyon)">WPW</span>/<span class="hl hl-term" data-term="preeksitasyon" data-abbr="Preeksitasyon = Ventrikülün normal iletim yolu dışından erken uyarılması (delta dalgası)">preeksitasyon</span>, <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span>, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tedavi gereksinimi veya ilaç yanıtsızlığı → servis/telemetri.</li>
+<li>Hedefler: sinüs ritmi <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> 60-100/dk, <span class="hl hl-term" data-term="skb" data-abbr="SKB = Sistolik Kan Basıncı (Systolic Blood Pressure)">SKB</span> &gt;90, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94, <span class="hl hl-term" data-term="bilinc">bilinç</span> açık; tedavi sonrası 12 derivasyon <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve 2-4 saat monitör izlemi.</li>
+<li>Kritik/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &gt;250/dk, <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SKB &lt;90</span>, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, iskemik <span class="hl hl-term" data-term="st" data-abbr="ST = ST Segment (QRS ile T dalgası arası)">ST</span> değişikliği, <span class="hl hl-term" data-term="senkop">senkop</span>/<span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span> → acil <span class="hl hl-term" data-term="kardiyoversiyon">kardiyoversiyon</span>; <span class="hl hl-crit" data-term="sok">şok</span>, dirençli <span class="hl hl-term" data-term="vt" data-abbr="VT = Ventriküler Taşikardi (hızlı geniş QRS ritim)">VT</span> dönüşümü veya <span class="hl hl-term" data-term="entubasyon">entübasyon</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/koroner <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: sinüs ritmi sağlanmış, 2-4 saat semptomsuz ve stabil (<span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;100/dk, <span class="hl hl-term" data-term="skb" data-abbr="SKB = Sistolik Kan Basıncı (Systolic Blood Pressure)">SKB</span> &gt;90), <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> normal, tetikleyici (kafein, alkol, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-term" data-term="anemi">anemi</span>, tiroid) düzeltilmiş, takip planı var.</li>
+<li>Reçete: <span class="hl hl-drug" data-drug="metoprolol">metoprolol</span> 50-100 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün veya <span class="hl hl-drug" data-drug="verapamil">verapamil</span>/<span class="hl hl-drug" data-drug="diltiazem">diltiazem</span>; tekrarlayan epizodlarda hekim onaylı &#39;pill-in-the-pocket&#39; planı; altta yatan <span class="hl hl-term" data-term="wpw" data-abbr="WPW = Wolff-Parkinson-White sendromu (preeksitasyon)">WPW</span>/refrakter <span class="hl hl-term" data-term="svt" data-abbr="SVT = Supraventriküler Taşikardi (hızlı dar QRS ritim)">SVT</span>&#39;de ablasyon değerlendirmesi.</li>
+<li>Kontrol: 1-2 haftada kardiyoloji/elektrofizyoloji; <span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, elektrolit; tekrarlayan aktif epizodda ablasyon planı.</li>
+<li>Uyarılar: &gt;30 dk süren <span class="hl hl-term" data-term="carpinti">çarpıntı</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="senkop">senkop</span> → acil; kafein, alkol, sigara kesme, yeterli hidrasyon.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-af.html"><small>← Önceki</small><span>Atriyal Fibrilasyon</span></a><a class="pg next" href="h-vt_vf.html"><small>Sonraki →</small><span>Ventriküler Taşikardi ve Ventriküler Fibrilasyon</span></a></nav>
+  <p class="back-cat"><a href="kat-kardiyovaskuler.html">← Kardiyovasküler Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

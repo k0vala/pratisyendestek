@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>HELLP Sendromu • Acil Hekimliği</title>
+<meta name="description" content="HELLP Sendromu: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#7e22ce">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-kadin_dogum.html">Kadın Doğum Acilleri</a><span>/</span><span>HELLP Sendromu</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-kadin_dogum.html" style="--cat:#7e22ce"><span>🤰</span>Kadın Doğum Acilleri</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>HELLP Sendromu</h1>
+      <p class="d-aka">Hemolysis, Elevated Liver enzymes, Low Platelets; hemolizli preeklampsi</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Gebede sağ üst kadran <span class="hl hl-term" data-term="agri">ağrısı</span> + <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span> + yüksek transaminaz + hemoliz = <span class="hl hl-term" data-term="hellp" data-abbr="HELLP = Hemolysis, Elevated Liver Enzymes, Low Platelets (Hemoliz, Yüksek Enzimler, Düşük Trombosit)">HELLP</span>; normotansif olabilir, karaciğer rüptürü ve <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> nedeniyle acil doğum gerekir.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Hemoliz, karaciğer enzimlerinde yükselme ve <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span> ile giden ciddi <span class="hl hl-term" data-term="preeklampsi">preeklampsi</span> komplikasyonu; doğum öncesi veya sonrası görülebilir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Sağ üst kadran/<span class="hl hl-term" data-term="epigastrik agri">epigastrik ağrı</span>, <span class="hl hl-term" data-term="bulanti">bulantı</span>-<span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="halsizlik">halsizlik</span>.</li>
+<li><span class="hl hl-term" data-term="sarilik">Sarılık</span>, <span class="hl hl-term" data-term="petesi">peteşi</span>/<span class="hl hl-term" data-term="ekimoz">ekimoz</span>, mukozal kanama, <span class="hl hl-term" data-term="hematuri">hematüri</span>; <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span>, solunum sıkıntısı.</li>
+<li>%10-20 hastada belirgin <span class="hl hl-term" data-term="hipertansiyon">hipertansiyon</span> olmayabilir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Gebelik haftası (sıklıkla &gt;20 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span>, 32-34 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span> veya postpartum), <span class="hl hl-term" data-term="preeklampsi">preeklampsi</span>, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>/<span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span>/<span class="hl hl-term" data-term="bulanti">bulantı</span>, kanama.</li>
+<li>Ayırıcı: <span class="hl hl-term" data-term="hepa" data-abbr="HEPA = High-Efficiency Particulate Air (Yüksek Etkili Partikül Hava Filtresi)">hepatit</span>, safra taşı/alkol, pankreatit, ilaç/travma, önceki <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> sıklıkla yüksek, bazen normal; <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>.</li>
+<li>Sağ üst kadran/karaciğer <span class="hl hl-term" data-term="hassasiyet">hassasiyeti</span>, <span class="hl hl-term" data-term="hepatomegali">hepatomegali</span>, <span class="hl hl-term" data-term="sarilik">sarılık</span>, <span class="hl hl-term" data-term="petesi">peteşi</span>/<span class="hl hl-term" data-term="ekimoz">ekimoz</span>, batında serbest sıvı; fetal <span class="hl hl-term" data-term="bradikardi">bradikardi</span>/distres.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Akut yağlı karaciğer: <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-term" data-term="koagulopati">koagülopati</span>, yüksek transaminaz.</li>
+<li><span class="hl hl-term" data-term="ttp" data-abbr="TTP = Thrombotic Thrombocytopenic Purpura (Trombotik Trombositopenik Purpura)">TTP</span>/<span class="hl hl-term" data-term="hus" data-abbr="HUS = Hemolytic Uremic Syndrome (Hemolitik Üremik Sendrom)">HUS</span>: ADAMTS13 düşük, nörolojik/renal tutulum.</li>
+<li>Viral <span class="hl hl-term" data-term="hepa" data-abbr="HEPA = High-Efficiency Particulate Air (Yüksek Etkili Partikül Hava Filtresi)">hepatit</span>: seroloji pozitif.</li>
+<li>Apandisit/kolesistit: <span class="hl hl-term" data-term="ates">ateş</span>, lokal <span class="hl hl-term" data-term="peritonit">peritonit</span>, <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> bulgusu.</li>
+<li><span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>: obstetrik kanama, <span class="hl hl-term" data-term="sepsis">sepsis</span>.</li>
+<li>Gebelik kolestazı: kaşıntı, safra asidi yüksek.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, periferik yayma (şistosit), <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span>, haptoglobin, <span class="hl hl-term" data-term="ast" data-abbr="AST = Aspartate Aminotransferase (aspartat aminotransferaz)">AST</span>/<span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">ALT</span>, bilirubin, kreatinin, koagülasyon, <span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>, <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span>, grup/çapraz; batın <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>, fetal <span class="hl hl-term" data-term="nst" data-abbr="NST = Nonstress Test (Stres Olmayan Test)">NST</span>/<span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>.<br>Beklenen: <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span>, <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span>/<span class="hl hl-term" data-term="transaminaz yuksekligi">transaminaz yüksekliği</span>, indirekt bilirubin yüksekliği, haptoglobin düşüklüğü, <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> bulguları.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span> ve periferik yayma:</strong> Trombosit &lt;100.000 tanı kriteridir; şistositler hemolizi gösterir. Trombosit &lt;50.000 doğum/cerrahi öncesi replasman gerektirir.</li>
+<li><strong><span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span>, haptoglobin, bilirubin:</strong> <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span> ≥600 <span class="hl hl-term" data-term="iu" data-abbr="IU = International Unit (Uluslararası Ünite)">IU</span>/L, indirekt bilirubin ≥1,2 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL ve haptoglobin &lt;25 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL hemoliz triadıdır; <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span> seyir takibinde kullanılır.</li>
+<li><strong><span class="hl hl-term" data-term="ast" data-abbr="AST = Aspartate Aminotransferase (aspartat aminotransferaz)">AST</span>/<span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">ALT</span>:</strong> <span class="hl hl-term" data-term="ast" data-abbr="AST = Aspartate Aminotransferase (aspartat aminotransferaz)">AST</span> ≥70 <span class="hl hl-term" data-term="iu" data-abbr="IU = International Unit (Uluslararası Ünite)">IU</span>/L (genellikle 2 kat üstü) tanı kriteridir; hızla yükselen değerler karaciğer rüptürü riskini gösterir.</li>
+<li><strong>Kreatinin, koagülasyon, <span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>, <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span>:</strong> <span class="hl hl-term" data-term="akut bobrek hasari">Akut böbrek hasarı</span> ve <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> taranır; <span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span> &lt;2 g/L veya <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span> yüksekliği <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> lehinedir.</li>
+<li><strong>Grup/çapraz, batın <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>, fetal <span class="hl hl-term" data-term="nst" data-abbr="NST = Nonstress Test (Stres Olmayan Test)">NST</span>/<span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>:</strong> Transfüzyon hazırlığı yapılır; <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> karaciğer <span class="hl hl-term" data-term="hematom">hematomu</span>/rüptürünü ve serbest sıvıyı arar, tanıyı dışlatmaz; <span class="hl hl-term" data-term="nst" data-abbr="NST = Nonstress Test (Stres Olmayan Test)">NST</span> fetal distresi gösterir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Tennessee: hemoliz (şistosit, <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span> ≥600 <span class="hl hl-term" data-term="iu" data-abbr="IU = International Unit (Uluslararası Ünite)">IU</span>/L, bilirubin ≥1,2 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, haptoglobin &lt;25 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL), <span class="hl hl-term" data-term="ast" data-abbr="AST = Aspartate Aminotransferase (aspartat aminotransferaz)">AST</span> ≥70 <span class="hl hl-term" data-term="iu" data-abbr="IU = International Unit (Uluslararası Ünite)">IU</span>/L, trombosit &lt;100.000. Mississippi: trombosit &lt;150.000 / &lt;100.000 / &lt;50.000. İnkomplet <span class="hl hl-term" data-term="hellp" data-abbr="HELLP = Hemolysis, Elevated Liver Enzymes, Low Platelets (Hemoliz, Yüksek Enzimler, Düşük Trombosit)">HELLP</span>: 3 kriterden 2&#39;si.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Ağırlık ayrımı:</strong> Tüm <span class="hl hl-term" data-term="hellp" data-abbr="HELLP = Hemolysis, Elevated Liver Enzymes, Low Platelets (Hemoliz, Yüksek Enzimler, Düşük Trombosit)">HELLP</span> ciddi <span class="hl hl-term" data-term="preeklampsi">preeklampsi</span> komplikasyonudur. Ağır tablo: trombosit &lt;50.000/µL, <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>, karaciğer <span class="hl hl-term" data-term="hematom">hematomu</span>/rüptürü, <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="akut bobrek hasari">akut böbrek hasarı</span>, <span class="hl hl-term" data-term="eklampsi">eklampsi</span>, <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span> veya fetal distres → acil doğum, obstetrik <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, kan ürünleri hazır. Trombosit 100-150.000, <span class="hl hl-term" data-term="ast" data-abbr="AST = Aspartate Aminotransferase (aspartat aminotransferaz)">AST</span>/<span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">ALT</span> hafif yüksek ve klinik stabil hasta inkomplet/erken evre olabilir; yine de yakın izlem ve doğum planı gerekir. Normotansif <span class="hl hl-term" data-term="hellp" data-abbr="HELLP = Hemolysis, Elevated Liver Enzymes, Low Platelets (Hemoliz, Yüksek Enzimler, Düşük Trombosit)">HELLP</span> %10-20&#39;de görülür, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> normal diye dışlanmaz.</li>
+<li><strong>Kriter / lab ayrıntısı:</strong> Tennessee: hemoliz (şistosit, <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span> ≥600 <span class="hl hl-term" data-term="iu" data-abbr="IU = International Unit (Uluslararası Ünite)">IU</span>/L, bilirubin ≥1,2 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, haptoglobin &lt;25 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL), <span class="hl hl-term" data-term="ast" data-abbr="AST = Aspartate Aminotransferase (aspartat aminotransferaz)">AST</span> ≥70 <span class="hl hl-term" data-term="iu" data-abbr="IU = International Unit (Uluslararası Ünite)">IU</span>/L, trombosit &lt;100.000/µL; üç kriterden ikisi inkomplet <span class="hl hl-term" data-term="hellp" data-abbr="HELLP = Hemolysis, Elevated Liver Enzymes, Low Platelets (Hemoliz, Yüksek Enzimler, Düşük Trombosit)">HELLP</span>&#39;dir. Mississippi trombosit sınıflaması: sınıf 1 ≤50.000, sınıf 2 50-100.000, sınıf 3 100-150.000. Periferik yayma, <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span>, haptoglobin, indirekt bilirubin, <span class="hl hl-term" data-term="ast" data-abbr="AST = Aspartate Aminotransferase (aspartat aminotransferaz)">AST</span>/<span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">ALT</span>, trombosit, kreatinin, koagülasyon/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>/<span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span>, batın <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> (<span class="hl hl-term" data-term="hematom">hematom</span>) ve fetal <span class="hl hl-term" data-term="nst" data-abbr="NST = Nonstress Test (Stres Olmayan Test)">NST</span>/<span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> iste.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Akut yağlı karaciğerde <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> ve belirgin <span class="hl hl-term" data-term="koagulopati">koagülopati</span> vardır; <span class="hl hl-term" data-term="ttp" data-abbr="TTP = Thrombotic Thrombocytopenic Purpura (Trombotik Trombositopenik Purpura)">TTP</span>/<span class="hl hl-term" data-term="hus" data-abbr="HUS = Hemolytic Uremic Syndrome (Hemolitik Üremik Sendrom)">HUS</span>&#39;<span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">ta</span> ADAMTS13 düşüktür ve nörolojik/renal tutulum öndedir; viral <span class="hl hl-term" data-term="hepa" data-abbr="HEPA = High-Efficiency Particulate Air (Yüksek Etkili Partikül Hava Filtresi)">hepatitte</span> seroloji pozitiftir; apandisit/kolesistitte <span class="hl hl-term" data-term="ates">ateş</span>, lokal <span class="hl hl-term" data-term="peritonit">peritonit</span> ve <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> bulgusu vardır; <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> başka obstetrik nedenlerle de gelişir; gebelik kolestazında kaşıntı ve safra asidi yüksektir. <span class="hl hl-term" data-term="suk" data-abbr="SUK = Sağ Üst Kadran (Right Upper Quadrant; RUQ)">SUK</span> <span class="hl hl-term" data-term="agri">ağrısını</span> &quot;mide <span class="hl hl-term" data-term="agri">ağrısı</span>&quot; sanmak karaciğer rüptürünü geciktirir.</li>
+<li><strong>Tedavi ayrıntıları:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, sonda, fetal takip, cerrahi hazır. <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> hedefi 140-150/90-100 (<span class="hl hl-drug" data-drug="labetalol">labetalol</span>, <span class="hl hl-drug" data-drug="hidralazin">hidralazin</span> veya <span class="hl hl-drug" data-drug="nifedipin">nifedipin</span>); <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> <span class="hl hl-dose" data-abbr="g = gram">4-6 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> + 1-2 g/saat. <span class="hl hl-term" data-term="ana" data-abbr="ANA = Antinuclear Antibody (Antinükleer Antikor)">Ana</span> tedavi doğumdur: ≥34 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span> veya maternal-fetal bozulmada hemen; &lt;34 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span>&#39;de <span class="hl hl-drug" data-drug="betametazon">betametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">12 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 24 saatte bir 2 doz + sevk, seçili vakada 24-48 saat stabilizasyon. Trombosit replasmanı &lt;20.000-30.000 veya doğum/cerrahi öncesi &lt;50.000 (hedef ≥50.000-70.000); eritrosit, <span class="hl hl-term" data-term="tdp" data-abbr="TDP = Taze Donmuş Plazma (Fresh Frozen Plasma)">TDP</span>, <span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>/<span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> yönetimi. Karaciğer rüptüründe acil cerrahi/embolizasyon.</li>
+<li><strong>İzlem:</strong> Saatlik idrar çıkışı, vital, nörolojik; trombosit, <span class="hl hl-term" data-term="ast" data-abbr="AST = Aspartate Aminotransferase (aspartat aminotransferaz)">AST</span>/<span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">ALT</span>, <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span>, kreatinin 6-12 saatte bir; <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span>, koagülasyon ve fetal takip. Doğum sonrası 24-48 saatte lab düzelmesi beklenir; trombositin düşmeye devam etmesi, artan transaminaz, <span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span> veya <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> <span class="hl hl-crit">rüptür</span>/<span class="hl hl-term" data-term="hematom">hematom</span> işaretidir. Trombosit &gt;100.000, transaminazlar gerilemiş ve <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> stabil olunca taburcu; postpartum 6 hafta <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> takibi.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ol>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, sonda, fetal takip; obstetrik <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye yatır, <span class="hl hl-dose" data-abbr="ünite = ilacın etki birimi (IU)">2 ünite</span> kan/<span class="hl hl-term" data-term="tdp" data-abbr="TDP = Taze Donmuş Plazma (Fresh Frozen Plasma)">TDP</span> hazırla, cerrahi ekibi hazır tut.</li>
+<li><span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ≥160/110: <span class="hl hl-drug" data-drug="labetalol">labetalol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (10 dakikada bir <span class="hl hl-dose" data-abbr="mg = miligram">40–80 mg</span>, max <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span>) veya <span class="hl hl-drug" data-drug="hidralazin">hidralazin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5–10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 20 dakikada bir veya <span class="hl hl-drug" data-drug="nifedipin">nifedipin</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>; hedef 140–150/90–100; <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> <span class="hl hl-dose" data-abbr="g = gram">4–6 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> + 1–2 g/saat.</li>
+<li>Doğum <span class="hl hl-term" data-term="ana" data-abbr="ANA = Antinuclear Antibody (Antinükleer Antikor)">ana</span> tedavidir: ≥34 hafta veya maternal-fetal bozulmada doğum (sıklıkla sezaryen); &lt;34 haftada <span class="hl hl-drug" data-drug="betametazon">betametazon</span> + sevk.</li>
+<li>Trombosit &lt;20.000–30.000 veya doğum/cerrahi öncesi &lt;50.000&#39;de replasman (hedef ≥50.000–70.000); eritrosit, <span class="hl hl-term" data-term="tdp" data-abbr="TDP = Taze Donmuş Plazma (Fresh Frozen Plasma)">TDP</span>, kriyoprecipitat; karaciğer rüptüründe acil cerrahi/embolizasyon.<br><strong>Acilde izlem:</strong> Saatlik idrar, vital ve nörolojik durum; trombosit, <span class="hl hl-term" data-term="ast" data-abbr="AST = Aspartate Aminotransferase (aspartat aminotransferaz)">AST</span>/<span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">ALT</span>, <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span>, kreatinin 6–12 saatte bir; trombosit &lt;50.000, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span> &gt;1,5, <span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span> &lt;2 g/L, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat &gt;2</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> veya ani <span class="hl hl-term" data-term="karin agrisi">karın ağrısında</span> <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/cerrahiye yükselt. Sevk/taburcu: tüm hastalar obstetrik <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye yatırılır; acilden taburcu yok.</li>
+</ol>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Stabilizasyon ve hazırlık:</strong> 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, sonda, fetal kalp/<span class="hl hl-term" data-term="nst" data-abbr="NST = Nonstress Test (Stres Olmayan Test)">NST</span> takibi; grup/çapraz, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, koagülasyon ve <span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span> gönderilir. Obstetrik yoğun bakım, cerrahi ve kan bankası bilgilendirilir; kan ürünleri hazırlanır.</li>
+<li><strong>Antihipertansif:</strong> <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ≥160/110 mmHg&#39;de <span class="hl hl-drug" data-drug="labetalol">labetalol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, 10 dakikada bir <span class="hl hl-dose" data-abbr="mg = miligram">40-80 mg</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span>) veya <span class="hl hl-drug" data-drug="hidralazin">hidralazin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5-10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 20 dakikada bir; hedef 140-150/90-100 mmHg. <span class="hl hl-drug" data-drug="nifedipin">Nifedipin</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> alternatif olabilir.</li>
+<li><strong><span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span>:</strong> <span class="hl hl-dose" data-abbr="g = gram">4-6 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 15-20 dakikada yüklenir, ardından 1-2 g/saat <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>; doğum sonrası ≥24 saat sürdürülür. Refleks, solunum ve idrar çıkışı izlenir; toksisitede %10 <span class="hl hl-drug" data-drug="kalsiyum glukonat">kalsiyum glukonat</span> <span class="hl hl-dose" data-abbr="mL = mililitre">10 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> verilir.</li>
+<li><strong>Doğum:</strong> ≥34 hafta veya maternal-fetal bozulmada doğum (sıklıkla sezaryen); &lt;34 hafta stabil hastada <span class="hl hl-drug" data-drug="betametazon">betametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">12 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 24 saatte bir 2 doz sonrası sevk. Doğum öncesi trombosit ve koagülasyon tekrarlanır.</li>
+<li><strong>Trombosit replasmanı:</strong> Trombosit &lt;20.000-30.000/µL veya doğum/cerrahi öncesi &lt;50.000/µL ise trombosit süspansiyonu verilir, hedef ≥50.000-70.000/µL. <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>&#39;te <span class="hl hl-term" data-term="tdp" data-abbr="TDP = Taze Donmuş Plazma (Fresh Frozen Plasma)">TDP</span>, eritrosit, kriyoprecipitat/<span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span> (hedef &gt;1,5-2 g/L) ve kalsiyum verilir.</li>
+<li><strong>Karaciğer rüptürü:</strong> Ani <span class="hl hl-crit" data-term="sok">şok</span> ve sağ üst kadran <span class="hl hl-term" data-term="agri">ağrısında</span> acil laparotomi ile packing, gerekirse anjiyografik embolizasyon; subkapsüler <span class="hl hl-term" data-term="hematom">hematom</span> izlenir.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>, karaciğer <span class="hl hl-term" data-term="hematom">hematom</span>/rüptürü, <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span>, <span class="hl hl-term" data-term="akut bobrek hasari">akut böbrek hasarı</span>, <span class="hl hl-term" data-term="eklampsi">eklampsi</span>, plasenta ablasyonu.</li>
+<li>Fetal gelişme geriliği, intrauterin ölüm, preterm doğum; maternal ölüm %1-4.<br>Prognoz: doğum sonrası 24-48 saatte lab düzelir; trombosit &lt;50.000, <span class="hl hl-crit">rüptür</span>, <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Saatlik idrar çıkışı, vital, nörolojik; trombosit, <span class="hl hl-term" data-term="ast" data-abbr="AST = Aspartate Aminotransferase (aspartat aminotransferaz)">AST</span>/<span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">ALT</span>, <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span>, kreatinin 6-12 saatte bir; fetal takip.</li>
+<li>Yatış: tüm hastalar obstetrik <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Taburcu: trombosit &gt;100.000, transaminazlar gerilemiş, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> stabil; 6 hafta takip.</li>
+<li>Konsültasyon: kadın doğum, hematoloji, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, cerrahi/gastroenteroloji, yenidoğan.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, sonda, fetal takip; obstetrik <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; <span class="hl hl-dose" data-abbr="ünite = ilacın etki birimi (IU)">2 ünite</span> kan/<span class="hl hl-term" data-term="tdp" data-abbr="TDP = Taze Donmuş Plazma (Fresh Frozen Plasma)">TDP</span> hazır, cerrahi hazır.</li>
+<li><span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ≥160/110: <span class="hl hl-drug" data-drug="labetalol">labetalol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (10 dk&#39;da bir <span class="hl hl-dose" data-abbr="mg = miligram">40-80 mg</span>, max <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span>) veya <span class="hl hl-drug" data-drug="hidralazin">hidralazin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5-10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 20 dk&#39;da bir veya <span class="hl hl-drug" data-drug="nifedipin">nifedipin</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>; hedef 140-150/90-100; <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> <span class="hl hl-dose" data-abbr="g = gram">4-6 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> + 1-2 g/saat.</li>
+<li>Doğum: ≥34 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span> veya maternal-fetal bozulmada acil doğum (sıklıkla sezaryen); &lt;34 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span>&#39;de <span class="hl hl-drug" data-drug="betametazon">betametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">12 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 24 saatte bir 2 doz + sevk.</li>
+<li>Trombosit replasmanı: &lt;20.000-30.000 veya doğum/cerrahi öncesi &lt;50.000 (hedef ≥50.000-70.000); <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>&#39;te <span class="hl hl-term" data-term="tdp" data-abbr="TDP = Taze Donmuş Plazma (Fresh Frozen Plasma)">TDP</span>, eritrosit, kriyoprecipitat; karaciğer rüptürü → acil cerrahi/embolizasyon.</li>
+<li>Yatış: tüm hastalar obstetrik <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Hedefler: trombosit &gt;100.000, <span class="hl hl-term" data-term="ast" data-abbr="AST = Aspartate Aminotransferase (aspartat aminotransferaz)">AST</span>/<span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">ALT</span> gerileme, <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span> düşüşü, idrar ≥30 mL/saat, <span class="hl hl-term" data-term="oab" data-abbr="OAB = Ortalama Arter Basıncı (Mean Arterial Pressure; MAP)">OAB</span> ≥65, fetal iyilik.</li>
+<li>Kritik: trombosit &lt;50.000, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span> &gt;1,5, <span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span> &lt;2 g/L, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat &gt;2</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, ani <span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/cerrahi.</li>
+<li>Konsültasyon: kadın doğum, hematoloji, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, cerrahi/gastroenteroloji, yenidoğan.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburculuk: trombosit &gt;100.000, transaminazlar gerilemiş (&lt;2×), <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span> normal, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> stabil &lt;140/90, kanama/drenaj yok, oral alım iyi.</li>
+<li>Reçete: antihipertansif (<span class="hl hl-drug" data-drug="nifedipin">nifedipin</span> veya <span class="hl hl-drug" data-drug="labetalol">labetalol</span>) hedef &lt;140/90; gerekirse demir; analjezi (<span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> 6 saatte bir, max 4 g/gün).</li>
+<li>Kontrol: taburculuktan 1-2 hafta sonra <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="ast" data-abbr="AST = Aspartate Aminotransferase (aspartat aminotransferaz)">AST</span>/<span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">ALT</span>, <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span>, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>; postpartum 6. haftada tam takip.</li>
+<li>Uyarılar: karın/sağ üst kadran <span class="hl hl-term" data-term="agri">ağrısı</span>, kanama, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="gorme">görme</span> bozukluğu, <span class="hl hl-term" data-term="ates">ateş</span> → acil.</li>
+<li>Sonraki gebelikte rekürrens riski (%20); erken takip ve kardiyovasküler risk değerlendirmesi.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-eklampsi.html"><small>← Önceki</small><span>Eklampsi</span></a><a class="pg next" href="h-plasenta_previa.html"><small>Sonraki →</small><span>Plasenta Previa</span></a></nav>
+  <p class="back-cat"><a href="kat-kadin_dogum.html">← Kadın Doğum Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

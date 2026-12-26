@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Akut Epididimit • Acil Hekimliği</title>
+<meta name="description" content="Akut Epididimit: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#0e7490">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-renal.html">Renal ve Ürolojik Aciller</a><span>/</span><span>Akut Epididimit</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-renal.html" style="--cat:#0e7490"><span>💧</span>Renal ve Ürolojik Aciller</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Akut Epididimit</h1>
+      <p class="d-aka">Orşioepididimit; epididim iltihabı</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-crit">Ani başlangıçlı</span> şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>, yüksekte testis ve <span class="hl hl-term" data-term="kremasterik refleks">kremasterik refleks</span> kaybı torsiyonu düşündürür; Doppler beklemeden üroloji. Diyabette <span class="hl hl-term" data-term="krepitasyon">krepitasyon</span>/<span class="hl hl-term" data-term="nekroz">nekroz</span> <span class="hl hl-term" data-term="four" data-abbr="FOUR = Full Outline of UnResponsiveness (Tam Bilinçsizlik Değerlendirmesi; dört alt skor)">Fournier</span>&#39;dir.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Epididimin akut bakteriyel inflamasyonu; çoğunlukla idrar yolu enfeksiyonu veya cinsel yolla bulaşan etkenlere bağlı (E. coli, Chlamydia, Neisseria).</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Skrotal <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="sislik">şişlik</span>, <span class="hl hl-term" data-term="kizariklik">kızarıklık</span>; <span class="hl hl-term" data-term="agri">ağrı</span> günler içinde artar.</li>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="dizuri">dizüri</span>, sıkışma, üretral <span class="hl hl-term" data-term="akinti">akıntı</span>.</li>
+<li><span class="hl hl-term" data-term="prehn">Prehn</span> pozitif; <span class="hl hl-term" data-term="kremasterik refleks">kremasterik refleks</span> korunur; genellikle tek taraflı.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>&lt;35 yaş cinsel aktif → Chlamydia/Gonokok; ≥35 yaş, anal ilişki, kateter/<span class="hl hl-term" data-term="bph" data-abbr="BPH = Benign Prostatic Hyperplasia (İyi Huylu Prostat Büyümesi)">BPH</span> → enterik koliformlar.</li>
+<li>Üretral <span class="hl hl-term" data-term="akinti">akıntı</span>, <span class="hl hl-term" data-term="dizuri">dizüri</span>, önceki İYE, ürolojik girişim; partner durumu.</li>
+<li>Diyabet/immünsüpresyon, kateter, travma; <span class="hl hl-term" data-term="kabakulak">kabakulak</span>/orkit.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>; <span class="hl hl-term" data-term="skrotal eritem">skrotal eritem</span>, <span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> artışı.</li>
+<li>Epididimde <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>/<span class="hl hl-term" data-term="sislik">şişlik</span>; <span class="hl hl-term" data-term="prehn">Prehn</span> pozitif; <span class="hl hl-term" data-term="kremasterik refleks">kremasterik refleks</span> korunmuş.</li>
+<li><span class="hl hl-term" data-term="cva hassasiyeti" data-abbr="CVA = Kostovertebral açı hassasiyeti (böbrek) / serebrovasküler olay">CVA hassasiyeti</span> (İYE); üretral <span class="hl hl-term" data-term="akinti">akıntı</span>; <span class="hl hl-term" data-term="krepitasyon">krepitasyon</span> yok.</li>
+<li>Kırmızı bayrak: ani <span class="hl hl-term" data-term="agri">ağrı</span>, yüksek yerleşim, refleks kaybı (torsiyon); <span class="hl hl-term" data-term="nekroz">nekroz</span>/gaz (<span class="hl hl-term" data-term="four" data-abbr="FOUR = Full Outline of UnResponsiveness (Tam Bilinçsizlik Değerlendirmesi; dört alt skor)">Fournier</span>).</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Testis torsiyonu: ani <span class="hl hl-term" data-term="agri">ağrı</span>, yüksekte testis, refleks kaybı, <span class="hl hl-term" data-term="prehn">Prehn</span> negatif; Doppler&#39;da akım yok/azalmış.</li>
+<li>İzole orşit: <span class="hl hl-term" data-term="kabakulak">kabakulak</span> öyküsü, testis <span class="hl hl-term" data-term="agri">ağrılı</span>/şiş.</li>
+<li>Hidrosel/spermatosel/varikosel: <span class="hl hl-term" data-term="agri">ağrısız</span>/hafif; <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>.</li>
+<li>Testis tümörü: <span class="hl hl-term" data-term="agri">ağrısız</span>, sert <span class="hl hl-term" data-term="kitle">kitle</span>; <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>.</li>
+<li><span class="hl hl-term" data-term="four" data-abbr="FOUR = Full Outline of UnResponsiveness (Tam Bilinçsizlik Değerlendirmesi; dört alt skor)">Fournier</span>: <span class="hl hl-term" data-term="cilt">cilt</span> <span class="hl hl-term" data-term="nekroz">nekrozu</span>, <span class="hl hl-term" data-term="krepitasyon">krepitasyon</span>, toksisite.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: idrar tetkiki/kültürü; Chlamydia/Gonokok <span class="hl hl-term" data-term="naat" data-abbr="NAAT = Nucleic Acid Amplification Test (Nükleik Asit Amplifikasyon Testi)">NAAT</span>; <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, glukoz.</li>
+<li>Doppler <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>: epididimde kan akımı artışı; normal akım torsiyonu dışlamaz.</li>
+<li>Beklenen: piyüri/bakteriüri, <span class="hl hl-term" data-term="lokositoz">lökositoz</span>; <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>&#39;de epididimde <span class="hl hl-term" data-term="odem">ödem</span>/hiperemi.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>İdrar tetkiki ve kültürü:</strong> Piyüri/bakteriüri enterik üropatojen kaynaklı epididimiti destekler; kültür etken ve direnci belirler.</li>
+<li><strong>Chlamydia/Gonokok <span class="hl hl-term" data-term="naat" data-abbr="NAAT = Nucleic Acid Amplification Test (Nükleik Asit Amplifikasyon Testi)">NAAT</span>:</strong> &lt;35 yaş cinsel aktif hastada cinsel yolla bulaşan etkeni belirler, partner tedavisi ve <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span>/<span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> seçimini yönetir; negatiflik bu etkenleri dışlar.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> ve glukoz:</strong> <span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="lokositoz">lökositoz</span> ve <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> yüksekliği ilerleyen enfeksiyon veya <span class="hl hl-term" data-term="apse">apseyi</span> düşündürür; <span class="hl hl-term" data-term="hiperglisemi" data-abbr="Glukoz = kan şekeri; hiperglisemi = yüksek kan şekeri">hiperglisemi</span> diyabeti ve <span class="hl hl-term" data-term="four" data-abbr="FOUR = Full Outline of UnResponsiveness (Tam Bilinçsizlik Değerlendirmesi; dört alt skor)">Fournier</span>/<span class="hl hl-term" data-term="nekroz">nekroz</span> riskini işaret eder.</li>
+<li><strong>Skrotal Doppler <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>:</strong> Epididimde <span class="hl hl-term" data-term="odem">ödem</span>/hiperemi tanıyı destekler; normal akımın görülmesi torsiyonu dışlamaz, akım yokluğu veya azalması torsiyonu düşündürür ve acil üroloji gerektirir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik: skrotal <span class="hl hl-term" data-term="agri">ağrı</span> + epididim <span class="hl hl-term" data-term="hassasiyet">hassasiyeti</span> + <span class="hl hl-term" data-term="ates">ateş</span>/idrar bulgusu; <span class="hl hl-term" data-term="prehn">Prehn</span> pozitifliği destekler. Etken <span class="hl hl-term" data-term="naat" data-abbr="NAAT = Nucleic Acid Amplification Test (Nükleik Asit Amplifikasyon Testi)">NAAT</span>/kültür ile; torsiyon klinik/Doppler ile dışlanır.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> <span class="hl hl-crit">Ani başlangıçlı</span> şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>, yüksekte testis, <span class="hl hl-term" data-term="kremasterik refleks">kremasterik refleks</span> kaybı ve <span class="hl hl-term" data-term="prehn">Prehn</span> negatifliği testis torsiyonunu düşündürür; Doppler beklemeden acil üroloji/cerrahi gerekir. Diyabet/immünsüpresede <span class="hl hl-term" data-term="krepitasyon">krepitasyon</span>, <span class="hl hl-term" data-term="cilt">cilt</span> <span class="hl hl-term" data-term="nekroz">nekrozu</span> ve <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span> <span class="hl hl-term" data-term="four" data-abbr="FOUR = Full Outline of UnResponsiveness (Tam Bilinçsizlik Değerlendirmesi; dört alt skor)">Fournier</span> lehinedir, acil <span class="hl hl-term" data-term="debridman">debridman</span> ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> şarttır. <span class="hl hl-term" data-term="ates">Ateş</span> + <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>/<span class="hl hl-crit" data-term="laktat yuksekligi">laktat yüksekliği</span> <span class="hl hl-term" data-term="sepsis">sepsis</span>; <span class="hl hl-term" data-term="fluktuasyon">fluktuasyon</span>/<span class="hl hl-term" data-term="ates">ateşin</span> sürmesi <span class="hl hl-term" data-term="apse">apse</span> demektir. <span class="hl hl-term" data-term="ates">Ateşsiz</span> veya hafif <span class="hl hl-term" data-term="ates">ateşli</span>, sistemik bulgusu olmayan, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alabilen ve torsiyon dışlanmış hasta kararlıdır.</li>
+<li><strong>Kriter / laboratuvar ayrıntısı:</strong> Skrotal <span class="hl hl-term" data-term="agri">ağrı</span> + <span class="hl hl-term" data-term="sislik">şişlik</span> + epididim <span class="hl hl-term" data-term="hassasiyet">hassasiyeti</span> + <span class="hl hl-term" data-term="ates">ateş</span>/idrar bulgusu tanıyı destekler; <span class="hl hl-term" data-term="prehn">Prehn</span> pozitifliği ve korunmuş <span class="hl hl-term" data-term="kremasterik refleks">kremasterik refleks</span> torsiyona karşı kanıt değildir. Doppler <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> epididimde artmış kan akımı ve <span class="hl hl-term" data-term="odem">ödemi</span> gösterir; normal Doppler torsiyonu dışlamaz, klinik şüphe varsa cerrahi keşif gerekir. &lt;35 yaş cinsel aktif hastada Chlamydia/Gonokok <span class="hl hl-term" data-term="naat" data-abbr="NAAT = Nucleic Acid Amplification Test (Nükleik Asit Amplifikasyon Testi)">NAAT</span>; ≥35 yaş, kateter/<span class="hl hl-term" data-term="bph" data-abbr="BPH = Benign Prostatic Hyperplasia (İyi Huylu Prostat Büyümesi)">BPH</span> veya enterik öyküde idrar kültürü al. <span class="hl hl-term" data-term="ates">Ateş</span>/piyüri varsa idrar tetkiki yap.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Torsiyonda <span class="hl hl-term" data-term="agri">ağrı</span> anidir, testis yüksektir, refleks kaybolmuştur; epididimitte <span class="hl hl-term" data-term="agri">ağrı</span> günler içinde artar. İzole orşitte <span class="hl hl-term" data-term="kabakulak">kabakulak</span> öyküsü ve testis <span class="hl hl-term" data-term="hassasiyet">hassasiyeti</span> ön plandadır. Hidrosel/spermatosel/varikosel genellikle <span class="hl hl-term" data-term="agri">ağrısızdır</span>. Testis tümörü <span class="hl hl-term" data-term="agri">ağrısız</span> sert <span class="hl hl-term" data-term="kitle">kitleyle</span> gelir. <span class="hl hl-term" data-term="four" data-abbr="FOUR = Full Outline of UnResponsiveness (Tam Bilinçsizlik Değerlendirmesi; dört alt skor)">Fournier</span>&#39;de <span class="hl hl-term" data-term="cilt">cilt</span> <span class="hl hl-term" data-term="nekroz">nekrozu</span>, <span class="hl hl-term" data-term="krepitasyon">krepitasyon</span> ve sistemik toksisite vardır; <span class="hl hl-term" data-term="apse">apse</span> <span class="hl hl-term" data-term="fluktuasyon">fluktuasyon</span> ve dirençli <span class="hl hl-term" data-term="ates">ateşle</span> kendini gösterir.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Analjezi (<span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>/<span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>), skrotal elevasyon, buz ve istirahat. &lt;35 yaş cinsel aktif: <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> tek doz + <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> 10-14 gün; partner tedavisi yapılır. ≥35 yaş, kateter/<span class="hl hl-term" data-term="bph" data-abbr="BPH = Benign Prostatic Hyperplasia (İyi Huylu Prostat Büyümesi)">BPH</span> veya enterik kaynak: <span class="hl hl-drug" data-drug="levofloksasin">levofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">1×1</span> 10 gün veya <span class="hl hl-drug" data-drug="siprofloksasin">siprofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">2×1</span> 10 gün. <span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>, retansiyon, <span class="hl hl-term" data-term="apse">apse</span> veya immünsüpresyonda yatır, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> ve üroloji drenajı; nekrotik değişimde <span class="hl hl-term" data-term="four" data-abbr="FOUR = Full Outline of UnResponsiveness (Tam Bilinçsizlik Değerlendirmesi; dört alt skor)">Fournier</span>&#39;yi dışla.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="agri">Ağrı</span>, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="skrotal sislik">skrotal şişlik</span> ve genel durum 48-72 saatte değerlendirilir. Yanıt <span class="hl hl-term" data-term="agri">ağrı</span> ve <span class="hl hl-term" data-term="ates">ateşin</span> gerilemesidir; yanıt yoksa Doppler <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> ile <span class="hl hl-term" data-term="apse">apse</span> ara, drenaj planla. <span class="hl hl-term" data-term="sislik">Şişlik</span>/<span class="hl hl-term" data-term="eritem">eritem</span> yayılımı, <span class="hl hl-term" data-term="krepitasyon">krepitasyon</span>, <span class="hl hl-term" data-term="nekroz">nekroz</span> veya septik bulgular kötüleşmedir. <span class="hl hl-term" data-term="sepsis">Sepsis</span>, <span class="hl hl-term" data-term="apse">apse</span>, retansiyon, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama veya immünsüprese/diyabetik ağır enfeksiyonda yatır; diğerlerini <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tedavi ve 48-72 saatte kontrolle taburcu et.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; ani şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>, yüksekte testis veya <span class="hl hl-term" data-term="kremasterik refleks">kremasterik refleks</span> kaybında torsiyonu Doppler beklemeden üroloji ile dışla.</li>
+<li>İstirahat, skrotal elevasyon, 15–20 dk soğuk uygulama, <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> veya <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> ile analjezi.</li>
+<li>&lt;35 yaş/cinsel aktif: <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> tek doz (<span class="hl hl-dose" data-abbr="g = gram">1 g</span>&#39;ı <span class="hl hl-dose" data-abbr="mL = mililitre">2 mL</span> <span class="hl hl-drug" data-drug="lidokain">lidokain</span> veya <span class="hl hl-dose" data-abbr="mL = mililitre">2,5 mL</span> <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span> ile çöz, gluteal Z tekniği) + <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> ilk doz; partner tedavisi ve idame başlık 10.</li>
+<li>≥35 yaş, <span class="hl hl-term" data-term="bph" data-abbr="BPH = Benign Prostatic Hyperplasia (İyi Huylu Prostat Büyümesi)">BPH</span>/kateter veya enterik kaynak: <span class="hl hl-drug" data-drug="levofloksasin">levofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">1×1</span> veya <span class="hl hl-drug" data-drug="siprofloksasin">siprofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> ilk doz; idame başlık 10.</li>
+<li><span class="hl hl-term" data-term="four" data-abbr="FOUR = Full Outline of UnResponsiveness (Tam Bilinçsizlik Değerlendirmesi; dört alt skor)">Fournier</span> şüphesinde (<span class="hl hl-term" data-term="krepitasyon">krepitasyon</span>/<span class="hl hl-term" data-term="nekroz">nekroz</span>) acil cerrahi; <span class="hl hl-term" data-term="apse">apse</span> veya <span class="hl hl-term" data-term="idrar retansiyonu">idrar retansiyonunda</span> üroloji drenajı.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="agri">ağrı</span>, skrotal bulgu ve <span class="hl hl-term" data-term="sepsis">sepsis</span> varlığında vital/laktat. <span class="hl hl-term" data-term="ates">Ateş</span> + <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat ≥2</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-term" data-term="apse">apse</span>, retansiyon, diyabet/immünsüpresede ağır enfeksiyon veya <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamamada yatış ve <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>; <span class="hl hl-term" data-term="four" data-abbr="FOUR = Full Outline of UnResponsiveness (Tam Bilinçsizlik Değerlendirmesi; dört alt skor)">Fournierde</span> <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/acil cerrahi. Sevk/taburcu: <span class="hl hl-term" data-term="ates">ateşsiz</span>, <span class="hl hl-term" data-term="agri">ağrısı</span> kontrol, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alan, <span class="hl hl-term" data-term="apse">apse</span>/retansiyonu olmayan hastaya reçete ve 48–72 saatte kontrol; ani <span class="hl hl-term" data-term="agri">ağrı</span> veya <span class="hl hl-term" data-term="ates">ateş</span> sürerse sevk.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Genel:</strong> İstirahat, skrotal elevasyon (havlu/askı), 15-20 dk soğuk uygulama, <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> veya <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> ile analjezi; oral alımı koru.</li>
+<li><strong>&lt;35 yaş / cinsel aktif:</strong> <span class="hl hl-drug" data-drug="seftriakson">Seftriakson</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> tek doz (<span class="hl hl-dose" data-abbr="g = gram">1 g</span>&#39;ı <span class="hl hl-dose" data-abbr="mL = mililitre">2 mL</span> <span class="hl hl-drug" data-drug="lidokain">lidokain</span> veya <span class="hl hl-dose" data-abbr="mL = mililitre">2,5 mL</span> <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span> ile çöz, glutal kas derinine, Z tekniğiyle) + <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> 10-14 gün; doksisiklini bol su ve dik oturarak almasını, uzanırken almamasını söyle. Partner tedavisi ve iyileşene kadar cinsel perhiz.</li>
+<li><strong>≥35 yaş/<span class="hl hl-term" data-term="bph" data-abbr="BPH = Benign Prostatic Hyperplasia (İyi Huylu Prostat Büyümesi)">BPH</span>/kateter:</strong> <span class="hl hl-drug" data-drug="levofloksasin">Levofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">1×1</span> 10 gün veya <span class="hl hl-drug" data-drug="siprofloksasin">siprofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">2×1</span> 10 gün; tendon rüptürü, <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span> ve <span class="hl hl-drug" data-drug="teofilin">teofilin</span> etkileşimini sor.</li>
+<li><strong>Drenaj:</strong> Fluktuan <span class="hl hl-term" data-term="apse">apse</span>/<span class="hl hl-term" data-term="selulit">selülitte</span> Doppler/<span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> ile değerlendir, üroloji drenajı; <span class="hl hl-term" data-term="ates">ateş</span> + retansiyonda yatış, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>.</li>
+<li><strong><span class="hl hl-term" data-term="four" data-abbr="FOUR = Full Outline of UnResponsiveness (Tam Bilinçsizlik Değerlendirmesi; dört alt skor)">Fournier</span> uyarısı:</strong> <span class="hl hl-term" data-term="krepitasyon">Krepitasyon</span>/<span class="hl hl-term" data-term="nekroz">nekrozda</span> acil cerrahi çağır.</li>
+<li><strong>İzlem:</strong> 48-72 saatte <span class="hl hl-term" data-term="agri">ağrı</span>/<span class="hl hl-term" data-term="ates">ateş</span> yanıtı; yoksa <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> ile <span class="hl hl-term" data-term="apse">apse</span> ara.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Epididim <span class="hl hl-term" data-term="apse">apsesi</span>, orşit, kronik skrotal <span class="hl hl-term" data-term="agri">ağrı</span>, infertilite; <span class="hl hl-term" data-term="four" data-abbr="FOUR = Full Outline of UnResponsiveness (Tam Bilinçsizlik Değerlendirmesi; dört alt skor)">Fournier</span> (diyabet/immünsüprese), <span class="hl hl-term" data-term="sepsis">sepsis</span>.</li>
+<li>Prognoz: uygun antibiyotikle iyi; gecikme <span class="hl hl-term" data-term="apse">apse</span> ve infertilite riskini artırır.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>48-72 saatte <span class="hl hl-term" data-term="agri">ağrı</span>/<span class="hl hl-term" data-term="ates">ateş</span> yanıtı; yanıt yoksa <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> ile <span class="hl hl-term" data-term="apse">apse</span> ara.</li>
+<li>Partner değerlendirmesi/tedavisi.</li>
+<li>Yatış: <span class="hl hl-term" data-term="sepsis">sepsis</span>, <span class="hl hl-term" data-term="apse">apse</span>, retansiyon, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama, immünsüprese/diyabetik ağır enfeksiyon.</li>
+<li>Taburcu: <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tedavi, analjezi, 48-72 saat kontrol; kırmızı bayrak eğitimi.</li>
+<li>Konsültasyon: üroloji (<span class="hl hl-term" data-term="apse">apse</span>, torsiyon), enfeksiyon (dirençli/<span class="hl hl-term" data-term="sti" data-abbr="STI = Sexually Transmitted Infection (Cinsel Yolla Bulaşan Enfeksiyon)">STİ</span>), partner bildirimi.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: analjezi, skrotal elevasyon, buz; torsiyon şüphesini (ani ağır <span class="hl hl-term" data-term="agri">ağrı</span>, yüksekte testis, <span class="hl hl-term" data-term="kremasterik refleks">kremasterik refleks</span> kaybı) Doppler beklemeden üroloji ile dışla.</li>
+<li>Yatış: <span class="hl hl-term" data-term="ates">ateş</span> + <span class="hl hl-term" data-term="sepsis">sepsis</span> (<span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat ≥2</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>), skrotal <span class="hl hl-term" data-term="apse">apse</span>, <span class="hl hl-term" data-term="idrar retansiyonu">idrar retansiyonu</span>, diyabet/immünsüpresede ciddi enfeksiyon, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama; <span class="hl hl-term" data-term="four" data-abbr="FOUR = Full Outline of UnResponsiveness (Tam Bilinçsizlik Değerlendirmesi; dört alt skor)">Fournier</span> şüphesi (<span class="hl hl-term" data-term="krepitasyon">krepitasyon</span>/<span class="hl hl-term" data-term="nekroz">nekroz</span>) → acil cerrahi.</li>
+<li>Serviste: <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> 1–2 g/gün ± <span class="hl hl-drug" data-drug="vankomisin">vankomisin</span>; <span class="hl hl-term" data-term="apse">apse</span>/<span class="hl hl-term" data-term="nekroz">nekrozda</span> geniş spektrum ve üroloji drenajı.</li>
+<li>İzlem/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="agri">ağrı</span> ve skrotal bulgu 24–48 saatte; <span class="hl hl-crit" data-term="septik sok">septik şok</span>, <span class="hl hl-term" data-term="four" data-abbr="FOUR = Full Outline of UnResponsiveness (Tam Bilinçsizlik Değerlendirmesi; dört alt skor)">Fournier</span> toksisitesi veya <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: <span class="hl hl-term" data-term="ates">ateşsiz</span>, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alabilen, <span class="hl hl-term" data-term="agri">ağrısı</span> kontrol altında, retansiyon/<span class="hl hl-term" data-term="apse">apse</span> yok.</li>
+<li>Reçete: &lt;35 yaş cinsel aktif: <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> tek doz + <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> 10–14 gün (partner tedavisi); ≥35 yaş/enterik: <span class="hl hl-drug" data-drug="levofloksasin">levofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">1×1</span> 10 gün veya <span class="hl hl-drug" data-drug="siprofloksasin">siprofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">2×1</span> 10 gün.</li>
+<li>Kontrol: 48–72 saatte <span class="hl hl-term" data-term="agri">ağrı</span>/<span class="hl hl-term" data-term="ates">ateş</span> yanıtı; yanıt yoksa Doppler/<span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> ile <span class="hl hl-term" data-term="apse">apse</span> ara, partner değerlendirmesi.</li>
+<li>Uyarılar: ani şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="ates">ateş</span> sürmesi, <span class="hl hl-term" data-term="cilt">cilt</span> değişikliği/<span class="hl hl-term" data-term="nekroz">nekroz</span> → acil başvuru.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-hematuri.html"><small>← Önceki</small><span>Hematüri</span></a><a class="pg next" href="h-prostatit.html"><small>Sonraki →</small><span>Akut Prostatit</span></a></nav>
+  <p class="back-cat"><a href="kat-renal.html">← Renal ve Ürolojik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

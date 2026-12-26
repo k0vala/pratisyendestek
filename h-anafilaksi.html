@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Anafilaksi • Acil Hekimliği</title>
+<meta name="description" content="Anafilaksi: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#b42318">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-kritik.html">Kritik ve Genel Aciller</a><span>/</span><span>Anafilaksi</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-kritik.html" style="--cat:#b42318"><span>🚨</span>Kritik ve Genel Aciller</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Anafilaksi</h1>
+      <p class="d-aka">Anafilaktik şok; sistemik hipersensitivite reaksiyonu</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span> veya <span class="hl hl-crit" data-term="stridor">stridor</span>/bronkospazm: <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,5 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> hemen uygula; <span class="hl hl-drug" data-drug="antihistaminik">antihistaminik</span> ya da steroidle zaman kaybetme.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Dakikalar-saatler içinde gelişen, hayatı tehdit eden sistemik hipersensitivite reaksiyonu; damar geçirgenliği artışı, vazodilatasyon ve bronkospazm ile seyreder.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="urtiker">Ürtiker</span>/<span class="hl hl-term" data-term="anjiyoodem">anjiyoödem</span>, kaşıntı; <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-crit" data-term="stridor">stridor</span>, <span class="hl hl-term" data-term="hisilti">hışıltı</span>; <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span>.</li>
+<li><span class="hl hl-term" data-term="cilt">Cilt</span> bulgusu olmayabilir; özellikle çocuk ve <span class="hl hl-crit" data-term="hipotansif">hipotansif</span> hastada yokluğu tanıyı dışlamaz.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Allerjen (besin, ilaç, arı, lateks) teması ve belirtilerin başlama süresi.</li>
+<li>Astım/<span class="hl hl-term" data-term="koah" data-abbr="KOAH = Chronic Obstructive Pulmonary Disease (Kronik Obstrüktif Akciğer Hastalığı)">KOAH</span>, <span class="hl hl-drug" data-drug="beta blokor">beta blokör</span>, önceki <span class="hl hl-crit" data-term="anafilaksi">anafilaksi</span> ve mastositoz öyküsü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Hava yolu: <span class="hl hl-crit" data-term="stridor">stridor</span>, dil/dudak şişliği; solunum: <span class="hl hl-term" data-term="hisilti">hışıltı</span>, <span class="hl hl-term" data-term="sessiz gogus">sessiz göğüs</span>, <span class="hl hl-crit" data-term="siyanoz">siyanoz</span>.</li>
+<li>Dolaşım: <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="kapiller dolum">kapiller dolumda</span> gecikme; <span class="hl hl-term" data-term="cilt">cilt</span>: yaygın <span class="hl hl-term" data-term="urtiker">ürtiker</span>, <span class="hl hl-term" data-term="anjiyoodem">anjiyoödem</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Vazovagal <span class="hl hl-term" data-term="senkop">senkop</span>: <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, <span class="hl hl-term" data-term="terleme">terleme</span>; <span class="hl hl-term" data-term="urtiker">ürtiker</span> ve bronkospazm yok.</li>
+<li>Akut astım: <span class="hl hl-term" data-term="hisilti">hışıltı</span> ön planda; <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> ve <span class="hl hl-term" data-term="urtiker">ürtiker</span> yok.</li>
+<li><span class="hl hl-term" data-term="anjiyoodem">Anjiyoödem</span>: <span class="hl hl-term" data-term="urtiker">ürtiker</span> yok, <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> yanıtı sınırlı olabilir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: <span class="hl hl-term" data-term="triptaz">Triptaz</span> (1-4. saat), kan gazı, laktat, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>.<br>Beklenen: <span class="hl hl-term" data-term="triptaz">Triptaz</span> yüksekliği tanıyı destekler; <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat yüksekliği</span> veya aritmi kötü gidişi gösterir.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="triptaz">Triptaz</span> (1–4. saat):</strong> Reaksiyon başlangıcından 1–4 saat sonra alınır; bazal değerin &gt;1,2 katı + 2 µg/L üzeri <span class="hl hl-term" data-term="anafilaksi">anafilaksiyi</span> destekler. Normal sonuç tanıyı dışlamaz; tanı klinik ve <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> yanıtına dayanır. 24. saatte bazal örnekle karşılaştırılır.</li>
+<li><strong>Kan gazı, laktat:</strong> <span class="hl hl-crit" data-term="hipoksemi">Hipoksemi</span>, <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span>, asidoz ve <span class="hl hl-crit" data-term="laktat yuksekligi">laktat yüksekliği</span> doku <span class="hl hl-term" data-term="hipoperfuzyon">hipoperfüzyonu</span>/<span class="hl hl-crit" data-term="sok">şok</span> derinliğini gösterir; <span class="hl hl-crit" data-term="laktat yuksekligi">laktat ≥4</span> veya asidoz <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, vazopressör ve <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> infüzyonu değerlendirmesine yol açar. Normal değerler <span class="hl hl-term" data-term="anafilaksi">anafilaksiyi</span> dışlamaz.</li>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>:</strong> <span class="hl hl-term" data-term="tasikardi">Taşikardi</span>, iskemi, aritmi ve <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span> değişikliği araştırılır; kardiyak hastalıkta adrenalinin kardiyak etkisi ve <span class="hl hl-crit" data-term="hipoksi">hipoksi</span> izlenir. Anormal <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> veya bilinen kardiyak hastalık monitörizasyon/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> gerektirir; normal <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> kardiyak tutulumu dışlamaz.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Akut başlangıç + iki sistem tutulumu (<span class="hl hl-term" data-term="cilt">cilt</span>/mukoza, solunum, dolaşım, <span class="hl hl-term" data-term="gis" data-abbr="GIS = Gastrointestinal System (Gastrointestinal Sistem / Sindirim Sistemi)">GIS</span>) veya bilinen allerjen sonrası tek başına <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, bronkospazm ya da larenks <span class="hl hl-term" data-term="odem">ödemi</span>.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> Yalnız <span class="hl hl-term" data-term="cilt">cilt</span>/mukoza belirtileri (<span class="hl hl-term" data-term="urtiker">ürtiker</span>, kaşıntı, hafif <span class="hl hl-term" data-term="anjiyoodem">anjiyoödem</span>) ve normotansif, solunum sıkıntısız hasta hafif stabil kabul edilir; yine de 4-6 saat izlenir. <span class="hl hl-crit" data-term="stridor">Stridor</span>/boğaz sıkışması, <span class="hl hl-term" data-term="sessiz gogus">sessiz göğüs</span> veya yaygın <span class="hl hl-term" data-term="hisilti">hışıltı</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> (yetişkin <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SKB &lt;90</span>), <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-crit">bilinç değişikliği</span> ve <span class="hl hl-term" data-term="kapiller dolum">kapiller dolumda</span> gecikme kararsızdır → <span class="hl hl-term" data-term="adrenalin im" data-abbr="IM = intramusküler (kas içi)">adrenalin IM</span>, hızlı sıvı, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Çocukta <span class="hl hl-term" data-term="tasikardi">taşikardi</span> ve <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> geç olabilir.</li>
+<li><strong>Kriter / tanı:</strong> Akut başlangıç (dakikalar-saatler) + <span class="hl hl-term" data-term="cilt">cilt</span>/mukoza tutulumu + solunum veya <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>; ya da bilinen allerjen sonrası tek başına <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, bronkospazm veya larenks <span class="hl hl-term" data-term="odem">ödemi</span>. <span class="hl hl-term" data-term="cilt">Cilt</span> bulgusu %10-20 hastada yoktur; yokluğu tanıyı dışlamaz. <span class="hl hl-term" data-term="triptaz">Triptaz</span> 1-4. saatte alınır (geç örnek ve bazal değer ile karşılaştırma); laktat, <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span> ve <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> kötü gidişi gösterir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Vazovagal <span class="hl hl-term" data-term="senkop">senkop</span> (<span class="hl hl-term" data-term="bradikardi">bradikardi</span>, <span class="hl hl-term" data-term="solukluk">solukluk</span>, <span class="hl hl-term" data-term="terleme">terleme</span>; <span class="hl hl-term" data-term="urtiker">ürtiker</span>/bronkospazm yok); akut astım (<span class="hl hl-term" data-term="hisilti">hışıltı</span> ön planda, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>/<span class="hl hl-term" data-term="urtiker">ürtiker</span> yok); bradikinin ilişkili <span class="hl hl-term" data-term="anjiyoodem">anjiyoödem</span> (<span class="hl hl-drug" data-drug="ace inhibitoru" data-abbr="ACE = Anjiyotensin dönüştürücü enzim (ACE inhibitörü: tansiyon/kalp yetmezliği ilaç sınıfı)">ACE inhibitörü</span>, <span class="hl hl-term" data-term="urtiker">ürtiker</span> yok, <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> yanıtı sınırlı; <span class="hl hl-term" data-term="c1-inh" data-abbr="C1-INH = C1 Esterase Inhibitor (C1 Esteraz İnhibitörü)">C1 inhibitörü</span> değerlendirilir); <span class="hl hl-term" data-term="panik">panik</span> atak (<span class="hl hl-term" data-term="parestezi">parestezi</span>, normal vital); scombroid zehirlenmesi (gıda sonrası <span class="hl hl-term" data-term="urtiker">ürtiker</span>, <span class="hl hl-term" data-term="ates">ateş</span> basması); kardiyojenik/<span class="hl hl-crit">hemorajik şok</span>.</li>
+<li><strong>Tedavi / özel durumlar:</strong> <span class="hl hl-drug" data-drug="adrenalin">Adrenalin</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,5 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> (<span class="hl hl-dose">1:1000</span>) uyluk ön-dış yüzüne; gerekirse 5-10 dk&#39;da bir tekrar (çocuk <span class="hl hl-dose" data-abbr="mg = miligram">0,01 mg/kg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span>, max <span class="hl hl-dose" data-abbr="mg = miligram">0,5 mg</span>). Hasta sırtüstü, solunum sıkıntısında oturur pozisyonda, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; kristalloid <span class="hl hl-dose" data-abbr="mL = mililitre">20 mL/kg</span> hızlı (yetişkin <span class="hl hl-dose" data-abbr="mL = mililitre">500-1000 mL</span>), <span class="hl hl-term" data-term="hipotansiyon">hipotansiyonda</span> tekrar. <span class="hl hl-drug" data-drug="difenhidramin">Difenhidramin</span> <span class="hl hl-dose" data-abbr="mg = miligram">25-50 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-drug" data-drug="famotidin">famotidin</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-drug" data-drug="metilprednizolon">metilprednizolon</span> <span class="hl hl-dose" data-abbr="mg = miligram">40-125 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>. Bronkospazmda <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">2,5-5 mg</span> <span class="hl hl-route" data-abbr="Nebül = nebülizatörle (solukla birlikte) verme">nebül</span>; refrakterde <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> infüzyonu; beta blokörde <span class="hl hl-drug" data-drug="glukagon">glukagon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1-5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; <span class="hl hl-crit" data-term="stridor">stridor</span>/<span class="hl hl-term" data-term="anjiyoodem">anjiyoödemde</span> erken <span class="hl hl-term" data-term="entubasyon">entübasyon</span>.</li>
+<li><strong>İzlem / kötüleşme:</strong> En az 4-6 saat (ciddi 6-12 saat) vital, solunum, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ve <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> izlemi; bifazik reaksiyon 4-12 saatte olabilir. Tekrarlayan <span class="hl hl-term" data-term="hisilti">hışıltı</span>, <span class="hl hl-crit" data-term="stridor">stridor</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-crit">bilinç değişikliği</span> veya ek <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> ihtiyacı kötüleşmedir → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Taburcuda otoenjektör reçetesi, yazılı eylem planı ve allerji konsültasyonu; <span class="hl hl-drug" data-drug="beta blokor">beta blokör</span> kullananlarda yanıt yetersiz olabilir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-drug" data-drug="adrenalin">Adrenalin</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,5 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> (<span class="hl hl-dose">1:1000</span>) uyluk ön-dış yüzüne (kas içi); etki yoksa 5-10 dakikada bir tekrarla. Çocukta <span class="hl hl-dose" data-abbr="mg = miligram">0,01 mg/kg</span> (en fazla <span class="hl hl-dose" data-abbr="mg = miligram">0,5 mg</span>). <span class="hl hl-drug" data-drug="antihistaminik">Antihistaminik</span>/<span class="hl hl-drug" data-drug="steroid">steroid</span> için <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> geciktirme.</li>
+<li>Sırtüstü yatır, solunum sıkıntısında oturt; <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol. <span class="hl hl-term" data-term="hipotansiyon">Hipotansiyonda</span> kristalloid <span class="hl hl-dose" data-abbr="mL = mililitre">20 mL/kg</span> hızlı (yetişkin <span class="hl hl-dose" data-abbr="mL = mililitre">500-1000 mL</span>), yanıta göre tekrar.</li>
+<li><span class="hl hl-drug" data-drug="difenhidramin">Difenhidramin</span> <span class="hl hl-dose" data-abbr="mg = miligram">25-50 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-drug" data-drug="famotidin">famotidin</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-drug" data-drug="metilprednizolon">metilprednizolon</span> <span class="hl hl-dose" data-abbr="mg = miligram">40-125 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; bronkospazmda <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">2,5-5 mg</span> <span class="hl hl-route" data-abbr="Nebül = nebülizatörle (solukla birlikte) verme">nebül</span>. Beta blokörde <span class="hl hl-drug" data-drug="glukagon">glukagon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1-5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; ağır/refrakterde <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> infüzyonu. <span class="hl hl-crit" data-term="stridor">Stridor</span> veya <span class="hl hl-term" data-term="anjiyoodem">anjiyoödemde</span> erken <span class="hl hl-term" data-term="entubasyon">entübasyon</span>.</li>
+<li>Acilde izlem: en az 4-6 saat (ağırda 6-12 saat) <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="nabiz">nabız</span>, solunum ve <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> izle; 4-12 saatte ikinci reaksiyon (bifazik) belirtilerini ara. Tekrarlayan <span class="hl hl-term" data-term="hisilti">hışıltı</span>, <span class="hl hl-crit" data-term="stridor">stridor</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> veya <span class="hl hl-term" data-term="bilinc">bilinç</span> değişikliğinde <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Sevk/taburcu: tek doz adrenalinle 4-6 saat semptomsuz, vital stabil ve <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94 ise taburcu; devamı taburcu planında (başlık 10).</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong><span class="hl hl-term" data-term="adrenalin im" data-abbr="IM = intramusküler (kas içi)">Adrenalin IM</span>:</strong> <span class="hl hl-dose">1:1000</span> <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,5 mg</span> uyluk ön-dış yüzüne (vastus lateralis) kas içi, <span class="hl hl-dose" data-abbr="mL = mililitre">5 mL</span> enjektörle; etki yoksa 5-10 dk&#39;da bir tekrarla. Çocukta <span class="hl hl-dose" data-abbr="mg = miligram">0,01 mg/kg</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">0,5 mg</span>). Enjeksiyondan sonra yüzde <span class="hl hl-term" data-term="kizariklik">kızarıklık</span>, <span class="hl hl-term" data-term="carpinti">çarpıntı</span> ve <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> takip edilir.</li>
+<li><strong>Pozisyon ve <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>:</strong> Sırtüstü, bacaklar hafif yukarı; solunum sıkıntısında oturur pozisyon; <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör ve <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol. <span class="hl hl-term" data-term="hipotansif">Hipotansifse</span> bacak kaldırılır.</li>
+<li><strong>Sıvı ve yardımcı ilaçlar:</strong> Kristalloid <span class="hl hl-dose" data-abbr="mL = mililitre">20 mL/kg</span> hızlı (yetişkin <span class="hl hl-dose" data-abbr="mL = mililitre">500-1000 mL</span>), <span class="hl hl-term" data-term="hipotansiyon">hipotansiyonda</span> tekrar; <span class="hl hl-drug" data-drug="difenhidramin">difenhidramin</span> <span class="hl hl-dose" data-abbr="mg = miligram">25-50 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yavaş, <span class="hl hl-drug" data-drug="famotidin">famotidin</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-drug" data-drug="metilprednizolon">metilprednizolon</span> <span class="hl hl-dose" data-abbr="mg = miligram">40-125 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>.</li>
+<li><strong>Bronkospazm/<span class="hl hl-crit" data-term="stridor">stridor</span>:</strong> <span class="hl hl-drug" data-drug="salbutamol">Salbutamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">2,5-5 mg</span> <span class="hl hl-route" data-abbr="Nebül = nebülizatörle (solukla birlikte) verme">nebül</span> <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> ile; refrakterde <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> infüzyonu, beta blokörde <span class="hl hl-drug" data-drug="glukagon">glukagon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1-5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>. <span class="hl hl-crit" data-term="stridor">Stridor</span>/<span class="hl hl-term" data-term="anjiyoodem">anjiyoödeme</span> erken <span class="hl hl-term" data-term="entubasyon">entübasyon</span> hazırla; en az 4-6 saat (ciddi 6-12 saat) izle.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Bifazik reaksiyon (4-12 saat), aritmi, aspirasyon, <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>, <span class="hl hl-crit" data-term="kardiyak arrest" data-abbr="Arrest = Kardiyak arrest (kalbin durması)">kardiyak arrest</span>.</li>
+<li>Prognoz: erken adrenalinle iyi; gecikme, <span class="hl hl-drug" data-drug="beta blokor">beta blokör</span>, ciddi astım ve ileri yaş kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>En az 4-6 saat (ciddi 6-12 saat) vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, solunum takibi; bifazik belirti ara.</li>
+<li>Yatış: 2+ doz <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="entubasyon">entübasyon</span>, ciddi astım veya kardiyak hastalık.</li>
+<li>Taburcu: stabil, tek doz <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span>, 4-6 saat semptomsuz; otoenjektör reçetesi ve yazılı eylem planı.</li>
+<li>Konsültasyon: allerji/immünoloji; ciddi vakada <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acil: hemen <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,5 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> (<span class="hl hl-dose">1:1000</span>) uyluk ön-dış yüzüne; 5-10 dk&#39;da bir tekrar (çocuk <span class="hl hl-dose" data-abbr="mg = miligram">0,01 mg/kg</span>, max <span class="hl hl-dose" data-abbr="mg = miligram">0,5 mg</span>). Sırtüstü, solunum sıkıntısında oturur; <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; beta blokörde <span class="hl hl-drug" data-drug="glukagon">glukagon</span> <span class="hl hl-dose" data-abbr="mg = miligram">1-5 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>.</li>
+<li>Destek: kristalloid <span class="hl hl-dose" data-abbr="mL = mililitre">20 mL/kg</span> hızlı (<span class="hl hl-dose" data-abbr="mL = mililitre">500-1000 mL</span> yetişkin), <span class="hl hl-term" data-term="hipotansiyon">hipotansiyonda</span> tekrar; <span class="hl hl-drug" data-drug="difenhidramin">difenhidramin</span> <span class="hl hl-dose" data-abbr="mg = miligram">25-50 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> + <span class="hl hl-drug" data-drug="famotidin">famotidin</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; <span class="hl hl-drug" data-drug="metilprednizolon">metilprednizolon</span> <span class="hl hl-dose" data-abbr="mg = miligram">40-125 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; bronkospazmda <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">2,5-5 mg</span> <span class="hl hl-route" data-abbr="Nebül = nebülizatörle (solukla birlikte) verme">nebül</span>; refrakterde <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> infüzyonu, <span class="hl hl-crit" data-term="stridor">stridor</span>/<span class="hl hl-term" data-term="anjiyoodem">anjiyoödemde</span> erken <span class="hl hl-term" data-term="entubasyon">entübasyon</span>.</li>
+<li>Yatış: 2+ doz <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> ihtiyacı, süren <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="entubasyon">entübasyon</span>/<span class="hl hl-crit" data-term="stridor">stridor</span>, ciddi astım-<span class="hl hl-term" data-term="koah" data-abbr="KOAH = Chronic Obstructive Pulmonary Disease (Kronik Obstrüktif Akciğer Hastalığı)">KOAH</span>, kardiyak hastalık, bifazik reaksiyon riski veya gözlemde semptom tekrarı → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/yoğun izlem.</li>
+<li>Gözlem/hedef: en az 4-6 saat (ciddi 6-12 saat) vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, solunum takibi; <span class="hl hl-term" data-term="skb" data-abbr="SKB = Sistolik Kan Basıncı (Systolic Blood Pressure)">SKB</span> &gt;90, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> 60-100/dk, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94, <span class="hl hl-crit" data-term="stridor">stridor</span> yok, <span class="hl hl-term" data-term="bilinc">bilinç</span> açık; <span class="hl hl-term" data-term="triptaz">triptaz</span> 1-4. saat.</li>
+<li>Kritik: <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SKB &lt;90</span>, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, <span class="hl hl-crit" data-term="stridor">stridor</span>/tek taraflı ses azalması, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat ≥4</span> mmol/L, <span class="hl hl-crit">bilinç değişikliği</span>, arrest → <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> infüzyonu, <span class="hl hl-term" data-term="entubasyon">entübasyon</span> ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: tek doz <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> sonrası 4-6 saat (ciddi vakada 6-12 saat) semptomsuz, vital stabil, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94, oral alım var, risk ve takip açıklanmış.</li>
+<li>Reçete: <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> otoenjektör <span class="hl hl-dose" data-abbr="mg = miligram">0,3 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> (çocuk/adölesan <span class="hl hl-dose" data-abbr="mg = miligram">0,15 mg</span>) 2 adet + kullanım eğitimi; <span class="hl hl-drug" data-drug="antihistaminik">antihistaminik</span> 1-2 gün; <span class="hl hl-drug" data-drug="prednizolon">prednizolon</span> <span class="hl hl-dose" data-abbr="mg = miligram">40-50 mg</span> 3-5 gün (ciddi/astımlı); önceden astım varsa <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span> inhaler; allerjen kısıtı.</li>
+<li>Kontrol: 24-72 saatte allerji/immünoloji; 3-6 ayda özgül IgE/<span class="hl hl-term" data-term="triptaz">triptaz</span>; alerjen etiketli bilezik, okul/iş için yazılı eylem planı; immünoterapi kararı.</li>
+<li>Uyarılar: tekrarlayan <span class="hl hl-term" data-term="urtiker">ürtiker</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="ses kisikligi">ses kısıklığı</span>, yutkunma güçlüğü, bayılma → hemen <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span> + 112; otoenjektörü her zaman taşıma; <span class="hl hl-drug" data-drug="beta blokor">beta blokör</span> kullanıyorsa hekime bildirme.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="kat-kritik.html"><small>← Kategori</small><span>Kritik ve Genel Aciller</span></a><a class="pg next" href="h-sok.html"><small>Sonraki →</small><span>Şok (Genel Yaklaşım)</span></a></nav>
+  <p class="back-cat"><a href="kat-kritik.html">← Kritik ve Genel Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

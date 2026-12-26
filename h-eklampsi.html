@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Eklampsi • Acil Hekimliği</title>
+<meta name="description" content="Eklampsi: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#7e22ce">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-kadin_dogum.html">Kadın Doğum Acilleri</a><span>/</span><span>Eklampsi</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-kadin_dogum.html" style="--cat:#7e22ce"><span>🤰</span>Kadın Doğum Acilleri</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Eklampsi</h1>
+      <p class="d-aka">Eklamptik nöbet; preeklampsiye bağlı nöbet; postpartum eklampsi</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Gebede veya doğum sonrası 6 hafta içinde başka nedenle açıklanamayan jeneralize <span class="hl hl-crit" data-term="nobet">nöbet</span> = <span class="hl hl-term" data-term="eklampsi">eklampsi</span>; sol lateral pozisyon, <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> ve <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> kontrolü hemen başlar.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-term" data-term="preeklampsi">Preeklampsi</span> zemininde gelişen, başka nedenle açıklanamayan jeneralize tonik-klonik <span class="hl hl-crit" data-term="nobet">nöbet</span>; doğum öncesi, doğumda veya postpartum ilk 6 haftada görülebilir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Prodrom: inatçı <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="gorme">görme</span> bozukluğu, sağ üst kadran <span class="hl hl-term" data-term="agri">ağrısı</span>, hiperrefleks, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>.</li>
+<li>Jeneralize <span class="hl hl-crit" data-term="nobet">nöbet</span>, postiktal <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>/<span class="hl hl-crit" data-term="koma">koma</span>; <span class="hl hl-crit" data-term="nobet">nöbet</span> sonrası <span class="hl hl-term" data-term="hipertansiyon">hipertansiyon</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, fetal <span class="hl hl-term" data-term="bradikardi">bradikardi</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Gebelik haftası, <span class="hl hl-term" data-term="preeklampsi">preeklampsi</span>/<span class="hl hl-term" data-term="hellp" data-abbr="HELLP = Hemolysis, Elevated Liver Enzymes, Low Platelets (Hemoliz, Yüksek Enzimler, Düşük Trombosit)">HELLP</span>, önceki <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span>/antihipertansif kullanımı, doğum zamanı.</li>
+<li>Ayırıcı: epilepsi, kafa travması, yoksunluk, <span class="hl hl-term" data-term="ates">ateş</span>/menenjit, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, intoksikasyon.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, sol lateral; <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, solunum; <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> sıklıkla ≥160/110.</li>
+<li>Hiperrefleks/<span class="hl hl-term" data-term="klonus">klonus</span>, <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisit</span>, <span class="hl hl-term" data-term="papilodem">papilödem</span>; <span class="hl hl-term" data-term="sag ust kadran hassasiyeti">sağ üst kadran hassasiyeti</span>, pulmoner <span class="hl hl-term" data-term="ral">ral</span>; fetal kalp takibi.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Epilepsi: geçmiş <span class="hl hl-crit" data-term="nobet">nöbet</span>, normal <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>/idrar.</li>
+<li><span class="hl hl-term" data-term="svo" data-abbr="SVO = Serebrovasküler Olay (İnme)">SVO</span>: <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, fokal <span class="hl hl-crit" data-term="nobet">nöbet</span>.</li>
+<li><span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span>: düşük glukoz, düzelince geçer.</li>
+<li>Yoksunluk: öykü, <span class="hl hl-term" data-term="tremor">tremor</span>, normal <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>.</li>
+<li>Menenjit: <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>.</li>
+<li>Kafa travması: travma öyküsü, fokal bulgu.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: parmak ucu glukoz, idrar protein/kreatinin, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="ast" data-abbr="AST = Aspartate Aminotransferase (aspartat aminotransferaz)">AST</span>/<span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">ALT</span>, <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span>, bilirubin, kreatinin, elektrolit, koagülasyon, magnezyum, grup/çapraz, kan gazı; fetal <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>/<span class="hl hl-term" data-term="nst" data-abbr="NST = Nonstress Test (Stres Olmayan Test)">NST</span>.<br>Beklenen: <span class="hl hl-term" data-term="proteinuri">proteinüri</span>, <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span>, <span class="hl hl-term" data-term="transaminaz yuksekligi">transaminaz yüksekliği</span>, kreatinin artışı; <span class="hl hl-term" data-term="fokal defisit">fokal defisitte</span> <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Parmak ucu glukozu:</strong> İlk dakikalarda <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> dışlanır; düşükse hemen düzeltilir, diğer <span class="hl hl-crit" data-term="nobet">nöbet</span> nedenleri araştırılır.</li>
+<li><strong>İdrar protein/kreatinin, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="ast" data-abbr="AST = Aspartate Aminotransferase (aspartat aminotransferaz)">AST</span>/<span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">ALT</span>, <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span>, kreatinin:</strong> <span class="hl hl-term" data-term="preeklampsi">Preeklampsi</span>/<span class="hl hl-term" data-term="hellp" data-abbr="HELLP = Hemolysis, Elevated Liver Enzymes, Low Platelets (Hemoliz, Yüksek Enzimler, Düşük Trombosit)">HELLP</span> zeminini gösterir; trombosit &lt;100.000, transaminaz &gt;2 katı ve kreatinin &gt;1,1 ciddi tutulum lehinedir.</li>
+<li><strong>Elektrolit, koagülasyon, magnezyum:</strong> <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> öncesi/sırasında böbrek fonksiyonu ve <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span> düzeyi izlenir; toksisitede refleks kaybı, solunum &lt;12/dk olur. <span class="hl hl-term" data-term="kreatinin yuksekligi">Kreatinin yüksekliği</span> <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span> doz ayarı gerektirir.</li>
+<li><strong>Kan gazı, grup/çapraz:</strong> <span class="hl hl-crit" data-term="nobet">Nöbet</span> sonrası <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, laktik asidoz ve aspirasyon değerlendirilir; kan hazırlığı yapılır.</li>
+<li><strong>Fetal <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>/<span class="hl hl-term" data-term="nst" data-abbr="NST = Nonstress Test (Stres Olmayan Test)">NST</span>; <span class="hl hl-term" data-term="fokal defisit">fokal defisitte</span> <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>:</strong> Fetal <span class="hl hl-term" data-term="bradikardi">bradikardi</span>/distres takip edilir; fokal nörolojik bulgu, dirençli <span class="hl hl-crit" data-term="nobet">nöbet</span> veya geç postpartum dönemde <span class="hl hl-term" data-term="svo" data-abbr="SVO = Serebrovasküler Olay (İnme)">SVO</span>/kanama için görüntüleme yapılır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-term" data-term="preeklampsi">Preeklampsi</span> bulguları + yeni jeneralize tonik-klonik <span class="hl hl-crit" data-term="nobet">nöbet</span> ve başka neden yokluğu. <span class="hl hl-crit" data-term="nobet">Nöbet</span> sıklıkla doğum öncesi, ardından doğum ve postpartum dönemde; <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> veya dirençli <span class="hl hl-term" data-term="nobet">nöbette</span> nörogörüntüleme gerekir.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Ağırlık / kararsızlık ayrımı:</strong> <span class="hl hl-term" data-term="eklampsi">Eklampsi</span> her zaman kırmızıdır. Status eklamptikus (tekrarlayan veya 5 dk&#39;dan uzun süren <span class="hl hl-crit" data-term="nobet">nöbet</span>), <span class="hl hl-crit" data-term="nobet">nöbet</span> sonrası <span class="hl hl-term" data-term="bilinc">bilincin</span> açılmaması, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;94</span>%, aspirasyon, <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90 mmHg</span>, fetal <span class="hl hl-term" data-term="bradikardi">bradikardi</span> (&lt;100/dk ve kalıcı) veya <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> ağır tablodur → obstetrik <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, hava yolu güvenliği, erken doğum. <span class="hl hl-crit" data-term="nobet">Nöbet</span> kontrol altına alınmış, <span class="hl hl-term" data-term="bilinc">bilinci</span> açılan, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ve oksijenizasyonu stabil hasta nispeten kararlıdır; yine de tüm hastalar <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> izlemi gerektirir.</li>
+<li><strong>Kriter / görüntüleme ayrıntısı:</strong> <span class="hl hl-term" data-term="preeklampsi">Preeklampsi</span> bulguları + başka nedenle açıklanamayan jeneralize tonik-klonik <span class="hl hl-crit" data-term="nobet">nöbet</span> tanı koydurur; fokal <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="fokal norolojik defisit">fokal nörolojik defisit</span> veya dirençli <span class="hl hl-term" data-term="nobet">nöbette</span> <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> ile <span class="hl hl-term" data-term="svo" data-abbr="SVO = Serebrovasküler Olay (İnme)">SVO</span>, kanama, <span class="hl hl-term" data-term="pres" data-abbr="PRES = Posterior Reversible Encephalopathy Syndrome (posterior geri dönüşümlü ensefalopati sendromu)">PRES</span> araştır. <span class="hl hl-crit" data-term="nobet">Nöbet</span> sıklıkla doğum öncesi, doğumda veya postpartum ilk 6 haftada görülür. <span class="hl hl-crit" data-term="nobet">Nöbet</span> sonrası geçici fetal <span class="hl hl-term" data-term="bradikardi">bradikardi</span> ve maternal <span class="hl hl-crit" data-term="hipoksi">hipoksi</span> sıktır; maternal stabilizasyon sonrası kalıcı <span class="hl hl-term" data-term="bradikardi">bradikardi</span> fetal distres lehinedir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Epilepside geç <span class="hl hl-crit" data-term="nobet">nöbet</span> öyküsü ve normal <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>/idrar vardır; <span class="hl hl-term" data-term="svo" data-abbr="SVO = Serebrovasküler Olay (İnme)">SVO</span>&#39;da <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> ön plandadır; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemide</span> parmak ucu glukoz düşüktür ve düzelince bulgular geçer; yoksunlukta <span class="hl hl-term" data-term="tremor">tremor</span> ve madde öyküsü, menenjitte <span class="hl hl-term" data-term="ates">ateş</span> ve <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>, kafa travmasında travma öyküsü vardır. Postpartum <span class="hl hl-term" data-term="gorme kaybi">görme kaybı</span> + <span class="hl hl-term" data-term="bas agrisi">baş ağrısında</span> <span class="hl hl-term" data-term="pres" data-abbr="PRES = Posterior Reversible Encephalopathy Syndrome (posterior geri dönüşümlü ensefalopati sendromu)">PRES</span> düşün.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Sol lateral pozisyon, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, aspirasyon önlemi, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>. <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> <span class="hl hl-dose" data-abbr="g = gram">4-6 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 15-20 dk, sonra 1-2 g/saat; <span class="hl hl-term" data-term="nobet">nöbetten</span> sonra ≥24 saat. Tekrarlayan <span class="hl hl-term" data-term="nobet">nöbette</span> ek <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> bolus, gerekirse <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">2-4 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-drug" data-drug="diazepam">diazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">5-10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yavaş. <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span> toksisitesi: refleks kaybı, solunum &lt;12/dk, <span class="hl hl-term" data-term="oliguri">oligüri</span> → <span class="hl hl-drug" data-drug="kalsiyum glukonat">kalsiyum glukonat</span> %10 <span class="hl hl-dose" data-abbr="mL = mililitre">10 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; böbrek yetmezliğinde dozu azalt. <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>&#39;yi <span class="hl hl-drug" data-drug="labetalol">labetalol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-drug" data-drug="hidralazin">hidralazin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5-10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-drug" data-drug="nifedipin">nifedipin</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> ile 140-150/90-100&#39;e indir. Stabilizasyon sonrası doğum (çoğunlukla sezaryen); &lt;34 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span>&#39;de <span class="hl hl-drug" data-drug="betametazon">betametazon</span> + sevk.</li>
+<li><strong>İzlem:</strong> Sürekli fetal kalp, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, vital, idrar çıkışı, refleks ve <span class="hl hl-term" data-term="bilinc">bilinç</span> takibi; <span class="hl hl-crit" data-term="nobet">nöbet</span> tekrarı, <span class="hl hl-crit" data-term="konvulziyon">konvülziyon</span>, <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span>, <span class="hl hl-term" data-term="hellp" data-abbr="HELLP = Hemolysis, Elevated Liver Enzymes, Low Platelets (Hemoliz, Yüksek Enzimler, Düşük Trombosit)">HELLP</span> ve <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> açısından izle. Doğum sonrası en az 24 saat <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> ve yakın <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> takibi; 6 hafta postpartum değerlendirme.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ol>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, sol lateral, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, aspirasyon önlemi, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, monitör, sonda, fetal kalp takibi; kadın doğum, anestezi ve yenidoğan ekibini hemen çağır.</li>
+<li><span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> <span class="hl hl-dose" data-abbr="g = gram">4–6 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 15–20 dakikada, ardından 1–2 g/saat <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>; tekrarlayan <span class="hl hl-term" data-term="nobet">nöbette</span> ek <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> bolus, gerekirse <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">2–4 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-drug" data-drug="diazepam">diazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">5–10 mg</span> yavaş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>.</li>
+<li><span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span> toksisitesinde infüzyonu durdur, %10 <span class="hl hl-drug" data-drug="kalsiyum glukonat">kalsiyum glukonat</span> <span class="hl hl-dose" data-abbr="mL = mililitre">10 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> ver, solunumu destekle.</li>
+<li><span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ≥160/110: <span class="hl hl-drug" data-drug="labetalol">labetalol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (10 dakikada bir <span class="hl hl-dose" data-abbr="mg = miligram">40–80 mg</span>, max <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span>) veya <span class="hl hl-drug" data-drug="hidralazin">hidralazin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5–10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 20 dakikada bir veya <span class="hl hl-drug" data-drug="nifedipin">nifedipin</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>; hedef 140–150/90–100.</li>
+<li>Stabilizasyon sonrası doğum (sıklıkla sezaryen); &lt;34 haftada <span class="hl hl-drug" data-drug="steroid">steroid</span> ve sevk.<br><strong>Acilde izlem:</strong> Sürekli vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, idrar ≥30 mL/saat, refleks/solunum, <span class="hl hl-term" data-term="bilinc">bilinç</span> ve fetal kalbi izle; tekrarlayan <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit">solunum depresyonu</span>, inatçı <span class="hl hl-term" data-term="htn" data-abbr="HTN = Hypertension (hipertansiyon)">HTN</span>, <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>/<span class="hl hl-term" data-term="hellp" data-abbr="HELLP = Hemolysis, Elevated Liver Enzymes, Low Platelets (Hemoliz, Yüksek Enzimler, Düşük Trombosit)">HELLP</span> bulgusunda obstetrik <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye yükselt. Sevk/taburcu: tüm hastalar obstetrik <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/yoğun bakıma yatırılır; acilden taburcu yok.</li>
+</ol>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong><span class="hl hl-crit" data-term="nobet">Nöbet</span> anı:</strong> Hasta sol lateral çevrilir, başı hafif yükseltilir; aspiratör ve ağız açıcı hazırlanır, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> 6-8 L/dk, monitör, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, sonda ve fetal kalp takibi başlanır. <span class="hl hl-crit" data-term="nobet">Nöbet</span> süresi ve saati not edilir; ağızdan ilaç/sıvı verilmez.</li>
+<li><strong><span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span>:</strong> %20&#39;lik solüsyondan <span class="hl hl-dose" data-abbr="mL = mililitre">20-30 mL</span> (<span class="hl hl-dose" data-abbr="g = gram">4-6 g</span>) <span class="hl hl-dose" data-abbr="mL = mililitre">100 mL</span> <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span> ile 15-20 dakikada <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>, ardından 1-2 g/saat <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span> pompasıyla verilir; <span class="hl hl-term" data-term="nobet">nöbetten</span> sonra en az 24 saat sürdürülür. Tekrarlayan <span class="hl hl-term" data-term="nobet">nöbette</span> ek <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (10 dakikada) bolus uygulanır.</li>
+<li><strong>Toksiste takibi:</strong> Saatlik <span class="hl hl-term" data-term="derin tendon refleksi">derin tendon refleksi</span>, solunum sayısı ve idrar çıkışı izlenir. Refleks alınmıyorsa, solunum &lt;12/dk veya idrar &lt;30 mL/saat ise <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span> durdurulur; %10 <span class="hl hl-drug" data-drug="kalsiyum glukonat">kalsiyum glukonat</span> <span class="hl hl-dose" data-abbr="mL = mililitre">10 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 10 dakikada yavaş verilir, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> ve solunum desteği sağlanır.</li>
+<li><strong>Dirençli <span class="hl hl-crit" data-term="nobet">nöbet</span>:</strong> <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span>&#39;e rağmen sürerse <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">2-4 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 2 dakikada yavaş veya <span class="hl hl-drug" data-drug="diazepam">diazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">5-10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yavaş uygulanır; <span class="hl hl-crit">solunum depresyonu</span> için <span class="hl hl-term" data-term="bvm" data-abbr="BVM = Bag-Valve-Mask (torba-vana-maske; ambu)">BVM</span> ve <span class="hl hl-term" data-term="entubasyon">entübasyon</span> hazır tutulur.</li>
+<li><strong><span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> kontrolü:</strong> <span class="hl hl-drug" data-drug="labetalol">Labetalol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, 10 dakikada bir <span class="hl hl-dose" data-abbr="mg = miligram">40-80 mg</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span>) veya <span class="hl hl-drug" data-drug="hidralazin">hidralazin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5-10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 20 dakikada bir verilir; hedef 140-150/90-100 mmHg. Her dozdan sonra <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ve fetal kalp izlenir.</li>
+<li><strong>Doğum:</strong> Anne stabilize edildikten sonra kadın doğumla doğum (sıklıkla sezaryen) planlanır; &lt;34 haftada <span class="hl hl-drug" data-drug="betametazon">betametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">12 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 24 saatte bir 2 doz ve uygun merkeze sevk yapılır.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Maternal: aspirasyon, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-term" data-term="svo" data-abbr="SVO = Serebrovasküler Olay (İnme)">SVO</span>, <span class="hl hl-term" data-term="hellp" data-abbr="HELLP = Hemolysis, Elevated Liver Enzymes, Low Platelets (Hemoliz, Yüksek Enzimler, Düşük Trombosit)">HELLP</span>, <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span>, <span class="hl hl-term" data-term="akut bobrek hasari">akut böbrek hasarı</span>, <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>, <span class="hl hl-crit" data-term="kardiyak arrest" data-abbr="Arrest = Kardiyak arrest (kalbin durması)">kardiyak arrest</span>.</li>
+<li>Fetal: <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, preterm doğum, <span class="hl hl-term" data-term="rds" data-abbr="RDS = Respiratory Distress Syndrome (Solunum Sıkıntısı Sendromu)">RDS</span>, intrauterin ölüm.<br>Prognoz: <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> ve <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> kontrolüyle iyi; status eklamptikus ve <span class="hl hl-term" data-term="svo" data-abbr="SVO = Serebrovasküler Olay (İnme)">SVO</span> kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, idrar çıkışı, refleks/solunum, <span class="hl hl-term" data-term="bilinc">bilinç</span> ve fetal kalp sürekli.</li>
+<li>Yatış: tüm hastalar <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/obstetrik yoğun bakım.</li>
+<li>Taburcu: <span class="hl hl-crit" data-term="nobet">nöbet</span> kontrolü, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> stabil, postpartum 24-48 saat sorunsuz; 6 hafta takip.</li>
+<li>Konsültasyon: kadın doğum (acil), anestezi/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, nöroloji, yenidoğan.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: sol lateral, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, aspirasyon önlemi, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, monitör, sonda, fetal kalp takibi; <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span> ve <span class="hl hl-crit" data-term="nobet">nöbet</span> güvenliği.</li>
+<li><span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> <span class="hl hl-dose" data-abbr="g = gram">4-6 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 15-20 dk + 1-2 g/saat; <span class="hl hl-term" data-term="nobet">nöbetten</span> sonra ≥24 saat. Tekrarlayan <span class="hl hl-term" data-term="nobet">nöbette</span> ek <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> bolus; gerekirse <span class="hl hl-drug" data-drug="lorazepam">lorazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">2-4 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-drug" data-drug="diazepam">diazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">5-10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yavaş.</li>
+<li><span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span> toksisitesi (refleks kaybı, solunum &lt;12/dk, <span class="hl hl-term" data-term="oliguri">oligüri</span>): <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span> infüzyonu durdurulur, <span class="hl hl-drug" data-drug="kalsiyum glukonat">kalsiyum glukonat</span> %10 <span class="hl hl-dose" data-abbr="mL = mililitre">10 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>/solunum desteği.</li>
+<li><span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ≥160/110: <span class="hl hl-drug" data-drug="labetalol">labetalol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (10 dk&#39;da bir <span class="hl hl-dose" data-abbr="mg = miligram">40-80 mg</span>, max <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span>) veya <span class="hl hl-drug" data-drug="hidralazin">hidralazin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5-10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 20 dk&#39;da bir veya <span class="hl hl-drug" data-drug="nifedipin">nifedipin</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>; hedef 140-150/90-100.</li>
+<li>Yatış: tüm hastalar obstetrik <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; stabilizasyon sonrası doğum (sıklıkla sezaryen); &lt;34 <span class="hl hl-term" data-term="hf" data-abbr="HF = Heart Failure (Kalp Yetmezliği)">hf</span>&#39;de <span class="hl hl-drug" data-drug="steroid">steroid</span> + sevk.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="nobet">nöbetsizlik</span>, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> 140-150/90-100, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%95, idrar ≥30 mL/saat, fetal kalp 110-160/dk.</li>
+<li>Konsültasyon: kadın doğum, anestezi/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, nöroloji, yenidoğan.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburculuk: <span class="hl hl-crit" data-term="nobet">nöbet</span> kontrolü ve en az 24 saat <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> sonrası, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> stabil &lt;150/100, <span class="hl hl-term" data-term="bilinc">bilinç</span>/nörolojik muayene normal, <span class="hl hl-crit">aktif kanama</span> yok, trombosit ve karaciğer enzimleri normal, postpartum ≥48 saat sorunsuz.</li>
+<li>Reçete: antihipertansif (<span class="hl hl-drug" data-drug="nifedipin">nifedipin</span> <span class="hl hl-dose" data-abbr="mg = miligram">10-20 mg</span> 12 saatte bir veya <span class="hl hl-drug" data-drug="labetalol">labetalol</span>) hedef &lt;140/90; analjezi (<span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>); <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> idamesi kesilene kadar yatak istirahati.</li>
+<li>Kontrol: postpartum 1. hafta ve 6. hafta; <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, gerekirse idrar proteini ve <span class="hl hl-term" data-term="nst" data-abbr="NST = Nonstress Test (Stres Olmayan Test)">NST</span>.</li>
+<li>Uyarılar: <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="gorme kaybi">görme kaybı</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="dispne">dispne</span> → acil; risk postpartum 6 haftaya kadar sürer.</li>
+<li>Emzirmeye uygun antihipertansif seçimi; doğum sonrası depresyon/travma desteği.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-preeklampsi.html"><small>← Önceki</small><span>Preeklampsi</span></a><a class="pg next" href="h-hellp.html"><small>Sonraki →</small><span>HELLP Sendromu</span></a></nav>
+  <p class="back-cat"><a href="kat-kadin_dogum.html">← Kadın Doğum Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

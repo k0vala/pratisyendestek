@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Semptom Triyaj Sihirbazı • Acil Hekimliği</title>
+<meta name="description" content="Serbest metin hasta bilgisinden semptom, vital bulgu ve kırmızı bayrakları çıkarıp olası ön tanıları sıralayan yerel triyaj sihirbazı." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+<script src="assets/acil-search.js" defer></script>
+<script src="assets/acil-triyaj.js" defer></script>
+</head>
+<body class="tools-page-body" style="--accent:#b45309">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap tools-page triage-page">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><span>Semptom triyaj sihirbazı</span></nav>
+  <header class="tools-head">
+    <span class="freq-kicker">Araçlar • ön değerlendirme</span>
+    <h1>Semptom triyaj sihirbazı</h1>
+    <p>Aklında ne varsa tek kutuya yaz: yaş, cinsiyet, şikâyetler, süre, vital bulgular (TA, ateş, SpO₂, nabız, solunum, GKS) ve laboratuvar/görüntüleme bulguları. Sihirbaz bilgileri ayıklar, kırmızı bayrakları gösterir ve olası ön tanıları belirti uyumu, acilde görülme sıklığı ve her hastalığın kendi tipik semptom süresiyle birlikte değerlendirerek sıralar. İstersen fotoğraf da ekleyebilirsin.</p>
+  </header>
+  <section class="triage-layout">
+    <div class="triage-form-card">
+      <label for="triageText" class="triage-label">Hasta bilgileri (tek kutuya yaz)</label>
+      <textarea id="triageText" rows="4" spellcheck="false" placeholder="Örn: 62 yaş erkek, 2 saattir göğüs ağrısı ve terleme var; TA 85/50, SpO2 88, nabız 118, solunum 24. Bilinci açık."></textarea>
+      <div class="triage-examples">
+        <span>Örnek:</span>
+        <button type="button" class="triage-example" data-text="23 yaş erkek, halsizlik, öksürük, ateş, boğaz ağrısı. Akciğer alt zonlarda ince raller, röntgende hafif opasiteler, BT temiz, CRP hafif artmış.">ÜSYE kliniği (23 yaş)</button>
+        <button type="button" class="triage-example" data-text="3 yaş kız, ateş 39.5, ateşli havale geçirdi, şimdi uykuya eğilimli, GKS 12, SpO2 94">3 yaş ateşli nöbet</button>
+        <button type="button" class="triage-example" data-text="28 yaş kadın, 32 haftalık gebe, şiddetli baş ağrısı ve görme bulanıklığı, TA 170/110, karın ağrısı">Gebe baş ağrısı</button>
+        <button type="button" class="triage-example" data-text="45 yaş erkek, göğüs ağrısı, terleme, nefes darlığı, TA 85/50, SpO2 88, nabız 120">Göğüs ağrısı + hipotansiyon</button>
+        <button type="button" class="triage-example" data-text="19 yaş erkek, düzensiz çarpıntı ve baş dönmesi, nabız 150 düzensiz, TA 110/70, SpO2 97">Çarpıntı</button>
+      </div>
+      <div class="triage-photo-row">
+        <button type="button" class="btn-secondary" id="triagePhotoBtn">📷 Fotoğraf ekle</button>
+        <input type="file" id="triagePhotos" accept="image/*" multiple hidden>
+        <span id="triagePhotoNote" class="photo-note" hidden>Fotoğraflar yalnızca bu oturumda cihazda tutulur; otomatik görüntü analizi sonraki sürümde eklenecek, şimdilik özet/kayıt amacıyla eklenir.</span>
+      </div>
+      <div id="photoList" class="photo-list" aria-live="polite"></div>
+      <div class="triage-actions">
+        <button type="button" class="btn-primary" id="triageAnalyze">Ön değerlendir</button>
+        <button type="button" class="btn-secondary" id="triageClear">Temizle</button>
+        <button type="button" class="btn-secondary" id="triageCopy">Özeti kopyala</button>
+        <button type="button" class="btn-secondary" id="triagePrint">Yazdır</button>
+      </div>
+    </div>
+    <div id="triageResult" class="triage-result" aria-live="polite">
+      <div class="triage-empty">Hasta bilgisini yazın (yaş, cinsiyet, şikâyet, vital bulgular) veya örneklerden birini seçin.</div>
+    </div>
+  </section>
+  <p class="tool-note">Bu sihirbaz bir tanı aracı değil, hekim ön değerlendirmesine yardımcı bir hatırlatıcıdır. Sıralamada belirti uyumunun yanı sıra acil başvurularda görülme sıklığı (Türkiye acil pratiği için pratik sıklık sıralaması) ve her hastalığın kendi tipik semptom süresi profili dikkate alınır: 2 günlük şikâyet bir hastalık için tipik (ör. ÜSYE, apandisit, pnömoni) iken diğerinde uyumsuz olabilir (ör. tüberküloz, panik atak, akut koroner sendrom). Nadir hastalıklar ancak güçlü uyumla yükselir; süre uyumsuzluğu ceza olarak gösterilir. Kırmızı bayrak varsa acil değerlendirmeyi geciktirme. Tüm veriler cihazında işlenir; sunucuya/tarayıcı dışına gönderilmez.</p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

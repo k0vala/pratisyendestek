@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Rabdomiyoliz • Acil Hekimliği</title>
+<meta name="description" content="Rabdomiyoliz: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#9a3412">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-cerrahi.html">Cerrahi Aciller</a><span>/</span><span>Rabdomiyoliz</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-cerrahi.html" style="--cat:#9a3412"><span>🏥</span>Cerrahi Aciller</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Rabdomiyoliz</h1>
+      <p class="d-aka">Kas yıkımı; miyoglobinüri; crush sendromu</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Koyu çay renkli idrar + kas <span class="hl hl-term" data-term="agri">ağrısı</span>/şişliği + <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> çok yüksek ya da <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span> değişiklikleri: hızla sıvı resüsitasyonu; crush <span class="hl hl-term" data-term="yara">yaralanmasında</span> erken değerlendirme ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Çizgili kas hasarıyla miyoglobin, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> ve fosfatın dolaşıma salınması; travmatik (crush, <span class="hl hl-term" data-term="kompartman">kompartman</span>) veya nontravmatik (egzersiz, ilaç). <span class="hl hl-term" data-term="ana" data-abbr="ANA = Antinuclear Antibody (Antinükleer Antikor)">Ana</span> risk <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span>.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Kas <span class="hl hl-term" data-term="agri">ağrısı</span>, <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, <span class="hl hl-term" data-term="sislik">şişlik</span>, güçsüzlük; koyu çay/kola renkli idrar, <span class="hl hl-term" data-term="oliguri">oligüri</span>.</li>
+<li>Crush&#39;<span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">ta</span> ekstremite <span class="hl hl-term" data-term="agri">ağrı</span>-<span class="hl hl-term" data-term="sislik">şişlik</span>; şiddetlide <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, aritmi, <span class="hl hl-term" data-term="dispne">dispne</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Travma/sıkışma (crush), uzun <span class="hl hl-term" data-term="bilinc">bilinçsiz</span> yatış, elektrik, yanık; ağır egzersiz, sıcak.</li>
+<li>Statin, fibrat, alkol, kokain, nöroleptik; <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span>, diyabet, hipotiroidi, <span class="hl hl-term" data-term="dka" data-abbr="DKA = Diabetic Ketoacidosis (Diyabetik Ketoasidoz)">DKA</span>/<span class="hl hl-term" data-term="hhs" data-abbr="HHS = Hyperosmolar Hyperglycemic State (Hiperozmolar Hiperglisemik Durum)">HHS</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, aritmi (<span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span>); <span class="hl hl-term" data-term="sivi yuklenmesi">sıvı yüklenmesi</span>/<span class="hl hl-term" data-term="dispne">dispne</span>.</li>
+<li>Hassas, <span class="hl hl-term" data-term="odem">ödemli</span> ekstremite, gerginlik, güç kaybı; <span class="hl hl-crit">bilinç değişikliği</span>; <span class="hl hl-term" data-term="oliguri">oligüri</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Diğer <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>: koyu idrar olabilir ama <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> normal.</li>
+<li><span class="hl hl-term" data-term="hematuri">Hematüri</span>/hemoglobinüri: idrarda eritrosit veya hemoliz; <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> normal.</li>
+<li>Akut porfiri: <span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span>, nöropsikiyatrik belirti; <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> normal.</li>
+<li><span class="hl hl-crit" data-term="kompartman sendromu">Kompartman sendromu</span>: gergin <span class="hl hl-term" data-term="kompartman">kompartman</span>; <span class="hl hl-term" data-term="dvt" data-abbr="DVT = Deep Vein Thrombosis (derin ven trombozu)">DVT</span>: unilateral <span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> normal.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> (trend), <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, P, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, kan gazı, laktat; idrar (dipstick kan +); <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>.</li>
+<li>Beklenen: <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> &gt;1000 U/L (ciddi &gt;5000), miyoglobinüri; <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span>, hiperfosfatemi, <span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span>, asidoz, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>.</li>
+<li><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>: <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span> (T dalgası, geniş <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span>, aritmi).</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> (trend):</strong> Tanı eşiği &gt;5× üst sınır; &gt;1000 U/L <span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyoliz</span>, &gt;5000 U/L ciddi/<span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> riski yüksek → agresif sıvı ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> 24–48 saatte tepe yapar, düşüş trendi yanıtı gösterir.</li>
+<li><strong><span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> + <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>:</strong> <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">Hiperkalemi</span> erken ölümcül komplikasyon; <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> &gt;5,5 <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve tedavi, &gt;6,5 veya <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliği (T dalgası, geniş <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span>, aritmi) <span class="hl hl-drug" data-drug="kalsiyum glukonat">kalsiyum glukonat</span> + <span class="hl hl-drug" data-drug="insulin">insülin</span>/glukoz + <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span>, dirençli olguda diyaliz değerlendirmesi.</li>
+<li><strong><span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, P, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>:</strong> Hiperfosfatemi, <span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span> (asemptomatikse tedavi edilmez; semptomatik/<span class="hl hl-term" data-term="qt uzamasi" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi; uzaması sıklıkla &gt;440-460 ms)">QT uzamasında</span> kalsiyum) ve hiperürisemi; düzelme fazında <span class="hl hl-term" data-term="hiperkalsemi">hiperkalsemi</span> görülebilir.</li>
+<li><strong><span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> + idrar:</strong> <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> (<span class="hl hl-term" data-term="kdigo" data-abbr="KDIGO = Kidney Disease: Improving Global Outcomes (Böbrek Hastalığı Kılavuzu)">KDIGO</span>) ve <span class="hl hl-term" data-term="oliguri">oligüri</span>; idrar dipstick kan (+) eritrosit yok → miyoglobinüri. İdrar hedefi erken fazda 200–300 mL/sa, sonra ≥0,5 mL/kg/sa.</li>
+<li><strong>Kan gazı, laktat, koagülasyon:</strong> <span class="hl hl-term" data-term="metabolik asidoz">Metabolik asidoz</span> ve laktat <span class="hl hl-term" data-term="hipoperfuzyon">hipoperfüzyonu</span>; <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> gelişimi (<span class="hl hl-term" data-term="trombositopeni">trombositopeni</span>, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>, <span class="hl hl-term" data-term="fibrinojen" data-abbr="Fibrinojen = Fibrinogen (pıhtılaşma faktörü I)">fibrinojen</span>) kötü prognoz. Bikarbonat rutin önerilmez.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Tanı: <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliği + miyoglobinüri (koyu idrar, idrarda kan/eritrosit uyumsuzluğu) + kas semptomları; <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> &gt;5× üst sınır. <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> <span class="hl hl-term" data-term="kdigo" data-abbr="KDIGO = Kidney Disease: Improving Global Outcomes (Böbrek Hastalığı Kılavuzu)">KDIGO</span>; <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> &gt;5000, <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span> veya <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> varsa ağır.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Hafif / ağır ayrımı:</strong> Hafif: <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> 1000-5000 U/L, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> ve kreatinin normal, idrar açık renk, vital stabil, neden belirgin (egzersiz, ilaç) → <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı ve ayaktan/izlemli takip. Ağır: <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> &gt;5000 U/L, koyu çay rengi idrar, <span class="hl hl-term" data-term="oliguri">oligüri</span> (&lt;0,5 mL/kg/sa), <span class="hl hl-crit" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">K ≥6</span> mEq/L veya <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişiklikleri (T dalgası, geniş <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span>), kreatinin yükselmesi, asidoz, <span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span>, crush/<span class="hl hl-term" data-term="kompartman">kompartman</span>, <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat ≥2</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, agresif sıvı, gerekirse diyaliz.</li>
+<li><strong>Tanı ve laboratuvar:</strong> <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> &gt;5× üst sınır (sıklıkla &gt;1000 U/L); miyoglobinüri: idrar çay/kola rengi, dipstick kan pozitifken mikroskopide eritrosit az/yok. <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">Hiperkalemi</span>, hiperfosfatemi, <span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span>, ürik <span class="hl hl-term" data-term="asit">asit</span> yüksekliği, <span class="hl hl-term" data-term="metabolik asidoz">metabolik asidoz</span>, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> ve transaminaz yükselmesi eşlik eder. <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, P, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> ve kan gazı seri izlenir. Etyoloji: travma/crush, ağır egzersiz, statin/fibrat, alkol, kokain, nöroleptik, <span class="hl hl-term" data-term="dka" data-abbr="DKA = Diabetic Ketoacidosis (Diyabetik Ketoasidoz)">DKA</span>/<span class="hl hl-term" data-term="hhs" data-abbr="HHS = Hyperosmolar Hyperglycemic State (Hiperozmolar Hiperglisemik Durum)">HHS</span>, <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span>, hipotiroidi, epilepsi, elektrik/yanık.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Diğer <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> (<span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> normal, idrar bulgusu yok), <span class="hl hl-term" data-term="hematuri">hematüri</span>/glomerülonefrit (dismorfik eritrosit/silendir; <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> normal), hemoglobinüri (hemoliz, <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span> yüksek, haptoglobin düşük; <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> normal), porfiri (<span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span>, nöropsikiyatrik belirti; <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> normal), <span class="hl hl-crit" data-term="kompartman sendromu">kompartman sendromu</span> (gergin ekstremite; birlikte olabilir), <span class="hl hl-term" data-term="dvt" data-abbr="DVT = Deep Vein Thrombosis (derin ven trombozu)">DVT</span> (unilateral <span class="hl hl-term" data-term="odem">ödem</span>; <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> normal), ilaç miyopatisi (ilişkili ilaç öyküsü).</li>
+<li><strong>Tedavi ayrıntıları:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>. <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">Hiperkalemide</span> <span class="hl hl-drug" data-drug="kalsiyum glukonat">kalsiyum glukonat</span> %10 <span class="hl hl-dose" data-abbr="mL = mililitre">10 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-drug" data-drug="insulin">insülin</span> <span class="hl hl-dose">10 U</span> + glukoz (25 g), <span class="hl hl-route" data-abbr="Nebül = nebülizatörle (solukla birlikte) verme">nebül</span> <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span>; refrakter olguda diyaliz. Erken izotonik 1-2 L/sa; başlangıçta hedef idrar 200-300 mL/sa, sonra ≥0,5 mL/kg/sa; kalp/böbrek yetmezliğinde dikkatli ol, <span class="hl hl-term" data-term="sivi yuklenmesi">sıvı yüklenmesini</span> izle. <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, P, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> düzelt; asemptomatik <span class="hl hl-term" data-term="hipokalsemi">hipokalsemiyi</span> tedavi etme; rutin bikarbonat önerilmez. Nedeni tedavi et: <span class="hl hl-term" data-term="kompartman">kompartman</span> → fasyotomi, sorumlu ilacı kes, <span class="hl hl-term" data-term="dka" data-abbr="DKA = Diabetic Ketoacidosis (Diyabetik Ketoasidoz)">DKA</span>/<span class="hl hl-term" data-term="hhs" data-abbr="HHS = Hyperosmolar Hyperglycemic State (Hiperozmolar Hiperglisemik Durum)">HHS</span> tedavisi. <span class="hl hl-term" data-term="oliguri">Oligüri</span>/<span class="hl hl-term" data-term="anuri">anüri</span> veya dirençli <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span>/asidozda diyaliz.</li>
+<li><strong>İzlem / kötüleşme:</strong> Saatlik idrar, vital ve <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, P, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, kan gazı 4-6 saatte; <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> 12-24 saatte (pik 24-72 sa). İdrar miktarının azalması, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> yükselmesi/<span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliği, kreatinin artışı, asidozun derinleşmesi veya <span class="hl hl-term" data-term="sivi yuklenmesi">sıvı yüklenmesi</span> kötüleşmedir → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/diyaliz. Taburcu <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> düşüşte, elektrolit ve kreatinin normal, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> toleransla; 48-72 saatte kontrol.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; erken izotonik 1–2 L/saat, hedef idrar 200–300 mL/saat, sonra ≥<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>; kalp/böbrek yetmezliğinde yavaşlat ve <span class="hl hl-term" data-term="sivi yuklenmesi">sıvı yüklenmesini</span> izle.</li>
+<li><span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">Hiperkalemide</span> (<span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> &gt;5,5 veya <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliği): <span class="hl hl-drug" data-drug="kalsiyum glukonat">kalsiyum glukonat</span> %10 <span class="hl hl-dose" data-abbr="mL = mililitre">10 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-drug" data-drug="insulin">insülin</span> <span class="hl hl-dose">10 U</span> + glukoz, <span class="hl hl-route" data-abbr="Nebül = nebülizatörle (solukla birlikte) verme">nebül</span> <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">10–20 mg</span>; refrakterde nefroloji/diyaliz.</li>
+<li><span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, P, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, kan gazı 4–6 saatte, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> 12–24 saatte; asemptomatik <span class="hl hl-term" data-term="hipokalsemi">hipokalsemiyi</span> tedavi etme, rutin bikarbonat verme; nedeni tedavi et (<span class="hl hl-term" data-term="kompartman">kompartman</span> → fasyotomi, sorumlu ilacı kes, <span class="hl hl-term" data-term="dka" data-abbr="DKA = Diabetic Ketoacidosis (Diyabetik Ketoasidoz)">DKA</span>/<span class="hl hl-term" data-term="hhs" data-abbr="HHS = Hyperosmolar Hyperglycemic State (Hiperozmolar Hiperglisemik Durum)">HHS</span>).</li>
+<li>Acilde izlem: saatlik idrar, vital ve <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; <span class="hl hl-term" data-term="oliguri">oligüri</span>/<span class="hl hl-term" data-term="anuri">anüri</span>, <span class="hl hl-crit" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">K ≥6</span>–6,5 veya <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliği, hızla artan <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, inatçı asidoz, <span class="hl hl-term" data-term="sivi yuklenmesi">sıvı yüklenmesi</span> veya <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> &gt;5000–10.000&#39;de <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/diyaliz. Sevk/taburcu: belirgin <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliği, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span>, <span class="hl hl-term" data-term="kompartman">kompartman</span>/crush yatırılır; <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> düşüşte, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>/<span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>/P/<span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> normal, idrar açık renk ve <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tolerans varsa 48–72 saatte kontrollü taburcu edilir (başlık 10).</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Sıvı protokolü:</strong> 18G <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol (gerekirse iki), monitör, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; 0,9% NaCl 1-2 L/saat ile başla, hedef idrar 200-300 mL/sa; sonra idrar ≥0,5 mL/kg/sa olacak şekilde ayarla. Kalp/böbrek yetmezliğinde hızı düşür; saatlik idrar, vital ve elektrolit izle.</li>
+<li><strong><span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">Hiperkalemi</span>:</strong> <span class="hl hl-drug" data-drug="kalsiyum glukonat">Kalsiyum glukonat</span> %10 <span class="hl hl-dose" data-abbr="mL = mililitre">10 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 2-5 dk (<span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliğinde, monitörlü); <span class="hl hl-drug" data-drug="insulin">insülin</span> <span class="hl hl-dose">10 U</span> <span class="hl hl-dose" data-abbr="mL = mililitre">50 mL</span> glukoz %50 ile <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 15 dk; <span class="hl hl-route" data-abbr="Nebül = nebülizatörle (solukla birlikte) verme">nebül</span> <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span> <span class="hl hl-dose" data-abbr="mg = miligram">10-20 mg</span>; dirençli veya <span class="hl hl-crit">K &gt;6,5</span> ise diyaliz çağrısı.</li>
+<li><strong>Elektrolit:</strong> <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, P, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span> 4-6 saatte bir; asemptomatik <span class="hl hl-term" data-term="hipokalsemi">hipokalsemiye</span> kalsiyum verme; bikarbonat rutin değil. Nedeni tedavi et: <span class="hl hl-term" data-term="kompartman">kompartman</span> → fasyotomi, ilacı kes, crush; tetanoz.</li>
+<li><strong>Takip:</strong> <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> 12-24 saatte; idrar renginin açılması ve <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> düşüşü yanıt sayılır. <span class="hl hl-term" data-term="oliguri">Oligüri</span>/<span class="hl hl-term" data-term="anuri">anüri</span>, dirençli <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span>/asidoz → nefroloji, diyaliz ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> (ciddi vakalarda %15-50), <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span>/aritmi/<span class="hl hl-crit" data-term="kardiyak arrest" data-abbr="Arrest = Kardiyak arrest (kalbin durması)">kardiyak arrest</span>, <span class="hl hl-crit" data-term="kompartman sendromu">kompartman sendromu</span>, <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>, <span class="hl hl-crit" data-term="sok">şok</span>; <span class="hl hl-term" data-term="transaminaz yuksekligi">transaminaz yüksekliği</span>.</li>
+<li>Prognoz: erken sıvıyla iyi; yüksek <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, gecikmiş sıvı, crush/<span class="hl hl-crit" data-term="sok">şok</span> kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Saatlik idrar, vital, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, P, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, kan gazı 4-6 saatte; <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> 12-24 saatte; yanıt: idrar renginin açılması, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> düşüşü.</li>
+<li>Yatış: belirgin <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliği, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span>, <span class="hl hl-term" data-term="kompartman">kompartman</span>/crush; diyalizde <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Taburcu: <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> düşüşte, elektrolit/kreatinin normal, oral alım; 48-72 saatte kontrol.</li>
+<li>Konsültasyon: nefroloji, ortopedi/genel cerrahi, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, toksikoloji.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; erken <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> izotonik (1-2 L/saat, kalp/böbrek yetmezliğinde dikkat), hedef idrar 200-300 mL/sa ilk saatlerde, sonra ≥0,5 mL/kg/sa; <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>/<span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>/P/<span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span> düzenle; nedeni tedavi et (<span class="hl hl-term" data-term="kompartman">kompartman</span> → fasyotomi, ilaç kes, <span class="hl hl-term" data-term="dka" data-abbr="DKA = Diabetic Ketoacidosis (Diyabetik Ketoasidoz)">DKA</span>/<span class="hl hl-term" data-term="hhs" data-abbr="HHS = Hyperosmolar Hyperglycemic State (Hiperozmolar Hiperglisemik Durum)">HHS</span>).</li>
+<li><span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">Hiperkalemi</span>: <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> &gt;5,5 veya <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliği → <span class="hl hl-drug" data-drug="kalsiyum glukonat">kalsiyum glukonat</span> %10 <span class="hl hl-dose" data-abbr="mL = mililitre">10 mL</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-drug" data-drug="insulin">insülin</span> <span class="hl hl-dose">10 U</span> + glukoz, <span class="hl hl-route" data-abbr="Nebül = nebülizatörle (solukla birlikte) verme">nebül</span> <span class="hl hl-drug" data-drug="salbutamol">salbutamol</span>; refrakter → diyaliz.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-crit">K &gt;6,5</span> veya <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> değişikliği, refrakter <span class="hl hl-term" data-term="hiperkalemi" data-abbr="K = Potasyum; hiperkalemi = serum K yüksekliği">hiperkalemi</span>, asidoz, <span class="hl hl-term" data-term="oliguri">oligüri</span>/<span class="hl hl-term" data-term="anuri">anüri</span>, hızla artan <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> (<span class="hl hl-term" data-term="kdigo" data-abbr="KDIGO = Kidney Disease: Improving Global Outcomes (Böbrek Hastalığı Kılavuzu)">KDIGO</span> 2-3), <span class="hl hl-term" data-term="sivi yuklenmesi">sıvı yüklenmesi</span>, crush/<span class="hl hl-term" data-term="kompartman">kompartman</span> + <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> &gt;5000-10000, <span class="hl hl-crit">bilinç değişikliği</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/diyaliz.</li>
+<li>Hedefler: ilk saatlerde idrar 200-300 mL/sa, sonra ≥0,5 mL/kg/sa; <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> &lt;5,5 mEq/L, <span class="hl hl-term" data-term="ph" data-abbr="pH = Potential of Hydrogen (asitlik-bazlık göstergesi)">pH</span> &gt;7,35, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span> &gt;8 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, P &lt;4,5 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> normal/geriliyor, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> düşüşte, idrar rengi açılıyor.</li>
+<li>Kritik: <span class="hl hl-crit">K &gt;6,0</span>-6,5 veya <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de T yükselmesi/<span class="hl hl-term" data-term="qrs genislemesi" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu; &gt;120 ms geniş)">QRS genişlemesi</span>/aritmi, <span class="hl hl-term" data-term="oliguri">oligüri</span>/<span class="hl hl-term" data-term="anuri">anüri</span>, koyu kola renkli idrar, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> hızlı artışı, <span class="hl hl-term" data-term="hipokalsemi">hipokalsemi</span> semptomları (tetani, Chvostek/Trousseau), <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> hızlı artışı.</li>
+<li>İzlem: <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, P, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, kan gazı 4-6 saatte (ilk 24 sa); <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> 12-24 saatte; saatlik idrar, vital, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>.</li>
+<li>Konsültasyon: nefroloji (diyaliz), ortopedi/genel cerrahi (<span class="hl hl-term" data-term="kompartman">kompartman</span>), <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, toksikoloji.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> düşüşte ve belirgin gerilemiş, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>/<span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>/P/<span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> normal veya stabilleşmiş, idrar miktarı/renk normal, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tolerans, <span class="hl hl-term" data-term="agri">ağrı</span> kontrolü, afebril, neden düzeltilmiş.</li>
+<li>Reçete: <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> (<span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>&#39;den kaçın), tetanoz gerekirse; statin/fibrat gibi tetikleyici ilaçlar kesilmiş; gerekirse renal/kardiyak ilaç düzenlemesi.</li>
+<li>Sıvı/diyet: bol sıvı (2-3 L/gün, kalp/böbrek hastalığında hekime göre), alkol yok, ağır egzersizden kaçınma, idrar rengi takibi.</li>
+<li>Kontrol: 48-72 saatte <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, idrar; gerekirse 1-2 hafta nefroloji/cerrahi; koyu idrar, <span class="hl hl-term" data-term="oliguri">oligüri</span>, kas <span class="hl hl-term" data-term="agri">ağrısı</span>/<span class="hl hl-term" data-term="sislik">şişlik</span>, <span class="hl hl-term" data-term="carpinti">çarpıntı</span>, güçsüzlük → acil.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-kompartman_sendromu.html"><small>← Önceki</small><span>Kompartman Sendromu</span></a><a class="pg next" href="kat-cerrahi.html"><small>Kategori →</small><span>Cerrahi Aciller</span></a></nav>
+  <p class="back-cat"><a href="kat-cerrahi.html">← Cerrahi Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

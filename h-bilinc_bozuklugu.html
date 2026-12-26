@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bilinç Bozukluğu ve Koma • Acil Hekimliği</title>
+<meta name="description" content="Bilinç Bozukluğu ve Koma: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#b42318">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-kritik.html">Kritik ve Genel Aciller</a><span>/</span><span>Bilinç Bozukluğu ve Koma</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-kritik.html" style="--cat:#b42318"><span>🚨</span>Kritik ve Genel Aciller</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Bilinç Bozukluğu ve Koma</h1>
+      <p class="d-aka">Akut mental durum değişikliği; koma; ensefalopati</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span>, <span class="hl hl-term" data-term="pupil">pupil</span> <span class="hl hl-term" data-term="anizokori">anizokorisi</span>, yeni <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> veya <span class="hl hl-crit">solunum depresyonu</span>: hava yolunu koru, <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukozu</span> bak, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>/<span class="hl hl-drug" data-drug="opioid">opioid</span>/herniasyonu dakikalar içinde dışla.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Uyanıklık, içerik veya dikkatte bozulma; <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span> <span class="hl hl-crit" data-term="koma">koma</span>. Amaç geri dönüşümlü nedenleri düzeltip beyin hasarını önlemektir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Uyuklama, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>, uyaranla açılma, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüşü</span>; solunum paterni ve <span class="hl hl-term" data-term="pupil">pupil</span> değişikliği.</li>
+<li><span class="hl hl-crit" data-term="nobet">Nöbet</span>, <span class="hl hl-term" data-term="kusma">kusma</span>, inkontinans, travma, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> bulgusu.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Başlangıç hızı, travma, ilaç/alkol/<span class="hl hl-drug" data-drug="opioid">opioid</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, diyabet, böbrek/karaciğer hastalığı, enfeksiyon, gebelik.</li>
+<li><span class="hl hl-term" data-term="aeiou" data-abbr="AEIOU TIPS = Alcohol, Endocrine/Epilepsy, Insulin, O2/Opiates, Uremia, Trauma/Toxins/Temperature, Infection, Psychosis/Porphyria (Bilinç bozukluğu nedenleri)">AEIOU</span> <span class="hl hl-term" data-term="tips" data-abbr="TIPS = Transjugular Intrahepatic Portosystemic Shunt (Transjuguler İntrahepatik Portosistemik Şant)">TIPS</span>: alkol, epilepsi/endokrin, <span class="hl hl-drug" data-drug="insulin">insülin</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>/<span class="hl hl-drug" data-drug="opioid">opioid</span>, <span class="hl hl-term" data-term="uremi">üremi</span>, travma/toksin/ısı, enfeksiyon, <span class="hl hl-term" data-term="psikoz">psikoz</span>/porfiri.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="pupil">pupil</span> refleksi, korneal/okülocephalik, <span class="hl hl-term" data-term="motor">motor</span> yanıt ve lateralizasyon; <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="meningismus">meningismus</span>, kafa travması.</li>
+<li><span class="hl hl-term" data-term="vital bulgular">Vital bulgular</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, glukoz, <span class="hl hl-term" data-term="cilt">cilt</span> (<span class="hl hl-crit" data-term="siyanoz">siyanoz</span>, <span class="hl hl-term" data-term="dokuntu">döküntü</span>, ilaç izi), solunum paterni.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span>: glukoz &lt;70 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, düzeltince hızlı açılma.</li>
+<li>İnme/kanama: ani <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>; <span class="hl hl-term" data-term="anizokori">anizokori</span> <span class="hl hl-crit">herniasyon</span>.</li>
+<li>Postiktal: dil ısırma, inkontinans.</li>
+<li>İntoksikasyon: <span class="hl hl-drug" data-drug="opioid">opioid</span> (<span class="hl hl-term" data-term="miyozis">miyozis</span>, <span class="hl hl-term" data-term="bradipne">bradipne</span>), sedatif, <span class="hl hl-term" data-term="co" data-abbr="CO = Carbon Monoxide (Karbon Monoksit)">CO</span>.</li>
+<li><span class="hl hl-term" data-term="sepsis">Sepsis</span>/menenjit: <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="meningismus">meningismus</span>, odak.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: Glukoz, kan gazı, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>/<span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>/<span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>/<span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, toksikoloji, <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; <span class="hl hl-term" data-term="ates">ateşte</span> kültür, kafa <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>, <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>, <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span>.<br>Beklenen: <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span>, asidoz, enfeksiyon, toksin veya intrakraniyal kanama/<span class="hl hl-term" data-term="kitle">kitle</span>.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Glukoz, kan gazı:</strong> <span class="hl hl-term" data-term="kapiller glukoz">Kapiller glukoz</span> &lt;70 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemidir</span> ve hemen <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> verilir. Kan gazında <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>, <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span> (<span class="hl hl-term" data-term="co2" data-abbr="CO2 = Carbon Dioxide (karbondioksit)">CO2</span> narkozu), asidoz (<span class="hl hl-term" data-term="dka" data-abbr="DKA = Diabetic Ketoacidosis (Diyabetik Ketoasidoz)">DKA</span>, laktik, <span class="hl hl-term" data-term="uremi">üremik</span>), <span class="hl hl-term" data-term="anyon acigi">anyon açığı</span> ve laktat <span class="hl hl-term" data-term="hipoperfuzyon">hipoperfüzyon</span>/septik/iskemik nedeni gösterir; <span class="hl hl-term" data-term="cohb" data-abbr="COHb = Carboxyhemoglobin (karboksihemoglobin)">COHb</span> ve <span class="hl hl-term" data-term="methb" data-abbr="MetHb = Methemoglobin (methemoglobin)">metHb</span> düşünülür.</li>
+<li><strong><span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>/<span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>/<span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>/<span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>:</strong> <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">Hiponatremi</span> (&lt;125 mEq/L; düzeltme ≤8–10 mEq/L/24 saat), <span class="hl hl-term" data-term="hiperkalsemi">hiperkalsemi</span>, <span class="hl hl-term" data-term="uremi">üremi</span> ve hipotiroidi/miksödem geri dönüşümlü nedenlerdir. Semptomatik <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremide</span> %3 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">100–150 mL</span>; kreatinin ve elektrolit düzeltmesi tedaviyi değiştirir.</li>
+<li><strong>Toksikoloji, <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>:</strong> <span class="hl hl-drug" data-drug="opioid">Opioid</span> (<span class="hl hl-drug" data-drug="nalokson">nalokson</span>), sedatif, alkol, <span class="hl hl-term" data-term="co" data-abbr="CO = Carbon Monoxide (Karbon Monoksit)">CO</span>, trisiklik ve kokain araştırılır; <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de <span class="hl hl-term" data-term="qt uzamasi" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi; uzaması sıklıkla &gt;440-460 ms)">QT uzaması</span>, geniş <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span> (<span class="hl hl-term" data-term="tca" data-abbr="TCA = Tricyclic Antidepressant (Trisiklik Antidepresan)">TCA</span>), Brugada veya iskemi aranır. Doğurgan çağ kadında <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span> gebelik/<span class="hl hl-term" data-term="eklampsi">eklampsiyi</span> dışlamak için zorunludur.</li>
+<li><strong>Kafa <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>, <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>, <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span>, kültür:</strong> <span class="hl hl-term" data-term="fokal defisit">Fokal defisit</span>, travma, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüşü</span>, <span class="hl hl-term" data-term="ates">ateş</span> veya <span class="hl hl-term" data-term="meningismus">meningismusta</span> kafa <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> çekilir; menenjit/ensefalit şüphesinde <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> ve ampirik <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> + <span class="hl hl-drug" data-drug="asiklovir">asiklovir</span>, status şüphesinde <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span> yapılır. <span class="hl hl-term" data-term="ates">Ateşte</span> kan kültürü alınır; normal <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> metabolik/toksik nedenleri dışlamaz.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik tanı: <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span> <span class="hl hl-crit" data-term="koma">koma</span>; <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> ve <span class="hl hl-term" data-term="four" data-abbr="FOUR = Full Outline of UnResponsiveness (Tam Bilinçsizlik Değerlendirmesi; dört alt skor)">FOUR</span> skoru trendi izlenir. &#39;Kritik 6&#39; (<span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-drug" data-drug="opioid">opioid</span>, tiamin eksikliği, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="hipoperfuzyon">hipoperfüzyon</span>) dışlanır.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span>, hava yolu korunamıyor, <span class="hl hl-crit">solunum depresyonu</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-term" data-term="pupil">pupil</span> <span class="hl hl-term" data-term="anizokori">anizokorisi</span> veya <span class="hl hl-term" data-term="fokal norolojik defisit">fokal nörolojik defisit</span> kritiktir → hava yolu/<span class="hl hl-term" data-term="entubasyon">entübasyon</span>, hızlı nedensel müdahale. <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> 13-15, vital stabil, açık ve geri dönüşümlü nedeni olan hasta gözlemle izlenir. <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> düşüş eğilimi veya Cushing triadı (<span class="hl hl-term" data-term="hipertansiyon">hipertansiyon</span>, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, düzensiz solunum) <span class="hl hl-crit">herniasyon</span> riskidir.</li>
+<li><strong>Kriter / skor:</strong> <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> (göz 1-4, <span class="hl hl-term" data-term="motor">motor</span> 1-6, verbal 1-5) ve <span class="hl hl-term" data-term="four" data-abbr="FOUR = Full Outline of UnResponsiveness (Tam Bilinçsizlik Değerlendirmesi; dört alt skor)">FOUR</span> skoru trendi; <span class="hl hl-term" data-term="pupil">pupil</span>, korneal/okülocephalik refleksler ve lateralizasyon kaydedilir. &#39;Kritik 6&#39; dışlanır: <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-drug" data-drug="opioid">opioid</span>, tiamin eksikliği, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="hipoperfuzyon">hipoperfüzyon</span>. <span class="hl hl-term" data-term="aeiou" data-abbr="AEIOU TIPS = Alcohol, Endocrine/Epilepsy, Insulin, O2/Opiates, Uremia, Trauma/Toxins/Temperature, Infection, Psychosis/Porphyria (Bilinç bozukluğu nedenleri)">AEIOU</span> <span class="hl hl-term" data-term="tips" data-abbr="TIPS = Transjugular Intrahepatic Portosystemic Shunt (Transjuguler İntrahepatik Portosistemik Şant)">TIPS</span> etyolojiyi hatırlatır. <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span> <span class="hl hl-crit" data-term="koma">koma</span> kabul edilir; <span class="hl hl-term" data-term="entubasyon">entübasyon</span> ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> değerlendirmesi gerekir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span> (glukoz &lt;70 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, düzeltince hızla açılma); inme/<span class="hl hl-term" data-term="ich" data-abbr="ICH = Intracerebral Hemorrhage (İntraserebral Hemoraji)">ICH</span> (ani <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, kafa <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>); postiktal durum (dil ısırma, inkontinans, sonrasında yavaş düzelme); intoksikasyon (<span class="hl hl-drug" data-drug="opioid">opioid</span>: <span class="hl hl-term" data-term="miyozis">miyozis</span>, <span class="hl hl-term" data-term="bradipne">bradipne</span>; sedatif; <span class="hl hl-term" data-term="co" data-abbr="CO = Carbon Monoxide (Karbon Monoksit)">CO</span>: <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> normal olabilir); <span class="hl hl-term" data-term="sepsis">sepsis</span>/menenjit (<span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="meningismus">meningismus</span>, <span class="hl hl-term" data-term="dokuntu">döküntü</span>); nonkonvulsif status; Wernicke; <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>/<span class="hl hl-term" data-term="hiperkalsemi">hiperkalsemi</span>; <span class="hl hl-term" data-term="tiroid firtinasi">tiroid fırtınası</span>/miksödem <span class="hl hl-term" data-term="koma">koması</span>.</li>
+<li><strong>Tedavi / özel durumlar:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span> veya hava yolu riskinde <span class="hl hl-term" data-term="entubasyon">entübasyon</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol. Glukoz &lt;70: %50 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> 25 g <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (veya %10 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> <span class="hl hl-dose" data-abbr="mL = mililitre">100-200 mL</span>); alkol/malnütrisyonda tiamin <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> ekle. <span class="hl hl-drug" data-drug="opioid">Opioid</span>: <span class="hl hl-drug" data-drug="nalokson">nalokson</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,4 mg</span> <span class="hl hl-route" data-abbr="IV/IM = damar içi veya kas içi">IV/IM</span>, gerekirse <span class="hl hl-dose" data-abbr="mg = miligram">2 mg</span>&#39;a kadar. <span class="hl hl-term" data-term="ates">Ateş</span> + <span class="hl hl-term" data-term="meningismus">meningismus</span>: ampirik <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> + <span class="hl hl-drug" data-drug="deksametazon">deksametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> + <span class="hl hl-drug" data-drug="asiklovir">asiklovir</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>. <span class="hl hl-crit" data-term="nobet">Nöbet</span>: <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span>. <span class="hl hl-crit">Herniasyon</span>: <span class="hl hl-drug" data-drug="mannitol">mannitol</span> <span class="hl hl-dose" data-abbr="g = gram">0,5-1 g/kg</span> veya <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremide</span> %3 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">100-150 mL</span>; <span class="hl hl-term" data-term="hipoperfuzyon">hipoperfüzyonda</span> sıvı/vazopressör.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="bilinc">Bilinç</span>/<span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> her 15-30 dk, <span class="hl hl-term" data-term="pupil">pupil</span>, vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, glukoz ve <span class="hl hl-crit" data-term="nobet">nöbet</span> takibi. <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüşü</span>, <span class="hl hl-term" data-term="anizokori">anizokori</span>, Cushing triadı, <span class="hl hl-crit">solunum depresyonu</span>, aspirasyon veya <span class="hl hl-crit" data-term="nobet">nöbet</span> kötüleşmedir → nöroşirürji/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Taburcu için neden düzeltilmiş, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> 15, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> yok, glukoz stabil ve güvenilir refakatçi olmalı.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span> veya hava yolu korunamıyorsa <span class="hl hl-term" data-term="entubasyon">entübasyon</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol. Hemen <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukoz</span>, 12 derivasyon <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; <span class="hl hl-drug" data-drug="opioid">opioid</span> düşün.</li>
+<li>Glukoz &lt;70 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL: %50 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> 25 g <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (veya %10 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> <span class="hl hl-dose" data-abbr="mL = mililitre">100-200 mL</span>). Alkol/malnütrisyonda tiamin <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>. <span class="hl hl-drug" data-drug="opioid">Opioid</span>: <span class="hl hl-drug" data-drug="nalokson">nalokson</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,4 mg</span> <span class="hl hl-route" data-abbr="IV/IM = damar içi veya kas içi">IV/IM</span>, yanıt yoksa <span class="hl hl-dose" data-abbr="mg = miligram">2 mg</span>&#39;a kadar tekrarla.</li>
+<li><span class="hl hl-term" data-term="ates">Ateş</span> + <span class="hl hl-term" data-term="meningismus">meningismus</span>: ampirik <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> + <span class="hl hl-drug" data-drug="deksametazon">deksametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> + <span class="hl hl-drug" data-drug="asiklovir">asiklovir</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>. <span class="hl hl-term" data-term="nobet">Nöbette</span> <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span>, gerekirse antiepileptik. <span class="hl hl-crit">Herniasyon</span> bulgusunda <span class="hl hl-drug" data-drug="mannitol">mannitol</span> <span class="hl hl-dose" data-abbr="g = gram">0,5-1 g/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremide</span> %3 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">100-150 mL</span>; nöroşirürji çağır.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="pupil">pupil</span>, vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ve <span class="hl hl-term" data-term="nobet">nöbeti</span> 15-30 dakikada bir izle; glukozu tekrarla. <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüşü</span>, <span class="hl hl-term" data-term="pupil">pupil</span> farkı (<span class="hl hl-term" data-term="anizokori">anizokori</span>), tansiyon yükselmesi-<span class="hl hl-term" data-term="bradikardi">bradikardi</span>-düzensiz solunum (Cushing triadı) veya <span class="hl hl-term" data-term="nobet">nöbette</span> <span class="hl hl-term" data-term="entubasyon">entübasyon</span>/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> ve nöroşirürji. Sevk/taburcu: neden düzeltilmiş, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> 15, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> yok ve güvenilir refakatçi varsa taburcu; aksi halde yatış; devamı yatış planında (başlık 10).</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Hava yolu ve monitör:</strong> <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span> veya hava yolu korunamıyorsa <span class="hl hl-term" data-term="rsi" data-abbr="RSI = Rapid Sequence Intubation (hızlı seri entübasyon)">RSI</span> ile <span class="hl hl-term" data-term="entubasyon">entübasyon</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; hemen <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukoz</span> ve 12 derivasyon <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>.</li>
+<li><strong>Glukoz/tiamin:</strong> Glukoz &lt;70 ise %50 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> 25 g <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (veya %10 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> <span class="hl hl-dose" data-abbr="mL = mililitre">100-200 mL</span>); alkol/malnütrisyonda tiamin <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>.</li>
+<li><strong><span class="hl hl-drug" data-drug="nalokson">Nalokson</span>:</strong> <span class="hl hl-drug" data-drug="opioid">Opioid</span> düşüncesinde <span class="hl hl-dose" data-abbr="mg = miligram">0,4 mg</span> <span class="hl hl-route" data-abbr="IV/IM = damar içi veya kas içi">IV/IM</span>; yanıt yoksa <span class="hl hl-dose" data-abbr="mg = miligram">2 mg</span>&#39;a kadar tekrarla. <span class="hl hl-crit">Solunum depresyonu</span> sürerse balon-maske ventilasyonu ve gerekirse <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>; <span class="hl hl-term" data-term="nobet">nöbeti</span> benzodiazepinle kır, gerekirse antiepileptik ekle.</li>
+<li><strong>Enfeksiyon:</strong> <span class="hl hl-term" data-term="ates">Ateş</span> ve <span class="hl hl-term" data-term="meningismus">meningismus</span> varsa ampirik <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> + <span class="hl hl-drug" data-drug="deksametazon">deksametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> + <span class="hl hl-drug" data-drug="asiklovir">asiklovir</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; kültür ve <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> planı.</li>
+<li><strong><span class="hl hl-crit">Herniasyon</span>:</strong> <span class="hl hl-drug" data-drug="mannitol">Mannitol</span> <span class="hl hl-dose" data-abbr="g = gram">0,5-1 g/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremide</span> %3 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">100-150 mL</span>; nöroşirürji. <span class="hl hl-term" data-term="hipoperfuzyon">Hipoperfüzyonda</span> sıvı/vazopressör, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="pupil">pupil</span> ve vital takibi.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Aspirasyon, <span class="hl hl-crit">solunum yetmezliği</span>, beyin hasarı/<span class="hl hl-crit">herniasyon</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, ölüm.</li>
+<li>Prognoz: nedene ve süreye bağlı; <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>/<span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> erken düzeltilirse iyi, <span class="hl hl-crit">herniasyon</span>/arrest kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="bilinc">Bilinç</span>/<span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> her 15-30 dakikada, <span class="hl hl-term" data-term="pupil">pupil</span>, vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ve <span class="hl hl-crit" data-term="nobet">nöbet</span> takibi; glukozu tekrarla.</li>
+<li>Yatış: <span class="hl hl-crit" data-term="koma">koma</span>, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüşü</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, hava yolu riski, intoksikasyon → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/nöroloji.</li>
+<li>Taburcu: neden düzeltilmiş, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> 15, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> yok, güvenilir refakatçi varsa.</li>
+<li>Konsültasyon: nöroloji/nöroşirürji, toksikoloji, enfeksiyon, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acil: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, hava yolu; <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span> veya hava yolu korunamıyorsa <span class="hl hl-term" data-term="entubasyon">entübasyon</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; ilk 5 dk <span class="hl hl-term" data-term="kapiller glukoz">kapiller glukoz</span>; &#39;kritik 6&#39;yı dışla (<span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-drug" data-drug="opioid">opioid</span>, tiamin eksikliği, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="hipoperfuzyon">hipoperfüzyon</span>).</li>
+<li>Tedavi: glukoz &lt;70 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL&#39;de %50 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> 25 g <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; alkol/malnütrisyonda tiamin <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; opioidde <span class="hl hl-drug" data-drug="nalokson">nalokson</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,4 mg</span> <span class="hl hl-route" data-abbr="IV/IM = damar içi veya kas içi">IV/IM</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">2 mg</span>); <span class="hl hl-term" data-term="ates">ateş</span> + <span class="hl hl-term" data-term="meningismus">meningismusta</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> + <span class="hl hl-drug" data-drug="deksametazon">deksametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> + <span class="hl hl-drug" data-drug="asiklovir">asiklovir</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; <span class="hl hl-term" data-term="nobet">nöbette</span> <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span>; herniasyonda <span class="hl hl-drug" data-drug="mannitol">mannitol</span> <span class="hl hl-dose" data-abbr="g = gram">0,5-1 g/kg</span> veya %3 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">100-150 mL</span>.</li>
+<li>Yatış: <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span> veya düşüş, <span class="hl hl-crit" data-term="nobet">nöbet</span>, hava yolu riski, <span class="hl hl-crit">herniasyon</span> (<span class="hl hl-term" data-term="anizokori">anizokori</span>, Cushing triadı), intoksikasyon, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="ates">ateş</span>+<span class="hl hl-term" data-term="meningismus">meningismus</span>, ağır metabolik bozukluk (<span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &lt;125/&gt;155, glukoz &lt;50/&gt;500) → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/nöroloji.</li>
+<li>İzlem/hedef: <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> her 15-30 dk, <span class="hl hl-term" data-term="pupil">pupil</span>, vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, glukoz 1-2 saatte; kafa <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>, <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span>, <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> endikasyona göre. Hedef <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> 15, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94, <span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span> ≥65, glukoz 70-180 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> 135-145, <span class="hl hl-crit" data-term="nobet">nöbet</span> kontrolü.</li>
+<li>Kritik: <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span>, ani <span class="hl hl-term" data-term="pupilla">pupilla</span> dilatasyonu, Cushing triadı, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, glukoz &lt;40/&gt;400 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> &lt;120/&gt;160, <span class="hl hl-crit">K &gt;6,5</span>, <span class="hl hl-term" data-term="ates">ateş</span> &gt;40°C → acil <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; nedene yönelik tedavi ve nöroşirürji.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: neden düzeltilmiş, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> 15, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> yok, <span class="hl hl-term" data-term="ates">ateşsiz</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span> yok, oral alım var, vital stabil, güvenilir refakatçi ve yazılı uyarılar; intoksikasyonda toksikoloji onayı.</li>
+<li>Reçete: nedene yönelik — antiepileptik başlangıcı, tiamin, <span class="hl hl-drug" data-drug="steroid">steroid</span>, <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> tamamlama, <span class="hl hl-drug" data-drug="antidot">antidot</span>; sedatif/<span class="hl hl-drug" data-drug="opioid">opioid</span>/alkol kesme planı; glukoz takibi için diyabet tedavisi düzenleme; <span class="hl hl-drug" data-drug="opioid">opioid</span> bağımlılığında <span class="hl hl-drug" data-drug="nalokson">nalokson</span> eğitimi.</li>
+<li>Kontrol: 24-72 saatte nöroloji/<span class="hl hl-term" data-term="ic" data-abbr="IC = Class IC Antiarrhythmic (Sınıf IC antiaritmik; flekainid, propafenon)">iç</span> hastalıkları; <span class="hl hl-crit" data-term="nobet">nöbet</span> geçirende <span class="hl hl-term" data-term="eeg" data-abbr="EEG = Electroencephalogram (Elektroensefalografi)">EEG</span> ve nöroloji, kafa travmasında 2-4 hafta; metabolik nedenlerde ilgili branş.</li>
+<li>Uyarılar: <span class="hl hl-crit">bilinç değişikliği</span> nüksü, <span class="hl hl-crit" data-term="nobet">nöbet</span>, şiddetli <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="gorme">görme</span> bozukluğu, güç kaybı, <span class="hl hl-term" data-term="ates">ateş</span> → acil; sürücülük/yüksekte çalışma kısıtı; alkol/ilaç alımından kaçınma, yalnız kalmama.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-sok.html"><small>← Önceki</small><span>Şok (Genel Yaklaşım)</span></a><a class="pg next" href="kat-kritik.html"><small>Kategori →</small><span>Kritik ve Genel Aciller</span></a></nav>
+  <p class="back-cat"><a href="kat-kritik.html">← Kritik ve Genel Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

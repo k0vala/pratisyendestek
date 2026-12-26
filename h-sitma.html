@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Sıtma • Acil Hekimliği</title>
+<meta name="description" content="Sıtma: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#c2410c">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-enfeksiyon.html">Enfeksiyon Acilleri</a><span>/</span><span>Sıtma</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-enfeksiyon.html" style="--cat:#c2410c"><span>🦠</span>Enfeksiyon Acilleri</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Sıtma</h1>
+      <p class="d-aka">Malarya; Plasmodium enfeksiyonu</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Endemik bölge seyahati + <span class="hl hl-term" data-term="ates">ateş</span> + <span class="hl hl-crit">bilinç değişikliği</span>/<span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>/asidoz/<span class="hl hl-term" data-term="oliguri">oligüri</span>/parazitemi: şiddetli sıtma; <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> artesunat ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, yayma/hızlı test hemen.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Plasmodium türlerinin sivrisinek ısırığıyla bulaştığı eritrosit içi paraziter hastalık; P. falciparum şiddetli ve ölümcül sıtmaya neden olur. Türkiye&#39;de endemik değil.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span> (paroksismal), titreme, <span class="hl hl-term" data-term="terleme">terleme</span>, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, miyalji, <span class="hl hl-term" data-term="halsizlik">halsizlik</span>.</li>
+<li><span class="hl hl-term" data-term="bulanti">Bulantı</span>/<span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span>, diyare; çocukta düzensiz <span class="hl hl-term" data-term="ates">ateş</span>.</li>
+<li>Şiddetli: <span class="hl hl-crit">bilinç değişikliği</span>/serebral sıtma, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="sarilik">sarılık</span>, koyu idrar, <span class="hl hl-term" data-term="oliguri">oligüri</span>, <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>, <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>.</li>
+<li><span class="hl hl-term" data-term="splenomegali">Splenomegali</span>, <span class="hl hl-term" data-term="anemi">anemi</span>; gebede düşük ve ağır seyir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Endemik bölge (Sahra altı Afrika, Güneydoğu Asya, Güney Amerika) seyahati.</li>
+<li>Sivrisinek maruziyeti; kemoprofilaksi uyumu.</li>
+<li>Kan transfüzyonu, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> ilaç; immünsüpresyon, splenektomi, gebelik, çocuk.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="takipne">takipne</span>; konjonktival <span class="hl hl-term" data-term="solukluk">solukluk</span>, <span class="hl hl-term" data-term="sarilik">sarılık</span>.</li>
+<li><span class="hl hl-term" data-term="splenomegali">Splenomegali</span>, <span class="hl hl-term" data-term="hepatomegali">hepatomegali</span>.</li>
+<li><span class="hl hl-term" data-term="bilinc">Bilinç</span> düzeyi, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> bulgusu.</li>
+<li>Kırmızı bayrak: <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüklüğü</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span>, <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>, derin asidoz.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Bakteriyel <span class="hl hl-term" data-term="sepsis">sepsis</span>/menenjit: kan kültürü, <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span>; sıtma yayması.</li>
+<li><span class="hl hl-term" data-term="kkka" data-abbr="KKKA = Kırım-Kongo Kanamalı Ateşi (Crimean-Congo Hemorrhagic Fever)">KKKA</span>: kene teması, <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span>/<span class="hl hl-term" data-term="lokopeni">lökopeni</span>, <span class="hl hl-term" data-term="transaminaz yuksekligi">transaminaz yüksekliği</span>.</li>
+<li>Tifo: seyahat, <span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span>, kan kültürü; dang: <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span>, plazma sızıntısı.</li>
+<li>Leptospiroz: su teması, <span class="hl hl-term" data-term="sarilik">sarılık</span>, böbrek yetmezliği, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliği.</li>
+<li>Serebral tutulumda diğer ensefalitler: <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span>, <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: kalın damla + ince yayma (Giemsa, tekrarlanan; yoksa hızlı test), <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, laktat, gaz, glukoz, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, elektrolit, bilirubin, <span class="hl hl-term" data-term="lft" data-abbr="LFT = Liver Function Tests (Karaciğer Fonksiyon Testleri)">LFT</span>, koagülasyon, <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span>, idrar.</li>
+<li>Şiddetli: kan grubu/çapraz, idrar çıkışı; gerekirse grafi, kraniyal görüntüleme.</li>
+<li>Beklenen: parazitemi (tür, %), <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span> (&lt;100.000), hemolitik <span class="hl hl-term" data-term="anemi">anemi</span>, <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span>/bilirubin/<span class="hl hl-crit" data-term="laktat yuksekligi">laktat yüksekliği</span>.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Kalın damla ve ince yayma (Giemsa):</strong> Altın standarttır; tür ve parazitemi yüzdesini belirler, ilk yayma negatifse 8-12 saatte tekrarlanır; hızlı test yalnız destekleyicidir.</li>
+<li><strong>Glukoz, laktat, kan gazı, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> ve elektrolit:</strong> <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span> (&lt;2,2 mmol/L), laktik asidoz, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> ve elektrolit bozukluğu şiddetli sıtma kriterleridir ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> ihtiyacını gösterir.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span>, bilirubin ve koagülasyon:</strong> <span class="hl hl-term" data-term="trombositopeni">Trombositopeni</span> (&lt;100.000), hemolitik <span class="hl hl-term" data-term="anemi">anemi</span>, <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span>/bilirubin yüksekliği hemoliz ve şiddetli hastalığı; <span class="hl hl-term" data-term="koagulopati">koagülopati</span> <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>&#39;yi gösterir.</li>
+<li><strong>İdrar, idrar çıkışı ve parazitemi takibi:</strong> Koyu idrar/<span class="hl hl-term" data-term="oliguri">oligüri</span> hemoglobinüriyi ve böbrek tutulumunu gösterir; parazitemi &gt;%2 şiddetli sıtma lehinedir. Kan grubu/çapraz transfüzyon ve şiddetli vakada kraniyal görüntüleme gerekir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-term" data-term="who" data-abbr="WHO = World Health Organization (Dünya Sağlık Örgütü)">WHO</span> şiddetli sıtma: P. falciparum + bir veya daha fazla: <span class="hl hl-crit">bilinç bozukluğu</span>, prostrasyon, 24 saatte ≥2 <span class="hl hl-crit" data-term="konvulziyon">konvülziyon</span>, laktik asidoz, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> (&lt;2,2 mmol/L), <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> &lt;7 g/dL, böbrek yetmezliği, <span class="hl hl-term" data-term="sarilik">sarılık</span>, <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>, kanama, <span class="hl hl-crit" data-term="sok">şok</span>, hiperparazitemi.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> <span class="hl hl-crit">Bilinç bozukluğu</span>/serebral sıtma, prostrasyon, 24 saatte ≥2 <span class="hl hl-crit" data-term="konvulziyon">konvülziyon</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> &lt;2,2 mmol/L, laktik asidoz, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> &lt;7 g/dL, böbrek yetmezliği, <span class="hl hl-term" data-term="sarilik">sarılık</span>, <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>, kanama, <span class="hl hl-crit" data-term="sok">şok</span> veya hiperparazitemi şiddetli sıtma kriterleridir; <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> artesunat ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> gerekir. Şiddet bulgusu olmayan, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alabilen, parazitemisi düşük hasta komplike olmayan sıtma sayılır.</li>
+<li><strong>Kriter / laboratuvar ayrıntısı:</strong> Tanı kalın damla ve ince yaymayla konur; tür ve parazitemi yüzdesi belirlenir. İlk yayma negatifse 12-24 saatte tekrarlanır; hızlı antijen testi düşük parazitemi ve bazı türlerde negatif olabilir. <span class="hl hl-term" data-term="trombositopeni">Trombositopeni</span> (&lt;100.000), hemolitik <span class="hl hl-term" data-term="anemi">anemi</span>, <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span>/bilirubin yüksekliği ve laktat artışı eşlik eder. Şiddetli sıtmada glukoz, gaz, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, elektrolit, koagülasyon ve idrar çıkışı yakından izlenir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Bakteriyel <span class="hl hl-term" data-term="sepsis">sepsis</span>/menenjitte kan kültürü ve <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> bulgusu vardır. <span class="hl hl-term" data-term="kkka" data-abbr="KKKA = Kırım-Kongo Kanamalı Ateşi (Crimean-Congo Hemorrhagic Fever)">KKKA</span>&#39;da kene teması, <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span>/<span class="hl hl-term" data-term="lokopeni">lökopeni</span> ve <span class="hl hl-term" data-term="transaminaz yuksekligi">transaminaz yüksekliği</span> öne çıkar. Tifoda <span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span> ve kan kültürü pozitifliği; dangda <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span> ve plazma sızıntısı tipiktir. Leptospiroz su teması, <span class="hl hl-term" data-term="sarilik">sarılık</span>, renal yetmezlik ve <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span> yüksekliğiyle ayrılır. Serebral tutulumda <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> ve meningoensefalit dışlanır.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Şiddetli sıtma: <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> artesunat <span class="hl hl-dose" data-abbr="mg = miligram">2,4 mg/kg</span> 0, 12 ve 24. saatte, sonra 24 saatte bir; alternatif <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> kinin + <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> İH protokolüne göre verilir. Komplike olmayan falciparum: artemeter-lumefantrin 3 gün (6 doz). P. vivax/ovale: klorokin 3 gün + primakin 14 gün; <span class="hl hl-term" data-term="g6pd" data-abbr="G6PD = Glucose-6-Phosphate Dehydrogenase (Glikoz-6-Fosfat Dehidrogenaz)">G6PD</span> eksikliğinde primakin kontrendikedir. Destek: dikkatli sıvı, antipiretik, glukoz, <span class="hl hl-crit" data-term="nobet">nöbet</span> kontrolü, renal replasman ve ventilatör. Gebede şiddetli sıtmada artesunat geciktirilmez; komplike olmayan sıtmada rejim İH ile seçilir. Kinin kullananlarda <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> ve <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span> izlenir.</li>
+<li><strong>İzlem / kötüleşme:</strong> Parazitemi 12-24 saatte, <span class="hl hl-term" data-term="bilinc">bilinç</span>/<span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="ates">ateş</span>, vital, glukoz, laktat ve idrar çıkışı izlenir. Paraziteminin hızla düşmesi, <span class="hl hl-term" data-term="bilinc">bilincin</span> açılması ve laktatın gerilemesi yanıttır. <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüşü</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, tekrarlayan <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span>, <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span> veya parazitemi artışı kötüleşmedir. Şiddetli sıtma, gebeler, çocuklar ve <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamayanlar yatırılır; halk sağlığına bildirim yapılır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, iki <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemide</span> %10 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-term" data-term="nobet">nöbeti</span> benzodiazepinle kır; laktat, glukoz ve idrar çıkışını takip et.</li>
+<li>Kalın damla/ince yayma hemen al; şiddetli sıtma bulgusu (<span class="hl hl-crit">bilinç bozukluğu</span>, glukoz &lt;2,2 mmol/L, asidoz, <span class="hl hl-term" data-term="oliguri">oligüri</span>, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> &lt;7 g/dL, <span class="hl hl-term" data-term="sarilik">sarılık</span>, <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>, <span class="hl hl-crit" data-term="sok">şok</span>, hiperparazitemi) varsa <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye yönlendir.</li>
+<li>Şiddetli falciparum: artesunat <span class="hl hl-dose" data-abbr="mg = miligram">2,4 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 0., 12. ve 24. saatte (sonrası 24 saatte bir başlık 10); flakonu kendi bikarbonat çözücüsüyle çöz, <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span> veya %5 dekstroza seyreltip 1–2 dakikada yavaş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> push (veya 30 dk <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>), her dozu taze hazırla. Alternatif <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> kinin + <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> İH protokolü.</li>
+<li>Destek: dikkatli sıvı, antipiretik, glukoz takibi; komplike olmayan <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tedavi ve parazitemi planı başlık 10.</li>
+<li>Acilde izlem: parazitemi 12–24 saatte, <span class="hl hl-term" data-term="bilinc">bilinç</span>/<span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="ates">ateş</span>, vital, glukoz, laktat, idrar çıkışı. <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;11</span>/<span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>, <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> veya derin asidozda <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Sevk/taburcu: tüm şiddetli sıtma, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamayan, gebeler, çocuklar ve falciparum hastaları yatırılır; acilden taburcu edilmez.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Genel ve şiddetli değerlendirme:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemide</span> %10 <span class="hl hl-drug" data-drug="dekstroz">dekstroz</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-term" data-term="nobet">nöbeti</span> benzodiazepinle kır; iki <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol <span class="hl hl-term" data-term="ac" data-abbr="AC = Alternating Current (Alternatif akım); AC grafi = Akciğer grafisi (Chest X-ray)">aç</span>, glukoz/laktat/idrar çıkışını izle.</li>
+<li><strong>Artesunat:</strong> <span class="hl hl-dose" data-abbr="mg = miligram">2,4 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 0, 12 ve 24. saatte, sonra 24 saatte bir. Flakonu kendi bikarbonat çözücüsüyle <span class="hl hl-dose" data-abbr="mL = mililitre">1 mL</span>&#39;de berrak olana kadar çalkala; <span class="hl hl-dose" data-abbr="mL = mililitre">5-10 mL</span> <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span> veya %5 dekstrozla seyreltip 1-2 dk&#39;da yavaş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> push (veya 30 dk <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>) uygula; her dozu taze hazırla. Alternatif <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> kinin + <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> İH protokolü.</li>
+<li><strong>Komplike olmayan falciparum:</strong> Artemeter-lumefantrin 3 gün; dozları yağlı yiyecek veya sütle al, kusarsa dozu değerlendir.</li>
+<li><strong>Vivax/ovale:</strong> Klorokin 3 gün + primakin 14 gün; <span class="hl hl-term" data-term="g6pd" data-abbr="G6PD = Glucose-6-Phosphate Dehydrogenase (Glikoz-6-Fosfat Dehidrogenaz)">G6PD</span> normal olmadan primakin verme.</li>
+<li><strong>Destek:</strong> Dikkatli sıvı, antipiretik, glukoz takibi; gerekirse renal replasman/ventilatör.</li>
+<li><strong>İzlem:</strong> Parazitemi 12-24 saatte, <span class="hl hl-term" data-term="bilinc">bilinç</span>, laktat; <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> geçiş, İH ve bildirim.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Serebral sıtma, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>, <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, laktik asidoz, ciddi hemoliz/hemoglobinüri.</li>
+<li>Tekrarlayan sıtma (hipnozoit veya ilaç direnci); gebede düşük, ağır <span class="hl hl-term" data-term="anemi">anemi</span>.</li>
+<li>Prognoz: erken tedaviyle iyi; şiddetli sıtmada mortalite %10-20.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Parazitemi 12-24 saatte, <span class="hl hl-term" data-term="bilinc">bilinç</span>/<span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="ates">ateş</span>, vital, glukoz, laktat, idrar çıkışı.</li>
+<li>Yanıt: parazitemide hızlı düşüş, <span class="hl hl-term" data-term="bilinc">bilinç</span> düzelmesi, laktatın düşmesi.</li>
+<li>Yatış: tüm şiddetli sıtma; <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamayan, gebeler, çocuklar.</li>
+<li>Taburcu: <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alabilen, <span class="hl hl-term" data-term="ates">ateşsiz</span>, parazitemi gerilemiş; 48-72 saatte kontrol.</li>
+<li>Konsültasyon: enfeksiyon, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; bildirim.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: kalın damla/ince yayma hemen; şiddetli sıtma bulgusu (<span class="hl hl-crit">bilinç bozukluğu</span>, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> &lt;2,2 mmol/L, asidoz, <span class="hl hl-term" data-term="oliguri">oligüri</span>, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> &lt;7 g/dL, <span class="hl hl-term" data-term="sarilik">sarılık</span>, <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>, <span class="hl hl-crit" data-term="sok">şok</span>, hiperparazitemi) → <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> artesunat <span class="hl hl-dose" data-abbr="mg = miligram">2,4 mg/kg</span> 0, 12 ve 24. saatte, sonra 24 saatte bir + <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Yatış: tüm şiddetli sıtma; <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamayan, <span class="hl hl-term" data-term="kusma">kusma</span>, gebelik, çocuk ve P. falciparum hastaları.</li>
+<li>Hedefler: parazitemi 12–24 saatte &gt;%50–75 düşüş ve 48–72 saatte temizlenme, glukoz &gt;3,9 mmol/L, laktat &lt;2, idrar çıkışı &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> 15; parazitemi 12–24 saatte.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: serebral sıtma (<span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;11</span> veya <span class="hl hl-crit" data-term="nobet">nöbet</span>), <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>, <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>/diyaliz, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, derin asidoz, ağır <span class="hl hl-term" data-term="anemi">anemi</span>.</li>
+<li>Destek: glukoz takibi, antipiretik, dikkatli sıvı; <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> kinin + <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> alternatifi İH protokolüyle; halk sağlığına bildirim.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alabiliyor, <span class="hl hl-term" data-term="ates">ateşsiz</span> ≥24 saat, parazitemi &lt;%1 ve düşüyor, vital stabil, komplikasyon yok.</li>
+<li>Reçete: komplike olmayan falciparumda artemeter-lumefantrin 3 gün (ağırlığa göre 6 doz); P. vivax/ovalade klorokin 3 gün + primakin 14 gün (<span class="hl hl-term" data-term="g6pd" data-abbr="G6PD = Glucose-6-Phosphate Dehydrogenase (Glikoz-6-Fosfat Dehidrogenaz)">G6PD</span> normal ise); <span class="hl hl-term" data-term="kusma">kusmada</span> doz tekrarı.</li>
+<li>Kontrol: 48–72 saatte yayma ve klinik; 7. ve 28. günde parazitemi kontrolü; gebede erken takip.</li>
+<li>Uyarılar: <span class="hl hl-term" data-term="ates">ateş</span> tekrarı, <span class="hl hl-crit">bilinç değişikliği</span>, koyu idrar, <span class="hl hl-term" data-term="sarilik">sarılık</span>, nefes darlığı → acil başvuru; sivrisinek korunması ve profilaksi danışmanlığı.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-bruselloz.html"><small>← Önceki</small><span>Bruselloz</span></a><a class="pg next" href="h-hiv_pep.html"><small>Sonraki →</small><span>HIV Temas Sonrası Profilaksi (PEP)</span></a></nav>
+  <p class="back-cat"><a href="kat-enfeksiyon.html">← Enfeksiyon Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

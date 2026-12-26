@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Gerilim Tipi Baş Ağrısı • Acil Hekimliği</title>
+<meta name="description" content="Gerilim Tipi Baş Ağrısı: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#4338ca">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-norolojik.html">Nörolojik Aciller</a><span>/</span><span>Gerilim Tipi Baş Ağrısı</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-norolojik.html" style="--cat:#4338ca"><span>🧠</span>Nörolojik Aciller</a>
+        <span class="urgent urgent-green">YEŞİL</span>
+      </div>
+      <h1>Gerilim Tipi Baş Ağrısı</h1>
+      <p class="d-aka">GTBA; tension-type headache (TTH); gerilim baş ağrısı</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Tipik bilateral, hafif-orta <span class="hl hl-term" data-term="agri">ağrıda</span> tanı konabilir; <span class="hl hl-term" data-term="anca" data-abbr="ANCA = Antineutrophil Cytoplasmic Antibody (anti-nötrofil sitoplazmik antikor)">ancak</span> <span class="hl hl-crit">ani başlangıç</span>, &gt;50 yaş yeni <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="fokal norolojik defisit">fokal nörolojik defisit</span>, <span class="hl hl-term" data-term="papilodem">papilödem</span>, gebelikte yeni <span class="hl hl-term" data-term="agri">ağrı</span> veya progresif seyir varsa sekonder neden ara.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>En sık primer <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>; bilateral, kemer/bası şeklinde, hafif-orta, günlük aktiviteyi engellemeyen <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>. Epizodik veya kronik.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Bilateral, temporooksipital, sıkıştırıcı/basıcı, hafif-orta, aktiviteyle artmayan <span class="hl hl-term" data-term="agri">ağrı</span>.</li>
+<li><span class="hl hl-term" data-term="bulanti">Bulantı</span>/<span class="hl hl-term" data-term="kusma">kusma</span> yok; <span class="hl hl-term" data-term="fotofobi">fotofobi</span>/<span class="hl hl-term" data-term="fonofobi">fonofobi</span> en fazla biri hafif; saatler-günler sürer. Stres, uyku bozukluğu, kas gerginliği eşlik eder. Kronik: ≥15 gün/ay, &gt;3 ay.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="agri">Ağrı</span> yeri/karakteri, süre, sıklık, aktiviteyle artış, <span class="hl hl-term" data-term="bulanti">bulantı</span>/<span class="hl hl-term" data-term="fotofobi">fotofobi</span>; analjezik kullanımı.</li>
+<li>Risk: stres, kaygı, depresyon, uyku bozukluğu, kötü postür, kafein; <span class="hl hl-term" data-term="snoop" data-abbr="SNOOP = Systemic symptoms, Neurologic deficits, Onset sudden, Older age, Pattern change (sistemik belirti, nörolojik defisit, ani başlangıç, ileri yaş, seyir değişikliği)">SNOOP</span> kırmızı bayraklar.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Nörolojik muayene normal; ense/perikranial kaslarda <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, servikal <span class="hl hl-term" data-term="hareket kisitliligi">hareket kısıtlılığı</span> olabilir.</li>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="papilodem">papilödem</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="meningismus">meningismus</span>, yüksek <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, travma yok; varsa sekonder neden ara.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Migren: tek taraflı/zonklayıcı, orta-şiddetli, aktiviteyle artar, <span class="hl hl-term" data-term="bulanti">bulantı</span> ve <span class="hl hl-term" data-term="fotofobi">fotofobi</span> belirgin.</li>
+<li>Küme: tek taraflı orbital şiddetli, 15–180 dk, otonom bulgular.</li>
+<li>İlaç aşırı kullanımı: ≥2–3 gün/hafta analjezik, kronik günlük <span class="hl hl-term" data-term="agri">ağrı</span>.</li>
+<li>Temporal arterit: &gt;50 yaş, çene kladikasyonu, <span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> yüksek.</li>
+<li><span class="hl hl-term" data-term="kitle">Kitle</span>/kanama: <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="papilodem">papilödem</span>, ani şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: tanı klinik; tipik hastada rutin görüntüleme önerilmez. Kırmızı bayrakta kranial <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>, <span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, göz muayenesi, <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>.</li>
+<li>Beklenen: normal; sekonder nedeni gösteren bulgu yok.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Kranial <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>:</strong> Rutin önerilmez; kırmızı bayrak (<span class="hl hl-crit">ani başlangıç</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="papilodem">papilödem</span>, travma, &gt;50 yaş yeni <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, progresyon) varsa kanama, <span class="hl hl-term" data-term="kitle">kitle</span> ve hidrosefaliyi dışlar.</li>
+<li><strong><span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>:</strong> &gt;50 yaşta temporal arterit araştırılır; <span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span> yüksekliği + çene kladikasyonu/<span class="hl hl-term" data-term="gorme kaybi">görme kaybı</span> acil <span class="hl hl-drug" data-drug="steroid">steroid</span> ve biyopsi gerektirir.</li>
+<li><strong><span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>:</strong> <span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="meningismus">meningismus</span> veya <span class="hl hl-term" data-term="papilodem">papilödemde</span> menenjit, <span class="hl hl-term" data-term="sah" data-abbr="SAH = Subarachnoid Hemorrhage (Subaraknoid Kanama)">SAH</span> veya idyopatik intrakraniyal <span class="hl hl-term" data-term="hipertansiyon">hipertansiyon</span> araştırması; açılış basıncı &gt;20–25 cmH₂O anlamlıdır.</li>
+<li><strong>Göz muayenesi:</strong> <span class="hl hl-term" data-term="papilodem">Papilödem</span> ve akut glokom (<span class="hl hl-term" data-term="kirmizi goz">kırmızı göz</span>, bulanık <span class="hl hl-term" data-term="gorme">görme</span>, orta derece dilate <span class="hl hl-term" data-term="pupil">pupil</span>) dışlanır.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>/biyokimya:</strong> <span class="hl hl-term" data-term="ates">Ateş</span> veya sekonder neden varsa bakılır; tipik gerilim tipi <span class="hl hl-term" data-term="bas agrisi">baş ağrısında</span> normal bulunur.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-term" data-term="ichd-3" data-abbr="ICHD-3 = International Classification of Headache Disorders, 3rd Edition (Uluslararası Baş Ağrısı Bozuklukları Sınıflaması, 3. baskı)">ICHD-3</span>: ≥10 atak, 30 dk–7 gün süren, ≥2 özellik (bilateral, basıcı/sıkıştırıcı, hafif-orta, rutin aktiviteyle artmaz), <span class="hl hl-term" data-term="bulanti">bulantı</span>/<span class="hl hl-term" data-term="kusma">kusma</span> yok ve <span class="hl hl-term" data-term="fotofobi">fotofobi</span>+<span class="hl hl-term" data-term="fonofobi">fonofobi</span> birlikte yok; başka hastalıkla açıklanamaz. Kronik: ≥15 gün/ay, &gt;3 ay.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / ağırlık ayrımı:</strong> Bilateral, basıcı, hafif-orta ve nörolojik muayenesi normal tipik hastada görüntüleme gerekmez; poliklinik takip uygundur. Ani thunderclap başlangıç, &gt;50 yaş yeni <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="ates">ateş</span>/<span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>, <span class="hl hl-term" data-term="papilodem">papilödem</span>, gebelikte yeni şiddetli <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, travma, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> kullanımı veya progresif seyir varsa sekonder neden ara ve yatış/ileri tetkik yap.</li>
+<li><strong>Kriter / tanı ayrıntısı:</strong> <span class="hl hl-term" data-term="ichd-3" data-abbr="ICHD-3 = International Classification of Headache Disorders, 3rd Edition (Uluslararası Baş Ağrısı Bozuklukları Sınıflaması, 3. baskı)">ICHD-3</span>: en az 10 atak, 30 dk–7 gün süren <span class="hl hl-term" data-term="agri">ağrı</span>, en az 2 özellik (bilateral, basıcı/sıkıştırıcı, hafif-orta, rutin aktiviteyle artmaz), <span class="hl hl-term" data-term="bulanti">bulantı</span>/<span class="hl hl-term" data-term="kusma">kusma</span> yok, <span class="hl hl-term" data-term="fotofobi">fotofobi</span> ve <span class="hl hl-term" data-term="fonofobi">fonofobi</span> birlikte yok; başka hastalıkla açıklanamama. Kronik: ≥15 gün/ay, &gt;3 ay. İlaç aşırı kullanımı: basit analjezik ≥15 gün/ay veya <span class="hl hl-drug" data-drug="triptan">triptan</span>/<span class="hl hl-drug" data-drug="opioid">opioid</span>/ergot ≥10 gün/ay. Perikranial kas <span class="hl hl-term" data-term="hassasiyet">hassasiyeti</span> ve servikal kısıtlılık eşlik edebilir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Migren (tek taraflı/zonklayıcı, orta-şiddetli, aktiviteyle artar, <span class="hl hl-term" data-term="bulanti">bulantı</span>/<span class="hl hl-term" data-term="fotofobi">fotofobi</span>), küme, ilaç aşırı kullanımı <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, temporal arterit (&gt;50 yaş, çene kladikasyonu, <span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> yüksek), servikojenik <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, sinüzit, <span class="hl hl-term" data-term="kitle">kitle</span> veya kanama.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Kırmızı bayraklar dışlanır, bilgilendirme ve tetikleyici düzenlemesi (stres, uyku, ekran, postür, kafein). Akut: <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> veya <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">400–600 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>/<span class="hl hl-drug" data-drug="naproksen">naproksen</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span>; <span class="hl hl-drug" data-drug="opioid">opioid</span> kullanılmaz. Aşırı analjezik kullanımı varsa ilaç kesilir/paylaştırılır; <span class="hl hl-term" data-term="rebound">rebound</span> döneminde geçici alevlenme beklenir. Sık/kronik ataçta nöroloji ile profilaksi: <span class="hl hl-drug" data-drug="amitriptilin">amitriptilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">10–25 mg</span> akşam (max <span class="hl hl-dose" data-abbr="mg = miligram">50–75 mg</span>), <span class="hl hl-drug" data-drug="venlafaksin">venlafaksin</span>, <span class="hl hl-drug" data-drug="topiramat">topiramat</span> veya <span class="hl hl-drug" data-drug="beta blokor">beta blokör</span>; bilişsel davranışçı terapi, uyku hijyeni, fizyoterapi. Haftada 2–3 günden fazla analjezikten kaçınılır.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="bas agrisi">Baş ağrısı</span> günlüğü (sıklık, şiddet, analjezik gün sayısı); yeni kırmızı bayrak veya <span class="hl hl-term" data-term="agri">ağrı</span> karakteri değişimi → görüntüleme. Profilaksi yanıtı 4–8 haftada değerlendirilir; 2–4 haftada poliklinik, dirençli kronik olguda psikiyatri/fizyoterapi desteği.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li>Tanı klinik; kırmızı bayrakları dışla (<span class="hl hl-crit">ani başlangıç</span>, &gt;50 yaş yeni <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="ates">ateş</span>/<span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>, <span class="hl hl-term" data-term="fokal norolojik defisit">fokal nörolojik defisit</span>, <span class="hl hl-term" data-term="papilodem">papilödem</span>, gebelikte yeni <span class="hl hl-term" data-term="agri">ağrı</span>, progresif seyir); tipik hastada rutin görüntüleme gerekmez.</li>
+<li>Akut atak: <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> veya <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">400–600 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> (veya <span class="hl hl-drug" data-drug="naproksen">naproksen</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span>); tok mideye, <span class="hl hl-drug" data-drug="opioid">opioid</span> verme.</li>
+<li>Şiddetli inatçı <span class="hl hl-term" data-term="agri">ağrıda</span> kısa süreli <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> analjezik + <span class="hl hl-drug" data-drug="metoklopramid">metoklopramid</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> düşün; ilaç aşırı kullanımı varsa analjeziği kes/paylaştır, <span class="hl hl-term" data-term="rebound">rebound</span> alevlenmeyi açıkla.</li>
+<li>Kırmızı bayrak veya yeni <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisit</span>, <span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-term" data-term="papilodem">papilödem</span> varsa ileri değerlendirme (<span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>, <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>) ve nöroloji/servis/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; profilaksi başlık 10&#39;da.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="agri">Ağrı</span> şiddeti (<span class="hl hl-term" data-term="vas" data-abbr="VAS = Visual Analog Scale (Görsel Ağrı Skalası)">VAS</span>), nörolojik muayene ve analjezik kullanım sıklığını değerlendir; ani şiddetlenme, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="ates">ateş</span>/<span class="hl hl-term" data-term="ense sertligi">ense sertliği</span> veya <span class="hl hl-term" data-term="kusma">kusmayla</span> <span class="hl hl-term" data-term="bas agrisi">baş ağrısında</span> sekonder neden ara ve sevk et. Sevk/taburcu: <span class="hl hl-term" data-term="agri">ağrı</span> kontrolü ve nörolojik muayene normalse taburcu; eğitim ve poliklinik planı başlık 10&#39;da.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Değerlendirme ve bilgilendirme:</strong> Kırmızı bayraklar dışlanır; tanı kliniktir. Stres, uyku, ekran, postür, kafein ve analjezik kullanımı sorgulanır; hastaya benign seyir anlatılır.</li>
+<li><strong>Akut atak:</strong> <span class="hl hl-drug" data-drug="parasetamol">Parasetamol</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> veya <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">400–600 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> (tok mide) ya da <span class="hl hl-drug" data-drug="naproksen">naproksen</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span>; <span class="hl hl-drug" data-drug="opioid">opioid</span> verilmez. <span class="hl hl-term" data-term="agri">Ağrı</span> günlüğü tutulur. Sıcak duş, boyun/omuz germe egzersizleri, düzenli uyku ve su tüketimi önerilir.</li>
+<li><strong>Analjezik aşırı kullanımı:</strong> Haftada &gt;2–3 gün analjezik alan hastada ilaç kesilerek veya paylaştırılarak <span class="hl hl-term" data-term="rebound">rebound</span> <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span> yönetilir.</li>
+<li><strong>Kronik/sık atakta profilaksi:</strong> Nöroloji ile <span class="hl hl-drug" data-drug="amitriptilin">amitriptilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">10–25 mg</span> yatmadan önce (haftalık artış), <span class="hl hl-drug" data-drug="venlafaksin">venlafaksin</span>, <span class="hl hl-drug" data-drug="topiramat">topiramat</span> (<span class="hl hl-dose" data-abbr="mg = miligram">25 mg</span> ile başlanır) veya <span class="hl hl-drug" data-drug="beta blokor">beta blokör</span>; bilişsel davranışçı terapi, uyku hijyeni ve egzersiz. Yanıt ve yan etkiler (<span class="hl hl-term" data-term="agiz kurulugu">ağız kuruluğu</span>, uyku hali) 4–8 haftada bir değerlendirilir; haftada &gt;2–3 gün analjeziden kaçınılır.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Kronikleşme, ilaç aşırı kullanımı <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, depresyon/<span class="hl hl-term" data-term="anksiyete">anksiyete</span>, uyku bozukluğu; analjezik yan etkileri (<span class="hl hl-term" data-term="gis" data-abbr="GIS = Gastrointestinal System (Gastrointestinal Sistem / Sindirim Sistemi)">GİS</span> kanaması, nefropati).</li>
+<li>Prognoz: epizodik formda iyi; kronik günlük <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span> ve psikiyatrik komorbiditede dirençli.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="agri">Ağrı</span> günlüğü (sıklık, şiddet, analjezik gün sayısı), nörolojik değerlendirme, yeni kırmızı bayrak.</li>
+<li>Yatış: tipik gerilim tipi <span class="hl hl-term" data-term="bas agrisi">baş ağrısında</span> gerekmez; kırmızı bayrak, şiddetli inatçı <span class="hl hl-term" data-term="agri">ağrı</span>, yeni <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisit</span> → ileri değerlendirme.</li>
+<li>Taburcu: tanı konmuş, kırmızı bayrak yok, analjezik planı anlatılmış; 2–4 haftada poliklinik.</li>
+<li>Konsültasyon: nöroloji, psikiyatri, fizik tedavi, diş hekimi.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: tanı klinik; kırmızı bayrakları dışla (<span class="hl hl-crit">ani başlangıç</span>, &gt;50 yaş yeni <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="ates">ateş</span>/<span class="hl hl-term" data-term="meningismus">meningismus</span>, <span class="hl hl-term" data-term="fokal norolojik defisit">fokal nörolojik defisit</span>, <span class="hl hl-term" data-term="papilodem">papilödem</span>, gebelikte yeni <span class="hl hl-term" data-term="agri">ağrı</span>, progresif seyir); tipik hastada rutin görüntüleme ve lab gerekmez.</li>
+<li>Tedavi: <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> veya <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">400–600 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> (veya <span class="hl hl-drug" data-drug="naproksen">naproksen</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span>, <span class="hl hl-drug" data-drug="aspirin">aspirin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500–1000 mg</span>); <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> uygun değilse <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>; <span class="hl hl-drug" data-drug="opioid">opioid</span> kullanma; şiddetli inatçı <span class="hl hl-term" data-term="agri">ağrıda</span> kısa süreli <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> analjezik + <span class="hl hl-drug" data-drug="metoklopramid">metoklopramid</span>; kırmızı bayrak yoksa uzun yatış önerilmez.</li>
+<li>Yatış/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: tipik gerilim <span class="hl hl-term" data-term="bas agrisi">baş ağrısında</span> yatış gerekmez; kırmızı bayrak veya yeni <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisit</span>, <span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-term" data-term="papilodem">papilödem</span> → ileri değerlendirme (<span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>, <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>, nöroloji) ve servis/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; status migrenozustan ayrım yapılır.</li>
+<li>İzlem: <span class="hl hl-term" data-term="agri">ağrı</span> şiddeti (<span class="hl hl-term" data-term="vas" data-abbr="VAS = Visual Analog Scale (Görsel Ağrı Skalası)">VAS</span>), nörolojik muayene, analjezik kullanım sıklığı; kritik: ani şiddetlenme, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="ates">ateş</span>/<span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>, <span class="hl hl-term" data-term="kusma">kusmayla</span> birlikte <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span> → sekonder neden araştırma; konsültasyon: nöroloji, göz, <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>, psikiyatri.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: <span class="hl hl-term" data-term="agri">ağrı</span> kontrol altında, nörolojik muayene normal, kırmızı bayrak yok, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> analjezik planı anlatılmış, hasta eğitimi verilmiş.</li>
+<li>Reçete: <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> veya <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">400–600 mg</span> (haftada &gt;2–3 gün kullanmama, analjezik aşırı kullanımını önleme); sık/kronik <span class="hl hl-term" data-term="agri">ağrıda</span> profilaksi nöroloji kararıyla (<span class="hl hl-drug" data-drug="amitriptilin">amitriptilin</span> <span class="hl hl-dose" data-abbr="mg = miligram">10–25 mg</span> gece vb.); uyku hijyeni, egzersiz.</li>
+<li>Kontrol: 2–4 hafta içinde nöroloji/poliklinik; <span class="hl hl-term" data-term="agri">ağrı</span> günlüğü tutma, tetikleyici (stres, uyku, ekran, postür, kafein) düzenleme; yeni nörolojik bulgu, ani şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="kusma">kusma</span> veya <span class="hl hl-term" data-term="gorme kaybi">görme kaybında</span> acil başvuru.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-migren.html"><small>← Önceki</small><span>Akut Migren Atağı</span></a><a class="pg next" href="h-bppv.html"><small>Sonraki →</small><span>Benign Paroksismal Pozisyonel Vertigo</span></a></nav>
+  <p class="back-cat"><a href="kat-norolojik.html">← Nörolojik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

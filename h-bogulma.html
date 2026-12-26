@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Boğulma • Acil Hekimliği</title>
+<meta name="description" content="Boğulma: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#15803d">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-cevresel.html">Çevresel Aciller</a><span>/</span><span>Boğulma</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-cevresel.html" style="--cat:#15803d"><span>🌡️</span>Çevresel Aciller</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Boğulma</h1>
+      <p class="d-aka">Drowning; suda boğulma; submersion</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-term" data-term="bogulma">Boğulma</span> <span class="hl hl-term" data-term="hipoksi">hipoksik</span> arreste yol açar: önce ventilasyon/<span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span>&#39;de ventilasyonu aksatma; başlangıçta iyi görünen hasta da en az 4–6 saat izlenir.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Sıvıya batma sonucu solunumun engellenmesi ve <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>; tatlı/tuzlu su farkı tedaviyi değiştirmez. Şiddet <span class="hl hl-crit" data-term="hipoksi">hipoksi</span> süresi ve aspirasyona bağlıdır.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Hafif: <span class="hl hl-term" data-term="oksuruk">öksürük</span>, az <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> normal; muayene normal olabilir.</li>
+<li>Orta: <span class="hl hl-term" data-term="oksuruk">öksürük</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="raller">raller</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-term" data-term="kusma">kusma</span>.</li>
+<li>Ağır: <span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-crit" data-term="apne">apne</span>, <span class="hl hl-crit" data-term="siyanoz">siyanoz</span>, arrest; soğuk suda <span class="hl hl-term" data-term="hipotermi">hipotermi</span>.</li>
+<li>Akciğer hasarı ve <span class="hl hl-crit" data-term="hipoksi">hipoksi</span> 4–6 saat içinde gecikmeli kötüleşebilir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Batma süresi, su türü (tatlı/tuzlu/havuz), <span class="hl hl-term" data-term="sicaklik">sıcaklık</span>, derinlik, alkol/ilaç.</li>
+<li>Kurtarma süresi; başlangıçta <span class="hl hl-term" data-term="bilinc">bilinç</span>/nefes durumu; <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span>/ventilasyon yapıldı <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">mı</span>.</li>
+<li>Dalış/atlama → servikal <span class="hl hl-term" data-term="yara">yaralanma</span>; eşlik eden travma.</li>
+<li><span class="hl hl-crit" data-term="nobet">Nöbet</span>, kalp hastalığı, intihar; çocukta ihmal/istismar.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; <span class="hl hl-term" data-term="bilinc">bilinç</span>, solunum, <span class="hl hl-term" data-term="nabiz">nabız</span>; <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span> gerekiyorsa hemen.</li>
+<li><span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, solunum sayısı, <span class="hl hl-term" data-term="ses kisikligi">ses kısıklığı</span>/<span class="hl hl-crit" data-term="stridor">stridor</span> (laringospazm), <span class="hl hl-term" data-term="raller">raller</span>, <span class="hl hl-crit" data-term="siyanoz">siyanoz</span>.</li>
+<li><span class="hl hl-term" data-term="hipotermi">Hipotermi</span> (merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span>), kafa/servikal/omurga travması.</li>
+<li>Batın <span class="hl hl-term" data-term="distansiyon">distansiyonu</span>, <span class="hl hl-term" data-term="kusma">kusma</span>/aspirasyon; nörolojik değerlendirme.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-crit" data-term="kardiyak arrest" data-abbr="Arrest = Kardiyak arrest (kalbin durması)">Kardiyak arrest</span> (aritmi/iskemi): batma öncesi ani kollaps, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>.</li>
+<li><span class="hl hl-term" data-term="senkop">Senkop</span>/<span class="hl hl-term" data-term="hipotermi">hipotermi</span>: soğuk su, <span class="hl hl-term" data-term="hipotermi">hipotermi</span> tedavisi eklenir.</li>
+<li><span class="hl hl-crit" data-term="nobet">Nöbet</span> veya <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>: batma öncesi <span class="hl hl-crit">bilinç kaybı</span>, glukoz.</li>
+<li>Alkol/ilaç intoksikasyonu: toksikoloji.</li>
+<li>Travma (dalış, kafa, servikal): mekanizma, görüntüleme.</li>
+<li>Laringospazm: <span class="hl hl-term" data-term="inspiratuar stridor">inspiratuar stridor</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: kan gazı, elektrolit, glukoz, laktat, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/kreatinin, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, koagülasyon; göğüs grafisi, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>; gerekirse servikal <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>, toksikoloji.<br>Beklenen: <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>, <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span>, <span class="hl hl-term" data-term="metabolik asidoz">metabolik asidoz</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat yüksekliği</span>; grafide infiltrasyon/<span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span>; aritmi; <span class="hl hl-term" data-term="hipotermi">hipotermi</span>.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Kan gazı ve laktat:</strong> <span class="hl hl-crit" data-term="hipoksemi">Hipoksemi</span>, <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span>, <span class="hl hl-term" data-term="metabolik asidoz">metabolik asidoz</span> ve <span class="hl hl-crit" data-term="laktat yuksekligi">laktat yüksekliği</span> doku <span class="hl hl-term" data-term="hipoksi">hipoksisinin</span> derecesini gösterir; takip ve <span class="hl hl-term" data-term="entubasyon">entübasyon</span> kararını yönlendirir.</li>
+<li><strong>Elektrolit, glukoz, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/kreatinin, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, koagülasyon:</strong> Hemodilüsyon/hemokonsantrasyon, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>, organ hasarı ve <span class="hl hl-term" data-term="rabdomiyoliz">rabdomiyoliz</span> değerlendirilir; <span class="hl hl-term" data-term="lokositoz">lökositoz</span> aspirasyon/enfeksiyonu düşündürür.</li>
+<li><strong>Göğüs grafisi:</strong> Erken dönemde normal olabilir; bilateral infiltrasyon, <span class="hl hl-term" data-term="akciger odemi">akciğer ödemi</span> veya aspirasyon <span class="hl hl-term" data-term="pnomoni">pnömonisi</span> gelişebilir. 4–6 saat içinde gecikmiş kötüleşme görülebileceğinden grafiyi tekrarla.</li>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>:</strong> Aritmi, <span class="hl hl-term" data-term="hipotermi">hipotermi</span> bulgusu veya <span class="hl hl-crit" data-term="kardiyak arrest" data-abbr="Arrest = Kardiyak arrest (kalbin durması)">kardiyak arrest</span> nedenlerini araştırır.</li>
+<li><strong>Servikal <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ve toksikoloji:</strong> Dalış/atlama mekanizmasında servikal <span class="hl hl-term" data-term="yara">yaralanma</span> araştırılır; <span class="hl hl-term" data-term="bilinc">bilinç</span> değişikliğinde alkol/ilaç bakılır. <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94 hedeflenir, <span class="hl hl-term" data-term="hipoksemi">hipoksemik</span> arrestte ventilasyon önceliklidir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik: sıvıya batma öyküsü + solunum/<span class="hl hl-crit" data-term="hipoksi">hipoksi</span> bulguları. Şiddet <span class="hl hl-term" data-term="bilinc">bilinç</span>, solunum, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ve arrest durumuna göre. Görüntüleme erken normal olabilir; izlem süresi klinik kararla.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> Hafif: <span class="hl hl-term" data-term="oksuruk">öksürük</span>, hafif <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> normal, <span class="hl hl-term" data-term="bilinc">bilinç</span> açık, muayene normal. Orta: <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="raller">raller</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, <span class="hl hl-term" data-term="kusma">kusma</span>. Ağır: <span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-crit" data-term="apne">apne</span>, <span class="hl hl-crit" data-term="siyanoz">siyanoz</span>, arrest, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> belirgin düşük ve <span class="hl hl-term" data-term="hipotermi">hipotermi</span> kritiktir. Başlangıçta iyi görünen hasta bile en az 4–6 saat izlenmeli; gecikmiş akciğer hasarı gelişebilir.</li>
+<li><strong>Kriter / skor ayrıntısı:</strong> Tanı batma öyküsü + solunum/<span class="hl hl-crit" data-term="hipoksi">hipoksi</span> bulgularıdır; tatlı ve tuzlu su farkı tedaviyi değiştirmez. Görüntüleme ve kan gazı erken normal olabilir; <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>, <span class="hl hl-crit" data-term="hiperkapni">hiperkapni</span>, <span class="hl hl-term" data-term="metabolik asidoz">metabolik asidoz</span> ve <span class="hl hl-crit" data-term="laktat yuksekligi">laktat yüksekliği</span> kötü prognozu gösterir. Grafide bilateral infiltrasyon/<span class="hl hl-term" data-term="odem">ödeme</span> dikkat edilir. Arrest süresi, su sıcaklığı, <span class="hl hl-term" data-term="bilinc">bilinç</span> durumu ve kurtarma süresi prognozu belirler; soğuk suda uzun arrestte bile iyi sonuç olasıdır. Nörolojik değerlendirme (<span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="pupiller">pupiller</span>) ve merkezî <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> ölçümü yapılır.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Batma öncesi ani kollaps <span class="hl hl-crit" data-term="kardiyak arrest" data-abbr="Arrest = Kardiyak arrest (kalbin durması)">kardiyak arrest</span>/aritmi (<span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>), <span class="hl hl-term" data-term="senkop">senkop</span> veya <span class="hl hl-term" data-term="hipotermi">hipotermi</span>; <span class="hl hl-crit" data-term="nobet">nöbet</span>/<span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> (<span class="hl hl-crit">bilinç kaybı</span> suya girmeden önce, glukoz); alkol/ilaç intoksikasyonu (toksikoloji); travma (dalış/atlama → servikal, kafa); laringospazm (<span class="hl hl-term" data-term="inspiratuar stridor">inspiratuar stridor</span>). Çocukta ihmal/istismar dışlanmalı; <span class="hl hl-term" data-term="hipotermi">hipotermi</span> eşlik ediyorsa tedavi buna göre genişletilir.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Güvenli kurtarma, <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; öncelik ventilasyon/<span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> (<span class="hl hl-term" data-term="hipoksi">hipoksik</span> arrest). <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> hedefi ≥%94; yetersizse balon-maske, erken <span class="hl hl-term" data-term="entubasyon">entübasyon</span>, <span class="hl hl-term" data-term="peep" data-abbr="PEEP = Positive End-Expiratory Pressure (Pozitif Ekspiryum Sonu Basıncı)">PEEP</span>/<span class="hl hl-term" data-term="niv" data-abbr="NIV = Non-Invasive Ventilation (noninvaziv ventilasyon)">NIV</span>. Arrestte <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span> + ventilasyon, <span class="hl hl-term" data-term="aed" data-abbr="AED = Automated External Defibrillator (otomatik eksternal defibrilatör)">AED</span>. <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span> ve <span class="hl hl-term" data-term="hipotermi">hipotermi</span> düzeltilir. Servikal immobilizasyon yalnızca mekanizma gerektiriyorsa uygulanır. Rutin <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>, <span class="hl hl-drug" data-drug="steroid">steroid</span> veya abdominal thrust önerilmez; sekresyon aspirasyonu, gerekirse <span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">NG</span> takılır. Bronkospazm tedavi edilir.</li>
+<li><strong>İzlem / kötüleşme:</strong> En az 4–6 saat (semptomatik veya <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> düşükse daha uzun) vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, solunum sayısı, <span class="hl hl-term" data-term="bilinc">bilinç</span> ve <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> izlenir; tekrarlayan muayene, gerekirse kontrol grafisi/kan gazı. <span class="hl hl-term" data-term="dispne">Dispne</span> artışı, <span class="hl hl-term" data-term="raller">raller</span>, inatçı <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span> veya <span class="hl hl-crit" data-term="bilinc bulanikligi">bilinç bulanıklığı</span> yatış/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> gerektirir. Asemptomatik, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> normal ve 4–6 saatlik gözlemde sorunsuz hasta ebeveyn bilgilendirmesiyle taburcu edilir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li>Güvenli kurtarma; <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, öncelik solunum ve ventilasyon (<span class="hl hl-term" data-term="hipoksi">hipoksik</span> arrest). <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> ile <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94 hedefle; yetersizse balon-maske, erken <span class="hl hl-term" data-term="entubasyon">entübasyon</span>. Arrestte <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span> + ventilasyon, <span class="hl hl-term" data-term="aed" data-abbr="AED = Automated External Defibrillator (otomatik eksternal defibrilatör)">AED</span>.</li>
+<li>Sekresyonu aspire et, gerekirse nazogastrik. <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span> ve <span class="hl hl-term" data-term="hipotermi">hipotermiyi</span> düzelt; alkol/ilaç etkisini dışla. Servikal immobilizasyon yalnız mekanizma gerektiriyorsa.</li>
+<li>Aspirasyon/<span class="hl hl-term" data-term="hipoksi">hipokside</span> <span class="hl hl-term" data-term="peep" data-abbr="PEEP = Positive End-Expiratory Pressure (Pozitif Ekspiryum Sonu Basıncı)">PEEP</span>/<span class="hl hl-term" data-term="niv" data-abbr="NIV = Non-Invasive Ventilation (noninvaziv ventilasyon)">NIV</span> veya invaziv ventilasyon; bronkospazmı tedavi et. Rutin <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>, <span class="hl hl-drug" data-drug="steroid">steroid</span> ve abdominal thrust önerilmez.</li>
+<li><strong>Acilde izlem:</strong> En az 4–6 saat (semptomatik veya <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> düşükse daha uzun) vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, solunum sayısı, <span class="hl hl-term" data-term="bilinc">bilinç</span> ve <span class="hl hl-term" data-term="sicaklik">sıcaklık</span>; tekrarlayan muayene, gerekirse grafi/kan gazı. <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>&#39;ye rağmen <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2&lt;%90</span>, <span class="hl hl-term" data-term="raller">raller</span>/<span class="hl hl-term" data-term="dispne">dispne</span> artışı, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS≤8</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="hipotermi">hipotermi</span>&lt;32°C → <span class="hl hl-term" data-term="entubasyon">entübasyon</span>/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Sevk/taburcu: asemptomatik/tam düzelmiş, oda havasında <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>≥%95, normal muayene ve 4–6 saat gözlemde kötüleşme yoksa taburcu; <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, aspirasyon, <span class="hl hl-crit">bilinç değişikliği</span> veya arrest öyküsü varsa yatış.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Kurtarma ve <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>:</strong> Güvenli kurtarma; öncelik solunum ve ventilasyon (<span class="hl hl-term" data-term="hipoksi">hipoksik</span> arrest). <span class="hl hl-term" data-term="bilinc">Bilinç</span>, solunum ve <span class="hl hl-term" data-term="nabiz">nabız</span> değerlendirilir; arrestte hemen <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span>, ventilasyona ağırlık verilir, <span class="hl hl-term" data-term="aed" data-abbr="AED = Automated External Defibrillator (otomatik eksternal defibrilatör)">AED</span> kullanılır.</li>
+<li><strong>Oksijenasyon:</strong> <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, hedef <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94; yetersizse balon-maske, erken <span class="hl hl-term" data-term="entubasyon">entübasyon</span>. Aspirasyon içeriği temizlenir, gerekirse nazogastrik takılır.</li>
+<li><strong>Sıvı/ısı ve travma:</strong> <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span> ve <span class="hl hl-term" data-term="hipotermi">hipotermi</span> düzeltilir; alkol/ilaç etkisi dışlanır. Servikal immobilizasyon yalnızca dalış/atlama gibi mekanizma gerektiriyorsa yapılır.</li>
+<li><strong>Solunum desteği:</strong> Aspirasyon veya <span class="hl hl-term" data-term="hipoksi">hipokside</span> <span class="hl hl-term" data-term="peep" data-abbr="PEEP = Positive End-Expiratory Pressure (Pozitif Ekspiryum Sonu Basıncı)">PEEP</span>/<span class="hl hl-term" data-term="niv" data-abbr="NIV = Non-Invasive Ventilation (noninvaziv ventilasyon)">NIV</span> ya da invaziv ventilasyon; bronkospazm tedavi edilir. Rutin <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>, <span class="hl hl-drug" data-drug="steroid">steroid</span> ve abdominal thrust önerilmez.</li>
+<li><strong>Gözlem:</strong> En az 4–6 saat (semptomatik veya <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> düşükse daha uzun) vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ve <span class="hl hl-term" data-term="bilinc">bilinç</span> izlenir; gecikmiş akciğer hasarı araştırılır.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="hipoksi">Hipoksik</span>-iskemik beyin hasarı (en önemli sekel), <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>, aspirasyon <span class="hl hl-term" data-term="pnomoni">pnömonisi</span>, akciğer hasarı, aritmi, <span class="hl hl-term" data-term="hipotermi">hipotermi</span>, laringospazm.<br>Prognoz: <span class="hl hl-term" data-term="bilinc">bilinç</span> durumu, arrest süresi, su sıcaklığı ve erken ventilasyon belirleyici; soğuk suda uzun arrestte iyi sonuç olabilir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>En az 4–6 saat (semptomatik/<span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> düşükse daha uzun): vital, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, solunum, <span class="hl hl-term" data-term="bilinc">bilinç</span>, <span class="hl hl-term" data-term="sicaklik">sıcaklık</span>.</li>
+<li>Tekrarlayan muayene, gerekirse grafisi/kan gazı; gecikmiş akciğer hasarını ara.</li>
+<li>Yatış: <span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, aspirasyon, arrest öyküsü, <span class="hl hl-term" data-term="hipotermi">hipotermi</span>, travma, çocuk.</li>
+<li>Taburcu: asemptomatik, normal muayene/<span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, 4–6 saat gözlem; ebeveyn bilgilendirmesi.</li>
+<li>Konsültasyon: <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, göğüs hastalıkları, nöroloji, çocuk hekimliği.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: güvenli kurtarma, <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; öncelik solunum ve ventilasyon; <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> ile <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94; yetersizse balon-maske, erken <span class="hl hl-term" data-term="entubasyon">entübasyon</span> (<span class="hl hl-term" data-term="peep" data-abbr="PEEP = Positive End-Expiratory Pressure (Pozitif Ekspiryum Sonu Basıncı)">PEEP</span>).</li>
+<li>Arrest: <span class="hl hl-term" data-term="kpr" data-abbr="KPR = Kardiyopulmoner Resüsitasyon (yaşam desteği)">KPR</span> + ventilasyon, <span class="hl hl-term" data-term="aed" data-abbr="AED = Automated External Defibrillator (otomatik eksternal defibrilatör)">AED</span>; <span class="hl hl-term" data-term="hipotermi">hipotermi</span>/<span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> düzelt; servikal immobilizasyon yalnızca mekanizma gerektiriyorsa.</li>
+<li>Gözlem: asemptomatik veya hafif semptomatik hasta dahi en az 4–6 saat; tekrarlayan muayene, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, gerekirse kontrol grafisi/kan gazı; gecikmiş akciğer hasarı ve <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span> ara.</li>
+<li>Yatış: <span class="hl hl-crit" data-term="hipoksi">hipoksi</span> (<span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%94</span>), <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="raller">raller</span>, aspirasyon/<span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-crit">bilinç değişikliği</span>, arrest öyküsü, <span class="hl hl-term" data-term="hipotermi">hipotermi</span>, travma, çocuk, eşlik eden morbidite.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-term" data-term="entubasyon">entübasyon</span>/invaziv ventilasyon, <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>, <span class="hl hl-term" data-term="hipoksi">hipoksik</span>-iskemik ensefalopati, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="hipotermi">hipotermi</span> (&lt;28–30°C), <span class="hl hl-crit" data-term="kardiyak arrest" data-abbr="Arrest = Kardiyak arrest (kalbin durması)">kardiyak arrest</span> sonrası.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94, <span class="hl hl-term" data-term="pao2/fio2" data-abbr="P/F oranı = PaO₂'nin FiO₂'ye oranı">PaO2/FiO2</span> &gt;200, <span class="hl hl-term" data-term="paco2" data-abbr="PaCO2 = Arteriyel Karbondioksit Parsiyel Basıncı (kandaki CO2 basıncı)">PaCO2</span> 35–45, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> 15, <span class="hl hl-term" data-term="sicaklik">sıcaklık</span> 36–37°C, idrar &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>, laktat &lt;2, glukoz 100–180.</li>
+<li>Kritik: <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span> (<span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>&#39;ye rağmen), <span class="hl hl-term" data-term="pao2/fio2" data-abbr="P/F oranı = PaO₂'nin FiO₂'ye oranı">PaO2/FiO2</span> &lt;150, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, <span class="hl hl-term" data-term="hipotermi">hipotermi</span> &lt;32°C, <span class="hl hl-crit" data-term="kardiyak arrest" data-abbr="Arrest = Kardiyak arrest (kalbin durması)">kardiyak arrest</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/<span class="hl hl-term" data-term="entubasyon">entübasyon</span>.</li>
+<li>Konsültasyon: <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, göğüs hastalıkları, nöroloji, çocuk hekimliği.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: asemptomatik veya semptomları tamamen gerilemiş, normal akciğer muayenesi, oda havasında <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%95, normal kan gazı (gerekliyse), 4–6 saat (semptomatikte 6–8 saat) gözlemde kötüleşme yok, güvenilir refakatçi.</li>
+<li>Reçete: özel reçete gerekmez; kulak/sinüs semptomları için semptomatik tedavi; rutin <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> ve <span class="hl hl-drug" data-drug="steroid">steroid</span> yok.</li>
+<li>Eğitim: su güvenliği, çocuklarda yakın gözetim, <span class="hl hl-term" data-term="bogulma">boğulma</span> riski; <span class="hl hl-term" data-term="hipotermi">hipotermi</span> sonrası ısınma; ebeveyn bilgilendirmesi.</li>
+<li>Kontrol: 24 saatte; 48–72 saatte <span class="hl hl-term" data-term="oksuruk">öksürük</span>, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="dispne">dispne</span> açısından; çocukta 24 saat içinde pediatri.</li>
+<li>Geri dönüş: <span class="hl hl-term" data-term="oksuruk">öksürük</span> artışı, <span class="hl hl-term" data-term="ates">ateş</span>, hızlı soluma, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-crit" data-term="siyanoz">siyanoz</span>, uykuya eğilim, <span class="hl hl-crit" data-term="nobet">nöbet</span> → acil.</li>
+<li>Kısıt: 24 saat yalnız su aktivitesi yok; araç kullanımı ve dikkat gerektiren iş için hekim onayı.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-sicak_bitkinligi.html"><small>← Önceki</small><span>Sıcak Bitkinliği</span></a><a class="pg next" href="h-dekompresyon_hastaligi.html"><small>Sonraki →</small><span>Dekompresyon Hastalığı</span></a></nav>
+  <p class="back-cat"><a href="kat-cevresel.html">← Çevresel Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vestibüler Nörit • Acil Hekimliği</title>
+<meta name="description" content="Vestibüler Nörit: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#4338ca">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-norolojik.html">Nörolojik Aciller</a><span>/</span><span>Vestibüler Nörit</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-norolojik.html" style="--cat:#4338ca"><span>🧠</span>Nörolojik Aciller</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Vestibüler Nörit</h1>
+      <p class="d-aka">Vestibüler nöronit; akut unilateral vestibülopati; akut periferik vertigo</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Ani sürekli <span class="hl hl-term" data-term="vertigo">vertigoyu</span> santral <span class="hl hl-term" data-term="vertigo">vertigodan</span> ayırmak için <span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span> uygula; fokal nörolojik bulgu, yön değiştiren/dikey <span class="hl hl-term" data-term="nistagmus">nistagmus</span>, skew veya <span class="hl hl-term" data-term="ataksi">ataksi</span> varsa inme/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> ara.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Vestibüler sinirin inflamasyonuyla ani, şiddetli, sürekli <span class="hl hl-term" data-term="vertigo">vertigo</span> ve spontan <span class="hl hl-term" data-term="nistagmus">nistagmus</span>; işitme korunur. Sıklıkla viral <span class="hl hl-term" data-term="usye" data-abbr="ÜSYE = Üst Solunum Yolu Enfeksiyonu (upper respiratory tract infection)">ÜSYE</span> sonrası.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Ani şiddetli dönme hissi, sürekli (saatler-günler), baş hareketiyle alevlenme; <span class="hl hl-term" data-term="bulanti">bulantı</span>, <span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="terleme">terleme</span>, dengesizlik.</li>
+<li><span class="hl hl-term" data-term="isitme kaybi">İşitme kaybı</span> ve çınlama yok; günler içinde geriler, tam düzelme haftalar-aylar sürebilir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Başlangıç ani <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">mi</span>, tekrarlayan <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">mı</span>; <span class="hl hl-term" data-term="isitme kaybi">işitme kaybı</span>/çınlama/dolgunluk, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="diplopi">diplopi</span>, <span class="hl hl-term" data-term="disfaji">disfaji</span>, güç kaybı/uyuşma.</li>
+<li>Önceki <span class="hl hl-term" data-term="vertigo">vertigo</span>, <span class="hl hl-term" data-term="usye" data-abbr="ÜSYE = Üst Solunum Yolu Enfeksiyonu (upper respiratory tract infection)">ÜSYE</span> sonrası, vasküler risk (<span class="hl hl-term" data-term="ht" data-abbr="HT = Hypertension (Hipertansiyon / Yüksek Kan Basıncı)">HT</span>, <span class="hl hl-term" data-term="dm" data-abbr="DM = Diabetes Mellitus (Şeker Hastalığı)">DM</span>, <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>, sigara, inme), ototoksik/sedatif ilaç, alkol.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Spontan yatay-torsiyonel <span class="hl hl-term" data-term="nistagmus">nistagmus</span> (tek yönlü, hızlı fazı sağlam kulağa doğru; fiksasyonla azalır); etkilenmiş tarafta head impulse pozitif; skew yok.</li>
+<li>Nörolojik muayene normal (<span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="ataksi">ataksi</span>, <span class="hl hl-term" data-term="duyu kaybi">duyu kaybı</span> yok); işitme normal.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Santral <span class="hl hl-term" data-term="vertigo">vertigo</span> (inme/<span class="hl hl-term" data-term="tia" data-abbr="TIA = Transient Ischemic Attack (Geçici İskemik Atak)">TIA</span>): <span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span> santral (normal head impulse, yön değiştiren <span class="hl hl-term" data-term="nistagmus">nistagmus</span>, skew), <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> <span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>.</li>
+<li><span class="hl hl-term" data-term="bppv" data-abbr="BPPV = Benign Paroxysmal Positional Vertigo (İyi Huylu Pozisyonel Vertigo)">BPPV</span>: kısa (&lt;1 dk), pozisyonel, <span class="hl hl-term" data-term="dix-hallpike">Dix-Hallpike</span> pozitif, spontan <span class="hl hl-term" data-term="nistagmus">nistagmus</span> yok.</li>
+<li>Meniere: <span class="hl hl-term" data-term="isitme kaybi">işitme kaybı</span>, çınlama, dolgunluk, tekrarlayan ataklar.</li>
+<li>Labirentit: <span class="hl hl-term" data-term="isitme kaybi">işitme kaybı</span> + <span class="hl hl-term" data-term="vertigo">vertigo</span>, orta kulak enfeksiyonu.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: tanı klinik/<span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span>; santral şüphe/vasküler riskte kranial <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> (<span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>; ilk 48 saatte negatif olabilir); odyometri, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, glukoz.</li>
+<li>Beklenen: <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> normal veya santral lezyon; head impulse etkilenmiş tarafta pozitif, işitme normal.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span>:</strong> Etkilenen tarafta patolojik head impulse, tek yönlü yatay-torsiyonel <span class="hl hl-term" data-term="nistagmus">nistagmus</span> ve skew yokluğu periferik patern; normal head impulse, yön değiştiren <span class="hl hl-term" data-term="nistagmus">nistagmus</span> veya skew santral neden gösterir.</li>
+<li><strong>Kranial <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> (<span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>):</strong> Vasküler riskli, yaşlı veya <span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span> santral hastada inme araştırılır; ilk 48 saatte <span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span> negatif olabilir, şüphede 48–72. saatte tekrarlanır.</li>
+<li><strong>Odyometri:</strong> İşitme normal → vestibüler nörit; <span class="hl hl-term" data-term="isitme kaybi">işitme kaybı</span> + <span class="hl hl-term" data-term="vertigo">vertigo</span> → labirentit/Meniere.</li>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>/<span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>/glukoz:</strong> Aritmi, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> veya metabolik neden dışlanır; vasküler risk faktörleri belirlenir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik: ani sürekli <span class="hl hl-term" data-term="vertigo">vertigo</span> + spontan periferik <span class="hl hl-term" data-term="nistagmus">nistagmus</span> + etkilenen tarafta pozitif head impulse + normal nörolojik muayene ve işitme; <span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span> periferik patern. Yaşlı/vasküler riskli hastada santral neden (<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> <span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>) dışlanmalıdır.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / ağırlık ayrımı:</strong> Ani sürekli <span class="hl hl-term" data-term="vertigo">vertigo</span>, spontan periferik <span class="hl hl-term" data-term="nistagmus">nistagmus</span>, etkilenen tarafta pozitif head impulse ve normal nörolojik/işitme muayenesi tipik → ayaktan semptomatik tedavi. İnatçı <span class="hl hl-term" data-term="kusma">kusma</span>/<span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, yüksek düşme riski, vasküler riskli yaşlıda santral şüphe veya ani <span class="hl hl-term" data-term="isitme kaybi">işitme kaybı</span> eşlik ediyorsa yatış/ileri tetkik gerekir.</li>
+<li><strong>Kriter / tanı ayrıntısı:</strong> <span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span> periferik patern: tek yönlü yatay-torsiyonel spontan <span class="hl hl-term" data-term="nistagmus">nistagmus</span> (hızlı fazı sağlam kulağa), etkilenmiş tarafta pozitif head impulse (düzeltici sakkad), skew yok; işitme normal. <span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span> santral patern: normal head impulse, yön değiştiren/dikey <span class="hl hl-term" data-term="nistagmus">nistagmus</span>, skew. <span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span> tek başına inme dışlamaz; vasküler risk varsa veya ilk 48 saatte <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> negatif olabilir, <span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> kararı klinikle verilir. Ani <span class="hl hl-term" data-term="isitme kaybi">işitme kaybı</span> varsa labirentit/sudden <span class="hl hl-term" data-term="snhl" data-abbr="SNHL = Sensorineural Hearing Loss (Sensörinöral İşitme Kaybı)">SNHL</span> düşün.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Santral <span class="hl hl-term" data-term="vertigo">vertigo</span> (inme/<span class="hl hl-term" data-term="tia" data-abbr="TIA = Transient Ischemic Attack (Geçici İskemik Atak)">TIA</span>; <span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span> santral, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="diplopi">diplopi</span>, <span class="hl hl-term" data-term="disfaji">disfaji</span>), <span class="hl hl-term" data-term="bppv" data-abbr="BPPV = Benign Paroxysmal Positional Vertigo (İyi Huylu Pozisyonel Vertigo)">BPPV</span> (kısa, pozisyonel), Meniere (<span class="hl hl-term" data-term="isitme kaybi">işitme kaybı</span>+çınlama, tekrarlayan), labirentit (<span class="hl hl-term" data-term="isitme kaybi">işitme kaybı</span>+otit), <span class="hl hl-term" data-term="ortostatik hipotansiyon">ortostatik hipotansiyon</span>, toksik ilaç (aminoglikozid, antiepileptik), <span class="hl hl-term" data-term="ms" data-abbr="MS = Multiple Sclerosis (Multipl Skleroz)">MS</span>.</li>
+<li><strong>Tedavi ayrıntıları:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, hidrasyon, antiemetik (<span class="hl hl-drug" data-drug="metoklopramid">metoklopramid</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-drug" data-drug="ondansetron">ondansetron</span> <span class="hl hl-dose" data-abbr="mg = miligram">4–8 mg</span>). İlk 1–3 gün <span class="hl hl-drug" data-drug="meclizin">meclizin</span> <span class="hl hl-dose" data-abbr="mg = miligram">25 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 4–6 saatte bir veya <span class="hl hl-drug" data-drug="diazepam">diazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">2–5 mg</span> (yaşlıda dikkat); uzun süre kullanılmaz, vestibüler kompanzasyonu geciktirir. Santral neden dışlandıktan sonra erken mobilizasyon ve vestibüler rehabilitasyon; yatak istirahati önerilmez. <span class="hl hl-drug" data-drug="kortikosteroid">Kortikosteroid</span> rutin değil; <span class="hl hl-term" data-term="usye" data-abbr="ÜSYE = Üst Solunum Yolu Enfeksiyonu (upper respiratory tract infection)">ÜSYE</span>/otit tedavisi, ototoksik ilaçların gözden geçirilmesi ve vasküler risk kontrolü yapılır.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="bulanti">Bulantı</span>/<span class="hl hl-term" data-term="kusma">kusma</span>, hidrasyon, denge, <span class="hl hl-term" data-term="nistagmus">nistagmusun</span> gerilemesi ve yeni <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> izlenir. Düzelme günler içinde başlar, kompanzasyon 2–6 haftayı bulur; yeni santral bulgu, <span class="hl hl-term" data-term="ataksi">ataksi</span> artışı veya <span class="hl hl-term" data-term="isitme kaybi">işitme kaybı</span> acil değerlendirme gerektirir. 1–2 haftada <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>/nöroloji kontrolü.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, hidrasyon ve düşme önlemi; <span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span> ile periferik/santral ayrım yap (head impulse, <span class="hl hl-term" data-term="nistagmus">nistagmus</span> yönü, skew). Santral patern veya <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> varsa kranial <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> ve nöroloji.</li>
+<li><span class="hl hl-term" data-term="bulanti">Bulantı</span>/<span class="hl hl-term" data-term="kusma">kusma</span>: <span class="hl hl-drug" data-drug="metoklopramid">metoklopramid</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yavaş veya <span class="hl hl-drug" data-drug="ondansetron">ondansetron</span> <span class="hl hl-dose" data-abbr="mg = miligram">4–8 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>; <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı ile hidrasyonu sağla.</li>
+<li>Semptomatik ilk doz: <span class="hl hl-drug" data-drug="meclizin">meclizin</span> <span class="hl hl-dose" data-abbr="mg = miligram">25 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> veya yaşlıda dikkatle <span class="hl hl-drug" data-drug="diazepam">diazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">2–5 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>; uzun süreli kullanma, devamı başlık 10&#39;da. <span class="hl hl-drug" data-drug="kortikosteroid">Kortikosteroid</span> rutin önerilmez.</li>
+<li>Santral neden dışlandıktan sonra erken mobilizasyon ve vestibüler rehabilitasyon; yatak istirahati verme. <span class="hl hl-term" data-term="usye" data-abbr="ÜSYE = Üst Solunum Yolu Enfeksiyonu (upper respiratory tract infection)">ÜSYE</span>/otit tedavi et, ototoksik ilaçları gözden geçir.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="bulanti">Bulantı</span>/<span class="hl hl-term" data-term="kusma">kusma</span>, hidrasyon, denge ve <span class="hl hl-term" data-term="nistagmus">nistagmusun</span> gerilemesini izle; şiddetli <span class="hl hl-term" data-term="kusma">kusma</span>/<span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, yüksek düşme riskli yaşlı, inatçı semptom veya yeni <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> servis/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> sevki nedenidir. Sevk/taburcu: santral neden dışlanmış, oral alım ve denge güvenliyse taburcu; kontrol planı başlık 10&#39;da.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Akut destek:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, hidrasyon (<span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı), düşme önlemi; antiemetik: <span class="hl hl-drug" data-drug="metoklopramid">metoklopramid</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yavaş veya <span class="hl hl-drug" data-drug="ondansetron">ondansetron</span> <span class="hl hl-dose" data-abbr="mg = miligram">4–8 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>.</li>
+<li><strong>Semptomatik ilaç:</strong> İlk 1–3 gün <span class="hl hl-drug" data-drug="meclizin">meclizin</span> <span class="hl hl-dose" data-abbr="mg = miligram">25 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 4–6 saatte bir veya <span class="hl hl-drug" data-drug="diazepam">diazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">2–5 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> (yaşlıda dikkat); uzun süreli kullanılmaz, <span class="hl hl-term" data-term="bulanti">bulantı</span> geçince kesilir.</li>
+<li><strong><span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span> ve santral dışlama:</strong> Head impulse (etkilenen tarafta düzeltme <span class="hl hl-term" data-term="sars" data-abbr="SARS = Severe Acute Respiratory Syndrome (Ağır Akut Solunum Yolu Sendromu; SARS-CoV-2 etkeni)">sarsıntısı</span>), <span class="hl hl-term" data-term="nistagmus">nistagmus</span> yönü ve skew sapması değerlendirilir; santral patern varsa <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>. Santral neden dışlandıktan sonra erken mobilizasyon ve vestibüler rehabilitasyon; yatak istirahati önerilmez.</li>
+<li><strong>Neden ve izlem:</strong> <span class="hl hl-drug" data-drug="kortikosteroid">Kortikosteroid</span> rutin önerilmez; <span class="hl hl-term" data-term="usye" data-abbr="ÜSYE = Üst Solunum Yolu Enfeksiyonu (upper respiratory tract infection)">ÜSYE</span>/otit tedavisi, ototoksik ilaçların gözden geçirilmesi, vasküler risk kontrolü. <span class="hl hl-term" data-term="dix-hallpike">Dix-Hallpike</span> ile <span class="hl hl-term" data-term="bppv" data-abbr="BPPV = Benign Paroxysmal Positional Vertigo (İyi Huylu Pozisyonel Vertigo)">BPPV</span> dışlanır, spontan <span class="hl hl-term" data-term="nistagmus">nistagmusun</span> yönü kaydedilir. Hasta 2–6 haftada dereceli düzelme konusunda bilgilendirilir.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Düşme/travma (yaşlı), <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-term" data-term="anksiyete">anksiyete</span>, kronik dengesizlik, sekonder <span class="hl hl-term" data-term="bppv" data-abbr="BPPV = Benign Paroxysmal Positional Vertigo (İyi Huylu Pozisyonel Vertigo)">BPPV</span>.</li>
+<li>Prognoz: genellikle iyi; kompanzasyon 2–6 haftada; ileri yaş, vasküler risk ve yanlış santral tanı kötüleştirir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="bulanti">Bulantı</span>/<span class="hl hl-term" data-term="kusma">kusma</span>, hidrasyon, denge, <span class="hl hl-term" data-term="nistagmus">nistagmus</span> gerilemesi, yeni <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>.</li>
+<li>Yatış: şiddetli <span class="hl hl-term" data-term="kusma">kusma</span>/<span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, düşme riski yüksek yaşlı, santral şüphe veya fokal nörolojik bulgu.</li>
+<li>Taburcu: santral neden dışlanmış, oral alım sağlanmış, semptomlar kontrol altında; 1–2 haftada <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>/nöroloji kontrolü.</li>
+<li>Konsültasyon: <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>, nöroloji, fizyoterapi, geriatri.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span> (head impulse, <span class="hl hl-term" data-term="nistagmus">nistagmus</span>, skew) ile santral/periferik ayrım; santral patern (normal head impulse, yön değiştiren/dikey <span class="hl hl-term" data-term="nistagmus">nistagmus</span>, skew) veya fokal nörolojik bulgu varsa kranial <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> (<span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>; ilk 48 saatte negatif olabilir) ve nöroloji konsültasyonu; işitme değerlendirmesi.</li>
+<li>Tedavi: hidrasyon, antiemetik (<span class="hl hl-drug" data-drug="metoklopramid">metoklopramid</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-drug" data-drug="ondansetron">ondansetron</span> <span class="hl hl-dose" data-abbr="mg = miligram">4–8 mg</span>), düşme önlemi; ilk 1–3 gün <span class="hl hl-drug" data-drug="meclizin">meclizin</span> <span class="hl hl-dose" data-abbr="mg = miligram">25 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 4–6 saatte bir veya <span class="hl hl-drug" data-drug="diazepam">diazepam</span> <span class="hl hl-dose" data-abbr="mg = miligram">2–5 mg</span> (yaşlıda dikkat), uzun kullanma; <span class="hl hl-drug" data-drug="kortikosteroid">kortikosteroid</span> rutin önerilmez; erken mobilizasyon ve vestibüler rehabilitasyon.</li>
+<li>Yatış/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: şiddetli <span class="hl hl-term" data-term="kusma">kusma</span>/<span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, yüksek düşme riskli yaşlı, santral şüphe/vasküler risk, inatçı semptom → servis; inme bulgusu (<span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span> bozulması, <span class="hl hl-term" data-term="ataksi">ataksi</span>, <span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span> &gt;0) → inme ünitesi/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> ve tromboliz/trombektomi değerlendirmesi.</li>
+<li>İzlem: <span class="hl hl-term" data-term="bulanti">bulantı</span>/<span class="hl hl-term" data-term="kusma">kusma</span>, hidrasyon, <span class="hl hl-term" data-term="nistagmus">nistagmus</span> gerilemesi, denge, yeni fokal nörolojik bulgu; kritik: yeni <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, yön değiştiren <span class="hl hl-term" data-term="nistagmus">nistagmus</span>, <span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span> → santral neden araştırma; konsültasyon: <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>, nöroloji, fizyoterapi, geriatri.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: santral neden dışlanmış (<span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span> periferik, gerekirse <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>), oral alım sağlanmış, <span class="hl hl-term" data-term="kusma">kusma</span> kontrol altında, düşme riski yönetilmiş, nörolojik muayene normal.</li>
+<li>Reçete: <span class="hl hl-drug" data-drug="meclizin">meclizin</span> <span class="hl hl-dose" data-abbr="mg = miligram">25 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 4–6 saatte bir (1–3 gün, sonra ihtiyaca göre), antiemetik; <span class="hl hl-drug" data-drug="diazepam">diazepam</span> kısa süreli (yaşlıda dikkat); vestibüler rehabilitasyon egzersizleri; neden olan <span class="hl hl-term" data-term="usye" data-abbr="ÜSYE = Üst Solunum Yolu Enfeksiyonu (upper respiratory tract infection)">ÜSYE</span>/otit tedavisi.</li>
+<li>Kontrol: 1–2 hafta içinde <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>/nöroloji; kompanzasyon 2–6 haftada beklenir; yeni nörolojik belirti, <span class="hl hl-term" data-term="vertigo">vertigoyla</span> birlikte <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, çift <span class="hl hl-term" data-term="gorme">görme</span>, <span class="hl hl-term" data-term="disfaji">disfaji</span> veya güç kaybında acil başvuru; araç kullanımına semptom geçene kadar ara verme.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-bppv.html"><small>← Önceki</small><span>Benign Paroksismal Pozisyonel Vertigo</span></a><a class="pg next" href="h-santral_vertigo.html"><small>Sonraki →</small><span>Santral Vertigo</span></a></nav>
+  <p class="back-cat"><a href="kat-norolojik.html">← Nörolojik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

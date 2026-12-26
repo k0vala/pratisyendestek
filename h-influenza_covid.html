@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>İnfluenza ve COVID-19 • Acil Hekimliği</title>
+<meta name="description" content="İnfluenza ve COVID-19: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#0369a1">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-solunum.html">Solunum Acilleri</a><span>/</span><span>İnfluenza ve COVID-19</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-solunum.html" style="--cat:#0369a1"><span>🫁</span>Solunum Acilleri</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>İnfluenza ve COVID-19</h1>
+      <p class="d-aka">Grip; SARS-CoV-2 enfeksiyonu; COVID-19; influenza</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂ &lt;%92</span>, <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> ≥30, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-crit">bilinç değişikliği</span> veya ilerleyen <span class="hl hl-term" data-term="dispne">dispne</span>: viral <span class="hl hl-term" data-term="pnomoni">pnömoni</span>/<span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>/<span class="hl hl-term" data-term="sepsis">sepsis</span> değerlendir; sessiz <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span> olabilir, riskli hastada <span class="hl hl-drug" data-drug="antiviral">antiviral</span>/<span class="hl hl-drug" data-drug="steroid">steroid</span> penceresini kaçırma.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>İnfluenza virüsü veya <span class="hl hl-term" data-term="sars-cov-2" data-abbr="SARS-CoV-2 = Severe Acute Respiratory Syndrome Coronavirus 2 (Yeni Koronavirüs)">SARS-CoV-2</span>&#39;nin neden olduğu akut solunum yolu enfeksiyonu; hafif <span class="hl hl-term" data-term="usye" data-abbr="ÜSYE = Üst Solunum Yolu Enfeksiyonu (upper respiratory tract infection)">ÜSYE</span>&#39;den <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>&#39;e uzanır.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, titreme, miyalji, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="halsizlik">halsizlik</span>, kuru <span class="hl hl-term" data-term="oksuruk">öksürük</span>; influenza ani, <span class="hl hl-term" data-term="covid" data-abbr="COVID = Coronavirus Disease (Koronavirüs Hastalığı)">COVID</span> sinsi başlayabilir.</li>
+<li><span class="hl hl-term" data-term="dispne">Dispne</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>, <span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-crit" data-term="siyanoz">siyanoz</span> ağır hastalık; tat/koku kaybı <span class="hl hl-term" data-term="covid" data-abbr="COVID = Coronavirus Disease (Koronavirüs Hastalığı)">COVID</span>&#39;i destekler.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Başlangıç/süre, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="oksuruk">öksürük</span>, <span class="hl hl-term" data-term="dispne">dispne</span>; hasta teması, seyahat.</li>
+<li>Risk: ≥65 yaş, gebelik, <span class="hl hl-term" data-term="dm" data-abbr="DM = Diabetes Mellitus (Şeker Hastalığı)">DM</span>, <span class="hl hl-term" data-term="koah" data-abbr="KOAH = Chronic Obstructive Pulmonary Disease (Kronik Obstrüktif Akciğer Hastalığı)">KOAH</span>/astım, kalp/böbrek/karaciğer hastalığı, obezite, immünsüpresyon; aşılanma.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="takipne">takipne</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span>.</li>
+<li>Ağır: <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> ≥30, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂ &lt;%90</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-crit" data-term="siyanoz">siyanoz</span>, bilateral <span class="hl hl-term" data-term="raller">raller</span>, yardımcı kas; <span class="hl hl-term" data-term="sepsis">sepsis</span>/<span class="hl hl-crit" data-term="sok">şok</span>; sessiz <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Soğuk algınlığı: hafif <span class="hl hl-term" data-term="ates">ateş</span>, burun <span class="hl hl-term" data-term="akinti">akıntısı</span> belirgin.</li>
+<li>Bakteriyel <span class="hl hl-term" data-term="pnomoni">pnömoni</span>: fokal <span class="hl hl-term" data-term="raller">raller</span>, nötrofil/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> yüksek, lober infiltrat.</li>
+<li>Akut bronşit: <span class="hl hl-term" data-term="oksuruk">öksürük</span> baskın, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>/infiltrasyon yok.</li>
+<li><span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span>: ani <span class="hl hl-term" data-term="dispne">dispne</span>, plöretik <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span>/<span class="hl hl-term" data-term="cta" data-abbr="CTA = Computed Tomography Angiography (kontrastlı damar BT'si)">CTA</span>.</li>
+<li><span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">Kalp yetmezliği</span>: <span class="hl hl-term" data-term="jvd" data-abbr="JVD = Juguler ven distansiyonu (boyun toplardamarı dolgunluğu)">JVD</span>, <span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="bnp" data-abbr="BNP = B-Type Natriuretic Peptide (kalp yükü belirteci)">BNP</span> yüksek.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: influenza/<span class="hl hl-term" data-term="covid" data-abbr="COVID = Coronavirus Disease (Koronavirüs Hastalığı)">COVID</span> <span class="hl hl-term" data-term="naat-pcr" data-abbr="NAAT-PCR = Nucleic Acid Amplification Test-Polymerase Chain Reaction (Nükleik Asit Amplifikasyonu-Polimeraz Zincir Reaksiyonu)">NAAT-PCR</span>, yatışta akciğer grafisi (±toraks <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>), <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span>, <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span>, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span>, <span class="hl hl-term" data-term="bnp" data-abbr="BNP = B-Type Natriuretic Peptide (kalp yükü belirteci)">BNP</span>, laktat.</li>
+<li>Beklenen: lenfopeni, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span> yüksekliği, <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span> artışı; viral <span class="hl hl-term" data-term="pnomoni">pnömonide</span> bilateral periferik buzlu <span class="hl hl-term" data-term="cam" data-abbr="CAM = Confusion Assessment Method (Konfüzyon Değerlendirme Yöntemi)">cam</span>.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>İnfluenza/<span class="hl hl-term" data-term="covid" data-abbr="COVID = Coronavirus Disease (Koronavirüs Hastalığı)">COVID</span> <span class="hl hl-term" data-term="naat-pcr" data-abbr="NAAT-PCR = Nucleic Acid Amplification Test-Polymerase Chain Reaction (Nükleik Asit Amplifikasyonu-Polimeraz Zincir Reaksiyonu)">NAAT-PCR</span>:</strong> Etkeni doğrular; erken dönemde negatif olabilir, şüphe devam ederse tekrarlanır. Antijen testi hızlıdır ama duyarlılığı daha düşüktür.</li>
+<li><strong><span class="hl hl-term" data-term="pa" data-abbr="PA = Posteroanterior (Arka-Ön Grafi)">PA</span> grafi (±toraks <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>):</strong> Bilateral periferik buzlu <span class="hl hl-term" data-term="cam" data-abbr="CAM = Confusion Assessment Method (Konfüzyon Değerlendirme Yöntemi)">cam</span> viral <span class="hl hl-term" data-term="pnomoni">pnömoniyi</span> gösterir; fokal konsolidasyon veya plevral effüzyon bakteriyel süperenfeksiyonu düşündürür.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span>:</strong> Lenfopeni <span class="hl hl-term" data-term="covid-19" data-abbr="COVID-19 = Coronavirus Disease 2019 (Koronavirüs Hastalığı 2019)">COVID-19</span>&#39;u destekler; <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> ve <span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span> yüksekliği inflamasyon ve şiddetle ilişkilidir; nötrofil baskınlığı bakteriyel enfeksiyonu araştırtır.</li>
+<li><strong><span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span>:</strong> Yüksekliği tromboemboli ve şiddetli hastalıkla ilişkili; düşük olasılıkta <span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span>&#39;yi dışlar, yüksekse veya <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span> varsa <span class="hl hl-term" data-term="ctpa" data-abbr="CTPA = Computed Tomography Pulmonary Angiography (BT Pulmoner Anjiyografi)">CTPA</span> çekilir.</li>
+<li><strong><span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">Troponin</span>/<span class="hl hl-term" data-term="bnp" data-abbr="BNP = B-Type Natriuretic Peptide (kalp yükü belirteci)">BNP</span>/laktat:</strong> Miyokardit/<span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">MI</span>, <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span> ve <span class="hl hl-term" data-term="sepsis">sepsis</span> değerlendirmesi; <span class="hl hl-crit" data-term="laktat yuksekligi">laktat ≥2</span> <span class="hl hl-term" data-term="sepsis">sepsis</span>, yüksek değerler kötü prognoz göstergesidir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik + doğrulama (<span class="hl hl-term" data-term="naat" data-abbr="NAAT = Nucleic Acid Amplification Test (Nükleik Asit Amplifikasyon Testi)">NAAT</span>/antijen). Şiddet: hafif (<span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span> ≥94%, <span class="hl hl-term" data-term="dispne">dispne</span> yok), orta (<span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂ &lt;%94</span> veya akciğer tutulumu), ağır (<span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> ≥30, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂ &lt;%90</span>, <span class="hl hl-term" data-term="p/f">P/F</span> &lt;300), kritik (<span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>/<span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-crit">çoklu organ yetmezliği</span>).</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Hafif-orta / ağır ayrımı:</strong> <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span> ≥%94, <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> &lt;24, <span class="hl hl-term" data-term="dispne">dispne</span> yok, oral alım iyi → hafif, ayaktan. <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂ &lt;%94</span> veya akciğer tutulumu → orta, servis. <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> ≥30, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂ &lt;%90</span>, <span class="hl hl-term" data-term="pao2/fio2" data-abbr="P/F oranı = PaO₂'nin FiO₂'ye oranı">PaO₂/FiO₂</span> &lt;300, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-crit" data-term="siyanoz">siyanoz</span> → ağır; <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>/<span class="hl hl-crit" data-term="sok">şok</span> veya <span class="hl hl-crit">çoklu organ yetmezliği</span> kritiktir → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. <span class="hl hl-term" data-term="dispne">Dispne</span> olmadan <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span> düşüklüğü (sessiz <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>) riskli hasta ve gebelikte atlanmamalıdır.</li>
+<li><strong>Kriter / tanı ayrıntısı:</strong> <span class="hl hl-term" data-term="naat" data-abbr="NAAT = Nucleic Acid Amplification Test (Nükleik Asit Amplifikasyon Testi)">NAAT</span>/antijen ile doğrulama; riskli hastada semptom günü <span class="hl hl-drug" data-drug="antiviral">antiviral</span> penceresini belirler. <span class="hl hl-term" data-term="covid" data-abbr="COVID = Coronavirus Disease (Koronavirüs Hastalığı)">COVID</span>&#39;de grafide erken normal olabilir, ilerleyen bilateral periferik buzlu <span class="hl hl-term" data-term="cam" data-abbr="CAM = Confusion Assessment Method (Konfüzyon Değerlendirme Yöntemi)">cam</span>; influenza&#39;da üst solunum yolu tutulumu, bazı olgularda viral <span class="hl hl-term" data-term="pnomoni">pnömoni</span>. Lenfopeni, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="ldh" data-abbr="LDH = Lactate Dehydrogenase (laktat dehidrojenaz)">LDH</span> ve <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span> yüksekliği kötüleşme göstergesi; <span class="hl hl-term" data-term="prokalsitonin" data-abbr="PCT = Prokalsitonin">prokalsitonin</span> bakteriyel süperenfeksiyon ayrımında sınırlı. <span class="hl hl-term" data-term="nabiz">Nabız</span> oksimetresini optimal koşulda ölç, düşük perfüzyonda yanılabilir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Bakteriyel <span class="hl hl-term" data-term="pnomoni">pnömoni</span> (fokal <span class="hl hl-term" data-term="raller">raller</span>, nötrofil/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> belirgin, lober infiltrat), akut bronşit (<span class="hl hl-term" data-term="oksuruk">öksürük</span> baskın, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>/infiltrasyon yok), <span class="hl hl-term" data-term="pe" data-abbr="PE = Pulmonary Embolism (pulmoner emboli)">PE</span> (ani <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span>/<span class="hl hl-term" data-term="cta" data-abbr="CTA = Computed Tomography Angiography (kontrastlı damar BT'si)">CTA</span>; <span class="hl hl-term" data-term="covid" data-abbr="COVID = Coronavirus Disease (Koronavirüs Hastalığı)">COVID</span>&#39;de <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span> sıklıkla yüksek), <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span> (<span class="hl hl-term" data-term="jvd" data-abbr="JVD = Juguler ven distansiyonu (boyun toplardamarı dolgunluğu)">JVD</span>, <span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="bnp" data-abbr="BNP = B-Type Natriuretic Peptide (kalp yükü belirteci)">BNP</span>), astım/<span class="hl hl-term" data-term="koah alevlenmesi" data-abbr="KOAH = Kronik Obstrüktif Akciğer Hastalığı">KOAH alevlenmesi</span>, fungal enfeksiyon (immünsüprese).</li>
+<li><strong>Tedavi ayrıntıları:</strong> İnfluenza: riskli/şiddetlide ilk 48 saat içinde <span class="hl hl-drug" data-drug="oseltamivir">oseltamivir</span> <span class="hl hl-dose" data-abbr="mg = miligram">75 mg</span> <span class="hl hl-dose">2×1</span> 5 gün (böbrek yetmezliğinde doz ayarı). <span class="hl hl-term" data-term="covid" data-abbr="COVID = Coronavirus Disease (Koronavirüs Hastalığı)">COVID</span>: riskli erken dönemde <span class="hl hl-drug" data-drug="remdesivir">remdesivir</span> <span class="hl hl-dose" data-abbr="mg = miligram">200 mg</span> 1. gün, <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> 2–5. gün <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-drug" data-drug="nirmatrelvir">nirmatrelvir</span>/<span class="hl hl-drug" data-drug="ritonavir">ritonavir</span> 300/<span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-dose">2×1</span> 5 gün; <span class="hl hl-drug" data-drug="ritonavir">ritonavir</span> güçlü <span class="hl hl-term" data-term="cyp3a4" data-abbr="CYP3A4 = Cytochrome P450 3A4 (Sitokrom P450 3A4 enzimi)">CYP3A4</span> inhibitörü olduğundan statin, <span class="hl hl-term" data-term="doac" data-abbr="DOAC = Direct Oral Anticoagulant (Doğrudan Oral Antikoagülan)">DOAC</span>, kalsinörin inhibitörleriyle etkileşim ve <span class="hl hl-term" data-term="egfr" data-abbr="eGFR = Estimated Glomerular Filtration Rate (tahmini GFR)">eGFR</span> kontrolü şart. <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O₂</span> ihtiyacında <span class="hl hl-drug" data-drug="deksametazon">deksametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">6 mg</span> 10 gün; ilerleyen <span class="hl hl-term" data-term="hipoksemi">hipoksemide</span> immünomodülatör merkez kararı. Bakteriyel süperenfeksiyonda <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>; tromboemboli profilaksisi, prone/<span class="hl hl-term" data-term="entubasyon">entübasyon</span> ağır <span class="hl hl-term" data-term="hipoksemi">hipoksemide</span>. Gebelikte <span class="hl hl-drug" data-drug="oseltamivir">oseltamivir</span> ve gerektiğinde <span class="hl hl-drug" data-drug="steroid">steroid</span> güvenli; erken sevk edilir.</li>
+<li><strong>Kötüleşme işaretleri:</strong> <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span>, <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span>, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span>, <span class="hl hl-term" data-term="news" data-abbr="NEWS = National Early Warning Score (Ulusal Erken Uyarı Skoru; klinik kötüleşme taraması)">NEWS</span>/<span class="hl hl-term" data-term="qsofa" data-abbr="qSOFA = Quick Sequential Organ Failure Assessment (hızlı organ yetmezliği skoru)">qSOFA</span> ve oral alım; kötüleşme genellikle 5–10. günlerde. <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span> düşüşü, <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> artışı, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> veya <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> değerlendirmesi. Taburculuk oda havasında <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span> ≥%94, afebril ve stabil vital ile; 48–72 saatte kontrol.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>: maske ve ayrı oda izolasyonu (aerosol işlemde <span class="hl hl-term" data-term="n95" data-abbr="N95 = NIOSH N95 Respirator (En Az %95 Partikül Tutan Maske)">N95</span>), <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O₂</span> ile <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span> hedefi %94–98 (<span class="hl hl-term" data-term="koah" data-abbr="KOAH = Chronic Obstructive Pulmonary Disease (Kronik Obstrüktif Akciğer Hastalığı)">KOAH</span>&#39;<span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">ta</span> %88–92), monitör ve <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; <span class="hl hl-term" data-term="hipoksemi">hipoksemide</span> <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O₂</span>/<span class="hl hl-term" data-term="hfnc" data-abbr="HFNC = High-Flow Nasal Cannula (yüksek akımlı nazal kanül)">HFNC</span>/<span class="hl hl-term" data-term="niv" data-abbr="NIV = Non-Invasive Ventilation (noninvaziv ventilasyon)">NIV</span>, <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>&#39;de dikkatli sıvı.</li>
+<li>İnfluenza riskli/şiddetli hastada erken <span class="hl hl-drug" data-drug="oseltamivir">oseltamivir</span> <span class="hl hl-dose" data-abbr="mg = miligram">75 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> ilk doz; <span class="hl hl-term" data-term="covid-19" data-abbr="COVID-19 = Coronavirus Disease 2019 (Koronavirüs Hastalığı 2019)">COVID-19</span>&#39;da riskli erken dönemde <span class="hl hl-drug" data-drug="remdesivir">remdesivir</span> <span class="hl hl-dose" data-abbr="mg = miligram">200 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-drug" data-drug="nirmatrelvir">nirmatrelvir</span>/<span class="hl hl-drug" data-drug="ritonavir">ritonavir</span> 300/<span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> ilk doz (riskli komorbidite, gebelik, immünsüpresyon).</li>
+<li><span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O₂</span> ihtiyacı olan/<span class="hl hl-term" data-term="hipoksemi">hipoksemik</span> <span class="hl hl-term" data-term="covid" data-abbr="COVID = Coronavirus Disease (Koronavirüs Hastalığı)">COVID</span>&#39;de <span class="hl hl-drug" data-drug="deksametazon">deksametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">6 mg</span> <span class="hl hl-route" data-abbr="IV/PO = damar içi veya ağız yoluyla">IV/PO</span> ilk doz; ilerleyen <span class="hl hl-term" data-term="hipoksemi">hipoksemide</span> immünomodülatör merkez kararı. Bakteriyel süperenfeksiyonda <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">amoksisilin-klavulanat</span> veya <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> ilk doz; <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>.</li>
+<li><span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂ &lt;%92</span>, <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> ≥30, <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>, <span class="hl hl-crit">bilinç değişikliği</span> veya <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O₂</span>&#39;ye rağmen <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂ &lt;%90</span> ise <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, <span class="hl hl-term" data-term="entubasyon">entübasyon</span>/prone hazırlığı; izolasyon imkânı yoksa sevk.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span>, <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span>, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span> ve oral alımı izle; <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O₂</span> ihtiyacı artıyor, <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> ≥30 veya <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span> düşüyorsa <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> sevki. Sevk/taburcu: oda havasında <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span> ≥%94 (bazal %88–92), afebril, <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> &lt;24 ve <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> ≥90 ise taburcu; <span class="hl hl-drug" data-drug="antiviral">antiviral</span>/<span class="hl hl-drug" data-drug="steroid">steroid</span> devamı ve kontrol başlık 10&#39;da.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>İzolasyon ve <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O₂</span>:</strong> Maske + ayrı oda (aerosol işlemlerde <span class="hl hl-term" data-term="n95" data-abbr="N95 = NIOSH N95 Respirator (En Az %95 Partikül Tutan Maske)">N95</span>), <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O₂</span> ile <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span> %94–98 (<span class="hl hl-term" data-term="koah" data-abbr="KOAH = Chronic Obstructive Pulmonary Disease (Kronik Obstrüktif Akciğer Hastalığı)">KOAH</span> %88–92), monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol. <span class="hl hl-term" data-term="hipoksemi">Hipoksemide</span> <span class="hl hl-term" data-term="hfnc" data-abbr="HFNC = High-Flow Nasal Cannula (yüksek akımlı nazal kanül)">HFNC</span> (2–60 L/dk, <span class="hl hl-term" data-term="fio2" data-abbr="FiO2 = Fraction of Inspired Oxygen (solunan oksijen oranı)">FiO₂</span> %21–100, 37°C nemlendirme) veya <span class="hl hl-term" data-term="niv" data-abbr="NIV = Non-Invasive Ventilation (noninvaziv ventilasyon)">NIV</span>; <span class="hl hl-term" data-term="hfnc" data-abbr="HFNC = High-Flow Nasal Cannula (yüksek akımlı nazal kanül)">HFNC</span>&#39;de 30–60 dk sonra <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span> ve solunum işi değerlendirilir; <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>&#39;de dikkatli sıvı.</li>
+<li><strong><span class="hl hl-drug" data-drug="antiviral">Antiviral</span> uygulaması:</strong> İnfluenza: <span class="hl hl-drug" data-drug="oseltamivir">oseltamivir</span> <span class="hl hl-dose" data-abbr="mg = miligram">75 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> 5 gün (ilk 48 saat, riskli/şiddetli). <span class="hl hl-term" data-term="covid-19" data-abbr="COVID-19 = Coronavirus Disease 2019 (Koronavirüs Hastalığı 2019)">COVID-19</span>: <span class="hl hl-drug" data-drug="remdesivir">remdesivir</span> <span class="hl hl-dose" data-abbr="mg = miligram">200 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 1. gün, <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 2–5. gün (30–60 dk <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>) veya <span class="hl hl-drug" data-drug="nirmatrelvir">nirmatrelvir</span>/<span class="hl hl-drug" data-drug="ritonavir">ritonavir</span> 300/<span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> 5 gün.</li>
+<li><strong><span class="hl hl-drug" data-drug="steroid">Steroid</span>:</strong> <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O₂</span> ihtiyacı olan/<span class="hl hl-term" data-term="hipoksemi">hipoksemik</span> <span class="hl hl-term" data-term="covid" data-abbr="COVID = Coronavirus Disease (Koronavirüs Hastalığı)">COVID</span>&#39;de <span class="hl hl-drug" data-drug="deksametazon">deksametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">6 mg</span> <span class="hl hl-route" data-abbr="IV/PO = damar içi veya ağız yoluyla">IV/PO</span> günde 1, 10 gün; ilerleyen <span class="hl hl-term" data-term="hipoksemi">hipoksemide</span> immünomodülatör merkez kararıyla.</li>
+<li><strong>Süperenfeksiyon ve destek:</strong> <span class="hl hl-drug" data-drug="amoksisilin-klavulanat">Amoksisilin-klavulanat</span> veya <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span>, <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>, tromboemboli proflaksisi. Refrakter <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>/<span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>&#39;de <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, <span class="hl hl-term" data-term="entubasyon">entübasyon</span>, prone pozisyon.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Viral <span class="hl hl-term" data-term="pnomoni">pnömoni</span>, <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>/<span class="hl hl-crit" data-term="sok">şok</span>, miyokardit/aritmi, tromboemboli (<span class="hl hl-term" data-term="covid" data-abbr="COVID = Coronavirus Disease (Koronavirüs Hastalığı)">COVID</span>), <span class="hl hl-term" data-term="akut bobrek hasari">akut böbrek hasarı</span>, ikincil bakteriyel <span class="hl hl-term" data-term="pnomoni">pnömoni</span>.</li>
+<li>Geç: <span class="hl hl-term" data-term="yorgunluk">yorgunluk</span>, koku/tat bozukluğu, Long <span class="hl hl-term" data-term="covid" data-abbr="COVID = Coronavirus Disease (Koronavirüs Hastalığı)">COVID</span>.</li>
+<li>Prognoz: çoğu hafif-orta iyi; ≥65 yaş, komorbidite, obezite, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, lenfopeni, yüksek <span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span>/<span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> ve aşısızlık kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span>, <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span>, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span>; <span class="hl hl-term" data-term="news" data-abbr="NEWS = National Early Warning Score (Ulusal Erken Uyarı Skoru; klinik kötüleşme taraması)">NEWS</span>/<span class="hl hl-term" data-term="qsofa" data-abbr="qSOFA = Quick Sequential Organ Failure Assessment (hızlı organ yetmezliği skoru)">qSOFA</span>; 3–7 günde kötüleşme.</li>
+<li>Yatış: <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂ &lt;%92</span>–94, <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> ≥30, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>, riskli komorbidite, gebelik, izolasyon imkânı yokluğu; ağır <span class="hl hl-crit" data-term="hipoksi">hipoksi</span>/<span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span>/<span class="hl hl-crit" data-term="sok">şok</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Taburcu: oda havasında <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span> ≥94%, afebril, vital stabil, oral alım iyi; 48–72 saatte kontrol.</li>
+<li>Konsültasyon: enfeksiyon, göğüs hastalıkları, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde/servis: izolasyon (maske, ayrı oda; aerosol işlemde <span class="hl hl-term" data-term="n95" data-abbr="N95 = NIOSH N95 Respirator (En Az %95 Partikül Tutan Maske)">N95</span>), <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> hedef <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> %94–98 (<span class="hl hl-term" data-term="koah" data-abbr="KOAH = Chronic Obstructive Pulmonary Disease (Kronik Obstrüktif Akciğer Hastalığı)">KOAH</span> %88–92), monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; <span class="hl hl-term" data-term="hipoksemi">hipoksemide</span> <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>/<span class="hl hl-term" data-term="hfnc" data-abbr="HFNC = High-Flow Nasal Cannula (yüksek akımlı nazal kanül)">HFNC</span>/<span class="hl hl-term" data-term="niv" data-abbr="NIV = Non-Invasive Ventilation (noninvaziv ventilasyon)">NIV</span>; influenza riskli/şiddetli ilk 48 saatte <span class="hl hl-drug" data-drug="oseltamivir">oseltamivir</span> <span class="hl hl-dose" data-abbr="mg = miligram">75 mg</span> <span class="hl hl-dose">2×1</span> 5 gün; <span class="hl hl-term" data-term="covid" data-abbr="COVID = Coronavirus Disease (Koronavirüs Hastalığı)">COVID</span>&#39;de <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> ihtiyacında <span class="hl hl-drug" data-drug="deksametazon">deksametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">6 mg</span> 10 gün ± <span class="hl hl-drug" data-drug="remdesivir">remdesivir</span> veya <span class="hl hl-drug" data-drug="nirmatrelvir">nirmatrelvir</span>; bakteriyel süperenfeksiyonda <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>.</li>
+<li>Yatış endikasyonları: oda havasında <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%92</span>–94, <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> ≥30, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> (<span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>), <span class="hl hl-crit">bilinç değişikliği</span>, ilerleyen <span class="hl hl-term" data-term="dispne">dispne</span>/<span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>, ≥65 yaş, gebelik, immünsüpresyon, obezite, <span class="hl hl-term" data-term="koah" data-abbr="KOAH = Chronic Obstructive Pulmonary Disease (Kronik Obstrüktif Akciğer Hastalığı)">KOAH</span>/<span class="hl hl-term" data-term="dm" data-abbr="DM = Diabetes Mellitus (Şeker Hastalığı)">DM</span>/<span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span>, izolasyon imkânı yokluğu, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> endikasyonları: <span class="hl hl-term" data-term="ards" data-abbr="ARDS = Akut respiratuar distres sendromu">ARDS</span> (<span class="hl hl-term" data-term="p/f">P/F</span> ≤300, &lt;200 orta, &lt;100 ağır), <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>&#39;ye rağmen <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, <span class="hl hl-term" data-term="paco2" data-abbr="PaCO2 = Arteriyel Karbondioksit Parsiyel Basıncı (kandaki CO2 basıncı)">PaCO2</span> artışı/<span class="hl hl-term" data-term="ph" data-abbr="pH = Potential of Hydrogen (asitlik-bazlık göstergesi)">pH</span> &lt;7,35, <span class="hl hl-crit" data-term="septik sok">septik şok</span> (vazopressör), <span class="hl hl-term" data-term="bilinc">bilinç</span> bozulması, <span class="hl hl-crit">çoklu organ yetmezliği</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, <span class="hl hl-term" data-term="entubasyon">entübasyon</span>/prone.</li>
+<li>Hedefler/izlem: <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> %94–98, <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> &lt;24–30, <span class="hl hl-term" data-term="ates">ateş</span> kontrolü, <span class="hl hl-term" data-term="bilinc">bilinç</span> açık, oral alım; laktat, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="d-dimer" data-abbr="D-dimer = D-Dimer (fibrin yıkım ürünü)">D-dimer</span>, <span class="hl hl-term" data-term="ferritin">ferritin</span>, lenfosit trendi; kritik: yüksek akım <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>/<span class="hl hl-term" data-term="hfnc" data-abbr="HFNC = High-Flow Nasal Cannula (yüksek akımlı nazal kanül)">HFNC</span>&#39;ye rağmen <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, <span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> ≥30, <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat &gt;2</span>, <span class="hl hl-crit" data-term="bilinc bulanikligi">bilinç bulanıklığı</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; konsültasyon: enfeksiyon, göğüs hastalıkları, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, kadın doğum, nefroloji.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: oda havasında <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94 (bazal ≥%88–92), afebril ≥24 saat, vital stabil (<span class="hl hl-term" data-term="rr" data-abbr="RR = Respiratory Rate (Solunum Sayısı / Hızı)">RR</span> &lt;24, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;100, <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> ≥90), oral alım iyi, eforla desatürasyon yok, riskli komorbidite yok.</li>
+<li>Reçete: influenza için <span class="hl hl-drug" data-drug="oseltamivir">oseltamivir</span> tamamlanır; <span class="hl hl-term" data-term="covid" data-abbr="COVID = Coronavirus Disease (Koronavirüs Hastalığı)">COVID</span>&#39;de uygun hastada <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="antiviral">antiviral</span> (<span class="hl hl-drug" data-drug="nirmatrelvir">nirmatrelvir</span>/<span class="hl hl-drug" data-drug="ritonavir">ritonavir</span>), etkileşim kontrolü; semptomatik <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>; hidrasyon; süperenfeksiyon kanıtı yoksa <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> verilmez.</li>
+<li>Kontrol: 48–72 saatte; ev izolasyonu/maske, nefes darlığı, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%94</span>, <span class="hl hl-term" data-term="ates">ateş</span> &gt;3 gün veya <span class="hl hl-term" data-term="konfuzyon">konfüzyonda</span> acil başvuru; <span class="hl hl-drug" data-drug="asi">aşı</span> ve sigara bırakma önerisi.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-tuberkuloz.html"><small>← Önceki</small><span>Tüberküloz</span></a><a class="pg next" href="kat-solunum.html"><small>Kategori →</small><span>Solunum Acilleri</span></a></nav>
+  <p class="back-cat"><a href="kat-solunum.html">← Solunum Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Epistaksis • Acil Hekimliği</title>
+<meta name="description" content="Epistaksis: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#047857">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-kbb_goz.html">KBB (Kulak-Burun-Boğaz) ve Göz Acilleri</a><span>/</span><span>Epistaksis</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-kbb_goz.html" style="--cat:#047857"><span>👁️</span>KBB (Kulak-Burun-Boğaz) ve Göz Acilleri</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Epistaksis</h1>
+      <p class="d-aka">Burun kanaması; epistaxis</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Posterior kanama (boğaza akma, orofarenkste pıhtı) veya <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>/<span class="hl hl-term" data-term="tasikardi">taşikardi</span>: hava yolu güvenliği, acil <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> ve <span class="hl hl-crit">tamponad</span> gerekir.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Burun mukozasından kanama; %90 ön <span class="hl hl-route" data-abbr="Nazal = burun içine">nazal</span> septumda (Kiesselbach), %10 posterior kaynaklıdır.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Tek taraflı burun kanaması; kan boğaza akıyorsa posterior düşün.</li>
+<li>Miktara göre <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="solukluk">solukluk</span>, aspirasyon riski.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Travma, kuru hava, alerjik rinit, kokain, yabancı cisim; süre, miktar, önceki tampon.</li>
+<li><span class="hl hl-drug" data-drug="antikoagulan">Antikoagülan</span>/<span class="hl hl-drug" data-drug="antiplatelet">antiplatelet</span>, <span class="hl hl-term" data-term="hipertansiyon">hipertansiyon</span>, karaciğer hastalığı, kanama diatesisi, alkol.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, vital; <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>/<span class="hl hl-term" data-term="tasikardi">taşikardi</span> kan kaybını gösterir.</li>
+<li>Ön rinoskopi: kanama odağı, septal <span class="hl hl-term" data-term="hematom">hematom</span>; posterior kanamada orofarenkste pıhtı, hava yolu değerlendirilir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Septal <span class="hl hl-term" data-term="hematom">hematom</span>: travma sonrası <span class="hl hl-term" data-term="agri">ağrılı</span>, fluktuant septal <span class="hl hl-term" data-term="sislik">şişlik</span>.</li>
+<li>Yabancı cisim: çocukta tek taraflı kötü kokulu <span class="hl hl-term" data-term="akinti">akıntı</span>.</li>
+<li><span class="hl hl-term" data-term="hht" data-abbr="HHT = Hereditary Hemorrhagic Telangiectasia (Herediter Hemorajik Telenjiektazi; Osler-Weber-Rendu)">HHT</span>: tekrarlayan kanama, aile öyküsü, telenjiektaziler.</li>
+<li><span class="hl hl-route" data-abbr="Nazal = burun içine">Nazal</span> tümör (<span class="hl hl-term" data-term="jna" data-abbr="JNA = Juvenile Nasopharyngeal Angiofibroma (Juvenil Nazofaringeal Anjiyofibrom)">JNA</span>: ergen erkek), <span class="hl hl-term" data-term="koagulopati">koagülopati</span>: sistemik bulgular.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="pt" data-abbr="PT = Prothrombin Time (protrombin zamanı)">PT</span>/<span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>, <span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span>; ciddi kanamada tip-crossmatch, üre-kreatinin.</li>
+<li>Refrakter posterior kanamada anjiyografi; beklenen: <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> düşüklüğü, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>/<span class="hl hl-term" data-term="aptt uzamasi">aPTT uzaması</span>, çoğu olguda normal.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span> (<span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span>, <span class="hl hl-term" data-term="hct" data-abbr="Hct = Hematocrit (eritrosit hacim oranı)">Hct</span>, trombosit):</strong> Akut kanamada başlangıç <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> normal olabilir; 2-4 saatte düşüş kan kaybını gösterir. <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> &lt;7-8 g/dL (kardiyopulmoner hastalıkta &lt;8-9) transfüzyon eşiği; trombosit &lt;50.000 ise replasman düşün.</li>
+<li><strong><span class="hl hl-term" data-term="pt" data-abbr="PT = Prothrombin Time (protrombin zamanı)">PT</span>/<span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>, <span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span>:</strong> Warfarin/<span class="hl hl-term" data-term="doac" data-abbr="DOAC = Direct Oral Anticoagulant (Doğrudan Oral Antikoagülan)">DOAC</span> kullanımını ve <span class="hl hl-term" data-term="koagulopati">koagülopatiyi</span> tarar; <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span> &gt;4 veya majör kanamada 4F-<span class="hl hl-term" data-term="pcc" data-abbr="PCC = Prothrombin Complex Concentrate (Protrombin Kompleks Konsantresi)">PCC</span> + <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> vitamini. Normal koagülasyon testleri hafif diatezi veya <span class="hl hl-drug" data-drug="antiplatelet">antiplatelet</span> etkiyi dışlamaz.</li>
+<li><strong>Üre-kreatinin, grup-crossmatch:</strong> Ciddi veya refrakter kanamada hidrasyon, renal takip ve &gt;<span class="hl hl-dose" data-abbr="ünite = ilacın etki birimi (IU)">2 ünite</span> transfüzyon beklentisinde kan hazırlığı; yüksek üre/kreatinin oranı <span class="hl hl-term" data-term="dehidratasyon">dehidratasyonu</span> düşündürür.</li>
+<li><strong>Anjiyografi:</strong> Refrakter posterior kanamada tanısal değil, endovasküler embolizasyon planına yöneliktir; aktif ekstravazasyon, psödoanevrizma veya fistül aranır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik tanı; ön-posterior ayrımı endoskopi/spekulumla yapılır, hemodinamik ciddiyet yönetimi belirler.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Hafif / ağır ayrımı:</strong> <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90 mmHg</span>, <span class="hl hl-term" data-term="nabiz">nabız</span> &gt;100-110/dk, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="letarji">letarji</span>, belirgin <span class="hl hl-term" data-term="solukluk">solukluk</span> veya <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> düşüşü, aktif posterior kanama (boğaza akma, orofarenkste pıhtı) ağırdır → yatış, iki geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> damar yolu, hava yolu değerlendirmesi. Vital stabil, yalnız ön kaynaklı ve basıyla duran kanama hafiftir → ayaktan takip.</li>
+<li><strong>Kriter / fizik ayrıntısı:</strong> Ön kanama septumun Kisselbach bölgesinden gelir; rinoskopi/endoskopi kaynağı gösterir. Posterior kanamada odak görülmez, kan nazofarenkse akar. Septal <span class="hl hl-term" data-term="hematom">hematom</span> fluktuant, <span class="hl hl-term" data-term="agri">ağrılı</span> <span class="hl hl-term" data-term="sislik">şişliktir</span>; drene edilmezse septal <span class="hl hl-term" data-term="nekroz">nekroz</span>/<span class="hl hl-term" data-term="apse">apse</span> gelişir. <span class="hl hl-term" data-term="kanama miktari">Kanama miktarı</span> ile <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> düşüşü erken uyumlu olmayabilir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Septal <span class="hl hl-term" data-term="hematom">hematom</span> travma sonrası aranmalıdır. Ergen erkekte tekrarlayan tek taraflı kanama <span class="hl hl-term" data-term="jna" data-abbr="JNA = Juvenile Nasopharyngeal Angiofibroma (Juvenil Nazofaringeal Anjiyofibrom)">JNA</span> (nazofaringeal anjiyofibrom); aile öyküsü ve telenjiektazi <span class="hl hl-term" data-term="hht" data-abbr="HHT = Hereditary Hemorrhagic Telangiectasia (Herediter Hemorajik Telenjiektazi; Osler-Weber-Rendu)">HHT</span>; sistemik kanama/<span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> kullanımı <span class="hl hl-term" data-term="koagulopati">koagülopati</span>; çocukta kokulu tek taraflı <span class="hl hl-term" data-term="akinti">akıntı</span> yabancı cisim; ileri yaş <span class="hl hl-route" data-abbr="Nazal = burun içine">nazal</span> tümör. Tamponu erken çıkarmak yeniden kanamaya yol açar.</li>
+<li><strong>Tedavi ayrıntıları / özel durumlar:</strong> Oturur, baş öne eğik, kanatlara 10-15 dk kesintisiz bası. <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">Topikal</span> oksimetazolin/<span class="hl hl-drug" data-drug="fenilefrin">fenilefrin</span> veya adrenalinli pamuk; görünen damara gümüş nitrat/elektrokoter, bilateral septuma aynı seansta uygulanmaz. Posterior kanamada posterior <span class="hl hl-crit">tamponad</span>/balon ve <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>. <span class="hl hl-drug" data-drug="antikoagulan">Antikoagülan</span>: yüksek <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>&#39;de vit <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> + <span class="hl hl-term" data-term="pcc" data-abbr="PCC = Prothrombin Complex Concentrate (Protrombin Kompleks Konsantresi)">PCC</span>, <span class="hl hl-term" data-term="doac" data-abbr="DOAC = Direct Oral Anticoagulant (Doğrudan Oral Antikoagülan)">DOAC</span>&#39;da <span class="hl hl-term" data-term="spesi" data-abbr="sPESI = Simplified Pulmonary Embolism Severity Index (basitleştirilmiş PE indeksi)">spesifik</span> <span class="hl hl-drug" data-drug="antidot">antidot</span>, <span class="hl hl-term" data-term="hepa" data-abbr="HEPA = High-Efficiency Particulate Air (Yüksek Etkili Partikül Hava Filtresi)">heparin</span> için protamin; ayrıca <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>. Tampon 24-48 saat sonra <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> tarafından çıkarılır, nemlendirme başlanır.</li>
+<li><strong>İzlem / kötüleşme işaretleri:</strong> <span class="hl hl-term" data-term="kanama miktari">Kanama miktarı</span>, <span class="hl hl-term" data-term="nabiz">nabız</span>, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ve aspirasyon bulguları; ağır olguda <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> 4-6 saatte bir. <span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span> artışı, boğaza yeni kanama, <span class="hl hl-term" data-term="oksuruk">öksürükte</span> kan veya <span class="hl hl-term" data-term="bogulma">boğulma</span> hissi → hava yolu güvenliği ve acil <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>. Tampon sonrası <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="yuz agrisi">yüz ağrısı</span>, yeni <span class="hl hl-term" data-term="sislik">şişlik</span> → sinüzit/toksik <span class="hl hl-crit" data-term="sok">şok</span> ara. Taburculukta 24-48 saatte <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> kontrolü.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; oturt, baş öne eğik; burun kanatlarına 10-15 dakika kesintisiz bası uygula, hastaya tükürmesini söyle.</li>
+<li>Pıhtıyı aspire et, rinoskopiyle odağı gör; oksimetazolin/<span class="hl hl-drug" data-drug="fenilefrin">fenilefrin</span> veya adrenalinli pamukla 5-10 dakika tampon; görünen damara gümüş nitrat/bipolar koter (septumun iki yüzünü aynı seansta yakma).</li>
+<li>Anterior <span class="hl hl-crit">tamponad</span> (Merocel veya adrenalinli gazlı bez); posterior kanamada (boğaza akma, orofarenkste pıhtı) posterior balon tampon, hava yolu güvenliği ve acil <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>.</li>
+<li>Antikoagülanlı hastada reversiyon (<span class="hl hl-drug" data-drug="varfarin">varfarin</span>→vit <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> + <span class="hl hl-term" data-term="krt" data-abbr="KRT = Koagülasyon Replasman Tedavisi (Kanama ve pıhtılaşma faktörü desteği; transfüzyon)">KRT</span>, <span class="hl hl-term" data-term="doak" data-abbr="DOAK = Direct Oral Anticoagulant (Doğrudan Oral Antikoagülan)">DOAK</span>→<span class="hl hl-term" data-term="pcc" data-abbr="PCC = Prothrombin Complex Concentrate (Protrombin Kompleks Konsantresi)">PCC</span>, <span class="hl hl-term" data-term="hepa" data-abbr="HEPA = High-Efficiency Particulate Air (Yüksek Etkili Partikül Hava Filtresi)">heparin</span>→protamin), <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span>/koagülasyon.</li>
+<li>Acilde izlem: vital, <span class="hl hl-term" data-term="kanama miktari">kanama miktarı</span> ve <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> 4-6 saatte bir; <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span> veya aspirasyonda acil <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Sevk/taburcu: anterior kanama durmuş ve vital stabilse taburcu; posterior, refrakter veya antikoagülanlı kontrolsüz kanamada yatış.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>İlk değerlendirme ve bası:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, vital, iki geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; hasta oturur, baş öne eğik (kan aspire edilmesin). Burun kanatlarını kemik kısmından 10-15 dk kesintisiz sık; hasta tükürsün, yutmasın. <span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>/<span class="hl hl-term" data-term="tasikardi">taşikardide</span> yatır, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> ve kristalloid başla; <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span>, <span class="hl hl-term" data-term="pt" data-abbr="PT = Prothrombin Time (protrombin zamanı)">PT</span>/<span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>, <span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span>, gerekirse tip-crossmatch.</li>
+<li><strong>Aspirasyon ve <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">topikal</span> tedavi:</strong> Kanı aspiratörle temizle, iyi ışık ve rinoskopiyle odağı gör. %0,05 oksimetazolin veya %0,25 <span class="hl hl-drug" data-drug="fenilefrin">fenilefrin</span> (ya da 1/100.000 <span class="hl hl-drug" data-drug="adrenalin">adrenalin</span>) emdirilmiş pamuğu 5-10 dk buruna yerleştir; <span class="hl hl-term" data-term="tasikardi">taşikardi</span>/<span class="hl hl-term" data-term="hipertansiyon">hipertansiyonda</span> dikkat.</li>
+<li><strong>Koterizasyon:</strong> Kanama durduysa görünen damara gümüş nitrat çubuğunu 5-10 sn bastır veya bipolar elektrokoter uygula; septumun iki yüzünü aynı seansta koterlemeyin (<span class="hl hl-term" data-term="perforasyon">perforasyon</span>).</li>
+<li><strong><span class="hl hl-crit">Tamponad</span>:</strong> Anterior <span class="hl hl-crit">tamponad</span>: <span class="hl hl-drug" data-drug="lidokain">lidokain</span>+adrenalinli gazlı bezi burun tabanı boyunca sıkı yerleştir veya Merocel tamponu 3-4 dk ıslatıp yerleştir; 24-48 saatte <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> çıkarır, nemlendirme başlanır. Posterior kanamada (boğaza akma, orofarenkste pıhtı) posterior balon tamponu şişir; havayolu güvenliği ve <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> hazırlığı, aspirasyon riskinde <span class="hl hl-term" data-term="entubasyon">entübasyon</span>.</li>
+<li><strong>Reversiyon ve ileri tedavi:</strong> <span class="hl hl-drug" data-drug="antikoagulan">Antikoagülan</span>: <span class="hl hl-drug" data-drug="varfarin">varfarin</span>→vit <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> <span class="hl hl-dose" data-abbr="mg = miligram">5-10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> + <span class="hl hl-term" data-term="krt" data-abbr="KRT = Koagülasyon Replasman Tedavisi (Kanama ve pıhtılaşma faktörü desteği; transfüzyon)">KRT</span>; <span class="hl hl-term" data-term="doak" data-abbr="DOAK = Direct Oral Anticoagulant (Doğrudan Oral Antikoagülan)">DOAK</span>→<span class="hl hl-term" data-term="pcc" data-abbr="PCC = Prothrombin Complex Concentrate (Protrombin Kompleks Konsantresi)">PCC</span>; <span class="hl hl-term" data-term="hepa" data-abbr="HEPA = High-Efficiency Particulate Air (Yüksek Etkili Partikül Hava Filtresi)">heparin</span>→protamin. Refrakterde anjiyografi/embolizasyon veya endoskopik ligasyon. Vital, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> ve kanama takibi; tamponla sinüzit/toksik <span class="hl hl-crit" data-term="sok">şok</span> izlemi.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>, <span class="hl hl-crit" data-term="sok">şok</span>, ciddi <span class="hl hl-term" data-term="anemi">anemi</span>, aspirasyon, <span class="hl hl-crit">hava yolu tıkanıklığı</span>.</li>
+<li>Septal <span class="hl hl-term" data-term="perforasyon">perforasyon</span>, sineşi, tamponadla sinüzit/toksik <span class="hl hl-crit" data-term="sok">şok</span> sendromu.</li>
+<li>Prognoz: ön kanamalar iyi; posterior, yaşlı, antikoagülanlı ve diatezli hastalarda rekürrens/mortalite yüksek.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Kanama tekrarı, vital, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span>; tamponu 24-48 saat sonra <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> alır, nemlendirme başlanır.</li>
+<li>Yatış: posterior kanama, instabilite, ciddi <span class="hl hl-term" data-term="anemi">anemi</span>, antikoagülanla <span class="hl hl-crit">kontrolsüz kanama</span>, aspirasyon riski.</li>
+<li>Taburcu: anterior kanama durmuş, stabil; 24-48 saatte <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> kontrolü, tekrar kanamada başvuru.</li>
+<li>Konsültasyon: <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> (posterior, refrakter, <span class="hl hl-crit">tamponad</span>), hematoloji, girişimsel radyoloji.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, oturt baş öne eğik; kanatlara 10-15 dk kesintisiz bası, aspire et; <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">topikal</span> oksimetazolin/<span class="hl hl-drug" data-drug="fenilefrin">fenilefrin</span> veya adrenalinli pamuk; görünen damara gümüş nitrat/elektrokoter (bilateral septuma aynı seansta yapma); anterior <span class="hl hl-crit">tamponad</span>, posterior/refrakterde posterior <span class="hl hl-crit">tamponad</span>-balon ve <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>; <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> erişim, sıvı, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>; <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> reversiyonu (<span class="hl hl-term" data-term="pcc" data-abbr="PCC = Prothrombin Complex Concentrate (Protrombin Kompleks Konsantresi)">PCC</span>, protamin, vit <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>), tip-crossmatch.</li>
+<li>Yatış: posterior kanama (boğaza akma, orofarenkste pıhtı), <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>/<span class="hl hl-term" data-term="tasikardi">taşikardi</span> veya <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span>&#39;de hızlı düşüş/semptomatik <span class="hl hl-term" data-term="anemi">anemi</span>, antikoagülanla <span class="hl hl-crit">kontrolsüz kanama</span>, aspirasyon riski, iki girişimle durdurulamayan kanama → servis; hava yolu tehdidi veya <span class="hl hl-crit" data-term="sok">şok</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Hedefler: kanama durması, <span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span> ≥65 mmHg, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> ve <span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">TA</span> stabil, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> stabil (düşüş yok), <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94, idrar çıkışı &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>; tampon varsa 24-48 saat içinde <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> değerlendirmesi.</li>
+<li>Kritik: <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90 mmHg</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> hızlı düşüşü, aspirasyon/<span class="hl hl-crit">hava yolu tıkanıklığı</span>, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>/<span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span> belirgin uzamış <span class="hl hl-crit">aktif kanama</span>, <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span> → acil <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>, kan ürünü, girişimsel radyoloji.</li>
+<li>Konsültasyon: <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> (posterior, refrakter, <span class="hl hl-crit">tamponad</span>), hematoloji (<span class="hl hl-term" data-term="koagulopati">koagülopati</span>), girişimsel radyoloji (embolizasyon), anestezi/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> (hava yolu).</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: anterior kanama durmuş, vital stabil, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> stabil, oral alım iyi, tampon çıkarılmış veya 24-48 saatte <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span> kontrolü planlı; 15-30 dk gözlem sonrası.</li>
+<li>Reçete: nemlendirme (<span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span> burun spreyi/jel) 4-6×/gün; gerekiyorsa <span class="hl hl-route" data-abbr="Topikal = cilt/lezyon üzerine sürerek">topikal</span> oksimetazolin kısa süreli (≤48-72 saat, <span class="hl hl-term" data-term="rebound">rebound</span> riski); <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>; <span class="hl hl-term" data-term="anemi">anemi</span> varsa demir; <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> dozunu değiştirme, <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>/ilgili branş planı.</li>
+<li>Kontrol: 24-48 saatte <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>; 1 haftada tekrar.</li>
+<li>Uyarılar: tekrar kanama, <span class="hl hl-term" data-term="bas donmesi">baş dönmesi</span>, kan yutma/kahve telvesi <span class="hl hl-term" data-term="kusma">kusma</span>, siyah dışkı, nefes darlığı, <span class="hl hl-crit">bilinç değişikliği</span> → acil.</li>
+<li>Kısıt: 24-48 saat sümkürme, ağır kaldırma, sıcak duş, burun karıştırma yok; baş yüksekte, ortam nemlendirme; kanama olursa araç kullanma.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="kat-kbb_goz.html"><small>← Kategori</small><span>KBB (Kulak-Burun-Boğaz) ve Göz Acilleri</span></a><a class="pg next" href="h-peritonsiller_apse.html"><small>Sonraki →</small><span>Peritonsiller Apse</span></a></nav>
+  <p class="back-cat"><a href="kat-kbb_goz.html">← KBB (Kulak-Burun-Boğaz) ve Göz Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Ektopik Gebelik • Acil Hekimliği</title>
+<meta name="description" content="Ektopik Gebelik: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#7e22ce">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-kadin_dogum.html">Kadın Doğum Acilleri</a><span>/</span><span>Ektopik Gebelik</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-kadin_dogum.html" style="--cat:#7e22ce"><span>🤰</span>Kadın Doğum Acilleri</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Ektopik Gebelik</h1>
+      <p class="d-aka">Rüptüre ektopik gebelik; tubal gebelik; ekstrauterin gebelik</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Fertil çağda kadında <span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span>/lekelenme + pozitif <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>&#39;de intrauterin kese yoksa dışlanana kadar ektopik kabul et; <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="defans">defans</span> veya <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span>&#39;te serbest sıvı rüptürdür, hemen ameliyathane.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Döllenmiş yumurtanın uterus dışında (çoğunlukla tubada) implantasyonu; rüptürde masif hemoperiton ve <span class="hl hl-crit" data-term="sok">şok</span> gelişir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Amenore (6-8 hafta), unilateral <span class="hl hl-term" data-term="alt" data-abbr="ALT = Alanine Aminotransferase (alanin aminotransferaz)">alt</span> kadran <span class="hl hl-term" data-term="agri">ağrısı</span>, <span class="hl hl-route" data-abbr="Vajinal = vajina içine">vajinal</span> lekelenme.</li>
+<li>Rüptürde ani şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>, omuz <span class="hl hl-term" data-term="agri">ağrısı</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="sat" data-abbr="SAT = Son Adet Tarihi (Last Menstrual Period; LMP)">SAT</span>, gebelik testi, <span class="hl hl-term" data-term="agri">ağrı</span>/kanama, <span class="hl hl-term" data-term="senkop">senkop</span>.</li>
+<li>Risk: geçirilmiş ektopik, <span class="hl hl-term" data-term="pid" data-abbr="PID = Pelvic Inflammatory Disease (Pelvik İnflamatuvar Hastalık)">PID</span>, kısırlık, tubal cerrahi, <span class="hl hl-term" data-term="iud" data-abbr="IUD = Intrauterine Device (Rahim İçi Araç; spiral)">IUD</span>, sigara, yardımcı üreme.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="tasikardi">Taşikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="solukluk">solukluk</span>; batında <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>/<span class="hl hl-term" data-term="defans">defans</span>, <span class="hl hl-term" data-term="adneksiyal kitle">adneksiyal kitle</span>, servikal hareket <span class="hl hl-term" data-term="agri">ağrısı</span>.</li>
+<li><span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span>&#39;te Morison&#39;da serbest sıvı.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Apandisit: göçen <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="ates">ateş</span>; <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span> negatif.</li>
+<li>Over torsiyonu: ani <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="kusma">kusma</span>, Doppler&#39;da akım yok.</li>
+<li>Korpus luteum rüptürü: intrauterin gebelik, <span class="hl hl-term" data-term="agri">ağrı</span> sınırlı.</li>
+<li><span class="hl hl-term" data-term="pid" data-abbr="PID = Pelvic Inflammatory Disease (Pelvik İnflamatuvar Hastalık)">PID</span>: <span class="hl hl-term" data-term="ates">ateş</span>, bilateral <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, pürülan <span class="hl hl-term" data-term="akinti">akıntı</span>.</li>
+<li>Düşük: intrauterin kese, servikal açıklık.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span> (48 saatte %53-66 artış), <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, grup/çapraz, koagülasyon, üre/kreatinin, transaminazlar, <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span>, <span class="hl hl-term" data-term="tvus" data-abbr="TVUS = Transvaginal Ultrasonography (Transvajinal Ultrasonografi)">TVUS</span>.<br>Beklenen: hCG pozitif, intrauterin kese yok, <span class="hl hl-term" data-term="adneksiyal kitle">adneksiyal kitle</span>, serbest sıvı; hCG &gt;1500-2000 <span class="hl hl-term" data-term="iu" data-abbr="IU = International Unit (Uluslararası Ünite)">IU</span>/L&#39;de kese yokluğu ektopik şüphesi.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">Beta-hCG</span>:</strong> Fertil çağda her <span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span>/lekelenmede bakılır; tek değer tanı koydurmaz. &gt;1500–2000 <span class="hl hl-term" data-term="iu" data-abbr="IU = International Unit (Uluslararası Ünite)">IU</span>/L&#39;de <span class="hl hl-term" data-term="tvus" data-abbr="TVUS = Transvaginal Ultrasonography (Transvajinal Ultrasonografi)">TVUS</span>&#39;<span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">ta</span> intrauterin kese yoksa ektopik kabul edilir; stabil hastada 48 saatte artışın %53–66&#39;nın altında kalması veya plato/düşüş ektopik lehinedir.</li>
+<li><strong><span class="hl hl-term" data-term="tvus" data-abbr="TVUS = Transvaginal Ultrasonography (Transvajinal Ultrasonografi)">TVUS</span>:</strong> İntrauterin kese yokluğu, <span class="hl hl-term" data-term="adneksiyal kitle">adneksiyal kitle</span>, yolk sac/uterus dışında fetal kalp atımı veya serbest sıvı ara; kesin tanısal bulgudur.</li>
+<li><strong><span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span>:</strong> Morison&#39;da serbest sıvı <span class="hl hl-crit">rüptür</span> hemoperitonunu gösterir; pozitifse hemodinamiden bağımsız acil ameliyathane gerekir.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, grup/çapraz, koagülasyon:</strong> <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span>/<span class="hl hl-term" data-term="hct" data-abbr="Hct = Hematocrit (eritrosit hacim oranı)">Hct</span> kan kaybını gösterir (erken dönemde normal olabilir); grup/çapraz ve koagülasyon cerrahi/kan hazırlığı içindir. <span class="hl hl-term" data-term="rh" data-abbr="Rh = Rhesus (Rh Kan Grubu)">Rh</span> negatifse anti-D <span class="hl hl-dose" data-abbr="mcg = mikrogram">300 mcg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> uygulanır.</li>
+<li><strong>Kreatinin, transaminazlar:</strong> <span class="hl hl-term" data-term="mtx" data-abbr="MTX = Methotrexate (Metotreksat)">MTX</span> adayında (hCG &lt;5000 <span class="hl hl-term" data-term="iu" data-abbr="IU = International Unit (Uluslararası Ünite)">IU</span>/L, <span class="hl hl-term" data-term="kitle">kitle</span> &lt;4 cm, fetal kalp yok) böbrek/karaciğer fonksiyonları normal olmalı; kreatinin veya belirgin <span class="hl hl-term" data-term="transaminaz yuksekligi">transaminaz yüksekliği</span> <span class="hl hl-term" data-term="mtx" data-abbr="MTX = Methotrexate (Metotreksat)">MTX</span>&#39;i kontrendike kılar.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Tanı: pozitif <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span> + intrauterin gebelik yokluğu + <span class="hl hl-term" data-term="adneksiyal kitle">adneksiyal kitle</span>/serbest sıvı veya histoloji. <span class="hl hl-crit">Rüptür</span>: instabilite + <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span> pozitif. Stabil hastada 48 saatlik hCG ve <span class="hl hl-term" data-term="tvus" data-abbr="TVUS = Transvaginal Ultrasonography (Transvajinal Ultrasonografi)">TVUS</span> ile takip.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90 mmHg</span>, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &gt;110/dk, <span class="hl hl-term" data-term="senkop">senkop</span> veya <span class="hl hl-term" data-term="presenkop">presenkop</span>, omuz <span class="hl hl-term" data-term="agri">ağrısı</span>, batında <span class="hl hl-term" data-term="defans">defans</span>/<span class="hl hl-term" data-term="rebound">rebound</span>, <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span>&#39;te Morison veya pelviste serbest sıvı, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> düşüklüğü ya da <span class="hl hl-crit" data-term="laktat yuksekligi">laktat yüksekliği</span> <span class="hl hl-crit">rüptür</span>/instabilite demektir → hemen ameliyathane, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, kan hazırlığı. Vital stabil, yalnız hafif <span class="hl hl-term" data-term="agri">ağrı</span>/lekelenme varsa kararlı kabul edilir ve medikal tedavi adayıdır.</li>
+<li><strong>Kriter / görüntüleme ayrıntısı:</strong> Pozitif <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span> + <span class="hl hl-term" data-term="tvus" data-abbr="TVUS = Transvaginal Ultrasonography (Transvajinal Ultrasonografi)">TVUS</span>&#39;<span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">ta</span> intrauterin kese yok + <span class="hl hl-term" data-term="adneksiyal kitle">adneksiyal kitle</span>/serbest sıvı tanıyı destekler; hCG &gt;1500-2000 <span class="hl hl-term" data-term="iu" data-abbr="IU = International Unit (Uluslararası Ünite)">IU</span>/L&#39;de kese görünmemesi ektopik lehinedir. 48 saatte artış %53&#39;ün altındaysa ektopik veya bozulmuş düşük düşün; &quot;discriminatory zone&quot; altındaki tek bakı yetersizdir, seri hCG gerekir. <span class="hl hl-term" data-term="mtx" data-abbr="MTX = Methotrexate (Metotreksat)">MTX</span> kriterleri: hemodinamik <span class="hl hl-term" data-term="stabilite">stabilite</span>, hCG &lt;5000 <span class="hl hl-term" data-term="iu" data-abbr="IU = International Unit (Uluslararası Ünite)">IU</span>/L, <span class="hl hl-term" data-term="kitle">kitle</span> &lt;4 cm, fetal kalp atımı yok, hasta uyumlu ve <span class="hl hl-term" data-term="agri">ağrı</span> kontrol altında.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Korpus luteum rüptüründe intrauterin gebelik vardır; over torsiyonunda hCG negatiftir, <span class="hl hl-term" data-term="kusma">kusma</span> ve Doppler&#39;da akım kaybı öndedir; apandisitte <span class="hl hl-term" data-term="ates">ateş</span> ve göçen <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="pid" data-abbr="PID = Pelvic Inflammatory Disease (Pelvik İnflamatuvar Hastalık)">PID</span>&#39;de bilateral <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>/pürülan <span class="hl hl-term" data-term="akinti">akıntı</span>; düşükte intrauterin kese ve servikal açıklık görülür. Düşük sanılıp gönderilen instabil hasta en sık tuzaktır.</li>
+<li><strong>Tedavi ayrıntıları:</strong> <span class="hl hl-crit">Rüptür</span>/instabilite → acil laparoskopi/laparotomi (salpenjektomi). Stabil erken vakada <span class="hl hl-term" data-term="mtx" data-abbr="MTX = Methotrexate (Metotreksat)">MTX</span> 50 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/m² <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> tek doz; 4. ve 7. gün hCG arasında &lt;%15 düşüş varsa 2. doz. <span class="hl hl-term" data-term="rh" data-abbr="Rh = Rhesus (Rh Kan Grubu)">Rh</span> negatifse anti-D <span class="hl hl-dose" data-abbr="mcg = mikrogram">300 mcg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span>. <span class="hl hl-term" data-term="mtx" data-abbr="MTX = Methotrexate (Metotreksat)">MTX</span>; emzirme, immünsüpresyon, aktif karaciğer/böbrek hastalığı, kan diskrazisi ve aktif ülserde kontrendikedir; heterotopik gebelikte intrauterin gebelik varsa da verilmez.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="mtx" data-abbr="MTX = Methotrexate (Metotreksat)">MTX</span> sonrası 4. ve 7. gün hCG, sonra &lt;5 <span class="hl hl-term" data-term="iu" data-abbr="IU = International Unit (Uluslararası Ünite)">IU</span>/L olana dek haftalık takip. 4-7. gün arasında hCG geçici yükselebilir; 7. günden sonra düşüş yerine plato/yükselme veya şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span> <span class="hl hl-crit">rüptür</span> işaretidir → acil cerrahi.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ol>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, grup/çapraz; <span class="hl hl-dose" data-abbr="ünite = ilacın etki birimi (IU)">2 ünite</span> kan hazır tut, sıvı/kan başla.</li>
+<li><span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span> (batın içi serbest sıvı ultrasonu), <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span> ve <span class="hl hl-term" data-term="tvus" data-abbr="TVUS = Transvaginal Ultrasonography (Transvajinal Ultrasonografi)">TVUS</span> iste; kadın doğum acil konsültasyonu.</li>
+<li><span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>, <span class="hl hl-term" data-term="defans">defans</span> veya <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span>&#39;te serbest sıvı varsa acil laparoskopi/laparotomi (salpenjektomi).</li>
+<li>Stabil erken vaka: <span class="hl hl-drug" data-drug="metotreksat">metotreksat</span> 50 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/m² <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> tek doz (hCG &lt;5000 <span class="hl hl-term" data-term="iu" data-abbr="IU = International Unit (Uluslararası Ünite)">IU</span>/L, <span class="hl hl-term" data-term="kitle">kitle</span> &lt;4 cm, fetal kalp yok); takip başlık 10; <span class="hl hl-term" data-term="rh" data-abbr="Rh = Rhesus (Rh Kan Grubu)">Rh</span> negatifse anti-D <span class="hl hl-dose" data-abbr="mcg = mikrogram">300 mcg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span>.<br><strong>Acilde izlem:</strong> Vital, batın muayenesi, kanama, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> ve <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span> bulgularını izle; <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> &lt;7 g/dL, <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span> pozitifliği veya kanama artışında acil cerrahi/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye yükselt. Sevk/taburcu: <span class="hl hl-crit">rüptür</span>/instabilite veya yüksek risk varsa acil cerrahi ve yatış; stabil, kanamasız, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> analjezi yeterli ve <span class="hl hl-term" data-term="mtx" data-abbr="MTX = Methotrexate (Metotreksat)">MTX</span> kriterleri uygun hasta taburcu edilir (takip başlık 10).</li>
+</ol>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Resüsitasyon ve hazırlık:</strong> Hasta sırtüstü yatırılır; 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (16-18G) açılır, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, idrar sondası takılır. Grup/çapraz gönderilir, <span class="hl hl-dose" data-abbr="ünite = ilacın etki birimi (IU)">2 ünite</span> eritrosit hazırlanır; batın <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> ve <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span> ile serbest sıvı değerlendirilir. <span class="hl hl-term" data-term="tasikardi">Taşikardi</span>/<span class="hl hl-term" data-term="hipotansiyon">hipotansiyonda</span> <span class="hl hl-dose" data-abbr="mL = mililitre">500-1000 mL</span> kristalloid hızlı verilir, ardından kan; hedef <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ≥90/60 mmHg, idrar ≥<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>.</li>
+<li><strong>Acil cerrahi (<span class="hl hl-crit">rüptür</span>/instabilite):</strong> Kadın doğum, anestezi ve kan bankası çağrılır; laparoskopi veya laparotomi ile önce kanama kontrolü yapılır, ardından salpenjektomi. Çıkan doku patolojiye gönderilir; batın yıkanır, kanama kontrol edilir.</li>
+<li><strong><span class="hl hl-drug" data-drug="metotreksat">Metotreksat</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span>:</strong> Boy ve kilo ile vücut yüzey alanı hesaplanır; 50 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/m² doz 22G iğneyle gluteal kasın üst dış kadranına derin <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> enjekte edilir (aspirasyon gerekmez). Kullanım günü <span class="hl hl-drug" data-drug="folik asit">folik asit</span> alınmaz, alkol ve <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span> yasaklanır. 4. ve 7. gün <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span> bakılır; 4-7. gün düşüşü &lt;%15 ise 2. doz verilir. <span class="hl hl-term" data-term="karin agrisi">Karın ağrısı</span>, stomatit, kan sayımı ve enjeksiyon yeri izlenir.</li>
+<li><strong>Anti-D:</strong> <span class="hl hl-term" data-term="rh" data-abbr="Rh = Rhesus (Rh Kan Grubu)">Rh</span> negatifse <span class="hl hl-dose" data-abbr="mcg = mikrogram">300 mcg</span> anti-D <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> uygulanır (tercihen ilk 72 saatte); kan grubu tekrarı ve yazılı takip planı verilir.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-crit">Rüptür</span>, <span class="hl hl-crit">hemorajik şok</span>, ölüm; kan transfüzyonu.</li>
+<li><span class="hl hl-term" data-term="mtx" data-abbr="MTX = Methotrexate (Metotreksat)">MTX</span>: stomatit, <span class="hl hl-term" data-term="hepa" data-abbr="HEPA = High-Efficiency Particulate Air (Yüksek Etkili Partikül Hava Filtresi)">hepatotoksisite</span>, miyelosüpresyon.</li>
+<li>Geç: tubal hasar, infertilite, tekrarlayan ektopik.<br>Prognoz: erken tanıda iyi; <span class="hl hl-crit">rüptür</span>/şokta kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Vital, batın, kanama; <span class="hl hl-term" data-term="mtx" data-abbr="MTX = Methotrexate (Metotreksat)">MTX</span> sonrası 4. ve 7. gün hCG, sonra haftalık &lt;5 <span class="hl hl-term" data-term="iu" data-abbr="IU = International Unit (Uluslararası Ünite)">IU</span>/L&#39;ye dek.</li>
+<li>Yatış: instabilite/<span class="hl hl-crit">rüptür</span> şüphesi, yüksek hCG, şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>.</li>
+<li>Taburcu: stabil, hCG düşüşü iyi, uyumlu; kanama/şiddetli <span class="hl hl-term" data-term="agri">ağrıda</span> acil dönüş.</li>
+<li>Konsültasyon: kadın doğum (acil), gerekirse <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, 2 geniş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, grup/çapraz, <span class="hl hl-dose" data-abbr="ünite = ilacın etki birimi (IU)">2 ünite</span> kan hazır; <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span>, <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>, <span class="hl hl-term" data-term="tvus" data-abbr="TVUS = Transvaginal Ultrasonography (Transvajinal Ultrasonografi)">TVUS</span>. <span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>, <span class="hl hl-term" data-term="defans">defans</span> veya <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span>&#39;te serbest sıvı → acil laparoskopi/laparotomi.</li>
+<li>Stabil erken vaka: <span class="hl hl-drug" data-drug="metotreksat">metotreksat</span> 50 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/m² <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> tek doz (hCG &lt;5000 <span class="hl hl-term" data-term="iu" data-abbr="IU = International Unit (Uluslararası Ünite)">IU</span>/L, <span class="hl hl-term" data-term="kitle">kitle</span> &lt;4 cm, fetal kalp yok); 4. ve 7. gün hCG, düşüş &lt;%15 ise 2. doz.</li>
+<li>Yatış: <span class="hl hl-crit">rüptür</span>/instabilite, hCG &gt;5000 <span class="hl hl-term" data-term="iu" data-abbr="IU = International Unit (Uluslararası Ünite)">IU</span>/L veya hızlı artış, şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="mtx" data-abbr="MTX = Methotrexate (Metotreksat)">MTX</span> sonrası şiddetli <span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span>/<span class="hl hl-term" data-term="kusma">kusma</span>, uyumsuzluk. Kanama + <span class="hl hl-term" data-term="tasikardi">taşikardi</span>/<span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span> → ameliyathane; sıvıya yanıtsız <span class="hl hl-crit" data-term="sok">şok</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">TA</span> ≥90/60, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> stabil, hCG&#39;de 4. ve 7. gün %15&#39;<span class="hl hl-term" data-term="ten" data-abbr="TEN = Toxic Epidermal Necrolysis (Toksik Epidermal Nekroliz)">ten</span> fazla düşüş, sonra haftalık &lt;5 <span class="hl hl-term" data-term="iu" data-abbr="IU = International Unit (Uluslararası Ünite)">IU</span>/L; batın <span class="hl hl-term" data-term="hassasiyet">hassasiyeti</span> gerilemesi.</li>
+<li>Kritik: <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="hb" data-abbr="Hb = Hemoglobin (oksijen taşıyan protein)">Hb</span> &lt;7 g/dL, <span class="hl hl-term" data-term="efast" data-abbr="eFAST = Extended Focused Assessment with Sonography for Trauma (genişletilmiş travma ultrasonu)">eFAST</span> pozitif serbest sıvı, devam eden kanama → acil cerrahi; <span class="hl hl-term" data-term="rh" data-abbr="Rh = Rhesus (Rh Kan Grubu)">Rh</span> negatifse anti-D <span class="hl hl-dose" data-abbr="mcg = mikrogram">300 mcg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span>.</li>
+<li>Konsültasyon: kadın doğum acil; gerekirse <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, anestezi.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburculuk: vital stabil, kanama yok/hafif, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> analjezi yeterli, <span class="hl hl-term" data-term="mtx" data-abbr="MTX = Methotrexate (Metotreksat)">MTX</span> uyumu ve 4./7. gün hCG takibi planlanmış.</li>
+<li>Reçete: <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 6 saatte bir (max 4 g/gün), gerekirse <span class="hl hl-drug" data-drug="ibuprofen">ibuprofen</span> <span class="hl hl-dose" data-abbr="mg = miligram">400 mg</span>; <span class="hl hl-term" data-term="mtx" data-abbr="MTX = Methotrexate (Metotreksat)">MTX</span> sonrası <span class="hl hl-drug" data-drug="folinik asit">folinik asit</span> hekim kararıyla; anti-D endikasyonu yapılmış.</li>
+<li>Kontrol: 4. ve 7. gün hCG; düşüş iyiyse haftalık &lt;5 <span class="hl hl-term" data-term="iu" data-abbr="IU = International Unit (Uluslararası Ünite)">IU</span>/L&#39;ye dek. Şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="senkop">senkop</span>, <span class="hl hl-term" data-term="ates">ateş</span> &gt;38°C, <span class="hl hl-term" data-term="vajinal kanama">vajinal kanama</span> artışı → acil dönüş.</li>
+<li><span class="hl hl-term" data-term="mtx" data-abbr="MTX = Methotrexate (Metotreksat)">MTX</span> sırasında alkol yok, <span class="hl hl-drug" data-drug="folik asit">folik asit</span> 48 saat ara, cinsel ilişki yasağı; 3 ay kontrasepsiyon ve sonraki gebelikte erken <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> önerisi.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="kat-kadin_dogum.html"><small>← Kategori</small><span>Kadın Doğum Acilleri</span></a><a class="pg next" href="h-dusuk_abortus.html"><small>Sonraki →</small><span>Düşük (Abortus)</span></a></nav>
+  <p class="back-cat"><a href="kat-kadin_dogum.html">← Kadın Doğum Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Lityum Zehirlenmesi • Acil Hekimliği</title>
+<meta name="description" content="Lityum Zehirlenmesi: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#6d28d9">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-toksikoloji.html">Toksikoloji ve Zehirlenmeler</a><span>/</span><span>Lityum Zehirlenmesi</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-toksikoloji.html" style="--cat:#6d28d9"><span>🧪</span>Toksikoloji ve Zehirlenmeler</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Lityum Zehirlenmesi</h1>
+      <p class="d-aka">Lityum intoksikasyonu; lityum toksisitesi</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Kaba <span class="hl hl-term" data-term="tremor">tremor</span> + <span class="hl hl-term" data-term="ataksi">ataksi</span> + <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>; kronikte semptomlar &#39;normal&#39; düzeyde olabilir, nörolojik bulguda <span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span> düşün.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-drug" data-drug="lityum">Lityum</span> toksisitesi; dar terapötik indeksli, kronik birikim (renal yetmezlik, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, ilaç etkileşimi) veya akut alımla nörolojik, <span class="hl hl-term" data-term="gi" data-abbr="GI = Gastrointestinal (Sindirim Sistemiyle İlgili)">GI</span> ve kardiyak toksisite yapar.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Kaba <span class="hl hl-term" data-term="tremor">tremor</span>, <span class="hl hl-term" data-term="ataksi">ataksi</span>, <span class="hl hl-term" data-term="dizartri">dizartri</span>, <span class="hl hl-term" data-term="nistagmus">nistagmus</span>, güçsüzlük, <span class="hl hl-term" data-term="hiperrefleksi">hiperrefleksi</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, miyoklonus, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="koma">koma</span>.</li>
+<li><span class="hl hl-term" data-term="bulanti">Bulantı</span>, <span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="ishal">ishal</span>, <span class="hl hl-term" data-term="poliuri">poliüri</span>, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>; aritmi, <span class="hl hl-term" data-term="qt uzamasi" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi; uzaması sıklıkla &gt;440-460 ms)">QT uzaması</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-drug" data-drug="lityum">Lityum</span> dozu, son alım, serum düzeyi, kronik/akut alım, renal fonksiyon, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>.</li>
+<li>Etkileşen ilaçlar (<span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>, tiazid, ACEi/<span class="hl hl-term" data-term="arb" data-abbr="ARB = Angiotensin II Receptor Blocker (Anjiyotensin Blokörü; tüberkülozda asit dirençli basil)">ARB</span>, <span class="hl hl-drug" data-drug="diuretik">diüretik</span>), gebelik, intihar.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="tremor">Tremor</span>, <span class="hl hl-term" data-term="ataksi">ataksi</span>, <span class="hl hl-term" data-term="dizartri">dizartri</span>, <span class="hl hl-term" data-term="nistagmus">nistagmus</span>, güçsüzlük, <span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>; <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>.</li>
+<li><span class="hl hl-term" data-term="bradikardi">Bradikardi</span>/aritmi; semptomlar düzeyden bağımsız olabilir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="serotonin sendromu">Serotonin sendromu</span>: <span class="hl hl-term" data-term="klonus">klonus</span>, <span class="hl hl-term" data-term="hiperrefleksi">hiperrefleksi</span>, <span class="hl hl-term" data-term="ates">ateş</span>, serotonerjik ilaç.</li>
+<li><span class="hl hl-term" data-term="nms" data-abbr="NMS = Neuroleptic Malignant Syndrome (Nöroleptik Malign Sendrom)">NMS</span>: rijidite, yüksek <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, <span class="hl hl-drug" data-drug="dopamin">dopamin</span> antagonisti.</li>
+<li><span class="hl hl-drug" data-drug="antikolinerjik">Antikolinerjik</span>: kuru <span class="hl hl-term" data-term="cilt">cilt</span>, <span class="hl hl-term" data-term="midriyazis">midriyazis</span>, <span class="hl hl-term" data-term="idrar retansiyonu">idrar retansiyonu</span>.</li>
+<li><span class="hl hl-term" data-term="uremi">Üremi</span>: <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span> yüksek, <span class="hl hl-drug" data-drug="lityum">lityum</span> öyküsü yok.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: <span class="hl hl-drug" data-drug="lityum">lityum</span> düzeyi (son dozdan 6–12 saat sonra; tekrar), <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, glukoz, kan gazı, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>.<br>Beklenen: <span class="hl hl-drug" data-drug="lityum">lityum</span> yüksekliği, <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, böbrek bozukluğu, <span class="hl hl-term" data-term="qt uzamasi" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi; uzaması sıklıkla &gt;440-460 ms)">QT uzaması</span>, bradiaritmi; akut alımda düzey klinikle uyumsuz.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Serum <span class="hl hl-drug" data-drug="lityum">lityum</span> düzeyi:</strong> Son dozdan 6–12 saat sonra alınır, semptom sürüyorsa 2–4 saatte bir tekrarlanır; kronik toksisitede semptomlar terapötik düzeyde başlayabilir. &gt;2,5 mEq/L + semptom/böbrek yetmezliği, &gt;4 mEq/L veya ciddi nörolojik bulgu hemodiyaliz (<span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span>) endikasyonudur; <span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span> sonrası <span class="hl hl-term" data-term="rebound">rebound</span> için düzey takibi gerekir.</li>
+<li><strong><span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span> ve glukoz:</strong> Kronik toksisitenin tetikleyicisi sıklıkla <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> ve renal yetmezliktir; kreatinin yükselmesi <span class="hl hl-drug" data-drug="lityum">lityum</span> atılımını azaltır ve <span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span> eşiğini düşürür. <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">Hiponatremi</span>, <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span> ve <span class="hl hl-term" data-term="hiperkalsemi">hiperkalsemi</span> düzeltilir; %0,9 NaCl ile volüm açığı kapatılır.</li>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> (<span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span>, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>) ve <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>:</strong> <span class="hl hl-term" data-term="qt uzamasi" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi; uzaması sıklıkla &gt;440-460 ms)">QT uzaması</span> ve bradiaritmi aritmi riskini gösterir, telemetri ve elektrolit düzeltmesi gerektirir. <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span> tiroid disfonksiyonunu araştırır; <span class="hl hl-crit" data-term="nobet">nöbet</span> veya <span class="hl hl-term" data-term="ajitasyon">ajitasyonda</span> <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span> kullanılır.</li>
+<li><strong>Kan gazı, <span class="hl hl-term" data-term="anyon acigi">anyon açığı</span> ve toksik tarama:</strong> <span class="hl hl-term" data-term="asit">Asit</span>-baz bozukluğu ve koingestyonu değerlendirir; aktif kömür etkisizdir, uzun salınımlı form/bezoarda barsak irrigasyonu düşünülür. İdrar toksik taraması tedaviyi değiştirmez; <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>/salisilat koingestyonu dışlamak için alınır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik tanı + <span class="hl hl-drug" data-drug="lityum">lityum</span> düzeyi; kronikte semptomlar düzeyden önce gelebilir. <span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span>: düzey&gt;2,5 mEq/L + semptom/böbrek yetmezliği veya &gt;4 mEq/L (akut) veya ciddi nörolojik bulgu.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / şiddet ayrımı:</strong> Kronikte semptomlar &#39;normal&#39; düzeyde olabilir; kaba <span class="hl hl-term" data-term="tremor">tremor</span> + <span class="hl hl-term" data-term="ataksi">ataksi</span> + <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span> nörolojik toksisiteyi gösterir. Ağır: <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="koma">koma</span>, miyoklonus, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, aritmi/<span class="hl hl-term" data-term="qt uzamasi" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi; uzaması sıklıkla &gt;440-460 ms)">QT uzaması</span>, böbrek yetmezliği ve <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>. Hemodiyaliz: düzey&gt;2,5 mEq/L + semptom/böbrek yetmezliği, akut alımda &gt;4 mEq/L veya ciddi nörolojik bulgu. Hafif: <span class="hl hl-term" data-term="tremor">tremor</span>, <span class="hl hl-term" data-term="bulanti">bulantı</span>, <span class="hl hl-term" data-term="poliuri">poliüri</span>, düzey 1,5–2,0 mEq/L.</li>
+<li><strong>Kriter / lab ayrıntısı:</strong> Düzey son dozdan 6–12 saat sonra alınır; akut alımda düzey klinikle uyumsuz olabilir (yavaş emilim/salınım). <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, glukoz, kan gazı, <span class="hl hl-term" data-term="tsh" data-abbr="TSH = Thyroid-Stimulating Hormone (tiroid uyarıcı hormon)">TSH</span>, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> (<span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span>) ve gebelik testi bakılır. <span class="hl hl-term" data-term="dehidratasyon">Dehidratasyon</span>, renal yetmezlik ve etkileşen ilaçlar (<span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>, tiazid, ACEi/<span class="hl hl-term" data-term="arb" data-abbr="ARB = Angiotensin II Receptor Blocker (Anjiyotensin Blokörü; tüberkülozda asit dirençli basil)">ARB</span>) araştırılır.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> <span class="hl hl-term" data-term="serotonin sendromu">Serotonin sendromu</span> (<span class="hl hl-term" data-term="klonus">klonus</span>, <span class="hl hl-term" data-term="ates">ateş</span>, serotonerjik ilaç), <span class="hl hl-term" data-term="nms" data-abbr="NMS = Neuroleptic Malignant Syndrome (Nöroleptik Malign Sendrom)">NMS</span> (rijidite, yüksek <span class="hl hl-term" data-term="ck" data-abbr="CK = Creatine Kinase (kreatin kinaz enzimi)">CK</span>, <span class="hl hl-drug" data-drug="dopamin">dopamin</span> antagonisti), <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span> (kuru <span class="hl hl-term" data-term="cilt">cilt</span>, <span class="hl hl-term" data-term="midriyazis">midriyazis</span>, <span class="hl hl-term" data-term="idrar retansiyonu">idrar retansiyonu</span>), <span class="hl hl-term" data-term="uremi">üremi</span> (<span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span> yüksek, <span class="hl hl-drug" data-drug="lityum">lityum</span> öyküsü yok) ve <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span>.</li>
+<li><strong><span class="hl hl-drug" data-drug="antidot">Antidot</span> / <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> eşikleri:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; <span class="hl hl-drug" data-drug="lityum">lityum</span> ve etkileşen ilaçlar kesilir. Aktif kömür etkisizdir; uzun salınımlı/bezoarda tüm barsak irrigasyonu (yetişkin 1–2 L/saat, çocuk 500 mL/saat). %0,9 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">10–20 mL/kg/saat</span> ile volüm açığı düzeltilir, sodyum kısıtlanmaz. <span class="hl hl-term" data-term="nobet">Nöbette</span> <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span>, aritmi tedavi edilir. <span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span> endikasyonunda nefroloji çağrılır; <span class="hl hl-term" data-term="rebound">rebound</span> için düzey takibi ve gerekirse tekrar <span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span> yapılır. <span class="hl hl-crit" data-term="nobet">Nöbet</span>/<span class="hl hl-crit" data-term="koma">koma</span>, aritmi ve <span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span> ihtiyacı <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> endikasyonudur.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-drug" data-drug="lityum">Lityum</span>, renal/elektrolit, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve nörolojik muayene izlenir; <span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span> sonrası en az 12–24 saat <span class="hl hl-term" data-term="rebound">rebound</span> takibi yapılır. <span class="hl hl-crit" data-term="konfuzyon">Konfüzyon</span>, <span class="hl hl-term" data-term="ataksi">ataksi</span> artışı, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="qt uzamasi" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi; uzaması sıklıkla &gt;440-460 ms)">QT uzaması</span>/aritmi, kreatinin artışı ve düzey yükselmesi kötüleşmedir. Taburcu: asemptomatik, düşen düzey, normal renal/nörolojik bulgular ve psikiyatri değerlendirmesi.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; lityumu ve etkileşen ilaçları (<span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>, tiazid, ACEi/<span class="hl hl-term" data-term="arb" data-abbr="ARB = Angiotensin II Receptor Blocker (Anjiyotensin Blokörü; tüberkülozda asit dirençli basil)">ARB</span>) kes. Aktif kömür etkisizdir.</li>
+<li>Uzun salınımlı alım/bezoarda obstrüksiyon yoksa tüm barsak irrigasyonu: yetişkin 1–2 L/saat, çocuk 500 mL/saat.</li>
+<li>%0,9 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">10–20 mL/kg/saat</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> ile volüm açığını düzelt; sodyumu kısıtlama. <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>, renal fonksiyon ve <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> izle.</li>
+<li><span class="hl hl-crit" data-term="nobet">Nöbet</span>: <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span>; aritmiyi tedavi et. Hemodiyaliz için erken nefroloji: düzey&gt;2,5 + semptom/böbrek yetmezliği, akut alımda &gt;4, ciddi nörolojik bulgu veya dirençli aritmi.</li>
+<li><strong>Acilde izlem:</strong> <span class="hl hl-drug" data-drug="lityum">Lityum</span>, elektrolit, renal fonksiyon, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve nörolojik muayene; <span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span> sonrası 12–24 saat <span class="hl hl-term" data-term="rebound">rebound</span> takibi. <span class="hl hl-crit" data-term="nobet">Nöbet</span>, <span class="hl hl-crit" data-term="koma">koma</span>, refleks kaybı, aritmi, <span class="hl hl-term" data-term="oliguri">oligüri</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/<span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span>. Sevk/taburcu: asemptomatik, düşen düzey (&lt;1,0–1,2), renal/nörolojik normal ve psikiyatri onayıyla taburcu; semptomatik veya yüksek düzeyde yatış.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>İlk önlemler:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; lityumu ve etkileşen ilaçları (<span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>, tiazid, ACEi/<span class="hl hl-term" data-term="arb" data-abbr="ARB = Angiotensin II Receptor Blocker (Anjiyotensin Blokörü; tüberkülozda asit dirençli basil)">ARB</span>) kes. Aktif kömür etkisizdir.</li>
+<li><strong>Tüm barsak irrigasyonu:</strong> Uzun salınımlı alım veya bezoar düşünülüyorsa, obstrüksiyon/kanama/<span class="hl hl-term" data-term="ileus">ileus</span> yoksa <span class="hl hl-term" data-term="ng" data-abbr="NG = Nasogastric Tube (Nazogastrik Tüp)">NG</span>/<span class="hl hl-term" data-term="og" data-abbr="OG = Orogastric Tube (Orogastrik Tüp)">OG</span> ile <span class="hl hl-term" data-term="peg" data-abbr="PEG = Polyethylene Glycol / Percutaneous Endoscopic Gastrostomy (Polietilen Glikol / Perkütan Endoskopik Gastrostomi)">PEG</span> çözeltisini yetişkinde 1–2 L/saat, çocukta 500 mL/saat ver; <span class="hl hl-route" data-abbr="Rektal = makattan">rektal</span> çıkış berrak olana kadar sürdür. Hava yolu korunmuş değilse önce entübe et; elektrolit ve sıvı dengesini izle.</li>
+<li><strong>Volüm açığı:</strong> %0,9 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">10–20 mL/kg/saat</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> infüzyonla düzelt; sodyum kısıtlaması yapma, idrar çıkışı ve <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>/<span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>/<span class="hl hl-term" data-term="ca" data-abbr="Ca = Calcium (kalsiyum)">Ca</span>/<span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span> düzeylerini takip et. <span class="hl hl-crit" data-term="hipotansif">Hipotansif</span> hastada hızlı bolus da verilebilir.</li>
+<li><strong>Hemodiyaliz:</strong> Düzey &gt;2,5 mEq/L + semptom/böbrek yetmezliği, akut alımda &gt;4 mEq/L veya ciddi nörolojik bulguda nefrolojiyi ara. <span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span> <span class="hl hl-term" data-term="rebound">reboundu</span> nedeniyle tedavi sonrası 12–24 saat düzey takibi yap, yükselirse <span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span> tekrarla.</li>
+<li><strong>Semptomatik:</strong> <span class="hl hl-crit" data-term="nobet">Nöbet</span> <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span>; aritmi tedavisi; ciddi vakada <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Nörolojik sekel (<span class="hl hl-term" data-term="ataksi">ataksi</span>, kognitif bozukluk), <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="koma">koma</span>, aritmi, böbrek yetmezliği, <span class="hl hl-term" data-term="rebound">rebound</span>, ölüm.<br>Prognoz: erken tanı/<span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span> iyi; kronik nörotoksisite, ileri yaş ve <span class="hl hl-crit" data-term="koma">komada</span> kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-drug" data-drug="lityum">Lityum</span>, renal/elektrolit, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, nörolojik muayene; <span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span> sonrası <span class="hl hl-term" data-term="rebound">rebound</span> için ≥12–24 saat izlem.<br>Yatış: semptomatik, düzey&gt;1,5 + semptom, akut alım/bezoar, renal yetmezlik.<br>Taburcu: asemptomatik, düşen düzey, normal renal/nörolojik, psikiyatri.<br>Konsültasyon: nefroloji, toksikoloji/114, psikiyatri, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde/serviste: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; lityumu ve etkileşen ilaçları (<span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>, tiazid, ACEi/<span class="hl hl-term" data-term="arb" data-abbr="ARB = Angiotensin II Receptor Blocker (Anjiyotensin Blokörü; tüberkülozda asit dirençli basil)">ARB</span>, <span class="hl hl-drug" data-drug="diuretik">diüretik</span>) kes; aktif kömür etkisiz; uzun salınımlı/bezoarda tüm barsak irrigasyonu; %0,9 NaCl <span class="hl hl-dose" data-abbr="mL = mililitre">10–20 mL/kg/saat</span> ile volüm açığını düzelt, sodyum kısıtlama yok; <span class="hl hl-crit" data-term="nobet">nöbet</span> → <span class="hl hl-drug" data-drug="benzodiazepin">benzodiazepin</span>, aritmi tedavisi.</li>
+<li>Hemodiyaliz: düzey&gt;2,5 mEq/L + semptom/böbrek yetmezliği, akut alımda &gt;4 mEq/L, ciddi nörolojik bulgu (<span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-term" data-term="ataksi">ataksi</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="koma">koma</span>) veya dirençli aritmi; nefroloji erken; <span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span> sonrası <span class="hl hl-term" data-term="rebound">rebound</span> için düzey takibi ve gerekirse tekrar <span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span>.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: düzey&gt;2,5 + nörolojik bulgu, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="koma">koma</span>, aritmi, <span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span> süreci, <span class="hl hl-term" data-term="akut bobrek hasari">akut böbrek hasarı</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; servis: semptomatik, düzey&gt;1,5 + semptom, akut alım/bezoar.</li>
+<li>Hedefler: <span class="hl hl-drug" data-drug="lityum">lityum</span>&lt;1,0 mEq/L, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> 135–145, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> 3,5–5,0, kreatinin düşüşü, idrar çıkışı &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span> ve nörolojik muayenenin düzelmesi; <span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span> sonrası 12–24 saat <span class="hl hl-term" data-term="rebound">rebound</span> izlemi.</li>
+<li>Kritik değerler: <span class="hl hl-drug" data-drug="lityum">lityum</span>&gt;4 mEq/L, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="koma">koma</span>, refleks kaybı, aritmi, <span class="hl hl-term" data-term="oliguri">oligüri</span>/<span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/<span class="hl hl-term" data-term="hd" data-abbr="HD = Hemodialysis (Hemodiyaliz)">HD</span>.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: asemptomatik, <span class="hl hl-drug" data-drug="lityum">lityum</span> düzeyi düşüyor (&lt;1,0–1,2 mEq/L), renal ve elektrolitler normal, nörolojik muayene normal, oral alım iyi, psikiyatri onayı.</li>
+<li>Psikiyatri: taburcu öncesi psikiyatri değerlendirmesi zorunlu (intihar, tedavi uyumu), 114; ilacın yeniden başlanması/dozuna psikiyatri karar verir.</li>
+<li>Reçete: özel reçete gerekmez; <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, sıcak, <span class="hl hl-term" data-term="ishal">ishal</span>/<span class="hl hl-term" data-term="kusma">kusma</span> ve etkileşen ilaçlardan kaçınma, düzenli sıvı ve tuz alımı (kısıtlamama).</li>
+<li>Kontrol: 24–48 saat <span class="hl hl-drug" data-drug="lityum">lityum</span>, kreatinin, elektrolit; 1 hafta içinde tekrar; <span class="hl hl-term" data-term="ataksi">ataksi</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="tremor">tremor</span> artışı, <span class="hl hl-crit" data-term="nobet">nöbet</span> → acil.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-kalsiyum_kanal_blokoru.html"><small>← Önceki</small><span>Kalsiyum Kanal Blokörü Zehirlenmesi</span></a><a class="pg next" href="h-metanol.html"><small>Sonraki →</small><span>Metanol Zehirlenmesi</span></a></nav>
+  <p class="back-cat"><a href="kat-toksikoloji.html">← Toksikoloji ve Zehirlenmeler kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

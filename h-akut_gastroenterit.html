@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Akut Gastroenterit • Acil Hekimliği</title>
+<meta name="description" content="Akut Gastroenterit: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#b45309">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-gastrointestinal.html">Gastrointestinal Aciller</a><span>/</span><span>Akut Gastroenterit</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-gastrointestinal.html" style="--cat:#b45309"><span>🍽️</span>Gastrointestinal Aciller</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Akut Gastroenterit</h1>
+      <p class="d-aka">Akut ishal; enfeksiyöz ishal; gıda zehirlenmesi</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Kanlı <span class="hl hl-term" data-term="ishal">ishal</span> + <span class="hl hl-term" data-term="ates">ateş</span>/ <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span>, <span class="hl hl-crit" data-term="bilinc bulanikligi">bilinç bulanıklığı</span> veya <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama: <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> ve invaziv patojen; <span class="hl hl-term" data-term="ors" data-abbr="ORS = Oral Rehydration Solution (Oral Rehidratasyon Sıvısı)">ORS</span> yetersizse <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-term" data-term="bulanti">Bulantı</span>, <span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="ishal">ishal</span> ve <span class="hl hl-term" data-term="karin agrisi">karın ağrısıyla</span> seyreden; sıklıkla viral ya da bakteriyel/ paraziter enfeksiyon veya gıda zehirlenmesi kaynaklıdır.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Sulu <span class="hl hl-term" data-term="ishal">ishal</span>, <span class="hl hl-term" data-term="bulanti">bulantı</span>/ <span class="hl hl-term" data-term="kusma">kusma</span>, kramp tarzı <span class="hl hl-term" data-term="karin agrisi">karın ağrısı</span>, <span class="hl hl-term" data-term="ates">ateş</span>.</li>
+<li><span class="hl hl-term" data-term="dehidratasyon">Dehidratasyon</span>: <span class="hl hl-term" data-term="agiz kurulugu">ağız kuruluğu</span>, azalmış idrar, <span class="hl hl-term" data-term="ortostaz">ortostaz</span>; ağırda <span class="hl hl-term" data-term="letarji">letarji</span>.</li>
+<li>Kanlı <span class="hl hl-term" data-term="ishal">ishal</span> + yüksek <span class="hl hl-term" data-term="ates">ateş</span>/ şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>: invaziv patojen/ cerrahi dışla.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ishal">İshal</span> sıklığı, <span class="hl hl-term" data-term="ates">ateş</span>; seyahat, şüpheli gıda/ su, son antibiyotikler.</li>
+<li>İmmünsüpresyon, gebelik; inkübasyon: &lt;6 saat S. aureus/B. cereus, 12–48 saat C. perfringens, 16–72 saat <span class="hl hl-term" data-term="stec" data-abbr="STEC = Shiga Toxin-Producing Escherichia coli (Shiga Toksini Üreten Escherichia coli)">STEC</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="tasikardi">Taşikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="ortostaz">ortostaz</span>, <span class="hl hl-term" data-term="ates">ateş</span>; mukozalar, <span class="hl hl-term" data-term="turgor">turgor</span>.</li>
+<li>Batında yaygın hafif <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, <span class="hl hl-term" data-term="hiperaktif barsak sesleri">hiperaktif barsak sesleri</span>; <span class="hl hl-term" data-term="defans">defans</span> yok.</li>
+<li><span class="hl hl-crit">Bilinç değişikliği</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span>: ağır <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>/ <span class="hl hl-crit" data-term="sok">şok</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Cerrahi akut karın: lokalize <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, <span class="hl hl-term" data-term="defans">defans</span>; <span class="hl hl-term" data-term="ishal">ishal</span> baskın değil.</li>
+<li>C. difficile: son <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>/ yatış, toksin pozitif.</li>
+<li>İskemik kolit: yaşlı, damar hastalığı, <span class="hl hl-term" data-term="agri">ağrı</span> + kanlı <span class="hl hl-term" data-term="ishal">ishal</span>.</li>
+<li>İBH/ paraziter: kronik/ uzamış <span class="hl hl-term" data-term="ishal">ishal</span>, seyahat.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: hafif olguda tetkik gerekmez; orta/şiddetlide elektrolit, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, laktat, gaita kültürü/ <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span>, C. difficile toksin/<span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span>.</li>
+<li>Beklenen: hemokonsantrasyon, prerenal azotemi, <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span>; gaitada lökosit/ eritrosit.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Elektrolit (<span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="cl" data-abbr="Cl = Chloride (klorür)">Cl</span>, <span class="hl hl-term" data-term="hco3" data-abbr="HCO3 = Bicarbonate (bikarbonat)">HCO3</span>):</strong> <span class="hl hl-term" data-term="ishal">İshal</span>/<span class="hl hl-term" data-term="kusma">kusmada</span> <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> ve normal anyon açıklı <span class="hl hl-term" data-term="metabolik asidoz">metabolik asidoz</span>; <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> &lt;3.0 veya semptomda <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> replasman, hafifte <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span>.</li>
+<li><strong><span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>:</strong> <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span> &gt;20:1 prerenal azotemi/<span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>; <span class="hl hl-term" data-term="kreatinin yuksekligi">kreatinin yüksekliği</span> <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> → <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> değerlendirmesi.</li>
+<li><strong>Laktat:</strong> &gt;2 <span class="hl hl-term" data-term="sepsis">sepsis</span>/ağır <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>; ≥4 <span class="hl hl-crit" data-term="sok">şok</span> → agresif resüsitasyon ve <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li><strong>Gaita kültürü/<span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span>, C. difficile toksin:</strong> <span class="hl hl-term" data-term="ates">Ateş</span>, kanlı <span class="hl hl-term" data-term="ishal">ishal</span>, şiddetli seyir veya <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> öyküsünde; <span class="hl hl-term" data-term="stec" data-abbr="STEC = Shiga Toxin-Producing Escherichia coli (Shiga Toksini Üreten Escherichia coli)">STEC</span>&#39;te <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> ve loperamid kontrendike, C. difficile&#39;de <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="vankomisin">vankomisin</span>.</li>
+<li><strong>Gaita lökosit/eritrosit:</strong> Lökosit/eritrosit invaziv patojeni destekler; kansız, <span class="hl hl-term" data-term="ates">ateşsiz</span> sulu <span class="hl hl-term" data-term="ishal">ishalde</span> tetkik gerekmez.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik tanı; <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> klinik değerlendirilir. Şiddetli/ kanlı <span class="hl hl-term" data-term="ishal">ishalde</span> etken gaita kültürü/ <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span>, C. difficile toksin/ <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span> ile konur.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Hafif / ağır ayrımı:</strong> Hafif: vital stabil, ıslak mukoza, idrar çıkışı normal, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alabilir; tetkik gerekmez. Ağır: <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, çökmüş göz çukurları, <span class="hl hl-term" data-term="turgor kaybi">turgor kaybı</span>, <span class="hl hl-term" data-term="letarji">letarji</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span>/<span class="hl hl-term" data-term="anuri">anüri</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat yüksekliği</span>, kanlı <span class="hl hl-term" data-term="ishal">ishal</span> + <span class="hl hl-term" data-term="ates">ateş</span> veya <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama. Tahmini kilo kaybı &lt;%5 hafif, %5–10 orta, &gt;%10/<span class="hl hl-crit" data-term="sok">şok</span> ağır <span class="hl hl-term" data-term="dehidratasyon">dehidratasyonu</span> gösterir.</li>
+<li><strong>Kriter / laboratuvar ayrıntısı:</strong> Tanı kliniktir; <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> klinik değerlendirilir. Orta/ağırda elektrolit, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, laktat, gaita lökosit/eritrosit, kültür/<span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span>; kanlı <span class="hl hl-term" data-term="ishal">ishalde</span> <span class="hl hl-term" data-term="stec" data-abbr="STEC = Shiga Toxin-Producing Escherichia coli (Shiga Toksini Üreten Escherichia coli)">STEC</span> <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span>, <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> sonrası C. difficile toksin/<span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span> alınır. İnkübasyon: &lt;6 saat S. aureus/B. cereus, 12–48 saat C. perfringens, 16–72 saat <span class="hl hl-term" data-term="stec" data-abbr="STEC = Shiga Toxin-Producing Escherichia coli (Shiga Toksini Üreten Escherichia coli)">STEC</span>. Seyahat, gıda/su ve immünsüpresyon öyküsü ara.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Cerrahi akut karın lokalize <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, <span class="hl hl-term" data-term="defans">defans</span> ve barsak sesi azalmasıyla gelir; <span class="hl hl-term" data-term="ishal">ishal</span> baskın değildir. İskemik kolit yaşlı damar hastasında <span class="hl hl-term" data-term="agri">ağrı</span> + kanlı <span class="hl hl-term" data-term="ishal">ishal</span>; İBH kronik/tekrarlayan kanlı <span class="hl hl-term" data-term="ishal">ishal</span> ve kilo kaybı; C. difficile son <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>/yatış öyküsüyle gelir. <span class="hl hl-term" data-term="stec" data-abbr="STEC = Shiga Toxin-Producing Escherichia coli (Shiga Toksini Üreten Escherichia coli)">STEC</span>&#39;te <span class="hl hl-term" data-term="ates">ateş</span> düşüktür; <span class="hl hl-term" data-term="oliguri">oligüri</span>, <span class="hl hl-term" data-term="petesi">peteşi</span> ve <span class="hl hl-term" data-term="solukluk">solukluk</span> <span class="hl hl-term" data-term="hus" data-abbr="HUS = Hemolytic Uremic Syndrome (Hemolitik Üremik Sendrom)">HUS</span> demektir. Gıda zehirlenmesi aynı öğünü yiyenlerde <span class="hl hl-term" data-term="es" data-abbr="ES = Eritrosit Süspansiyonu (kan ürünü; eritrosit konsantresi)">eş</span> zamanlı başlar; uzun süren <span class="hl hl-term" data-term="ishal">ishalde</span> Giardia/parazit düşünülür.</li>
+<li><strong>Tedavi ayrıntıları:</strong> <span class="hl hl-term" data-term="ors" data-abbr="ORS = Oral Rehydration Solution (Oral Rehidratasyon Sıvısı)">ORS</span> günlük <span class="hl hl-dose" data-abbr="mL = mililitre">50–100 mL/kg</span>, her <span class="hl hl-term" data-term="ishal">ishalden</span> sonra <span class="hl hl-dose" data-abbr="mL = mililitre">200 mL</span>. Ağır <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>/<span class="hl hl-crit" data-term="sok">şok</span>: %0,9 NaCl veya Ringer <span class="hl hl-dose" data-abbr="mL = mililitre">500–1000 mL</span> hızlı (çocukta <span class="hl hl-dose" data-abbr="mL = mililitre">20 mL/kg</span>), sonra idame. <span class="hl hl-drug" data-drug="ondansetron">Ondansetron</span> <span class="hl hl-dose" data-abbr="mg = miligram">4–8 mg</span> <span class="hl hl-route" data-abbr="IV/PO = damar içi veya ağız yoluyla">IV/PO</span>; loperamid yalnızca <span class="hl hl-term" data-term="ates">ateşsiz</span>, kansız <span class="hl hl-term" data-term="ishal">ishalde</span>, <span class="hl hl-term" data-term="ates">ateş</span>/kanlı <span class="hl hl-term" data-term="ishal">ishal</span>/<span class="hl hl-term" data-term="stec" data-abbr="STEC = Shiga Toxin-Producing Escherichia coli (Shiga Toksini Üreten Escherichia coli)">STEC</span>&#39;de kontrendike. <span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span>: <span class="hl hl-term" data-term="ates">ateş</span> + kanlı <span class="hl hl-term" data-term="ishal">ishal</span>, kolera, immünsüprese/yaşlı, seyahatte <span class="hl hl-drug" data-drug="azitromisin">azitromisin</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> veya <span class="hl hl-drug" data-drug="siprofloksasin">siprofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">2×1</span>; <span class="hl hl-term" data-term="stec" data-abbr="STEC = Shiga Toxin-Producing Escherichia coli (Shiga Toksini Üreten Escherichia coli)">STEC</span>&#39;de kaçın. Gebede <span class="hl hl-term" data-term="ors" data-abbr="ORS = Oral Rehydration Solution (Oral Rehidratasyon Sıvısı)">ORS</span> öncelikli, kinolon yerine <span class="hl hl-drug" data-drug="azitromisin">azitromisin</span>, çocukta <span class="hl hl-term" data-term="ors" data-abbr="ORS = Oral Rehydration Solution (Oral Rehidratasyon Sıvısı)">ORS</span> ve çinko.</li>
+<li><strong>İzlem / kötüleşme:</strong> Vital, idrar çıkışı, oral alım, <span class="hl hl-term" data-term="ishal">ishal</span> sıklığı ve laktat izlenir; yanıt 24–48 saatte beklenir. <span class="hl hl-term" data-term="kusma">Kusmanın</span> sürmesi, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama, <span class="hl hl-term" data-term="oliguri">oligüri</span>, <span class="hl hl-term" data-term="ortostaz">ortostaz</span>/<span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-crit">bilinç değişikliği</span>, kanlı <span class="hl hl-term" data-term="ishal">ishal</span>/<span class="hl hl-term" data-term="ates">ateş</span>, Hgb düşüşü veya <span class="hl hl-term" data-term="petesi">peteşi</span> (<span class="hl hl-term" data-term="hus" data-abbr="HUS = Hemolytic Uremic Syndrome (Hemolitik Üremik Sendrom)">HUS</span>) kötüleşmedir. <span class="hl hl-crit" data-term="sok">Şok</span>, ağır <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-term" data-term="hus" data-abbr="HUS = Hemolytic Uremic Syndrome (Hemolitik Üremik Sendrom)">HUS</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>, immünsüprese/yaşlı komorbid hastada yatır; taburcuda <span class="hl hl-term" data-term="ors" data-abbr="ORS = Oral Rehydration Solution (Oral Rehidratasyon Sıvısı)">ORS</span> eğitimi, el hijyeni, <span class="hl hl-term" data-term="ates">ateş</span>/kanlı <span class="hl hl-term" data-term="ishal">ishalde</span> loperamid kullanmama ve kötüleşirse başvuru anlatılır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> düzeyini belirle (kilo kaybı, mukoza, <span class="hl hl-term" data-term="turgor">turgor</span>, <span class="hl hl-term" data-term="nabiz">nabız</span>, idrar çıkışı, <span class="hl hl-term" data-term="bilinc">bilinç</span>). Hafif-ortada <span class="hl hl-term" data-term="ors" data-abbr="ORS = Oral Rehydration Solution (Oral Rehidratasyon Sıvısı)">ORS</span>: günlük <span class="hl hl-dose" data-abbr="mL = mililitre">50–100 mL/kg</span>, her <span class="hl hl-term" data-term="ishal">ishalden</span> sonra <span class="hl hl-dose" data-abbr="mL = mililitre">200 mL</span>, sık ve az ver.</li>
+<li>Ağır <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>/şokta %0,9 NaCl veya <span class="hl hl-drug" data-drug="ringer laktat">Ringer laktat</span> <span class="hl hl-dose" data-abbr="mL = mililitre">500–1000 mL</span> hızlı (çocukta <span class="hl hl-dose" data-abbr="mL = mililitre">20 mL/kg</span>), ardından idame + kayıp karşılığı; elektrolit, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, laktat ve glukoz takibi.</li>
+<li><span class="hl hl-drug" data-drug="ondansetron">Ondansetron</span> <span class="hl hl-dose" data-abbr="mg = miligram">4–8 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yavaş veya <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>; loperamid yalnız <span class="hl hl-term" data-term="ates">ateşsiz</span>, kansız <span class="hl hl-term" data-term="ishal">ishalde</span>, kanlı <span class="hl hl-term" data-term="ishal">ishal</span>/<span class="hl hl-term" data-term="ates">ateş</span>/<span class="hl hl-term" data-term="stec" data-abbr="STEC = Shiga Toxin-Producing Escherichia coli (Shiga Toksini Üreten Escherichia coli)">STEC</span> şüphesinde verme.</li>
+<li><span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span> yalnız <span class="hl hl-term" data-term="ates">ateşli</span> kanlı <span class="hl hl-term" data-term="ishal">ishal</span>, kolera, immünsüprese/yaşlı veya seyahat <span class="hl hl-term" data-term="ishal">ishalinde</span>: <span class="hl hl-drug" data-drug="azitromisin">azitromisin</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> veya <span class="hl hl-drug" data-drug="siprofloksasin">siprofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">2×1</span> (<span class="hl hl-term" data-term="stec" data-abbr="STEC = Shiga Toxin-Producing Escherichia coli (Shiga Toksini Üreten Escherichia coli)">STEC</span>&#39;de kaçın); C. difficile şüphesinde izolasyon, gaita toksin/<span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span> ve <span class="hl hl-drug" data-drug="vankomisin">vankomisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">125 mg</span> <span class="hl hl-dose">4×1</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> başla (devamı başlık 10).</li>
+<li>Acilde izlem: vital, idrar çıkışı, oral alım, <span class="hl hl-term" data-term="ishal">ishal</span> sıklığı ve laktat; <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama, <span class="hl hl-term" data-term="oliguri">oligüri</span>, <span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>, <span class="hl hl-term" data-term="ates">ateşli</span> kanlı <span class="hl hl-term" data-term="ishal">ishal</span>, <span class="hl hl-term" data-term="petesi">peteşi</span> (<span class="hl hl-term" data-term="hus" data-abbr="HUS = Hemolytic Uremic Syndrome (Hemolitik Üremik Sendrom)">HUS</span>) veya <span class="hl hl-term" data-term="bilinc bulanikligi">bilinç bulanıklığında</span> yatır, nefroloji/gastroenteroloji çağır. Sevk/taburcu: oral alımı, idrar çıkışı yeterli, vital stabil, <span class="hl hl-term" data-term="ates">ateş</span> kontrol altında ve refakatçisi olan hasta <span class="hl hl-term" data-term="ors" data-abbr="ORS = Oral Rehydration Solution (Oral Rehidratasyon Sıvısı)">ORS</span> eğitimiyle taburcu; bebek ve yaşlıda ölçütleri sıkı tut.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Değerlendirme ve <span class="hl hl-term" data-term="ors" data-abbr="ORS = Oral Rehydration Solution (Oral Rehidratasyon Sıvısı)">ORS</span>:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, vital ve <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span> değerlendir; hafif-ortada <span class="hl hl-term" data-term="ors" data-abbr="ORS = Oral Rehydration Solution (Oral Rehidratasyon Sıvısı)">ORS</span>&#39;yi günlük <span class="hl hl-dose" data-abbr="mL = mililitre">50–100 mL/kg</span>, her sulu gaitadan sonra <span class="hl hl-dose" data-abbr="mL = mililitre">200 mL</span> olacak şekilde kaşıkla veya nazogastrik yolla ver.</li>
+<li><strong><span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı:</strong> Ağır <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>/şokta %0.9 NaCl veya <span class="hl hl-drug" data-drug="ringer laktat">Ringer laktat</span> <span class="hl hl-dose" data-abbr="mL = mililitre">500–1000 mL</span> hızlı (çocukta <span class="hl hl-dose" data-abbr="mL = mililitre">20 mL/kg</span> bolus), ardından idame + kayıp karşılığı ver; elektrolit ve idrar çıkışını izle.</li>
+<li><strong>Semptomatik ilaçlar:</strong> <span class="hl hl-drug" data-drug="ondansetron">Ondansetron</span> <span class="hl hl-dose" data-abbr="mg = miligram">4–8 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yavaş veya <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> uygula; loperamid yalnızca <span class="hl hl-term" data-term="ates">ateşsiz</span>, kansız <span class="hl hl-term" data-term="ishal">ishalde</span> kullan, kanlı <span class="hl hl-term" data-term="ishal">ishal</span>/<span class="hl hl-term" data-term="ates">ateş</span>/<span class="hl hl-term" data-term="stec" data-abbr="STEC = Shiga Toxin-Producing Escherichia coli (Shiga Toksini Üreten Escherichia coli)">STEC</span>&#39;de verme.</li>
+<li><strong><span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span>:</strong> <span class="hl hl-term" data-term="ates">Ateş</span> + kanlı <span class="hl hl-term" data-term="ishal">ishal</span>, şiddetli seyir, kolera, immünsüprese/yaşlı veya seyahat ilişkili <span class="hl hl-term" data-term="ishal">ishalde</span> <span class="hl hl-drug" data-drug="azitromisin">azitromisin</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> veya <span class="hl hl-drug" data-drug="siprofloksasin">siprofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">2×1</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span>; <span class="hl hl-term" data-term="stec" data-abbr="STEC = Shiga Toxin-Producing Escherichia coli (Shiga Toksini Üreten Escherichia coli)">STEC</span>&#39;den kaçın.</li>
+<li><strong>C. difficile:</strong> Temas izolasyonu uygula; <span class="hl hl-drug" data-drug="vankomisin">vankomisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">125 mg</span> <span class="hl hl-dose">4×1</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> veya fidaksomisin <span class="hl hl-dose" data-abbr="mg = miligram">200 mg</span> <span class="hl hl-dose">2×1</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 10 gün ver.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="dehidratasyon">Dehidratasyon</span>, <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span>, asidoz, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, <span class="hl hl-term" data-term="hipovolemik sok">hipovolemik şok</span>.</li>
+<li><span class="hl hl-term" data-term="stec" data-abbr="STEC = Shiga Toxin-Producing Escherichia coli (Shiga Toksini Üreten Escherichia coli)">STEC</span>&#39;de <span class="hl hl-term" data-term="hus" data-abbr="HUS = Hemolytic Uremic Syndrome (Hemolitik Üremik Sendrom)">HUS</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>, C. difficile&#39;de toksik megakolon.</li>
+<li>Prognoz: çoğu 24–72 saatte sınırlanır; bebek, yaşlı ve <span class="hl hl-term" data-term="hus" data-abbr="HUS = Hemolytic Uremic Syndrome (Hemolitik Üremik Sendrom)">HUS</span>&#39;<span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">ta</span> kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Vital, idrar çıkışı, oral alım, <span class="hl hl-term" data-term="ishal">ishal</span> sıklığı; laktat.</li>
+<li>Yatış: ağır <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>/ <span class="hl hl-crit" data-term="sok">şok</span>, oral alım yok, kanlı <span class="hl hl-term" data-term="ishal">ishal</span>/ toksisite, <span class="hl hl-term" data-term="hus" data-abbr="HUS = Hemolytic Uremic Syndrome (Hemolitik Üremik Sendrom)">HUS</span> şüphesi.</li>
+<li>Taburcu: oral alım iyi, idrar çıkışı yeterli, vital stabil; <span class="hl hl-term" data-term="ors" data-abbr="ORS = Oral Rehydration Solution (Oral Rehidratasyon Sıvısı)">ORS</span> eğitimi, kötüleşirse başvuru.</li>
+<li>Konsültasyon: gastroenteroloji/ enfeksiyon, nefroloji.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; hafif-ortada <span class="hl hl-term" data-term="ors" data-abbr="ORS = Oral Rehydration Solution (Oral Rehidratasyon Sıvısı)">ORS</span> (günlük <span class="hl hl-dose" data-abbr="mL = mililitre">50–100 mL/kg</span>, her <span class="hl hl-term" data-term="ishal">ishalden</span> sonra <span class="hl hl-dose" data-abbr="mL = mililitre">200 mL</span>); ağır <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>/şokta %0.9 NaCl veya <span class="hl hl-term" data-term="rl" data-abbr="RL = Ringer Lactate (Ringer Laktat)">RL</span> <span class="hl hl-dose" data-abbr="mL = mililitre">500–1000 mL</span> hızlı (çocuk <span class="hl hl-dose" data-abbr="mL = mililitre">20 mL/kg</span>), sonra idame; <span class="hl hl-drug" data-drug="ondansetron">ondansetron</span> <span class="hl hl-dose" data-abbr="mg = miligram">4–8 mg</span> <span class="hl hl-route" data-abbr="IV/PO = damar içi veya ağız yoluyla">IV/PO</span>; loperamid yalnız <span class="hl hl-term" data-term="ates">ateşsiz</span>, kansız <span class="hl hl-term" data-term="ishal">ishalde</span>.</li>
+<li>Yatış: <span class="hl hl-crit" data-term="sok">şok</span>/ağır <span class="hl hl-term" data-term="dehidratasyon">dehidratasyon</span>, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama, inatçı <span class="hl hl-term" data-term="kusma">kusma</span>, kanlı <span class="hl hl-term" data-term="ishal">ishal</span> + <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="hus" data-abbr="HUS = Hemolytic Uremic Syndrome (Hemolitik Üremik Sendrom)">HUS</span> şüphesi (<span class="hl hl-term" data-term="oliguri">oligüri</span>, <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span>, <span class="hl hl-term" data-term="anemi">anemi</span>), yaşlı/bebek/immünsüprese, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat &gt;4</span>, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, C. difficile şüphesi.</li>
+<li>Hedefler: idrar çıkışı &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>, mukozalar nemli, vital stabil, laktat &lt;2, <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> &gt;3,5, <span class="hl hl-term" data-term="hco3" data-abbr="HCO3 = Bicarbonate (bikarbonat)">HCO3</span> &gt;18, oral alım tolere.</li>
+<li>Kritik: <span class="hl hl-term" data-term="hipovolemik sok">hipovolemik şok</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat &gt;4</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span>/<span class="hl hl-term" data-term="anuri">anüri</span>, <span class="hl hl-crit">bilinç bozukluğu</span>, şüpheli <span class="hl hl-term" data-term="hus" data-abbr="HUS = Hemolytic Uremic Syndrome (Hemolitik Üremik Sendrom)">HUS</span> → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/nefroloji. <span class="hl hl-drug" data-drug="antibiyotik">Antibiyotik</span>: <span class="hl hl-term" data-term="ates">ateş</span> + kanlı <span class="hl hl-term" data-term="ishal">ishal</span>, kolera, immünsüprese/yaşlıda <span class="hl hl-drug" data-drug="azitromisin">azitromisin</span> <span class="hl hl-dose" data-abbr="g = gram">1 g</span> veya <span class="hl hl-drug" data-drug="siprofloksasin">siprofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> <span class="hl hl-dose">2×1</span> (<span class="hl hl-term" data-term="stec" data-abbr="STEC = Shiga Toxin-Producing Escherichia coli (Shiga Toksini Üreten Escherichia coli)">STEC</span>&#39;de kaçın); C. difficile&#39;de <span class="hl hl-drug" data-drug="vankomisin">vankomisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">125 mg</span> <span class="hl hl-dose">4×1</span> veya fidaksomisin <span class="hl hl-dose" data-abbr="mg = miligram">200 mg</span> <span class="hl hl-dose">2×1</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 10 gün.</li>
+<li>Konsültasyon: gastroenteroloji/enfeksiyon, nefroloji.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: oral alım iyi, idrar çıkışı yeterli, vital stabil, <span class="hl hl-term" data-term="ishal">ishal</span> azalmış, <span class="hl hl-term" data-term="ates">ateş</span> kontrol altında, refakatçi ve güvenli takip koşulları var; bebek/yaşlıda taburculuk ölçütleri daha temkinli uygulanır.</li>
+<li>Reçete: <span class="hl hl-term" data-term="ors" data-abbr="ORS = Oral Rehydration Solution (Oral Rehidratasyon Sıvısı)">ORS</span> paketleri, probiyotik, gerekirse <span class="hl hl-drug" data-drug="ondansetron">ondansetron</span>; loperamid yalnız <span class="hl hl-term" data-term="ates">ateşsiz</span>-kanlı olmayan <span class="hl hl-term" data-term="ishal">ishalde</span>; C. difficile&#39;de <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> izolasyonu ve reçetesi sürdürülür; <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> kültür öncesi rutin verilmez.</li>
+<li>Kontrol: 48–72 saatte; kanlı <span class="hl hl-term" data-term="ishal">ishal</span>, <span class="hl hl-term" data-term="ates">ateş</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span>, <span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-crit" data-term="sok">şok</span> bulgularında acil başvuru; el hijyeni, gıda ve su güvenliği eğitimi.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-alt_gis_kanama.html"><small>← Önceki</small><span>Alt Gastrointestinal Kanama</span></a><a class="pg next" href="h-cdiff_kolit.html"><small>Sonraki →</small><span>Clostridioides difficile Koliti</span></a></nav>
+  <p class="back-cat"><a href="kat-gastrointestinal.html">← Gastrointestinal Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

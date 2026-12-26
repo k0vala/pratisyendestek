@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bruselloz • Acil Hekimliği</title>
+<meta name="description" content="Bruselloz: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#c2410c">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-enfeksiyon.html">Enfeksiyon Acilleri</a><span>/</span><span>Bruselloz</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-enfeksiyon.html" style="--cat:#c2410c"><span>🦠</span>Enfeksiyon Acilleri</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Bruselloz</h1>
+      <p class="d-aka">Malta humması; Akdeniz ateşi; Brucella enfeksiyonu</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-term" data-term="ates">Ateş</span> + nörolojik bulgu/şiddetli sırt <span class="hl hl-term" data-term="agri">ağrısı</span>/<span class="hl hl-term" data-term="ufurum">üfürüm</span> veya büyük eklem tutulumu: nörobruselloz, spondilodiskit/<span class="hl hl-term" data-term="apse">apse</span> veya endokardit ara; yatış ve <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tedavi.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Brucella türlerinin (Türkiye&#39;de en sık B. melitensis) neden olduğu sistemik zoonotik enfeksiyon; çiğ süt/peynir ve hayvan temasıyla bulaşır, dalgalı <span class="hl hl-term" data-term="ates">ateş</span> ve eklem tutulumuyla seyreder.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Dalgalı/undulan <span class="hl hl-term" data-term="ates">ateş</span>, gece <span class="hl hl-term" data-term="terleme">terlemesi</span>, <span class="hl hl-term" data-term="yorgunluk">yorgunluk</span>, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, kilo kaybı.</li>
+<li>Eklem <span class="hl hl-term" data-term="agri">ağrısı</span>/<span class="hl hl-term" data-term="artrit">artrit</span>, bel-sırt <span class="hl hl-term" data-term="agri">ağrısı</span> (sakroiliit, spondilodiskit), miyalji.</li>
+<li><span class="hl hl-term" data-term="hepa" data-abbr="HEPA = High-Efficiency Particulate Air (Yüksek Etkili Partikül Hava Filtresi)">Hepatosplenomegali</span>, <span class="hl hl-term" data-term="lenfadenopati">lenfadenopati</span>, epididimoorşit; endokardit ve nörobruselloz nadir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Pastörize edilmemiş süt, taze/tulum peynir.</li>
+<li>Koyun/keçi/sığır besleme, doğum yardımı, kesim/mezbaha; laboratuvar maruziyeti.</li>
+<li>Dalgalı <span class="hl hl-term" data-term="ates">ateş</span>, gece <span class="hl hl-term" data-term="terleme">terlemeleri</span>, eklem/<span class="hl hl-term" data-term="bel agrisi">bel ağrısı</span>; akut &lt;2 ay, kronik &gt;6 ay.</li>
+<li>İmmünsüpresyon, gebelik, meslek; seyahat.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span> (intermitan/dalgalı), <span class="hl hl-term" data-term="terleme">terleme</span>, <span class="hl hl-term" data-term="hepatomegali">hepatomegali</span>, <span class="hl hl-term" data-term="splenomegali">splenomegali</span>, <span class="hl hl-term" data-term="lenfadenopati">lenfadenopati</span>.</li>
+<li><span class="hl hl-term" data-term="artrit">Artrit</span>, sakroiliak <span class="hl hl-term" data-term="hassasiyet">hassasiyet</span>, spinal <span class="hl hl-term" data-term="hareket kisitliligi">hareket kısıtlılığı</span>.</li>
+<li><span class="hl hl-term" data-term="skrotal sislik">Skrotal şişlik</span>; <span class="hl hl-term" data-term="ufurum">üfürüm</span> (endokardit), <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisit</span>.</li>
+<li>Kırmızı bayrak: nörolojik bulgu, şiddetli <span class="hl hl-term" data-term="bel agrisi">bel ağrısı</span>/güç kaybı, yeni <span class="hl hl-term" data-term="ufurum">üfürüm</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Tüberküloz: subakut <span class="hl hl-term" data-term="ates">ateş</span>, gece <span class="hl hl-term" data-term="terleme">terlemesi</span>, <span class="hl hl-term" data-term="ppd" data-abbr="PPD = Purified Protein Derivative (Saflaştırılmış Protein Türevi; tüberkülin deri testi)">PPD</span>/<span class="hl hl-term" data-term="igra" data-abbr="IGRA = Interferon-Gamma Release Assay (İnterferon-Gama Salınım Testi)">IGRA</span>; spondilodiskit ayırıcısı.</li>
+<li>Sıtma: seyahat, yayma; paroksismal <span class="hl hl-term" data-term="ates">ateş</span>.</li>
+<li><span class="hl hl-term" data-term="kkka" data-abbr="KKKA = Kırım-Kongo Kanamalı Ateşi (Crimean-Congo Hemorrhagic Fever)">KKKA</span>/tularemi: kene/hayvan teması, <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span>, <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span>; <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span>/seroloji.</li>
+<li>Enfeksiyöz endokardit: kan kültürü, ekokardiyografi.</li>
+<li>Lenfoma: B semptomları, <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span>; biyopsi.</li>
+<li>Romatoid <span class="hl hl-term" data-term="artrit">artrit</span>/ankilozan spondilit: sakroiliit; seroloji, görüntüleme.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: kan kültürü ×2 (uzun inkübasyon; bildir), gerekirse kemik iliği kültürü, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span>, <span class="hl hl-term" data-term="lft" data-abbr="LFT = Liver Function Tests (Karaciğer Fonksiyon Testleri)">LFT</span>, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>.</li>
+<li>Rose Bengal, standart tüp aglütinasyonu (≥1/160), <span class="hl hl-term" data-term="elisa" data-abbr="ELISA = Enzyme-Linked Immunosorbent Assay (Enzim Bağlantılı İmmünosorbent Testi)">ELISA</span>; 2-4 hafta ara ile 4 kat artış.</li>
+<li>Ekokardiyografi, omurga <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>, batın <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span> (endikasyonla).</li>
+<li>Beklenen: <span class="hl hl-term" data-term="lokopeni">lökopeni</span>, <span class="hl hl-term" data-term="anemi">anemi</span>, <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span>; <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span> yüksek; kültür/seroloji pozitif.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Standart tüp aglütinasyonu (≥1/160), Rose Bengal ve <span class="hl hl-term" data-term="elisa" data-abbr="ELISA = Enzyme-Linked Immunosorbent Assay (Enzim Bağlantılı İmmünosorbent Testi)">ELISA</span>:</strong> Epidemiyolojik öyküyle birlikte ≥1/160 titre veya 2-4 hafta arayla 4 kat artış olası tanıdır; erken dönemde negatif olabilir, tek titre klinikle yorumlanır.</li>
+<li><strong>Kan kültürü ×2 (uzun inkübasyon, bildirim) ve kemik iliği kültürü:</strong> Kesin tanı üremedir; Brucella yavaş ürediği için laboratuvar bilgilendirilmelidir, negatiflik tanıyı dışlamaz.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span>, <span class="hl hl-term" data-term="lft" data-abbr="LFT = Liver Function Tests (Karaciğer Fonksiyon Testleri)">LFT</span> ve <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>:</strong> <span class="hl hl-term" data-term="lokopeni">Lökopeni</span>, <span class="hl hl-term" data-term="anemi">anemi</span>, <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span> ve <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span> yüksekliği sistemik tutulumu gösterir; <span class="hl hl-term" data-term="lft" data-abbr="LFT = Liver Function Tests (Karaciğer Fonksiyon Testleri)">LFT</span>/<span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span> ilaç yan etkisi izlemini yönetir.</li>
+<li><strong><span class="hl hl-term" data-term="eko" data-abbr="EKO = Ekokardiyografi (kalbin ultrasonla görüntülenmesi)">EKO</span>, omurga <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> ve batın <span class="hl hl-term" data-term="us" data-abbr="US = Ultrasonography (Ultrasonografi)">US</span>:</strong> <span class="hl hl-term" data-term="ufurum">Üfürüm</span> veya şiddetli <span class="hl hl-term" data-term="bel agrisi">bel ağrısında</span> endokardit, spondilodiskit/epidural <span class="hl hl-term" data-term="apse">apse</span> ve splenik <span class="hl hl-term" data-term="apse">apseyi</span> araştırır; pozitiflik yatış ve uzun <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tedavi gerektirir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Kesin tanı: klinik + kültürde Brucella üremesi. Olası tanı: klinik + epidemiyolojik öykü + seroloji (aglütinasyon ≥1/160 veya 4 kat artış); relaps/<span class="hl hl-term" data-term="apse">apse</span> için görüntüleme.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> Nörobruselloz (<span class="hl hl-crit">bilinç değişikliği</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>), şiddetli <span class="hl hl-term" data-term="bel agrisi">bel ağrısı</span>/güç kaybı (spondilodiskit/epidural <span class="hl hl-term" data-term="apse">apse</span>), yeni <span class="hl hl-term" data-term="ufurum">üfürüm</span>/endokardit, <span class="hl hl-term" data-term="sepsis">sepsis</span>, gebelik ve <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama yatış ve <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tedavi gerektirir. Komplike olmayan, vital stabil, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alabilen hasta ayaktan 6 haftalık kombinasyonla izlenir.</li>
+<li><strong>Kriter / laboratuvar ayrıntısı:</strong> Kesin tanı kan kültüründe Brucella üremesidir; uzun inkübasyon gerekir, laboratuvara bildirilmelidir. Olası tanı klinik + epidemiyolojik öykü + serolojidir: Rose Bengal, tüp aglütinasyonu ≥1/160 veya 2-4 hafta arayla 4 kat artış. Prozon nedeniyle seri dilüsyon yapılmalıdır; Yersinia, Francisella ve Vibrio ile çapraz reaksiyon olabilir. <span class="hl hl-term" data-term="lokopeni">Lökopeni</span>, <span class="hl hl-term" data-term="anemi">anemi</span>, <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span> ve <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span> yüksekliği eşlik eder. <span class="hl hl-term" data-term="bel agrisi">Bel ağrısında</span> omurga <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>, <span class="hl hl-term" data-term="ufurum">üfürümde</span> ekokardiyografi istenir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Tüberküloz spondilodiskiti subakut, <span class="hl hl-term" data-term="ppd" data-abbr="PPD = Purified Protein Derivative (Saflaştırılmış Protein Türevi; tüberkülin deri testi)">PPD</span>/<span class="hl hl-term" data-term="igra" data-abbr="IGRA = Interferon-Gamma Release Assay (İnterferon-Gama Salınım Testi)">IGRA</span> pozitif ve soğuk <span class="hl hl-term" data-term="apse">apselidir</span>. Sıtmada seyahat öyküsü ve yaymada parazit vardır. <span class="hl hl-term" data-term="kkka" data-abbr="KKKA = Kırım-Kongo Kanamalı Ateşi (Crimean-Congo Hemorrhagic Fever)">KKKA</span>/tularemi kene veya hayvan teması, <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span> ve <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> ile ayrılır. Enfeksiyöz endokarditte kültür ve ekokardiyografi belirleyicidir. Lenfomada B semptomları ve <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> biyopsiyle ayrılır. Romatoid <span class="hl hl-term" data-term="artrit">artrit</span>/ankilozan spondilitte seroloji ve görüntüleme farklıdır.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Komplike olmayan: <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> 6 hafta + <span class="hl hl-drug" data-drug="rifampisin">rifampisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">600 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">1×1</span> 6 hafta. Alternatif: <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> + streptomisin <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 14 gün veya <span class="hl hl-drug" data-drug="gentamisin">gentamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/kg</span> 7-14 gün. Komplike (nörobruselloz, endokardit, spondilodiskit): <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> + <span class="hl hl-drug" data-drug="rifampisin">rifampisin</span> + <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 12 saatte bir, 3-6 ay. Gebelik/çocukta <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> kullanılmaz; İH önerisiyle <span class="hl hl-term" data-term="tmp-smx" data-abbr="TMP-SMX = Trimethoprim-Sulfamethoxazole (Trimetoprim-Sülfametoksazol)">TMP-SMX</span> + <span class="hl hl-drug" data-drug="rifampisin">rifampisin</span> seçilir. <span class="hl hl-drug" data-drug="rifampisin">Rifampisin</span> <span class="hl hl-term" data-term="hepa" data-abbr="HEPA = High-Efficiency Particulate Air (Yüksek Etkili Partikül Hava Filtresi)">hepatotoksik</span> ve enzim indükleyicidir; <span class="hl hl-term" data-term="lft" data-abbr="LFT = Liver Function Tests (Karaciğer Fonksiyon Testleri)">LFT</span> izlenir, etkileşimler sorulur.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="ates">Ateş</span>, eklem/<span class="hl hl-term" data-term="bel agrisi">bel ağrısı</span>, <span class="hl hl-term" data-term="hepa" data-abbr="HEPA = High-Efficiency Particulate Air (Yüksek Etkili Partikül Hava Filtresi)">hepatosplenomegali</span> ve <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span> 2-4 haftada bir izlenir; yanıt 1-2 haftada beklenir. <span class="hl hl-term" data-term="ates">Ateşin</span> sürmesi, yeni nörolojik bulgu, <span class="hl hl-term" data-term="bel agrisi">bel ağrısında</span> artış/güç kaybı, yeni <span class="hl hl-term" data-term="ufurum">üfürüm</span> veya <span class="hl hl-term" data-term="lap" data-abbr="LAP = Lymphadenopathy (Lenfadenopati)">LAP</span> büyümesi kötüleşmedir; <span class="hl hl-term" data-term="apse">apse</span>, endokardit, nörobruselloz araştırılır. Relaps %5-10&#39;dur ve 6-12 ay izlem gerekir. Nörobruselloz, endokardit, spondilodiskit/<span class="hl hl-term" data-term="apse">apse</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span> ve gebelik yatırılır; halk sağlığına bildirim yapılır.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; komplike değilse ayaktan değerlendir; <span class="hl hl-term" data-term="ates">ateş</span> ve sıvı desteği, <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>.</li>
+<li>Başlangıç: <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> + <span class="hl hl-drug" data-drug="rifampisin">rifampisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">600 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">1×1</span> ilk dozları acilde başla (idame ve süre başlık 10); alternatif rejimler İH önerisiyle.</li>
+<li>Komplike düşün: nörolojik bulgu, şiddetli bel/sırt <span class="hl hl-term" data-term="agri">ağrısı</span>, güç kaybı, yeni <span class="hl hl-term" data-term="ufurum">üfürüm</span>/<span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span>, <span class="hl hl-term" data-term="ates">ateş</span> + <span class="hl hl-term" data-term="splenomegali">splenomegali</span> veya <span class="hl hl-term" data-term="apse">apse</span> varsa kan kültürü ×2 al (laboratuvara uzun inkübasyon bildir), <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 12 saatte bir + <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> + <span class="hl hl-drug" data-drug="rifampisin">rifampisin</span> başla ve yatır (idame başlık 10).</li>
+<li>Ağırdan yatış: nörobruselloz, endokardit, spondilodiskit/epidural <span class="hl hl-term" data-term="apse">apse</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>, gebelik, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama; monitör. <span class="hl hl-crit" data-term="septik sok">Septik şok</span>, <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span> veya nörolojik depresyonda <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="ates">ateş</span>, nörolojik/eklem muayenesi, vital, laktat; kan kültürü sonucu ve İH konsültasyonu. Komplike bulgu, <span class="hl hl-term" data-term="sepsis">sepsis</span> veya <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamamada yatış/sevk. Sevk/taburcu: komplike olmayan, <span class="hl hl-term" data-term="ates">ateşsiz</span>, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alan hasta taburcu; reçete, kontrol ve relaps uyarıları başlık 10&#39;da; halk sağlığı bildirimi yapılır.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Unkomplike:</strong> <span class="hl hl-drug" data-drug="doksisiklin">Doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> + <span class="hl hl-drug" data-drug="rifampisin">rifampisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">600 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">1×1</span>, 6 hafta; doksisiklini bol suyla, dik oturarak, süt ürünleri/antiasit/demir/kalsiyumdan 2 saat arayla al; rifampisinden sonra idrar ve gözyaşı renginin turuncu olabileceğini, kontak lens kullanımını uyar. Uyumu ve yan etkiyi 2-4 haftada sor.</li>
+<li><strong>Alternatif:</strong> <span class="hl hl-drug" data-drug="doksisiklin">Doksisiklin</span> + streptomisin <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 14 gün (ilk 2-3 hafta) veya <span class="hl hl-drug" data-drug="gentamisin">gentamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/kg/gün</span> <span class="hl hl-route" data-abbr="IM/IV = kas içi veya damar içi">IM/IV</span> 7-14 gün; işitme, <span class="hl hl-term" data-term="vertigo">vertigo</span> ve renal izlem, dozları bölerek uygula.</li>
+<li><strong>Komplike:</strong> Nörobruselloz, endokardit veya spondilodiskitte yatış; <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> + <span class="hl hl-drug" data-drug="rifampisin">rifampisin</span> + <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 12 saatte bir (<span class="hl hl-dose" data-abbr="mL = mililitre">100 mL</span> <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span>/30 dk) 3-6 ay; nörolojik/kardiyak izlem, gerekirse drenaj/kapak girişimi.</li>
+<li><strong>Gebe/çocuk:</strong> İH önerisiyle <span class="hl hl-term" data-term="tmp-smx" data-abbr="TMP-SMX = Trimethoprim-Sulfamethoxazole (Trimetoprim-Sülfametoksazol)">TMP-SMX</span> + <span class="hl hl-drug" data-drug="rifampisin">rifampisin</span> alternatifi; izlem altında.</li>
+<li><strong>İzlem:</strong> <span class="hl hl-term" data-term="ates">Ateş</span>, eklem/<span class="hl hl-term" data-term="bel agrisi">bel ağrısı</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span> ve <span class="hl hl-term" data-term="lft" data-abbr="LFT = Liver Function Tests (Karaciğer Fonksiyon Testleri)">LFT</span> 2-4 haftada; relaps 6-12 ay izlenir; bildirim yap.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Nörobruselloz, endokardit (aort kapağı), spondilodiskit/epidural <span class="hl hl-term" data-term="apse">apse</span>, sakroiliit, orşit.</li>
+<li>Splenik <span class="hl hl-term" data-term="apse">apse</span>, relaps (%5-10), kronik <span class="hl hl-term" data-term="yorgunluk">yorgunluk</span>.</li>
+<li>Prognoz: erken tedaviyle iyi; komplike/gecikmiş vakada sekel ve mortalite.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, eklem/<span class="hl hl-term" data-term="bel agrisi">bel ağrısı</span>, <span class="hl hl-term" data-term="hepa" data-abbr="HEPA = High-Efficiency Particulate Air (Yüksek Etkili Partikül Hava Filtresi)">hepatosplenomegali</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span> 2-4 haftada; ilaç yan etkisi (<span class="hl hl-term" data-term="lft" data-abbr="LFT = Liver Function Tests (Karaciğer Fonksiyon Testleri)">LFT</span>, işitme).</li>
+<li>Yanıt: 1-2 haftada düzelme; yanıtsızlıkta <span class="hl hl-term" data-term="apse">apse</span> veya komplike tutulum ara.</li>
+<li>Yatış: nörobruselloz, endokardit, spondilodiskit/<span class="hl hl-term" data-term="apse">apse</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>, gebelik, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama.</li>
+<li>Taburcu: <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tedavi 6 hafta, 2-4 haftada kontrol; relaps için 6-12 ay izlem.</li>
+<li>Konsültasyon: enfeksiyon, nöroloji/nöroşirürji, kardiyoloji, ortopedi; halk sağlığı.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: komplike değilse ayaktan; nörolojik bulgu, şiddetli bel/sırt <span class="hl hl-term" data-term="agri">ağrısı</span>, güç kaybı, yeni <span class="hl hl-term" data-term="ufurum">üfürüm</span> veya <span class="hl hl-term" data-term="ates">ateş</span> + <span class="hl hl-term" data-term="splenomegali">splenomegali</span> varsa yatış; kan kültürü ×2 (uzun inkübasyon, laboratuvara bildirim).</li>
+<li>Yatış: nörobruselloz, endokardit, spondilodiskit/epidural <span class="hl hl-term" data-term="apse">apse</span>, <span class="hl hl-term" data-term="sepsis">sepsis</span>, gebelik, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alamama; <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-crit" data-term="septik sok">septik şok</span>, <span class="hl hl-term" data-term="kalp yetmezligi" data-abbr="KY = Kalp yetmezliği">kalp yetmezliği</span>, nörolojik depresyon.</li>
+<li>Komplike tedavi: <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> + <span class="hl hl-drug" data-drug="rifampisin">rifampisin</span> + <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 12 saatte bir, 3–6 ay; <span class="hl hl-term" data-term="apse drenaji">apse drenajı</span>, endokarditte kapak cerrahisi değerlendirmesi.</li>
+<li>İzlem: <span class="hl hl-term" data-term="ates">ateş</span>, nörolojik/eklem muayenesi, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span> 2–4 haftada, <span class="hl hl-term" data-term="lft" data-abbr="LFT = Liver Function Tests (Karaciğer Fonksiyon Testleri)">LFT</span> ve işitme (<span class="hl hl-drug" data-drug="rifampisin">rifampisin</span>/aminoglikozid) takibi; hedef organ <span class="hl hl-term" data-term="stabilite">stabilitesi</span>.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: <span class="hl hl-term" data-term="ates">ateşsiz</span>, vital stabil, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> alabilen, <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisit</span> stabil, <span class="hl hl-term" data-term="apse">apse</span>/endokardit yok; toplam tedavi 6 haftaya tamamlanır.</li>
+<li>Reçete: <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> <span class="hl hl-dose" data-abbr="mg = miligram">100 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">2×1</span> 6 hafta + <span class="hl hl-drug" data-drug="rifampisin">rifampisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">600 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> <span class="hl hl-dose">1×1</span> 6 hafta; alternatif <span class="hl hl-drug" data-drug="doksisiklin">doksisiklin</span> + streptomisin <span class="hl hl-dose" data-abbr="g = gram">1 g</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> 14 gün veya <span class="hl hl-drug" data-drug="gentamisin">gentamisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/kg/gün</span> 7–14 gün; gebede İH önerisi.</li>
+<li>Kontrol: 2–4 haftada <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/<span class="hl hl-term" data-term="esr" data-abbr="ESR = Erythrocyte Sedimentation Rate (eritrosit sedimantasyon hızı)">ESR</span>, <span class="hl hl-term" data-term="lft" data-abbr="LFT = Liver Function Tests (Karaciğer Fonksiyon Testleri)">LFT</span>; tedavi bitiminde ve 6–12 ay relaps izlemi.</li>
+<li>Uyarılar: <span class="hl hl-term" data-term="ates">ateş</span> sürerse, şiddetli <span class="hl hl-term" data-term="bel agrisi">bel ağrısı</span>, güçsüzlük, <span class="hl hl-term" data-term="carpinti">çarpıntı</span>/nefes darlığı, <span class="hl hl-term" data-term="sarilik">sarılık</span> → acil; çiğ süt ve peynirden kaçınma.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-tularemi.html"><small>← Önceki</small><span>Tularemi</span></a><a class="pg next" href="h-sitma.html"><small>Sonraki →</small><span>Sıtma</span></a></nav>
+  <p class="back-cat"><a href="kat-enfeksiyon.html">← Enfeksiyon Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

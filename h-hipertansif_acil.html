@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hipertansif Acil • Acil Hekimliği</title>
+<meta name="description" content="Hipertansif Acil: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#be123c">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-kardiyovaskuler.html">Kardiyovasküler Aciller</a><span>/</span><span>Hipertansif Acil</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-kardiyovaskuler.html" style="--cat:#be123c"><span>🫀</span>Kardiyovasküler Aciller</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Hipertansif Acil</h1>
+      <p class="d-aka">Hipertansif kriz; hipertansif urgency; hedef organ hasarı</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ≥180/120 + <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisit</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="dispne">dispne</span>/<span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span>, <span class="hl hl-crit" data-term="aort diseksiyonu">aort diseksiyonu</span>, <span class="hl hl-term" data-term="akut bobrek hasari">akut böbrek hasarı</span>, <span class="hl hl-term" data-term="eklampsi">eklampsi</span> veya retinal kanama: hedef organ hasarı vardır; <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> kontrollü düşürülür, hasar yoksa hızlı düşürme yapılmaz.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ≥180/120 mmHg ve akut hedef organ hasarı (acil) veya hasarsız yüksek <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> (urgency); aciliyet hasara bağlıdır.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="bas agrisi">Baş ağrısı</span>, <span class="hl hl-term" data-term="gorme bulanikligi">görme bulanıklığı</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, göğüs/sırt <span class="hl hl-term" data-term="agri">ağrısı</span>.</li>
+<li>Asemptomatik olabilir; <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>/<span class="hl hl-term" data-term="anksiyete">anksiyete</span> tek başına hedef organ hasarı değildir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> değerleri, ilaç uyumu, yeni ilaçlar (sempatomimetik, <span class="hl hl-drug" data-drug="steroid">steroid</span>, <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>, kokain), <span class="hl hl-term" data-term="agri">ağrı</span>, gebelik.</li>
+<li><span class="hl hl-term" data-term="ht" data-abbr="HT = Hypertension (Hipertansiyon / Yüksek Kan Basıncı)">HT</span> süresi, hedef organ hastalığı, <span class="hl hl-term" data-term="aort anevrizmasi">aort anevrizması</span>/diseksiyonu.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İki koldan <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="nabiz">nabız</span>, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, funduskopi; <span class="hl hl-term" data-term="ufurum">üfürüm</span>, <span class="hl hl-term" data-term="raller">raller</span>, <span class="hl hl-term" data-term="jvd" data-abbr="JVD = Juguler ven distansiyonu (boyun toplardamarı dolgunluğu)">JVD</span>.</li>
+<li>Kırmızı bayrak: <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisit</span>/<span class="hl hl-crit" data-term="nobet">nöbet</span>, papilla <span class="hl hl-term" data-term="odem">ödemi</span>, <span class="hl hl-term" data-term="akciger odemi">akciğer ödemi</span>, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>/<span class="hl hl-term" data-term="nabiz">nabız</span> asimetrisi, <span class="hl hl-term" data-term="oliguri">oligüri</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Urgency: hedef organ hasarı yok.</li>
+<li>İnme/<span class="hl hl-term" data-term="ich" data-abbr="ICH = Intracerebral Hemorrhage (İntraserebral Hemoraji)">ICH</span>: <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>; kafa <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>.</li>
+<li>Diseksiyon: yırtıcı <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>/<span class="hl hl-term" data-term="nabiz">nabız</span> farkı.</li>
+<li><span class="hl hl-term" data-term="acs" data-abbr="ACS = Acute Coronary Syndrome (akut koroner sendrom)">ACS</span>/<span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span>: <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="st-t" data-abbr="ST-T = ST Segment and T Wave Changes (ST-T Dalga Değişiklikleri)">ST-T</span> değişikliği, <span class="hl hl-term" data-term="raller">raller</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><p>İste: <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, elektrolit, idrar, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>, akciğer grafisi; kafa <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="cta" data-abbr="CTA = Computed Tomography Angiography (kontrastlı damar BT'si)">CTA</span>, funduskopi.<br>Beklenen: Kreatinin yükselmesi, <span class="hl hl-term" data-term="proteinuri">proteinüri</span>/<span class="hl hl-term" data-term="hematuri">hematüri</span>, hemoliz/<span class="hl hl-term" data-term="trombositopeni">trombositopeni</span>, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> yüksekliği; kanama/diseksiyon/<span class="hl hl-term" data-term="odem">ödem</span>.</p>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> + <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span> (0/1 saat):</strong> <span class="hl hl-term" data-term="st-t" data-abbr="ST-T = ST Segment and T Wave Changes (ST-T Dalga Değişiklikleri)">ST-T</span> değişikliği, <span class="hl hl-term" data-term="lvh" data-abbr="LVH = Left Ventricular Hypertrophy (sol ventrikül hipertrofisi)">LVH</span>, <span class="hl hl-term" data-term="qt" data-abbr="QT = QT aralığı (ventrikül depolarizasyon–repolarizasyon süresi)">QT</span> ve aritmi hedef organ hasarını gösterir. <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">Troponin</span> yükselişi 0/1 saat deltayla tip 1 <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">MI</span>&#39;dan <span class="hl hl-term" data-term="hipertansif">hipertansif</span> miyokard hasarı ayrılır; pozitifse <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> hedefi ve anti-iskemi tedavisi değişir.</li>
+<li><strong><span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, elektrolit, idrar:</strong> Kreatinin yükselmesi, <span class="hl hl-term" data-term="oliguri">oligüri</span>, <span class="hl hl-term" data-term="hematuri">hematüri</span>/<span class="hl hl-term" data-term="proteinuri">proteinüri</span> <span class="hl hl-term" data-term="akut bobrek hasari">akut böbrek hasarı</span> demektir; <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span> veya <span class="hl hl-term" data-term="metabolik alkaloz">metabolik alkaloz</span> renal iskemiyi düşündürür. Bulgular parenteral tedavi seçimi ve <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> düşürme hızını belirler.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="beta-hcg" data-abbr="Beta-hCG = Beta Human Chorionic Gonadotropin (gebelik hormonu)">beta-hCG</span>:</strong> <span class="hl hl-term" data-term="anemi">Anemi</span>, <span class="hl hl-term" data-term="trombositopeni">trombositopeni</span> ve hemoliz (<span class="hl hl-term" data-term="maha" data-abbr="MAHA = Microangiopathic Hemolytic Anemia (mikroanjiyopatik hemolitik anemi)">MAHA</span>) mikroanjiyopatik hemolitik <span class="hl hl-term" data-term="anemi">anemide</span> değerlendirilir. Doğurganlık çağı her kadında gebelik testi zorunludur; <span class="hl hl-term" data-term="eklampsi">eklampsi</span>/<span class="hl hl-term" data-term="preeklampsi">preeklampsi</span> tanısı, <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> ve doğum kararını değiştirir.</li>
+<li><strong>Akciğer grafisi, kafa <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="cta" data-abbr="CTA = Computed Tomography Angiography (kontrastlı damar BT'si)">CTA</span>, funduskopi:</strong> Grafide <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span>, mediasten genişlemesi; <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="cta" data-abbr="CTA = Computed Tomography Angiography (kontrastlı damar BT'si)">CTA</span>&#39;da kanama, iskemi veya <span class="hl hl-crit" data-term="aort diseksiyonu">aort diseksiyonu</span> aranır. Funduskopi papilla <span class="hl hl-term" data-term="odem">ödemi</span>/kanamayı gösterir. Diseksiyonda <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> 100–120, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;60; <span class="hl hl-term" data-term="ich" data-abbr="ICH = Intracerebral Hemorrhage (İntraserebral Hemoraji)">ICH</span>&#39;de 130–150; inme trombolizinde &lt;185/110 hedeflenir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p><span class="hl hl-crit" data-term="hipertansif acil" data-abbr="HTA acil = Hipertansif acil">Hipertansif acil</span>: <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ≥180/120 + akut hedef organ hasarı. Hedef: ilk 1 saatte <span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span> %20-25 düşüş, 2-6 saatte 160/100; diseksiyonda <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> 100-120, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;60; inmede trombolizde &lt;185/110; <span class="hl hl-term" data-term="ich" data-abbr="ICH = Intracerebral Hemorrhage (İntraserebral Hemoraji)">ICH</span>&#39;de 130-150; <span class="hl hl-term" data-term="eklampsi">eklampside</span> &lt;160/110. Hasar yoksa urgency.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ≥180/120 ile akut hedef organ hasarı varsa <span class="hl hl-term" data-term="hipertansif acil" data-abbr="HTA acil = Hipertansif acil">hipertansif acildir</span>; hasar yoksa urgency&#39;dir. <span class="hl hl-term" data-term="norolojik defisit">Nörolojik defisit</span>/<span class="hl hl-crit" data-term="nobet">nöbet</span>, akut <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="dispne">dispne</span>/<span class="hl hl-term" data-term="akciger odemi">akciğer ödemi</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span>, retinal kanama/papilla <span class="hl hl-term" data-term="odem">ödemi</span>, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>-<span class="hl hl-term" data-term="nabiz">nabız</span> farkı veya <span class="hl hl-term" data-term="eklampsi">eklampsi</span> bulgusu aciliyeti gösterir. <span class="hl hl-term" data-term="bas agrisi">Baş ağrısı</span> veya <span class="hl hl-term" data-term="anksiyete">anksiyete</span> tek başına hedef organ hasarı sayılmaz.</li>
+<li><strong>Kriter / hedef organ ayrımı:</strong> Ölçüm iki koldan, uygun manşonla tekrarlanır. Hedef organ hasarı: nörolojik (defisit, ensefalopati, <span class="hl hl-term" data-term="ich" data-abbr="ICH = Intracerebral Hemorrhage (İntraserebral Hemoraji)">ICH</span>), kardiyak (<span class="hl hl-term" data-term="acs" data-abbr="ACS = Acute Coronary Syndrome (akut koroner sendrom)">ACS</span>, <span class="hl hl-term" data-term="odem">ödem</span>), <span class="hl hl-crit" data-term="aort diseksiyonu">aort diseksiyonu</span>, böbrek (kreatinin artışı, <span class="hl hl-term" data-term="hematuri">hematüri</span>), retina, <span class="hl hl-term" data-term="eklampsi">eklampsi</span>/<span class="hl hl-term" data-term="hellp" data-abbr="HELLP = Hemolysis, Elevated Liver Enzymes, Low Platelets (Hemoliz, Yüksek Enzimler, Düşük Trombosit)">HELLP</span>. Hedefler: ilk 1 saatte <span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span> %20-25 düşüş, 2-6 saatte 160/100; diseksiyonda <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> 100-120, <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;60; inme trombolizinde &lt;185/110; <span class="hl hl-term" data-term="ich" data-abbr="ICH = Intracerebral Hemorrhage (İntraserebral Hemoraji)">ICH</span>&#39;de 130-150; <span class="hl hl-term" data-term="eklampsi">eklampside</span> &lt;160/110.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> <span class="hl hl-term" data-term="agri">Ağrı</span>/<span class="hl hl-term" data-term="ajitasyon">ajitasyon</span>/küçük manşon/yanlış ölçüm; ilaç uyumsuzluğu veya <span class="hl hl-drug" data-drug="beta blokor">beta blokör</span> <span class="hl hl-term" data-term="rebound">reboundu</span>; iskemik inme <span class="hl hl-term" data-term="vs" data-abbr="VS = Vertical Shear (vertikal şift; Young-Burgess pelvik kırık tipi)">vs</span> <span class="hl hl-term" data-term="ich" data-abbr="ICH = Intracerebral Hemorrhage (İntraserebral Hemoraji)">ICH</span> (kafa <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>); <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span> (yeni kreatinin yükselmesi, <span class="hl hl-term" data-term="proteinuri">proteinüri</span>); <span class="hl hl-crit" data-term="aort diseksiyonu">aort diseksiyonu</span> (yırtıcı <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> farkı); <span class="hl hl-term" data-term="eklampsi">eklampsi</span> (gebelik, <span class="hl hl-term" data-term="proteinuri">proteinüri</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>); feokromositoma (epizodik <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-term" data-term="terleme">terleme</span>).</li>
+<li><strong>Tedavi / özel durumlar:</strong> <span class="hl hl-drug" data-drug="nikardipin">Nikardipin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/saat</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">15 mg/saat</span>) veya <span class="hl hl-drug" data-drug="labetalol">labetalol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, 10 dk&#39;da bir <span class="hl hl-dose" data-abbr="mg = miligram">40-80 mg</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span>); <span class="hl hl-term" data-term="odem">ödem</span>/<span class="hl hl-term" data-term="acs" data-abbr="ACS = Acute Coronary Syndrome (akut koroner sendrom)">ACS</span>&#39;de <span class="hl hl-drug" data-drug="nitrogliserin">nitrogliserin</span>. <span class="hl hl-term" data-term="aort diseksiyonu">Aort diseksiyonunda</span> önce <span class="hl hl-drug" data-drug="esmolol">esmolol</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">500 mcg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> bolus, <span class="hl hl-dose" data-abbr="mcg = mikrogram">50-200 mcg/kg/dk</span> veya <span class="hl hl-drug" data-drug="labetalol">labetalol</span>, sonra vazodilatör. <span class="hl hl-term" data-term="eklampsi">Eklampside</span> <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> <span class="hl hl-dose" data-abbr="g = gram">4-6 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, 1-2 g/saat + <span class="hl hl-drug" data-drug="labetalol">labetalol</span>. Hızlı düşüşten kaçın; <span class="hl hl-drug" data-drug="furosemid">furosemid</span> yalnız yüklenmede; <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> <span class="hl hl-drug" data-drug="nifedipin">nifedipin</span>/<span class="hl hl-drug" data-drug="kaptopril">kaptopril</span> gibi hızlı ve öngörülemez ajanlardan kaçın.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> 5-15 dk&#39;da bir; nörolojik durum, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, idrar, kreatinin, elektrolit. Yeni nörolojik bulgu, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span> veya aşırı <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> düşüşü kötüleşmedir; aciller <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/yakın izlem, urgency <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tedavi ve 1 hafta takip.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, iki koldan <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>; hedef organ hasarını ara: <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisit</span>/<span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="dispne">dispne</span>/<span class="hl hl-term" data-term="odem">ödem</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span>, <span class="hl hl-term" data-term="gorme kaybi">görme kaybı</span>, <span class="hl hl-crit" data-term="aort diseksiyonu">aort diseksiyonu</span>, <span class="hl hl-term" data-term="eklampsi">eklampsi</span>. Hasar yoksa <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> antihipertansif gerekmez.</li>
+<li><span class="hl hl-term" data-term="akciger odemi">Akciğer ödeminde</span> <span class="hl hl-drug" data-drug="nitrogliserin">nitrogliserin</span>; <span class="hl hl-drug" data-drug="furosemid">furosemid</span> yalnız yüklenme varsa. Hızlı düşüşten kaçın; ilk 1 saatte <span class="hl hl-term" data-term="ortalama arter basinci">ortalama arter basıncını</span> (<span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span>) %20-25 düşürmeyi hedefle.</li>
+<li><span class="hl hl-drug" data-drug="nikardipin">Nikardipin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/saat</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (15 dakikada bir <span class="hl hl-dose" data-abbr="mg = miligram">2,5 mg/saat</span> artır, max <span class="hl hl-dose" data-abbr="mg = miligram">15 mg/saat</span>) veya <span class="hl hl-drug" data-drug="labetalol">labetalol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, 10 dakikada bir <span class="hl hl-dose" data-abbr="mg = miligram">40-80 mg</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span>). <span class="hl hl-term" data-term="aort diseksiyonu">Aort diseksiyonunda</span> önce hız: <span class="hl hl-drug" data-drug="esmolol">esmolol</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">500 mcg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> bolus, <span class="hl hl-dose" data-abbr="mcg = mikrogram">50-200 mcg/kg/dk</span> (veya <span class="hl hl-drug" data-drug="labetalol">labetalol</span>), <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;60 sonra <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> 100-120.</li>
+<li><span class="hl hl-term" data-term="eklampsi">Eklampside</span> <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> <span class="hl hl-dose" data-abbr="g = gram">4-6 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 15-20 dakikada + 1-2 g/saat ve <span class="hl hl-drug" data-drug="labetalol">labetalol</span>; refleks, solunum ve idrarı izle. İntrakraniyal kanamada <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> 130-150; inmede tromboliz öncesi &lt;185/110.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> 5-15 dakikada bir, nörolojik durum, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, idrar, kreatinin. Yeni nörolojik bulgu, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span> veya aşırı düşüşte <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Sevk/taburcu: tüm <span class="hl hl-term" data-term="hipertansif acil" data-abbr="HTA acil = Hipertansif acil">hipertansif aciller</span> yatırılır; hasarsız yüksek <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> için <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> plan devamı taburcu planında (başlık 10).</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>İzlem ve hedef:</strong> Monitör, yakın arteriyel <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> takibi (5-15 dk&#39;da bir); ilk 1 saatte <span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span> %20-25 düşüş, 2-6 saatte 160/100 hedefle; hızlı düşüşten kaçın.</li>
+<li><strong><span class="hl hl-crit" data-term="aort diseksiyonu">Aort diseksiyonu</span>:</strong> Önce hız: <span class="hl hl-drug" data-drug="esmolol">esmolol</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">500 mcg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 1 dk&#39;da bolus, ardından <span class="hl hl-dose" data-abbr="mcg = mikrogram">50-200 mcg/kg/dk</span> <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span> veya <span class="hl hl-drug" data-drug="labetalol">labetalol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, 10 dk&#39;da bir <span class="hl hl-dose" data-abbr="mg = miligram">40-80 mg</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span>); <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;60 olunca <span class="hl hl-drug" data-drug="nikardipin">nikardipin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/saat</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">15 mg/saat</span>) ile <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> 100-120.</li>
+<li><strong><span class="hl hl-drug" data-drug="nikardipin">Nikardipin</span>/<span class="hl hl-drug" data-drug="labetalol">labetalol</span>:</strong> <span class="hl hl-drug" data-drug="nikardipin">Nikardipin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/saat</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>, 15 dk&#39;da bir <span class="hl hl-dose" data-abbr="mg = miligram">2,5 mg/saat</span> artır (max <span class="hl hl-dose" data-abbr="mg = miligram">15 mg/saat</span>); <span class="hl hl-drug" data-drug="labetalol">labetalol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, 10 dk&#39;da bir <span class="hl hl-dose" data-abbr="mg = miligram">40-80 mg</span>. <span class="hl hl-term" data-term="akciger odemi">Akciğer ödemi</span>/<span class="hl hl-term" data-term="acs" data-abbr="ACS = Acute Coronary Syndrome (akut koroner sendrom)">ACS</span>&#39;de <span class="hl hl-drug" data-drug="nitrogliserin">nitrogliserin</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>.</li>
+<li><strong><span class="hl hl-term" data-term="eklampsi">Eklampsi</span>:</strong> <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> <span class="hl hl-dose" data-abbr="g = gram">4-6 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 15-20 dk&#39;da yükleme, 1-2 g/saat <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>; <span class="hl hl-drug" data-drug="labetalol">labetalol</span> ekle; refleks, solunum ve idrar izle.</li>
+<li><strong><span class="hl hl-term" data-term="ich" data-abbr="ICH = Intracerebral Hemorrhage (İntraserebral Hemoraji)">ICH</span>:</strong> <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> 130-150 hedefle; <span class="hl hl-drug" data-drug="furosemid">furosemid</span> yalnızca yüklenme/<span class="hl hl-term" data-term="odem">ödeme</span>.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İnme, <span class="hl hl-term" data-term="ich" data-abbr="ICH = Intracerebral Hemorrhage (İntraserebral Hemoraji)">ICH</span>, <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">MI</span>, <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span>, <span class="hl hl-crit" data-term="aort diseksiyonu">aort diseksiyonu</span>/<span class="hl hl-crit">ruptür</span>, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, <span class="hl hl-term" data-term="gorme kaybi">görme kaybı</span>; aşırı tedaviyle <span class="hl hl-crit">organ iskemisi</span>.</li>
+<li>Prognoz: hedef organ hasarı ve kontrollü tedaviye bağlı; ensefalopati, kanama, diseksiyon kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Yanıt: <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> hedefi, nörolojik durum, idrar, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, elektrolit/kreatinin; <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> 5-15 dk&#39;da bir.</li>
+<li>Yatış: tüm <span class="hl hl-term" data-term="hipertansif acil" data-abbr="HTA acil = Hipertansif acil">hipertansif aciller</span> <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/yakın izlem.</li>
+<li>Taburcu: yalnız urgency, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tedavi düzenlenmiş, 1 haftada takip.</li>
+<li>Konsültasyon: nöroloji, kardiyoloji, nefroloji, kadın doğum.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acil: iki koldan <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, <span class="hl hl-term" data-term="troponin" data-abbr="Troponin = Cardiac Troponin (kalp kası hasar proteini)">troponin</span>, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, idrar, nörolojik muayene, funduskopi; hedef organ hasarı ara. Hasar yoksa urgency (acil değil), acil organ hasarı varsa <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> antihipertansif.</li>
+<li>Tedavi: <span class="hl hl-drug" data-drug="nikardipin">nikardipin</span> <span class="hl hl-dose" data-abbr="mg = miligram">5 mg/saat</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">15 mg/saat</span>) veya <span class="hl hl-drug" data-drug="labetalol">labetalol</span> <span class="hl hl-dose" data-abbr="mg = miligram">20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 10 dk&#39;da bir (max <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span>); <span class="hl hl-term" data-term="odem">ödem</span>/<span class="hl hl-term" data-term="acs" data-abbr="ACS = Acute Coronary Syndrome (akut koroner sendrom)">ACS</span>&#39;de <span class="hl hl-term" data-term="ntg" data-abbr="NTG = Nitroglycerin (nitrogliserin)">NTG</span>. <span class="hl hl-term" data-term="aort diseksiyonu">Aort diseksiyonunda</span> önce <span class="hl hl-drug" data-drug="esmolol">esmolol</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">500 mcg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> bolus + <span class="hl hl-dose" data-abbr="mcg = mikrogram">50-200 mcg/kg/dk</span> (veya <span class="hl hl-drug" data-drug="labetalol">labetalol</span>), <span class="hl hl-term" data-term="hr" data-abbr="HR = Heart Rate (Kalp Hızı / Nabız)">HR</span> &lt;60, sonra <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> 100-120.</li>
+<li>Özel durumlar: <span class="hl hl-term" data-term="eklampsi">eklampside</span> <span class="hl hl-drug" data-drug="mgso4" data-abbr="MgSO4 = Magnezyum sülfat">MgSO4</span> <span class="hl hl-dose" data-abbr="g = gram">4-6 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> + 1-2 g/saat + <span class="hl hl-drug" data-drug="labetalol">labetalol</span>; <span class="hl hl-term" data-term="ich" data-abbr="ICH = Intracerebral Hemorrhage (İntraserebral Hemoraji)">ICH</span>&#39;de <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> 130-150; inmede tromboliz öncesi &lt;185/110; diseksiyonda vazodilatör öncesi <span class="hl hl-drug" data-drug="beta blokor">beta blokör</span> şart.</li>
+<li>Hedefler: ilk 1 saatte <span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span> %20-25 düşüş, 2-6 saatte <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> &lt;160/100 (<span class="hl hl-crit" data-term="aort diseksiyonu">aort diseksiyonu</span> 100-120, <span class="hl hl-term" data-term="eklampsi">eklampsi</span> &lt;160/110), <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> 5-15 dk&#39;da bir, idrar &gt;<span class="hl hl-dose" data-abbr="mL = mililitre">0,5 mL/kg/saat</span>.</li>
+<li>Yatış/kritik: tüm <span class="hl hl-term" data-term="hipertansif acil" data-abbr="HTA acil = Hipertansif acil">hipertansif aciller</span> (<span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ≥180/120 + akut hedef organ hasarı: <span class="hl hl-term" data-term="norolojik defisit">nörolojik defisit</span>, <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span>, <span class="hl hl-term" data-term="acs" data-abbr="ACS = Acute Coronary Syndrome (akut koroner sendrom)">ACS</span>, diseksiyon, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, retinal kanama) → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/yakın izlem; <span class="hl hl-term" data-term="bmp" data-abbr="BMP = Basic Metabolic Panel (temel metabolik panel)">BMP</span> &gt;140 + defisit, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%90</span>, <span class="hl hl-term" data-term="oliguri">oligüri</span> → acil.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: yalnız urgency (hedef organ hasarı yok) veya acil tablo düzeltildikten sonra; <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> &lt;160-180/100-110 stabil, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> tedaviye geçilmiş, organ hasarı kontrol altında, nörolojik semptomsuz ve takip planı var.</li>
+<li>Reçete: <span class="hl hl-drug" data-drug="amlodipin">amlodipin</span> 5-10 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün, <span class="hl hl-drug" data-drug="losartan">losartan</span>/ramipril, <span class="hl hl-drug" data-drug="hidroklorotiyazid">hidroklorotiyazid</span> veya kombinasyon; ilaç temini ve uyum planı; <span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>, dekonjestan ve sempatomimetikleri kes.</li>
+<li>Kontrol: 24-72 saatte aile hekimi/nefroloji/kardiyoloji; 1 haftada ev <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> takibi; 4 haftada hedef &lt;130/80 (yaşlıda &lt;140/90); renal fonksiyon ve elektrolit.</li>
+<li>Uyarılar: şiddetli <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="gorme kaybi">görme kaybı</span>, <span class="hl hl-term" data-term="gogus agrisi">göğüs ağrısı</span>, <span class="hl hl-term" data-term="dispne">dispne</span>, fokal güç kaybı, <span class="hl hl-crit" data-term="nobet">nöbet</span>, idrar azalması → acil; tuz kısıtlaması; <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>&#39;yi kendi başına hızla düşürmeye çalışmamalı.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-akut_kalp_yetmezligi.html"><small>← Önceki</small><span>Akut Kalp Yetmezliği ve Pulmoner Ödem</span></a><a class="pg next" href="h-aort_diseksiyonu.html"><small>Sonraki →</small><span>Akut Aort Diseksiyonu</span></a></nav>
+  <p class="back-cat"><a href="kat-kardiyovaskuler.html">← Kardiyovasküler Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

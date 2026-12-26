@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Dirsek Çıkığı • Acil Hekimliği</title>
+<meta name="description" content="Dirsek Çıkığı: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#1d4ed8">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-ortopedi.html">Ortopedik Aciller</a><span>/</span><span>Dirsek Çıkığı</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-ortopedi.html" style="--cat:#1d4ed8"><span>🦴</span>Ortopedik Aciller</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Dirsek Çıkığı</h1>
+      <p class="d-aka">Dirsek dislokasyonu; posterior dirsek çıkığı</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Redüksiyon öncesi ve sonrası brakiyal arteri (radial <span class="hl hl-term" data-term="nabiz">nabız</span>) ve median/ulnar siniri değerlendir; redüksiyon sonrası <span class="hl hl-term" data-term="nabiz">nabız</span> yoksa acil damar cerrahisi.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Ulna ve radiusun humerus distaliyle eklem ilişkisinin bozulmasıdır; %90 posterior, hipermekstansiyon + valgus + supinasyonla oluşur.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Dirsek 45° fleksiyonda, ön kol kısa, olekranon posteriora çıkmış.</li>
+<li>Şiddetli <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="sislik">şişlik</span>, <span class="hl hl-term" data-term="hareket kisitliligi">hareket kısıtlılığı</span>; açık çıkıkta <span class="hl hl-term" data-term="yara">yara</span>.</li>
+<li>Radial <span class="hl hl-term" data-term="nabiz">nabız</span>, median (özellikle <span class="hl hl-term" data-term="ain" data-abbr="AIN = Anterior Interosseous Nerve (Ön İnterosöz Sinir)">AIN</span>) ve ulnar sinir; median redüksiyonda sıkışabilir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>El üstüne düşme, spor travması, yüksekten düşme; hipermekstansiyon.</li>
+<li>Açık <span class="hl hl-term" data-term="yara">yara</span>, önceki dirsek instabilitesi/cerrahisi.</li>
+<li>Çocukta suprakondiler <span class="hl hl-term" data-term="kirik">kırık</span> ayırıcıdır.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Dirsek: <span class="hl hl-term" data-term="deformite">deformite</span>, <span class="hl hl-term" data-term="ekimoz">ekimoz</span>, <span class="hl hl-term" data-term="sislik">şişlik</span>, açık <span class="hl hl-term" data-term="yara">yara</span>.</li>
+<li><strong><span class="hl hl-term" data-term="norovaskuler">Nörovasküler</span>:</strong> radial/ulnar <span class="hl hl-term" data-term="nabiz">nabız</span>, kapiller, median/ulnar/radial <span class="hl hl-term" data-term="duyu">duyu</span>-<span class="hl hl-term" data-term="motor">motor</span>; ön kol <span class="hl hl-term" data-term="kompartman">kompartmanı</span>.</li>
+<li>Eşlik eden <span class="hl hl-term" data-term="kirik">kırıklar</span>: radial baş, koronoid, olekranon; &#39;terrible triad&#39;.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Suprakondiler humerus kırığı (çocuk): S <span class="hl hl-term" data-term="deformite">deformitesi</span>; grafi ayırır.</li>
+<li>Distal humerus/olekranon kırığı: <span class="hl hl-term" data-term="krepitasyon">krepitasyon</span>, eklem basamağı; grafi.</li>
+<li>Monteggia: ulna kırığı + radial baş çıkığı.</li>
+<li>Radial baş kırığı: <span class="hl hl-term" data-term="hareket kisitliligi">hareket kısıtlılığı</span> daha az; grafi.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: dirsek <span class="hl hl-term" data-term="ap" data-abbr="AP = Anteroposterior (Ön-Arka Grafi)">AP</span> + lateral; redüksiyon sonrası tekrar grafi.</li>
+<li><span class="hl hl-term" data-term="kirik">Kırıklı</span> çıkıkta <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>; damar şüphesinde <span class="hl hl-term" data-term="abi" data-abbr="ABI = Ankle-Brachial Index (Ayak Bileği-Kol Basınç İndeksi)">ABI</span>, Doppler veya <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> anjiyografi.</li>
+<li>Beklenen: ulna/radius posterior ayrılmış; sık radial baş/koronoid kırığı.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Dirsek <span class="hl hl-term" data-term="ap" data-abbr="AP = Anteroposterior (Ön-Arka Grafi)">AP</span> + lateral:</strong> Posterior çıkıkta ulna ve radiusun humerusa göre ayrıldığını gösterir; eşlik eden radial baş ve koronoid kırığı aranır. Lateral grafi redüksiyon öncesi şarttır; yalnız <span class="hl hl-term" data-term="ap" data-abbr="AP = Anteroposterior (Ön-Arka Grafi)">AP</span> yanıltıcıdır.</li>
+<li><strong>Redüksiyon sonrası kontrol grafi ve <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>:</strong> Eklem uyumu ve <span class="hl hl-term" data-term="stabilite">stabiliteyi</span> doğrular; <span class="hl hl-term" data-term="kirik">kırıklı</span> çıkık veya parçalı lezyonda <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> eklem içi <span class="hl hl-term" data-term="kirik">kırıkları</span> netleştirir. Çıkık + radial baş + koronoid kırığı (&quot;terrible triad&quot;) cerrahi endikasyonudur.</li>
+<li><strong><span class="hl hl-term" data-term="abi" data-abbr="ABI = Ankle-Brachial Index (Ayak Bileği-Kol Basınç İndeksi)">ABI</span>, Doppler veya <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> anjiyografi:</strong> <span class="hl hl-term" data-term="nabiz kaybi">Nabız kaybı</span>, soluk/soğuk el veya ön kol <span class="hl hl-term" data-term="agri">ağrısında</span> brakiyal arter <span class="hl hl-term" data-term="yara">yaralanmasını</span> araştırır; <span class="hl hl-term" data-term="abi" data-abbr="ABI = Ankle-Brachial Index (Ayak Bileği-Kol Basınç İndeksi)">ABI</span> &lt;0,9 anlamlıdır. Mekanik engel redüksiyonu engelliyorsa acil ortopedi konsültasyonu.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik <span class="hl hl-term" data-term="deformite">deformite</span> + radyolojik doğrulama. Redüksiyon sonrası <span class="hl hl-term" data-term="stabilite">stabilite</span> ve <span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span> muayenesi; <span class="hl hl-term" data-term="kirik">kırıklı</span> çıkıkta <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ile eklem yüzü değerlendirilir.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Acil cerrahi / kararlılık ayrımı:</strong> Redüksiyon sonrası <span class="hl hl-term" data-term="nabiz kaybi">nabız kaybı</span>, soğuk-soluk el, <span class="hl hl-term" data-term="kompartman">kompartman</span> bulgusu, açık veya <span class="hl hl-term" data-term="kirik">kırıklı</span> çıkık, redüksiyonda <span class="hl hl-term" data-term="stabilite">stabilite</span> kaybı acil ortopedi ve damar cerrahisi gerektirir. İzole, stabil kapatılmış çıkık ve <span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span> intakt ise ayaktan yönetim mümkündür; yine de dirsek çıkıkları erken redüksiyon ve <span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span> takibi açısından acil kabul edilir.</li>
+<li><strong>Kriter / görüntüleme:</strong> Dirsek <span class="hl hl-term" data-term="ap" data-abbr="AP = Anteroposterior (Ön-Arka Grafi)">AP</span> + lateral grafi; redüksiyon sonrası tekrar grafi zorunlu. <span class="hl hl-term" data-term="kirik">Kırıklı</span> çıkıkta <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ile eklem yüzü, koronoid ve radial baş değerlendirilir; &#39;terrible triad&#39; (çıkık + radial baş + koronoid kırığı) cerrahi acildir. Damar şüphesinde <span class="hl hl-term" data-term="abi" data-abbr="ABI = Ankle-Brachial Index (Ayak Bileği-Kol Basınç İndeksi)">ABI</span>, Doppler veya <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> anjiyografi. <span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span> muayenesi radial/ulnar <span class="hl hl-term" data-term="nabiz">nabız</span>, kapiller, median (özellikle <span class="hl hl-term" data-term="ain" data-abbr="AIN = Anterior Interosseous Nerve (Ön İnterosöz Sinir)">AIN</span>), ulnar ve radial sinir <span class="hl hl-term" data-term="duyu">duyu</span>-<span class="hl hl-term" data-term="motor">motoru</span> ile kayıtlıdır.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Çocukta suprakondiler humerus kırığı (S <span class="hl hl-term" data-term="deformite">deformitesi</span>), distal humerus/olekranon kırığı (<span class="hl hl-term" data-term="krepitasyon">krepitasyon</span>, eklem basamağı), Monteggia (ulna kırığı + radial baş çıkığı) ve izole radial baş kırığı (<span class="hl hl-term" data-term="hareket kisitliligi">hareket kısıtlılığı</span> daha az). Olecranon posteriora çıkmış, ön kol kısalmış görünüm klasik posterior çıkıktır; grafi olmadan <span class="hl hl-term" data-term="kirik">kırıklı</span> çıkık ayırt edilemez.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Analjezi/sedasyon (<span class="hl hl-drug" data-drug="fentanil">fentanil</span>-<span class="hl hl-drug" data-drug="midazolam">midazolam</span> veya <span class="hl hl-drug" data-drug="ketamin">ketamin</span>, monitör), erken kapalı redüksiyon: traction + hafif fleksiyon; tekrarlayan zorlamalardan kaçın. Redüksiyon sonrası <span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span> + grafi; dirsek 90° uzun kol posterior <span class="hl hl-term" data-term="atel">atel</span> ve askı. <span class="hl hl-term" data-term="nabiz kaybi">Nabız kaybı</span> veya iskemide acil damar cerrahisi + ortopedi; açık/<span class="hl hl-term" data-term="kirik">kırıklı</span> çıkıkta <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> ve tetanoz. Analjezi, buz, elevasyon, erken harekete başlama; uzun immobilizasyondan kaçınma.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span> 2-4 saatte bir, <span class="hl hl-term" data-term="kompartman">kompartman</span> izlemi; 24-48 saatte grafi. Geç komplikasyonlar dirsek sertliği (en sık), heterotopik ossifikasyon, kronik instabilite ve artroz; erken hareket bunları azaltır. Başarısız redüksiyon, <span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span> defisit veya açık/<span class="hl hl-term" data-term="kirik">kırıklı</span> çıkıkta yatış; stabil olguda 5-7 günde ortopedi kontrolü, artan <span class="hl hl-term" data-term="agri">ağrı</span>/uyuşma/soğuklukta acil başvuru.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; redüksiyon öncesi/sonrası radial <span class="hl hl-term" data-term="nabiz">nabız</span>, median (<span class="hl hl-term" data-term="ain" data-abbr="AIN = Anterior Interosseous Nerve (Ön İnterosöz Sinir)">AIN</span>), ulnar ve radial sinir ile ön kol <span class="hl hl-term" data-term="kompartman">kompartmanını</span> kaydet.</li>
+<li>Monitörlü sedasyonla (<span class="hl hl-drug" data-drug="fentanil">fentanil</span>+<span class="hl hl-drug" data-drug="midazolam">midazolam</span> veya <span class="hl hl-drug" data-drug="ketamin">ketamin</span>) erken kapalı redüksiyon: uzunlamasına traksiyon ve hafif fleksiyon; tekrarlayan zorlamadan kaçın.</li>
+<li>Redüksiyon sonrası <span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span>, grafi; dirsek 90° uzun kol posterior <span class="hl hl-term" data-term="atel">atel</span> ve askı, buz, elevasyon.</li>
+<li><span class="hl hl-term" data-term="nabiz kaybi">Nabız kaybı</span>, soğuk-soluk el, <span class="hl hl-term" data-term="kompartman">kompartman</span>, <span class="hl hl-term" data-term="kirik">kırıklı</span>/açık çıkık veya başarısız redüksiyonda acil ortopedi ± damar cerrahisi.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span> 2-4 saatte bir, <span class="hl hl-term" data-term="kompartman">kompartman</span> ve <span class="hl hl-term" data-term="agri">ağrı</span> takibi; <span class="hl hl-term" data-term="nabiz">nabız</span> yokluğu veya ilerleyen defisitte acil cerrahi. Sevk/taburcu: stabil redüksiyon, <span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span> intakt ve gözlem uygunsa <span class="hl hl-term" data-term="atel">atelle</span> taburcu; <span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span> defisit, <span class="hl hl-term" data-term="kirik">kırıklı</span>/açık çıkık veya instabilitede yatış.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>Hazırlık:</strong> Monitör, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; radial <span class="hl hl-term" data-term="nabiz">nabız</span>, median/ulnar sinir (başparmak-2. parmak ucu <span class="hl hl-term" data-term="duyu">duyusu</span>, parmak abdüksiyonu) ve ön kol <span class="hl hl-term" data-term="kompartman">kompartmanı</span> redüksiyon öncesi kaydedilir. Sedasyon: <span class="hl hl-drug" data-drug="fentanil">fentanil</span> <span class="hl hl-dose" data-abbr="mcg = mikrogram">1–2 mcg/kg</span> + <span class="hl hl-drug" data-drug="midazolam">midazolam</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,02–0,04 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> veya <span class="hl hl-drug" data-drug="ketamin">ketamin</span> <span class="hl hl-dose" data-abbr="mg = miligram">1 mg/kg</span>.</li>
+<li><strong>Kapalı redüksiyon:</strong> Hasta sırtüstü; bir asistan humerus distalini sabit tutar. Hekim ön kolu el bileğinden kavrar, dirsek hafif fleksiyonda uzunlamasına sabit traksiyon uygular (kas <span class="hl hl-term" data-term="spazm">spazmı</span> çözülene kadar, 2–5 dk); olekranon posterior çıkıntısı yerine oturunca dirsek 90° fleksiyona getirilir. Tekrarlayan zorlamadan kaçınılır.</li>
+<li><strong>Sonrası:</strong> Radial/ulnar <span class="hl hl-term" data-term="nabiz">nabız</span>, kapiller ve nörolojik muayene tekrarlanır; dirsek <span class="hl hl-term" data-term="ap" data-abbr="AP = Anteroposterior (Ön-Arka Grafi)">AP</span>/lateral grafi çekilir; dirsek 90° fleksiyonda uzun kol posterior <span class="hl hl-term" data-term="atel">atel</span> ve askı uygulanır.</li>
+<li><strong>Acil:</strong> <span class="hl hl-term" data-term="nabiz kaybi">Nabız kaybı</span>, soğuk-soluk el veya <span class="hl hl-term" data-term="kompartman">kompartman</span> bulgusu → damar cerrahisi ve ortopedi; başarısız redüksiyon, <span class="hl hl-term" data-term="kirik">kırıklı</span>/açık çıkık → ortopedi.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Erken: brakiyal arter <span class="hl hl-term" data-term="yara">yaralanması</span>, median/ulnar sinir hasarı, <span class="hl hl-crit" data-term="kompartman sendromu">kompartman sendromu</span>.</li>
+<li>Geç: dirsek sertliği (en sık), heterotopik ossifikasyon, tekrarlayan instabilite, artroz.</li>
+<li>Prognoz: erken redüksiyon ve erken hareketle iyi; <span class="hl hl-term" data-term="kirik">kırıklı</span> çıkık, damar hasarı, uzun immobilizasyon kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span> 2-4 saatte bir, <span class="hl hl-term" data-term="kompartman">kompartman</span> izlemi; 24-48 saatte grafi.</li>
+<li>Yatış: <span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span> defisit, damar <span class="hl hl-term" data-term="yara">yaralanması</span>, <span class="hl hl-term" data-term="kirik">kırıklı</span>/açık çıkık, başarısız redüksiyon.</li>
+<li>Taburcu: stabil redüksiyon, <span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span> intakt; <span class="hl hl-term" data-term="atel">atel</span>, analjezi, 5-7 gün ortopedi, erken hareket.</li>
+<li>Konsültasyon: ortopedi; damar cerrahisi (iskemi).</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitörlü analjezi+sedasyon; redüksiyon öncesi/sonrası brakiyal arter (radial <span class="hl hl-term" data-term="nabiz">nabız</span>), median (<span class="hl hl-term" data-term="ain" data-abbr="AIN = Anterior Interosseous Nerve (Ön İnterosöz Sinir)">AIN</span>), ulnar, radial sinir ve ön kol <span class="hl hl-term" data-term="kompartman">kompartmanı</span>; <span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span> kaydı zorunlu; erken kapalı redüksiyon, tekrarlayan girişimden kaçın.</li>
+<li>Redüksiyon sonrası grafi; 90° uzun kol posterior <span class="hl hl-term" data-term="atel">atel</span>+askı; <span class="hl hl-term" data-term="kirik">kırıklı</span> çıkıkta <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>.</li>
+<li>Yatış: <span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span> defisit, <span class="hl hl-term" data-term="nabiz kaybi">nabız kaybı</span>/iskemi (acil damar cerrahisi+ortopedi), açık/<span class="hl hl-term" data-term="kirik">kırıklı</span> çıkık, instabilite/başarısız redüksiyon, <span class="hl hl-term" data-term="kompartman">kompartman</span> → ortopedi servisi/acil ameliyathane; iskemi sonrası reperfüzyon → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span> 2–4 saatte bir, <span class="hl hl-term" data-term="kompartman">kompartman</span> izlemi, <span class="hl hl-term" data-term="distal nabiz">distal nabız</span>/kapiller, 24–48 saatte grafi, <span class="hl hl-term" data-term="vas" data-abbr="VAS = Visual Analog Scale (Görsel Ağrı Skalası)">VAS</span> &lt;4.</li>
+<li>Kritik: <span class="hl hl-term" data-term="nabiz">nabız</span> yok/soğuk soluk el, ilerleyen median/ulnar defisit, <span class="hl hl-term" data-term="kompartman">kompartman</span> bulgusu, açık çıkık → acil cerrahi; koyu idrar/<span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> yüksekliği → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> takibi.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu: stabil redüksiyon, <span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span> intakt, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> analjezi yeterli, <span class="hl hl-term" data-term="atel">atel</span> uyumlu, 2–4 saat <span class="hl hl-term" data-term="nv" data-abbr="NV = Neurovascular (Nörovasküler)">NV</span> gözlemi stabil.</li>
+<li>Plan: 90° posterior <span class="hl hl-term" data-term="atel">atel</span> (1–2 hafta; <span class="hl hl-term" data-term="kirik">kırıkta</span> ortopedi süresi), askı, buz, elevasyon, <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>/<span class="hl hl-term" data-term="nsaid" data-abbr="NSAID = Nonsteroidal Anti-Inflammatory Drug (Steroid Dışı Antiinflamatuvar İlaç)">NSAID</span>, erken parmak-el hareketi; uzun immobilizasyondan kaçın.</li>
+<li>Kontrol: 5–7 gün ortopedi+grafi, 2–3 haftada hareket açıklığı ve fizyoterapi.</li>
+<li>Uyarı: uyuşma/güçsüzlük, soğuk-soluk el, artan <span class="hl hl-term" data-term="agri">ağrı</span>, <span class="hl hl-term" data-term="atel">atel</span> sıkması → acil; 6–8 hafta ağır kaldırma/spor kısıtı.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-humerus_kirigi.html"><small>← Önceki</small><span>Humerus Kırığı</span></a><a class="pg next" href="h-suprakondiler_humerus_kirigi.html"><small>Sonraki →</small><span>Suprakondiler Humerus Kırığı</span></a></nav>
+  <p class="back-cat"><a href="kat-ortopedi.html">← Ortopedik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

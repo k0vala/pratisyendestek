@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Santral Vertigo • Acil Hekimliği</title>
+<meta name="description" content="Santral Vertigo: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#4338ca">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-norolojik.html">Nörolojik Aciller</a><span>/</span><span>Santral Vertigo</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-norolojik.html" style="--cat:#4338ca"><span>🧠</span>Nörolojik Aciller</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Santral Vertigo</h1>
+      <p class="d-aka">Santral orijinli vertigo; vertebrobaziler vertigo; akut vestibüler sendrom (santral)</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Akut sürekli <span class="hl hl-term" data-term="vertigo">vertigoda</span> <span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span> santral patern (normal head impulse, yön değiştiren <span class="hl hl-term" data-term="nistagmus">nistagmus</span>, skew) veya fokal nörolojik bulgu varsa vertebrobaziler inme düşün: <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> ve nöroloji konsültasyonu, tromboliz/trombektomi değerlendirmesi.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Beyin sapı, serebellum veya vestibüler yollardaki lezyonlardan (iskemi, kanama, demiyelinizasyon, tümör) kaynaklı <span class="hl hl-term" data-term="vertigo">vertigo</span>; sıklıkla inme nedeniyle acil.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Ani sürekli <span class="hl hl-term" data-term="vertigo">vertigo</span>/dengesizlik, <span class="hl hl-term" data-term="bulanti">bulantı</span>/<span class="hl hl-term" data-term="kusma">kusma</span>; <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="diplopi">diplopi</span>, disartri, <span class="hl hl-term" data-term="disfaji">disfaji</span>, disfoni, <span class="hl hl-term" data-term="ataksi">ataksi</span>, <span class="hl hl-term" data-term="hemiparezi">hemiparezi</span>, <span class="hl hl-crit">bilinç değişikliği</span>.</li>
+<li><span class="hl hl-term" data-term="pica" data-abbr="PICA = Posterior Inferior Cerebellar Artery (Posterior İnferior Serebellar Arter)">PICA</span>: <span class="hl hl-term" data-term="vertigo">vertigo</span>, <span class="hl hl-term" data-term="ataksi">ataksi</span>, <span class="hl hl-term" data-term="disfaji">disfaji</span>, Horner; <span class="hl hl-term" data-term="aica" data-abbr="AICA = Anterior Inferior Cerebellar Artery (Ön Alt Serebellar Arter)">AICA</span>: <span class="hl hl-term" data-term="vertigo">vertigo</span> + ani <span class="hl hl-term" data-term="isitme kaybi">işitme kaybı</span> + fasiyal paralizi.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Başlangıç ani <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">mi</span>, sürekli <span class="hl hl-term" data-term="mi" data-abbr="MI = Myocardial Infarction (miyokard infarktüsü)">mi</span>; <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="diplopi">diplopi</span>, <span class="hl hl-term" data-term="disfaji">disfaji</span>, güçsüzlük, <span class="hl hl-term" data-term="isitme kaybi">işitme kaybı</span>.</li>
+<li>Risk: &gt;60 yaş, <span class="hl hl-term" data-term="ht" data-abbr="HT = Hypertension (Hipertansiyon / Yüksek Kan Basıncı)">HT</span>, <span class="hl hl-term" data-term="dm" data-abbr="DM = Diabetes Mellitus (Şeker Hastalığı)">DM</span>, <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>, sigara, önceki inme, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span>, gençte diseksiyon; son iyi olma zamanı.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Vital, iki kolda <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="nabiz">nabız</span>/<span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>; <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span>, kraniyal sinirler, <span class="hl hl-term" data-term="pupil">pupil</span>, <span class="hl hl-term" data-term="motor">motor</span> güç, <span class="hl hl-term" data-term="duyu">duyu</span>, <span class="hl hl-term" data-term="ataksi">ataksi</span>.</li>
+<li><span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span>: baş itme testi (normal = santral), <span class="hl hl-term" data-term="nistagmus">nistagmus</span> (yön değiştiren/dikey/fiksasyonla baskılanmayan = santral), skew (dikey = santral).</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Vestibüler nörit: pozitif head impulse, tek yönlü periferik <span class="hl hl-term" data-term="nistagmus">nistagmus</span>, skew yok.</li>
+<li><span class="hl hl-term" data-term="bppv" data-abbr="BPPV = Benign Paroxysmal Positional Vertigo (İyi Huylu Pozisyonel Vertigo)">BPPV</span>: kısa (&lt;1 dk), pozisyonel, <span class="hl hl-term" data-term="dix-hallpike">Dix-Hallpike</span> pozitif.</li>
+<li>Meniere: <span class="hl hl-term" data-term="vertigo">vertigo</span> + <span class="hl hl-term" data-term="isitme kaybi">işitme kaybı</span>/çınlama/dolgunluk, 20 dk–12 saat.</li>
+<li>Labirentit: <span class="hl hl-term" data-term="isitme kaybi">işitme kaybı</span> + <span class="hl hl-term" data-term="vertigo">vertigo</span> + otit.</li>
+<li><span class="hl hl-term" data-term="ms" data-abbr="MS = Multiple Sclerosis (Multipl Skleroz)">MS</span>: genç, <span class="hl hl-term" data-term="diplopi">diplopi</span>, <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> plakları.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: kontrastsız kranial <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>, difüzyon <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> (<span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>; ilk 24–48 saatte negatif olabilir), <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> anjiyografi; <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, glukoz, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, koagülasyon.</li>
+<li>Beklenen: <span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>&#39;de beyin sapı/serebellum difüzyon kısıtlaması; vertebral/baziler oklüzyon veya diseksiyon.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Kontrastsız kranial <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>:</strong> Kanamayı hızla dışlar; posterior fossa iskemisi erken <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>&#39;de görülmeyebilir.</li>
+<li><strong>Difüzyon <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> (<span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>):</strong> Beyin sapı/serebellumda difüzyon kısıtlaması tanı koyar; ilk 24–48 saatte negatif olabilir, şüphede tekrar <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>. <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> anjiyografi vertebral/baziler oklüzyon veya diseksiyonu gösterir.</li>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>/glukoz:</strong> <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span> kardiyoembolik kaynağı, <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> <span class="hl hl-crit" data-term="nobet">nöbet</span>/<span class="hl hl-term" data-term="vertigo">vertigo</span> taklidini araştırır.</li>
+<li><strong><span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>/koagülasyon (<span class="hl hl-term" data-term="plt" data-abbr="PLT = Platelet (Trombosit Sayısı)">PLT</span>, <span class="hl hl-term" data-term="inr" data-abbr="INR = Uluslararası Normalize Oran (International Normalized Ratio)">INR</span>, <span class="hl hl-term" data-term="aptt" data-abbr="aPTT = Activated Partial Thromboplastin Time (aktive parsiyel tromboplastin zamanı)">aPTT</span>):</strong> Tromboliz/trombektomi kontrendikasyonunu belirler; kanama riskini değerlendirir.</li>
+<li><strong><span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span>/<span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span>:</strong> Santral patern ve defisit şiddeti reperfüzyon penceresini ve merkeze sevki belirler.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik: <span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span> santral patern veya fokal nörolojik bulgu + görüntülemede santral lezyon. Erken <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> negatifse 24–48 saatte tekrar. İnmede son iyi olma zamanına göre tromboliz/trombektomi kriterleri.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> <span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span> santral patern veya fokal nörolojik bulgu → <span class="hl hl-term" data-term="akut inme">akut inme</span> protokolü. Son iyi olma ≤4,5 saat ise tromboliz; baziler oklüzyonda trombektomi ≤6 saat (seçili 24 saate kadar) merkez kararı. <span class="hl hl-crit">Bilinç değişikliği</span>, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüşü</span>, <span class="hl hl-term" data-term="pupil">pupil</span> anomalisi, solunum düzensizliği, <span class="hl hl-term" data-term="disfaji">disfaji</span>, ilerleyen defisit veya kanama → <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/nöroşirürji.</li>
+<li><strong>Kriter / tanı ayrıntısı:</strong> <span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span>: normal head impulse, yön değiştiren/dikey <span class="hl hl-term" data-term="nistagmus">nistagmus</span>, skew → santral. Diffüzyon <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>&#39;da beyin sapı/serebellum kısıtlaması; ilk 24–48 saatte negatif olabilir, şüphede tekrar <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>. <span class="hl hl-term" data-term="cta" data-abbr="CTA = Computed Tomography Angiography (kontrastlı damar BT'si)">CTA</span>/<span class="hl hl-term" data-term="mra" data-abbr="MRA = Magnetic Resonance Angiography / Mineralocorticoid Receptor Antagonist (MR Anjiyografi / Mineralokortikoid Antagonist)">MRA</span> vertebral/baziler oklüzyon veya diseksiyon arar. Posterior dolaşımda <span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span> düşük kalabilir; skor düşük diye inme dışlanmaz. <span class="hl hl-term" data-term="pica" data-abbr="PICA = Posterior Inferior Cerebellar Artery (Posterior İnferior Serebellar Arter)">PICA</span>: <span class="hl hl-term" data-term="vertigo">vertigo</span>, <span class="hl hl-term" data-term="ataksi">ataksi</span>, <span class="hl hl-term" data-term="disfaji">disfaji</span>, Horner; <span class="hl hl-term" data-term="aica" data-abbr="AICA = Anterior Inferior Cerebellar Artery (Ön Alt Serebellar Arter)">AICA</span>: <span class="hl hl-term" data-term="vertigo">vertigo</span>+ani <span class="hl hl-term" data-term="isitme kaybi">işitme kaybı</span>+fasiyal paralizi (periferik nöritle karışabilir).</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Vestibüler nörit (pozitif head impulse, tek yönlü <span class="hl hl-term" data-term="nistagmus">nistagmus</span>, skew yok), <span class="hl hl-term" data-term="bppv" data-abbr="BPPV = Benign Paroxysmal Positional Vertigo (İyi Huylu Pozisyonel Vertigo)">BPPV</span> (kısa, pozisyonel), Meniere, labirentit, <span class="hl hl-term" data-term="ms" data-abbr="MS = Multiple Sclerosis (Multipl Skleroz)">MS</span> (genç, <span class="hl hl-term" data-term="diplopi">diplopi</span>, <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> plakları), intrakraniyal kanama/tümör.</li>
+<li><strong>Tedavi ayrıntıları:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O₂</span>, monitör, glukoz, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, <span class="hl hl-term" data-term="npo" data-abbr="NPO = Nil Per Os (Ağızdan Hiçbir Şey Verme)">NPO</span>. İnme protokolü: ≤4,5 saat <span class="hl hl-drug" data-drug="alteplaz">alteplaz</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,9 mg/kg</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">90 mg</span>) veya <span class="hl hl-drug" data-drug="tenekteplaz">tenekteplaz</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,25 mg/kg</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">25 mg</span>); <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> &lt;185/110 (sonrası 24 saat &lt;180/105). Vertekrobaziler oklüzyonda nörogirişim/trombektomi değerlendirmesi ve inme merkezine sevk. Kanamada <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> 130–150 mmHg, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> tersine çevirme ve nöroşirürji. Yutma değerlendirmesi, aspirasyon önlemi, <span class="hl hl-term" data-term="dvt" data-abbr="DVT = Deep Vein Thrombosis (derin ven trombozu)">DVT</span> profilaksisi, <span class="hl hl-term" data-term="ates">ateş</span>/glukoz kontrolü; <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>&#39;de ikincil koruma için <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> planı.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span>, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="pupil">pupil</span> ve yutma sık aralıklarla; <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span>, glukoz ve <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>. <span class="hl hl-term" data-term="bilinc">Bilinç</span> düşüşü, yeni kraniyal sinir felci, solunum düzensizliği, <span class="hl hl-term" data-term="ataksi">ataksi</span> artışı veya yeni defisit beyin sapı <span class="hl hl-term" data-term="odem">ödemi</span>/<span class="hl hl-crit">herniasyon</span> lehinedir → acil nöroşirürji/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> ve kontrol görüntüleme.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>: <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O₂</span>, monitör, glukoz, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, <span class="hl hl-term" data-term="npo" data-abbr="NPO = Nil Per Os (Ağızdan Hiçbir Şey Verme)">NPO</span> (<span class="hl hl-term" data-term="disfaji">disfaji</span> riski); iki kolda <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span>, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="pupil">pupil</span>, kraniyal sinirler ve <span class="hl hl-term" data-term="ataksi">ataksiyi</span> değerlendir; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>/<span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremiyi</span> düzelt.</li>
+<li><span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span> santral patern (normal head impulse, yön değiştiren/dikey <span class="hl hl-term" data-term="nistagmus">nistagmus</span>, skew) veya <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> varsa inme protokolü: acil kontrastsız <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ve difüzyon <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>; erken dönemde <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> negatif olabilir, şüphede tekrarla.</li>
+<li>Son iyi olma ≤4,5 saatse ve kontrendikasyon yoksa <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tromboliz (<span class="hl hl-drug" data-drug="alteplaz">alteplaz</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,9 mg/kg</span> max <span class="hl hl-dose" data-abbr="mg = miligram">90 mg</span> veya <span class="hl hl-drug" data-drug="tenekteplaz">tenekteplaz</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,25 mg/kg</span> max <span class="hl hl-dose" data-abbr="mg = miligram">25 mg</span>); <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> &lt;185/110 (<span class="hl hl-drug" data-drug="labetalol">labetalol</span>/<span class="hl hl-drug" data-drug="nikardipin">nikardipin</span>). Baziler/vertebral oklüzyonda trombektomi için inme merkezine sevk.</li>
+<li>Kanamada nöroşirürji (<span class="hl hl-term" data-term="hematom">hematom</span> boşaltma, <span class="hl hl-term" data-term="evd" data-abbr="EVD = External Ventricular Drain (Eksternal Ventriküler Drenaj)">EVD</span>), <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> 130–150 mmHg ve <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> tersine çevirme; yutma değerlendirmesi ve aspirasyon önlemi.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span>, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="pupil">pupil</span>, yutma, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span> ve glukozu sık izle; <span class="hl hl-term" data-term="bilinc">bilinç</span> düşüşü, yeni kraniyal sinir felci, solunum düzensizliği, <span class="hl hl-term" data-term="ataksi">ataksi</span> artışı veya kanama şüphesi acil <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> sevki nedenidir. Sevk/taburcu: tüm santral <span class="hl hl-term" data-term="vertigo">vertigo</span>/inme şüphesi inme ünitesi/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>&#39;ye sevk edilir; <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> tedavisi başlık 10&#39;da.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>İlk değerlendirme:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O₂</span>, monitör, glukoz, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, <span class="hl hl-term" data-term="npo" data-abbr="NPO = Nil Per Os (Ağızdan Hiçbir Şey Verme)">NPO</span>; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>/<span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> düzeltilir. <span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span>: head impulse normal (santral), yön değiştiren/dikey <span class="hl hl-term" data-term="nistagmus">nistagmus</span>, skew sapması santral lehine. <span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span> ve yutma değerlendirmesi yapılır.</li>
+<li><strong>Tromboliz:</strong> Son iyi olma ≤4,5 saat ve kontrendikasyon yoksa <span class="hl hl-drug" data-drug="alteplaz">alteplaz</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,9 mg/kg</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">90 mg</span>; %10 bolus, kalan 60 dk <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>) veya <span class="hl hl-drug" data-drug="tenekteplaz">tenekteplaz</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,25 mg/kg</span> (max <span class="hl hl-dose" data-abbr="mg = miligram">25 mg</span>) <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> bolus; <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> &lt;185/110 (<span class="hl hl-drug" data-drug="labetalol">labetalol</span> <span class="hl hl-dose" data-abbr="mg = miligram">10–20 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> / <span class="hl hl-drug" data-drug="nikardipin">nikardipin</span>), sonrası 24 saat &lt;180/105.</li>
+<li><strong>Trombektomi:</strong> Baziler/vertebral oklüzyonda ≤6 saat (seçili 6–24 saat) nörogirişimsel trombektomi; inme merkezine acil transfer.</li>
+<li><strong>Kanama:</strong> Nöroşirürji (<span class="hl hl-term" data-term="hematom">hematom</span> boşaltma, <span class="hl hl-term" data-term="evd" data-abbr="EVD = External Ventricular Drain (Eksternal Ventriküler Drenaj)">EVD</span>), <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> 130–150 mmHg, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> tersine çevirme.</li>
+<li><strong>Sonraki bakım:</strong> Yutma değerlendirmesi, aspirasyon önlemi, <span class="hl hl-term" data-term="dvt" data-abbr="DVT = Deep Vein Thrombosis (derin ven trombozu)">DVT</span> proflaksisi, <span class="hl hl-term" data-term="ates">ateş</span>/glukoz kontrolü; saatlik/2 saatte bir <span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span>, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> ve <span class="hl hl-term" data-term="pupil">pupil</span> izlemi.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İnme ilerlemesi, serebellar/beyin sapı <span class="hl hl-term" data-term="odem">ödemi</span>, <span class="hl hl-crit">herniasyon</span>, hidrosefali, aspirasyon <span class="hl hl-term" data-term="pnomoni">pnömonisi</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, kardiyoembolik nüks, ölüm; trombolizde kanama.</li>
+<li>Prognoz: hızlı reperfüzyon ve küçük lezyon iyi; baziler oklüzyon, <span class="hl hl-crit">bilinç kaybı</span>, gecikmiş başvuru, büyük infarkt kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span>, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="pupil">pupil</span>, yutma saatlik/2 saatte bir; <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO₂</span>, glukoz, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>.</li>
+<li>Yatış: tüm santral <span class="hl hl-term" data-term="vertigo">vertigo</span>/inme şüphesi inme ünitesi/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>.</li>
+<li>Taburcu: nörolojik <span class="hl hl-term" data-term="stabilite">stabilite</span>, defisit/<span class="hl hl-term" data-term="disfaji">disfaji</span> planı, ikincil koruma (<span class="hl hl-drug" data-drug="antiplatelet">antiplatelet</span>/<span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span>, statin, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>), rehabilitasyon.</li>
+<li>Konsültasyon: nöroloji, nöroradyoloji, nöroşirürji, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, kardiyoloji.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör, glukoz, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, <span class="hl hl-term" data-term="npo" data-abbr="NPO = Nil Per Os (Ağızdan Hiçbir Şey Verme)">NPO</span> (<span class="hl hl-term" data-term="disfaji">disfaji</span> riski); iki kolda <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="nabiz">nabız</span>/<span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>, <span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span>, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="pupil">pupil</span>, kraniyal sinirler, <span class="hl hl-term" data-term="ataksi">ataksi</span>; <span class="hl hl-term" data-term="hints" data-abbr="HINTS = Head Impulse, Nystagmus, Test of Skew (Baş İtme, Nistagmus, Skew Testi)">HINTS</span> santral patern; kontrastsız <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> ve difüzyon <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> (ilk 24–48 saatte negatif olabilir), <span class="hl hl-term" data-term="cta" data-abbr="CTA = Computed Tomography Angiography (kontrastlı damar BT'si)">CTA</span>/<span class="hl hl-term" data-term="mra" data-abbr="MRA = Magnetic Resonance Angiography / Mineralocorticoid Receptor Antagonist (MR Anjiyografi / Mineralokortikoid Antagonist)">MRA</span>; kanama/<span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> dışlanır.</li>
+<li>Tedavi: inme protokolü — son iyi olma ≤4,5 saat ise <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tromboliz (<span class="hl hl-drug" data-drug="alteplaz">alteplaz</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,9 mg/kg</span> max <span class="hl hl-dose" data-abbr="mg = miligram">90 mg</span> veya <span class="hl hl-drug" data-drug="tenekteplaz">tenekteplaz</span> <span class="hl hl-dose" data-abbr="mg = miligram">0,25 mg/kg</span> max <span class="hl hl-dose" data-abbr="mg = miligram">25 mg</span>), <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> &lt;185/110 (sonrası 24 saat &lt;180/105); baziler/vertebral oklüzyonda trombektomi/nörogirişim değerlendirmesi, inme merkezi; kanamada nöroşirürji (<span class="hl hl-term" data-term="hematom">hematom</span> boşaltma, <span class="hl hl-term" data-term="evd" data-abbr="EVD = External Ventricular Drain (Eksternal Ventriküler Drenaj)">EVD</span>), <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> 130–150, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> tersine çevirme; yutma değerlendirmesi, <span class="hl hl-term" data-term="dvt" data-abbr="DVT = Deep Vein Thrombosis (derin ven trombozu)">DVT</span> profilaksisi (kanama dışlandıktan sonra).</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: tüm santral <span class="hl hl-term" data-term="vertigo">vertigo</span>/inme şüphesi inme ünitesi/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; <span class="hl hl-term" data-term="entubasyon">entübasyon</span>: <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS ≤8</span> veya <span class="hl hl-term" data-term="bilinc">bilinç</span> bozulması, solunum yetersizliği, yutma kaybı/aspirasyon riski, <span class="hl hl-term" data-term="kitle">kitle</span> etkisi/<span class="hl hl-crit">herniasyon</span> bulguları; baziler oklüzyon ve tromboliz sonrası yakın takip.</li>
+<li>İzlem: <span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span>, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="pupil">pupil</span>, yutma 1–2 saatte bir (tromboliz sonrası daha sık), <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, glukoz; kritik: <span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span> artışı, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüşü</span>, <span class="hl hl-term" data-term="anizokori">anizokori</span>, yeni beyin sapı bulgusu (solunum düzensizliği, <span class="hl hl-term" data-term="bradikardi">bradikardi</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span> bozulması), kanama şüphesi → acil <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; konsültasyon: nöroloji, nöroradyoloji, nöroşirürji, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>, <span class="hl hl-term" data-term="kbb" data-abbr="KBB = Kulak, Burun, Boğaz (Kulak-Burun-Boğaz Hastalıkları)">KBB</span>, kardiyoloji.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: nörolojik <span class="hl hl-term" data-term="stabilite">stabilite</span> (<span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span>/<span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüşü</span> yok), yutma güvenli, <span class="hl hl-route" data-abbr="Oral = ağız yoluyla">oral</span> ilaç alabilir, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> kontrollü, ikincil koruma başlanmış, komplikasyon yok, rehabilitasyon planı hazır.</li>
+<li>Reçete: nedene yönelik — iskemide <span class="hl hl-drug" data-drug="antiplatelet">antiplatelet</span> (<span class="hl hl-drug" data-drug="aspirin">aspirin</span>/<span class="hl hl-drug" data-drug="klopidogrel">klopidogrel</span>) veya <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>&#39;de <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span>, yüksek yoğunluklu statin, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ilaçları; kanamada <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ilaçları, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> restart kararı nöroloji/kardiyoloji ile; <span class="hl hl-term" data-term="ms" data-abbr="MS = Multiple Sclerosis (Multipl Skleroz)">MS</span>/migren/tümör nedeninde ilgili tedavi; yutma terapisi ve fizyoterapi.</li>
+<li>Kontrol: 1–2 hafta içinde nöroloji; 24–48 saatte uygun görüntüleme tekrarı ve etiyoloji (<span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>/monitör, ekokardiyografi, karotis/vertebral Doppler/<span class="hl hl-term" data-term="cta" data-abbr="CTA = Computed Tomography Angiography (kontrastlı damar BT'si)">CTA</span>); yeni <span class="hl hl-term" data-term="vertigo">vertigo</span>, <span class="hl hl-term" data-term="diplopi">diplopi</span>, <span class="hl hl-term" data-term="disfaji">disfaji</span>, disartri, güçsüzlük veya <span class="hl hl-term" data-term="bilinc">bilinç</span> değişikliğinde 112; sürücülük kısıtı, sigara bırakma.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-vestibular_norit.html"><small>← Önceki</small><span>Vestibüler Nörit</span></a><a class="pg next" href="h-gbs.html"><small>Sonraki →</small><span>Guillain-Barré Sendromu</span></a></nav>
+  <p class="back-cat"><a href="kat-norolojik.html">← Nörolojik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

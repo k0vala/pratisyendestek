@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bakteriyel Menenjit • Acil Hekimliği</title>
+<meta name="description" content="Bakteriyel Menenjit: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#c2410c">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-enfeksiyon.html">Enfeksiyon Acilleri</a><span>/</span><span>Bakteriyel Menenjit</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-enfeksiyon.html" style="--cat:#c2410c"><span>🦠</span>Enfeksiyon Acilleri</a>
+        <span class="urgent urgent-red">KIRMIZI</span>
+      </div>
+      <h1>Bakteriyel Menenjit</h1>
+      <p class="d-aka">Akut bakteriyel menenjit; meningokoksemi</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> <span class="hl hl-term" data-term="ates">Ateş</span> + <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span> + <span class="hl hl-crit">bilinç değişikliği</span>/<span class="hl hl-term" data-term="petesi">peteşi</span>: <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>/<span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>&#39;yi bekleme, antibiyotiği 30-60 dk içinde başla; damlacık izolasyonu.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Subaraknoid aralığın akut bakteriyel enfeksiyonu; S. pneumoniae, N. meningitidis, H. influenzae, Listeria ve grup B streptokok etken olabilir.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>, <span class="hl hl-term" data-term="bulanti">bulantı</span>/<span class="hl hl-term" data-term="kusma">kusma</span>, <span class="hl hl-term" data-term="fotofobi">fotofobi</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>; <span class="hl hl-term" data-term="kernig">Kernig</span>/<span class="hl hl-term" data-term="brudzinski">Brudzinski</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>.</li>
+<li>Meningokoksemide <span class="hl hl-term" data-term="petesi">peteşi</span>/<span class="hl hl-term" data-term="purpura">purpura</span>, <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>.</li>
+<li>Yaşlı, immünsüprese ve yenidoğanda bulgular silik; <span class="hl hl-term" data-term="letarji">letarji</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>/<span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span> süresi, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit">bilinç değişikliği</span>, ışık <span class="hl hl-term" data-term="hassasiyet">hassasiyeti</span>.</li>
+<li><blockquote>
+<p>50 yaş, immünsüpresyon, alkolizm, aspleni, <span class="hl hl-term" data-term="hiv" data-abbr="HIV = Human Immunodeficiency Virus (İnsan Bağışıklık Yetmezliği Virüsü)">HIV</span>, <span class="hl hl-drug" data-drug="steroid">steroid</span>, diyabet, yenidoğan.</p>
+</blockquote>
+</li>
+<li>Sinüzit, otit, kafa travması, <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> kaçağı; seyahat, <span class="hl hl-drug" data-drug="asi">aşı</span>; temaslı öyküsü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="ates">Ateş</span>, <span class="hl hl-term" data-term="tasikardi">taşikardi</span>, <span class="hl hl-crit" data-term="hipotansiyon">hipotansiyon</span>, <span class="hl hl-term" data-term="takipne">takipne</span>; <span class="hl hl-term" data-term="toksik gorunum">toksik görünüm</span>.</li>
+<li><span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, <span class="hl hl-term" data-term="ense sertligi">ense sertliği</span>, <span class="hl hl-term" data-term="kernig">Kernig</span>/<span class="hl hl-term" data-term="brudzinski">Brudzinski</span>, <span class="hl hl-term" data-term="fotofobi">fotofobi</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="papilodem">papilödem</span>.</li>
+<li><span class="hl hl-term" data-term="petesi">Peteşi</span>/<span class="hl hl-term" data-term="purpura">purpura</span>; otit, sinüzit.</li>
+<li>Kırmızı bayrak: <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;15</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="petesi">peteşi</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Viral menenjit: <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> lenfositik, glukoz normal.</li>
+<li>Ensefalit: <span class="hl hl-crit">bilinç değişikliği</span>/<span class="hl hl-crit" data-term="nobet">nöbet</span> önde; <span class="hl hl-term" data-term="hsv" data-abbr="HSV = Herpes Simplex Virus (Herpes Simpleks Virüsü)">HSV</span> <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span>, <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span>.</li>
+<li><span class="hl hl-term" data-term="subaraknoid kanama">Subaraknoid kanama</span>: ani <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>&#39;de kan.</li>
+<li>Beyin <span class="hl hl-term" data-term="apse">apsesi</span>/tümör: <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="papilodem">papilödem</span>.</li>
+<li>Migren/<span class="hl hl-crit" data-term="deliryum">deliryum</span>/toksik: <span class="hl hl-term" data-term="ates">ateş</span> ve <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> normal.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: kan kültürü ×2, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>, laktat, koagülasyon, glukoz, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, elektrolit, <span class="hl hl-term" data-term="hiv" data-abbr="HIV = Human Immunodeficiency Virus (İnsan Bağışıklık Yetmezliği Virüsü)">HIV</span>.</li>
+<li><span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>: açılış basıncı, hücre, protein, glukoz, Gram, kültür, <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span>; <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>/<span class="hl hl-term" data-term="papilodem">papilödem</span>/<span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;15</span>/yeni <span class="hl hl-term" data-term="nobet">nöbette</span> önce <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>.</li>
+<li>Beklenen: &gt;1000/mm³ nötrofil, protein &gt;45, glukoz &lt;40 veya kan glukozunun &lt;%60&#39;ı.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong><span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> ve <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span>:</strong> Açılış basıncı, hücre, protein, glukoz, Gram, kültür ve <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span> alınır; &gt;1000/mm³ nötrofil, protein &gt;45 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, glukoz &lt;40 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL veya kan glukozunun &lt;%60&#39;ı bakteriyel menenjit lehinedir. <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;15</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="papilodem">papilödem</span> veya yeni <span class="hl hl-term" data-term="nobet">nöbette</span> <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> önce yapılır; <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> geciktirilmez.</li>
+<li><strong>Kan kültürü ×2, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> ve laktat:</strong> <span class="hl hl-term" data-term="lokositoz">Lökositoz</span>, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> ve <span class="hl hl-crit" data-term="laktat yuksekligi">laktat yüksekliği</span> <span class="hl hl-term" data-term="sepsis">sepsis</span> ve sistemik tutulumu gösterir; kültür etkeni belirler.</li>
+<li><strong>Koagülasyon ve trombosit:</strong> <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> ile <span class="hl hl-term" data-term="petesi">peteşi</span>/<span class="hl hl-term" data-term="purpura">purpura</span> varlığını değerlendirir; uzama meningokoksemide acil tedavi gerektirir.</li>
+<li><strong>Glukoz, <span class="hl hl-term" data-term="cr" data-abbr="Cr = Creatinine (kreatinin)">Cr</span>, elektrolit ve <span class="hl hl-term" data-term="hiv" data-abbr="HIV = Human Immunodeficiency Virus (İnsan Bağışıklık Yetmezliği Virüsü)">HIV</span>:</strong> <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span>, <span class="hl hl-term" data-term="aki" data-abbr="AKI = Acute Kidney Injury (Akut Böbrek Hasarı)">AKI</span>, <span class="hl hl-term" data-term="hiponatremi" data-abbr="Na = Sodyum; hiponatremi = serum Na düşüklüğü">hiponatremi</span> ve immünsüpresyonu ortaya koyar; ampirik tedavi ve izlemi etkiler.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik + <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span>: nötrofil ağırlıklı pleositoz (&gt;1000/mm³), yüksek protein, düşük glukoz; etken Gram/kültür/<span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span> ile. Kesin tanı kültür veya <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span> ile.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Kararlı / kararsız ayrımı:</strong> <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;15</span>, yeni <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-crit" data-term="sok">şok</span> (<span class="hl hl-crit" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP &lt;90</span>, <span class="hl hl-crit" data-term="laktat yuksekligi">laktat ≥4</span>), <span class="hl hl-term" data-term="petesi">peteşi</span>/<span class="hl hl-term" data-term="purpura">purpura</span>, <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span> veya Cushing triadı kararsızdır; <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> gerekir. <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> 15, vital stabil, <span class="hl hl-term" data-term="nobet">nöbeti</span> ve fokal bulgusu olmayan hasta kararlıdır; yine de tüm bakteriyel menenjit şüphesi yatırılır.</li>
+<li><strong>Kriter / <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> ayrıntısı:</strong> <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span>&#39;<span class="hl hl-term" data-term="ta" data-abbr="TA = Tansiyon Arteriyel (Kan Basıncı)">ta</span> &gt;1000/mm³ nötrofil, protein &gt;45 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL, glukoz &lt;40 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL veya kan glukozunun &lt;%60&#39;ı tipiktir. Açılış basıncı, Gram, kültür ve <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span> alınır. <span class="hl hl-term" data-term="fokal defisit">Fokal defisit</span>, <span class="hl hl-term" data-term="papilodem">papilödem</span>, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;15</span>, yeni <span class="hl hl-crit" data-term="nobet">nöbet</span> veya şüpheli <span class="hl hl-term" data-term="kitle">kitle</span> varsa <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> öncesi <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> istenir; <span class="hl hl-term" data-term="anca" data-abbr="ANCA = Antineutrophil Cytoplasmic Antibody (anti-nötrofil sitoplazmik antikor)">ancak</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>/<span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>&#39;yi beklemez. Kısmi tedavi almış hastada <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> bulguları silikleşir; immünsüprese ve yenidoğanda pleositoz az olabilir.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Viral menenjitte <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> lenfositik, glukoz normaldir, <span class="hl hl-term" data-term="bilinc">bilinç</span> korunur. Ensefalitte <span class="hl hl-crit">bilinç değişikliği</span> ve <span class="hl hl-crit" data-term="nobet">nöbet</span> öndedir. <span class="hl hl-term" data-term="subaraknoid kanama">Subaraknoid kanamada</span> ani şimşek <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span> ve <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>&#39;de kan vardır. Beyin <span class="hl hl-term" data-term="apse">apsesi</span>/tümöründe fokal bulgu ve <span class="hl hl-term" data-term="papilodem">papilödem</span> öne çıkar; migren/<span class="hl hl-term" data-term="deliryum">deliryumda</span> <span class="hl hl-term" data-term="ates">ateş</span> ve <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> normaldir.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Damlacık izolasyonu uygulanır; <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 12 saatte bir + <span class="hl hl-drug" data-drug="vankomisin">vankomisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">15-20 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8-12 saatte bir başlanır. &gt;50 yaş, immünsüprese, alkolik ve yenidoğanda <span class="hl hl-drug" data-drug="ampisilin">ampisilin</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 4 saatte bir eklenir. <span class="hl hl-drug" data-drug="deksametazon">Deksametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 6 saatte bir 4 gün, ilk <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> dozuyla verilir. Ensefalit şüphesinde <span class="hl hl-drug" data-drug="asiklovir">asiklovir</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir eklenir; <span class="hl hl-crit" data-term="nobet">nöbet</span> ve kafa içi basıncı yönetilir. Renal yetmezlikte doz ayarlanır; gebede <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> ve <span class="hl hl-drug" data-drug="deksametazon">deksametazon</span> uygundur.</li>
+<li><strong>İzlem / kötüleşme:</strong> <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, vital, <span class="hl hl-term" data-term="pupil">pupil</span>, nörolojik muayene ve <span class="hl hl-crit" data-term="nobet">nöbet</span> 24-48 saatte izlenir; yanıt 48-72 saatte görülür. <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS düşüşü</span>, <span class="hl hl-term" data-term="pupil">pupil</span> eşitsizliği, Cushing triadı, dirençli <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>, <span class="hl hl-crit" data-term="sok">şok</span> veya yayılan <span class="hl hl-term" data-term="petesi">peteşi</span> kötüleşmedir. Temaslılara <span class="hl hl-drug" data-drug="rifampisin">rifampisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">600 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 12 saatte bir 2 gün, <span class="hl hl-drug" data-drug="siprofloksasin">siprofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> tek doz veya gebede <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="mg = miligram">250 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> tek doz yapılır; işitme taraması ve bildirim unutulmaz.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>; monitör, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, iki <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; damlacık izolasyonu ve maske, iki kan kültürü al; <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>/<span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>&#39;yi beklemeden 30–60 dakikada <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> başla.</li>
+<li><span class="hl hl-drug" data-drug="seftriakson">Seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 12 saatte bir (<span class="hl hl-dose" data-abbr="mL = mililitre">100 mL</span> <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span>&#39;de 30 dk) + <span class="hl hl-drug" data-drug="vankomisin">vankomisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">15–20 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8–12 saatte bir (60 dk üzeri); &gt;50 yaş, immünsüprese veya alkolikte <span class="hl hl-drug" data-drug="ampisilin">ampisilin</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 4 saatte bir ekle.</li>
+<li><span class="hl hl-drug" data-drug="deksametazon">Deksametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>, ilk <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> dozundan önce veya <span class="hl hl-term" data-term="es" data-abbr="ES = Eritrosit Süspansiyonu (kan ürünü; eritrosit konsantresi)">eş</span> zamanlı ver; 6 saatte bir idamesi başlık 10&#39;da.</li>
+<li>Ensefalit düşündüren bulguda <span class="hl hl-drug" data-drug="asiklovir">asiklovir</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir ekle; <span class="hl hl-term" data-term="nobet">nöbeti</span> benzodiazepinle kır, başı 30° yükselt, gerekirse hipertonik <span class="hl hl-drug" data-drug="salin">salin</span>/<span class="hl hl-drug" data-drug="mannitol">mannitol</span>.</li>
+<li><span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> öncesi <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>: <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="papilodem">papilödem</span>, yeni <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;15</span>, immünsüpresyon; kontrendikasyon yoksa <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> yap. Temaslı profilaksisi ve bildirim başlık 10.</li>
+<li>Acilde izlem: <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, vital, nörolojik muayene, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span>, <span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span> ≥65 ve <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>; 48–72 saatte yanıt yoksa görüntüleme/<span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> tekrarı. <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;8</span>–9, <span class="hl hl-crit" data-term="status epileptikus">status epileptikus</span>, <span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span> &lt;65/<span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%92</span>, <span class="hl hl-crit">solunum yetmezliği</span> veya <span class="hl hl-crit">herniasyon</span> bulgusunda <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>. Sevk/taburcu: tüm vakalar yatırılır; acilden taburcu edilmez.</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>İzolasyon ve <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>:</strong> Damlacık izolasyonu, maske; <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, iki <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol, monitör. İki kan kültürü al; <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>&#39;yi beklemeden 30-60 dk içinde <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span>&#39;ı (<span class="hl hl-dose" data-abbr="mL = mililitre">100 mL</span> <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span>/30 dk veya yavaş <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span>) + vankomisini <span class="hl hl-dose" data-abbr="mg = miligram">15-20 mg/kg</span> (<span class="hl hl-dose" data-abbr="mL = mililitre">100-250 mL</span> <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span>, 60 dk üzeri, hızlı verme) başla; &gt;50 yaş, immünsüprese, alkolikte <span class="hl hl-drug" data-drug="ampisilin">ampisilin</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 4 saatte bir ekle. <span class="hl hl-drug" data-drug="deksametazon">Deksametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span>&#39;ı ilk <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> dozundan önce veya <span class="hl hl-term" data-term="es" data-abbr="ES = Eritrosit Süspansiyonu (kan ürünü; eritrosit konsantresi)">eş</span> zamanlı <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> ver, 6 saatte bir 4 gün sürdür.</li>
+<li><strong><span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>:</strong> Sedasyon/analjezi sonrası lateral dekübit; steril örtü, %2 <span class="hl hl-drug" data-drug="lidokain">lidokain</span> ile yerel anestezi; <span class="hl hl-term" data-term="l3" data-abbr="L3 = Third Lumbar Vertebra (Üçüncü Lomber Vertebra; bel omuru L3)">L3</span>-4/<span class="hl hl-term" data-term="l4-5" data-abbr="L4-L5 = Fourth-Fifth Lumbar Vertebrae/Interspace (Dördüncü-Beşinci Lomber Seviye)">L4-5</span> aralığından spinal iğneyle gir, açılış basıncını ölç, 4 tüpe <span class="hl hl-term" data-term="bos" data-abbr="BOS = Beyin Omurilik Sıvısı (Cerebrospinal Fluid / CSF)">BOS</span> al (hücre, protein/glukoz, Gram/kültür, <span class="hl hl-term" data-term="pcr" data-abbr="PCR = Polymerase Chain Reaction (Polimeraz Zincir Reaksiyonu)">PCR</span>). <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;15</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="papilodem">papilödem</span>, <span class="hl hl-term" data-term="nobet">nöbette</span> önce <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> çek.</li>
+<li><strong>Ensefalit şüphesi:</strong> <span class="hl hl-drug" data-drug="asiklovir">Asiklovir</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg/kg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 8 saatte bir, <span class="hl hl-dose" data-abbr="mL = mililitre">100 mL</span> <span class="hl hl-term" data-term="sf" data-abbr="SF = Serum Fizyolojik (İzotonik Sodyum Klorür)">SF</span>&#39;de 1 saat <span class="hl hl-route" data-abbr="İnfüzyon = damar içine yavaş/sürekli verme">infüzyon</span>, bol hidrasyon.</li>
+<li><strong><span class="hl hl-crit" data-term="nobet">Nöbet</span>/<span class="hl hl-term" data-term="icp" data-abbr="ICP = Intracranial Pressure (Kafa İçi Basınç)">ICP</span>:</strong> Benzodiazepinle <span class="hl hl-term" data-term="nobet">nöbeti</span> kes, <span class="hl hl-drug" data-drug="levetirasetam">levetirasetam</span>; başı 30° yükselt, gerekirse hipertonik <span class="hl hl-drug" data-drug="salin">salin</span>/<span class="hl hl-drug" data-drug="mannitol">mannitol</span>.</li>
+<li><strong>Temaslı:</strong> <span class="hl hl-drug" data-drug="rifampisin">Rifampisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">600 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> 12 saatte bir 2 gün; alternatif <span class="hl hl-drug" data-drug="siprofloksasin">siprofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> tek doz veya gebede <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="mg = miligram">250 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span>.</li>
+<li><strong>İzlem:</strong> <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, vital, nörolojik; tedaviyi 7-14 güne tamamla.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li><span class="hl hl-crit" data-term="nobet">Nöbet</span>, kafa içi basınç artışı/<span class="hl hl-crit">herniasyon</span>, hidrosefali, iskemik inme, <span class="hl hl-term" data-term="dic" data-abbr="DIC = Disseminated Intravascular Coagulation (Yaygın Damar İçi Pıhtılaşma)">DIC</span>, ölüm.</li>
+<li><span class="hl hl-term" data-term="isitme kaybi">İşitme kaybı</span>, bilişsel bozukluk, epilepsi, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, tekrarlayan menenjit.</li>
+<li>Prognoz: erken antibiyotikle iyi; ileri yaş, gecikme, <span class="hl hl-crit" data-term="sok">şok</span> ve pnömokokta kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span>, vital, nörolojik muayene; yanıt 48-72 saatte; tedavi 7-14 gün.</li>
+<li>Yatış: tüm hastalar; <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-term" data-term="bilinc">bilinç</span> depresyonu, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="hipoksemi">hipoksemi</span>.</li>
+<li>Taburcu: klinik stabil, tedavi tamamlanmış; işitme taraması, nörolojik izlem.</li>
+<li>Konsültasyon: enfeksiyon, nöroloji/nöroşirürji, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; bildirim, temaslı profilaksisi.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: damlacık izolasyonu; <span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span>/<span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>&#39;yi beklemeden 30–60 dk içinde <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 12 saatte bir + <span class="hl hl-drug" data-drug="vankomisin">vankomisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">15–20 mg/kg</span> 8–12 saatte bir; &gt;50 yaş/immünsüprese/alkolikte <span class="hl hl-drug" data-drug="ampisilin">ampisilin</span> <span class="hl hl-dose" data-abbr="g = gram">2 g</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 4 saatte bir; <span class="hl hl-drug" data-drug="deksametazon">deksametazon</span> <span class="hl hl-dose" data-abbr="mg = miligram">10 mg</span> <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> 6 saatte bir 4 gün, ilk <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> dozuyla.</li>
+<li><span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> öncesi <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>: <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span>, <span class="hl hl-term" data-term="papilodem">papilödem</span>, yeni <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;15</span>, immünsüpresyon; kan kültürü ×2 alınır.</li>
+<li>Yatış: tüm vakalar; <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: <span class="hl hl-crit" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS &lt;8</span>–9, <span class="hl hl-crit" data-term="status epileptikus">status epileptikus</span>, <span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span> &lt;65/<span class="hl hl-crit" data-term="sok">şok</span>, <span class="hl hl-crit" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2 &lt;%92</span>, <span class="hl hl-crit">solunum yetmezliği</span>, <span class="hl hl-crit">herniasyon</span> bulguları.</li>
+<li>Hedefler: <span class="hl hl-term" data-term="map" data-abbr="MAP = Mean Arterial Pressure (ortalama arter basıncı)">MAP</span> ≥65, <span class="hl hl-term" data-term="spo2" data-abbr="SpO2 = Peripheral Oxygen Saturation (oksijen doygunluğu)">SpO2</span> ≥%94, <span class="hl hl-term" data-term="gks" data-abbr="GKS = Glasgow Koma Skalası (bilinç düzeyi puanı)">GKS</span> düzelmesi, <span class="hl hl-term" data-term="ates">ateş</span> düşüşü 48–72 saatte, <span class="hl hl-crit" data-term="nobet">nöbet</span> kontrolü, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span> 135–145; 48–72 saatte yanıt yoksa görüntüleme/<span class="hl hl-term" data-term="lp" data-abbr="LP = Lumbar Puncture (Lomber Ponksiyon)">LP</span> tekrarı; tedavi 7–14 gün.</li>
+<li>Temaslı profilaksisi: <span class="hl hl-drug" data-drug="rifampisin">rifampisin</span> <span class="hl hl-dose" data-abbr="mg = miligram">600 mg</span> 12 saatte bir 2 gün, <span class="hl hl-drug" data-drug="siprofloksasin">siprofloksasin</span> <span class="hl hl-dose" data-abbr="mg = miligram">500 mg</span> tek doz veya <span class="hl hl-drug" data-drug="seftriakson">seftriakson</span> <span class="hl hl-dose" data-abbr="mg = miligram">250 mg</span> <span class="hl hl-route" data-term="im" data-abbr="IM = intramusküler (kas içi)">IM</span> tek doz (gebe); aynı gün halk sağlığına bildirim.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: klinik tam düzelme, <span class="hl hl-term" data-term="ates">ateşsiz</span> ≥24–48 saat, oral alım, nörolojik muayene stabil, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> tedavi tamamlanmış.</li>
+<li>Plan: taburculukta işitme taraması ve nörolojik değerlendirme planlanır; temaslılara profilaksi; pnömokok, meningokok ve Hib <span class="hl hl-drug" data-drug="asi">aşı</span> planı.</li>
+<li>Kontrol: 2–4 hafta içinde enfeksiyon/nöroloji; <span class="hl hl-term" data-term="isitme kaybi">işitme kaybı</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span> veya kalıcı defisit varsa erken.</li>
+<li>Uyarılar: <span class="hl hl-term" data-term="ates">ateşin</span> tekrarlaması, şiddetli <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>, <span class="hl hl-crit" data-term="nobet">nöbet</span>, <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-term" data-term="kusma">kusma</span> → acil başvuru.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-sepsis.html"><small>← Önceki</small><span>Sepsis ve Septik Şok</span></a><a class="pg next" href="h-ensefalit.html"><small>Sonraki →</small><span>Akut Ensefalit</span></a></nav>
+  <p class="back-cat"><a href="kat-enfeksiyon.html">← Enfeksiyon Acilleri kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>

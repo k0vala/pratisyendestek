@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Geçici İskemik Atak (TIA) • Acil Hekimliği</title>
+<meta name="description" content="Geçici İskemik Atak (TIA): tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+
+</head>
+<body class="disease-page" style="--accent:#4338ca">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+  </div>
+</header>
+<main class="wrap disease-wrap">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><a href="kat-norolojik.html">Nörolojik Aciller</a><span>/</span><span>Geçici İskemik Atak (TIA)</span></nav>
+  <article class="disease">
+    <header class="d-head">
+      <div class="d-badges">
+        <a class="cat-pill" href="kat-norolojik.html" style="--cat:#4338ca"><span>🧠</span>Nörolojik Aciller</a>
+        <span class="urgent urgent-yellow">SARI</span>
+      </div>
+      <h1>Geçici İskemik Atak (TIA)</h1>
+      <p class="d-aka">TIA; geçici serebral iskemi; geçici iskemik atak</p>
+      <div class="redflag"><span class="rf-ico">🚩</span><div><strong>Kırmızı bayrak:</strong> Semptomlar tamamen düzelse bile <span class="hl hl-term" data-term="tia" data-abbr="TIA = Transient Ischemic Attack (Geçici İskemik Atak)">TIA</span> acil değerlendirme gerektirir; <span class="hl hl-term" data-term="abcd" data-abbr="ABCD² = Age, Blood Pressure, Clinical Features, Duration, Diabetes (Yaş, Kan Basıncı, Klinik, Süre, Diyabet)">ABCD</span>² ≥4, <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>, karotis darlığı veya başvuru ilk 72 saatte ise erken inme riski yüksektir.</div></div>
+      <div class="hl-legend" aria-label="Renk kodu">
+        <span class="lbl">Renk kodu:</span>
+        <span class="hl hl-drug">İlaç</span>
+        <span class="hl hl-dose">Doz</span>
+        <span class="hl hl-route">Uygulama yolu</span>
+        <span class="hl hl-crit">Kritik bulgu</span>
+        <span class="hl hl-term">Terim / değer</span>
+        <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
+      </div>
+    </header>
+    <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <div class="fields"><section class="fsec" id="f-tani">
+    <h2><span class="fnum">1</span><span>Tanı</span></h2>
+    
+    <div class="fbody"><p>Fokal iskemik semptomların genellikle &lt;1 saat (tanım &lt;24 saat) içinde tamamen düzelmesi; <span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>&#39;de akut enfarkt yok.</p>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-klinik">
+    <h2><span class="fnum">2</span><span>Klinik bulgular ve semptomlar</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Ani geçici tek taraflı güçsüzlük/uyuşma, <span class="hl hl-term" data-term="konusma bozuklugu">konuşma bozukluğu</span>, amaurozis fugaks, <span class="hl hl-term" data-term="diplopi">diplopi</span>, <span class="hl hl-term" data-term="disfaji">disfaji</span>, <span class="hl hl-term" data-term="ataksi">ataksi</span>.</li>
+<li>Dakikalar içinde düzelir, muayene normal; kalıcı defisit inmedir.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-anamnez">
+    <h2><span class="fnum">3</span><span>Anamnez</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Başlangıç, süre, tam düzelme, aynı gün tekrar, son iyi zaman.</li>
+<li>Risk: &gt;60 yaş, <span class="hl hl-term" data-term="ht" data-abbr="HT = Hypertension (Hipertansiyon / Yüksek Kan Basıncı)">HT</span>, <span class="hl hl-term" data-term="dm" data-abbr="DM = Diabetes Mellitus (Şeker Hastalığı)">DM</span>, <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>, hiperlipidemi, sigara, önceki inme/<span class="hl hl-term" data-term="tia" data-abbr="TIA = Transient Ischemic Attack (Geçici İskemik Atak)">TIA</span>, karotis darlığı.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-fizik">
+    <h2><span class="fnum">4</span><span>Fizik muayene</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İki kolda <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="nabiz">nabız</span> (<span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>), karotis <span class="hl hl-term" data-term="ufurum">üfürümü</span>, tam nörolojik muayene (<span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span> 0), funduskopi.</li>
+<li>Kırmızı bayrak: semptom sürüyor, kalıcı defisit, <span class="hl hl-crit">bilinç değişikliği</span>, ani şiddetli <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-ayirici">
+    <h2><span class="fnum">5</span><span>Ayırıcı tanı ve ayrım</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Migren aurası: yavaş yayılan pozitif semptomlar, 5–20 dk, ardından <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>.</li>
+<li>Fokal <span class="hl hl-crit" data-term="nobet">nöbet</span>: ritmik <span class="hl hl-term" data-term="kasilma">kasılma</span>, dil ısırma, postiktal <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>.</li>
+<li><span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemi</span>: düşük glukoz, düzelmeyle geriler.</li>
+<li><span class="hl hl-term" data-term="senkop">Senkop</span>: prodrom, <span class="hl hl-crit">bilinç kaybı</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> yok.</li>
+<li>Subdural <span class="hl hl-term" data-term="hematom">hematom</span>: travma/<span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span>.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-lab">
+    <h2><span class="fnum">6</span><span>Lab ve görüntülemeler</span></h2>
+    
+    <div class="fbody"><ul>
+<li>İste: kranial <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> (<span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>) veya <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>; glukoz, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, <span class="hl hl-term" data-term="plt" data-abbr="PLT = Platelet (Trombosit Sayısı)">PLT</span>, koagülasyon, elektrolit, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>, lipid, <span class="hl hl-term" data-term="hba1c" data-abbr="HbA1c = Glikolize Hemoglobin (glikolize hemoglobin)">HbA1c</span>, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, kardiyak monitör, karotis Doppler/<span class="hl hl-term" data-term="cta" data-abbr="CTA = Computed Tomography Angiography (kontrastlı damar BT'si)">CTA</span>, ekokardiyografi.</li>
+<li>Beklenen: <span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>&#39;de akut lezyon inme sayılır; <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>&#39;de <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>, Doppler&#39;de karotis darlığı.</li>
+</ul>
+</div>
+    <details class="interp">
+      <summary>Bu tetkikleri nasıl yorumlayayım?</summary>
+      <div class="interp-body"><ul>
+<li><strong>Kranial <span class="hl hl-term" data-term="mr" data-abbr="MR = Magnetic Resonance Imaging (Manyetik Rezonans Görüntüleme)">MR</span> (<span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>) veya <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>:</strong> <span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>&#39;de akut difüzyon kısıtlaması yoksa <span class="hl hl-term" data-term="tia" data-abbr="TIA = Transient Ischemic Attack (Geçici İskemik Atak)">TIA</span>, varsa minör inme sayılır; <span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>&#39;de çoklu akut lezyon erken inme riskini artırır.</li>
+<li><strong><span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>/kardiyak monitör:</strong> <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span> saptanırsa <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> başlanır; 24 saatlik Holter planlanır. Normal <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>&#39;yi dışlamaz.</li>
+<li><strong>Karotis Doppler/<span class="hl hl-term" data-term="cta" data-abbr="CTA = Computed Tomography Angiography (kontrastlı damar BT'si)">CTA</span>:</strong> Semptomatik tarafta %50–99 darlık → 2 hafta içinde endarterektomi veya stentleme.</li>
+<li><strong>Glukoz, <span class="hl hl-term" data-term="hba1c" data-abbr="HbA1c = Glikolize Hemoglobin (glikolize hemoglobin)">HbA1c</span>, lipid, <span class="hl hl-term" data-term="cbc" data-abbr="CBC = Complete Blood Count (Tam Kan Sayımı)">CBC</span>, koagülasyon, <span class="hl hl-term" data-term="bun" data-abbr="BUN = Blood Urea Nitrogen (kan üre azotu)">BUN</span>/<span class="hl hl-term" data-term="kr" data-abbr="Kr = Kreatinin (böbrek işlev belirteci)">Kr</span>:</strong> <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">Hipoglisemiyi</span> dışlar, <span class="hl hl-term" data-term="abcd" data-abbr="ABCD² = Age, Blood Pressure, Clinical Features, Duration, Diabetes (Yaş, Kan Basıncı, Klinik, Süre, Diyabet)">ABCD</span>² riskini ve <span class="hl hl-drug" data-drug="antiplatelet">antiplatelet</span>/tromboliz güvenliğini belirler.</li>
+<li><strong>Ekokardiyografi:</strong> Kardiyoembolik kaynak (trombüs, <span class="hl hl-term" data-term="pfo" data-abbr="PFO = Patent Foramen Ovale (Patent Foramen Ovale; açık oval delik)">PFO</span>, vejetasyon) araştırılır; sağdan sola şant veya mural trombüs <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> kararını değiştirir.</li>
+</ul>
+</div>
+    </details>
+    
+    
+    
+  </section><section class="fsec" id="f-kriter">
+    <h2><span class="fnum">7</span><span>Tanı kriterleri</span></h2>
+    
+    <div class="fbody"><p>Klinik: ani fokal semptomlar + tam düzelme (&lt;24 saat) + <span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>&#39;de akut enfarkt yok. <span class="hl hl-term" data-term="abcd" data-abbr="ABCD² = Age, Blood Pressure, Clinical Features, Duration, Diabetes (Yaş, Kan Basıncı, Klinik, Süre, Diyabet)">ABCD</span>² (yaş ≥60, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ≥140/90, unilateral güçsüzlük=2, <span class="hl hl-term" data-term="konusma bozuklugu">konuşma bozukluğu</span>, süre ≥60 dk=2, <span class="hl hl-term" data-term="dm" data-abbr="DM = Diabetes Mellitus (Şeker Hastalığı)">DM</span>): ≥4 orta-yüksek, ≥6 yüksek rekür riski. <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>, karotis darlığı, çoklu <span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span> lezyonu da yüksek risk.</p>
+</div>
+    
+    <details class="deep">
+      <summary>Ayrıntılı anlatım: kararlı/kararsız ayrımı, kriter yorumu ve tuzaklar</summary>
+      <div class="deep-body"><ul>
+<li><strong>Risk / ağırlık ayrımı:</strong> <span class="hl hl-term" data-term="abcd" data-abbr="ABCD² = Age, Blood Pressure, Clinical Features, Duration, Diabetes (Yaş, Kan Basıncı, Klinik, Süre, Diyabet)">ABCD</span>²: yaş ≥60 (1), ilk değerlendirmede <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ≥140/90 (1), tek taraflı güçsüzlük (2), <span class="hl hl-term" data-term="konusma bozuklugu">konuşma bozukluğu</span> (1), semptom süresi ≥60 dk (2), <span class="hl hl-term" data-term="dm" data-abbr="DM = Diabetes Mellitus (Şeker Hastalığı)">DM</span> (1). ≥4 orta-yüksek, ≥6 yüksek risk; &lt;4 düşük. İlk 72 saatte başvuru, <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>, karotis darlığı ve çoklu <span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span> lezyonu da yüksek risk sayılır. Semptom sürüyor veya defisit eklendiyse artık <span class="hl hl-term" data-term="tia" data-abbr="TIA = Transient Ischemic Attack (Geçici İskemik Atak)">TIA</span> değil inmedir.</li>
+<li><strong>Kriter / tanı ayrıntısı:</strong> Ani fokal nörolojik semptomların &lt;24 saatte (pratikte genellikle &lt;1 saat) tam düzelmesi + <span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>&#39;de akut lezyon yok. <span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>&#39;de kısıtlama varsa minör inme kabul edilir; süre &gt;60 dk da tromboliz penceresi açısından inme gibi değerlendirilir. Semptomlar tam düzelse bile etiyoloji tamamlanmalıdır; erken rekür en sık 48–72 saatte.</li>
+<li><strong>Ayırıcı tuzaklar:</strong> Migren aurası (yavaş yayılan pozitif semptomlar, 5–60 dk, ardından <span class="hl hl-term" data-term="bas agrisi">baş ağrısı</span>); fokal <span class="hl hl-crit" data-term="nobet">nöbet</span> (ritmik <span class="hl hl-term" data-term="kasilma">kasılma</span>, dil ısırma, postiktal <span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>); <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span>; <span class="hl hl-term" data-term="senkop">senkop</span> (prodrom, <span class="hl hl-crit">bilinç kaybı</span>, <span class="hl hl-term" data-term="fokal defisit">fokal defisit</span> yok); subdural <span class="hl hl-term" data-term="hematom">hematom</span>; periferik vestibüler atak.</li>
+<li><strong>Tedavi ayrıntıları:</strong> Kanama dışlanınca <span class="hl hl-drug" data-drug="aspirin">aspirin</span> <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span>. Yüksek riskli <span class="hl hl-term" data-term="tia" data-abbr="TIA = Transient Ischemic Attack (Geçici İskemik Atak)">TIA</span>/minör inmede <span class="hl hl-drug" data-drug="aspirin">aspirin</span>+<span class="hl hl-drug" data-drug="klopidogrel">klopidogrel</span> <span class="hl hl-dose" data-abbr="mg = miligram">75 mg</span> 21 gün, sonra tek <span class="hl hl-drug" data-drug="antiplatelet">antiplatelet</span>. <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>&#39;de erken <span class="hl hl-term" data-term="doac" data-abbr="DOAC = Direct Oral Anticoagulant (Doğrudan Oral Antikoagülan)">DOAC</span>, karotis stenozu %50–99&#39;da 2 hafta içinde endarterektomi/stentleme. Akut dönemde <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> &gt;220/120 kontrollü düşürülür; uzun vadede &lt;130/80. Yüksek yoğunluklu statin, glisemi ve sigara kontrolü. Antikoagülasyon endikasyonu ve kanama riski birlikte değerlendirilir.</li>
+<li><strong>İzlem / kötüleşme:</strong> Nörolojik muayene ve semptom tekrarı; yatış yüksek riskli hastada. 24–48 saat ve 7 günde kontrol; yeni defisit gelişirse acil inme protokolü. Etiyoloji tamamlanmadan taburcu etme.</li>
+</ul>
+</div>
+    </details>
+    
+    
+  </section><section class="fsec" id="f-tedavi">
+    <h2><span class="fnum">8</span><span>Tedavi ve yönetim (acil serviste stabilizasyon)</span></h2>
+    <div class="phase-note"><span><strong>Acil serviste şimdi:</strong> Bu bölüm yalnızca hastayı taburcu veya sevk etmeden önce acil serviste yapılacak stabilizasyonu ve acil takibi anlatır.</span><span>Sevk/yatış sonrası plan: <a href="#f-hastane">Hastane, yatış ve yoğun bakım</a> · Taburcu sonrası: <a href="#f-ayaktan">Taburcu ve ayaktan yönetim</a></span></div>
+    <div class="fbody"><ul>
+<li><span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>: monitör, glukoz, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; son iyi olma zamanı ve semptom süresini kaydet, tam nörolojik muayene (<span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span> 0) ve iki kolda <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ölçümü yap; <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> ve kanamayı dışla.</li>
+<li>Semptomlar tamamen düzelmiş ve kanama dışlanmışsa <span class="hl hl-drug" data-drug="aspirin">aspirin</span> <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> yükle; yüksek riskli <span class="hl hl-term" data-term="tia" data-abbr="TIA = Transient Ischemic Attack (Geçici İskemik Atak)">TIA</span>/minör inmede (<span class="hl hl-term" data-term="abcd" data-abbr="ABCD² = Age, Blood Pressure, Clinical Features, Duration, Diabetes (Yaş, Kan Basıncı, Klinik, Süre, Diyabet)">ABCD</span>² ≥4 veya <span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span> ≤3) <span class="hl hl-drug" data-drug="aspirin">aspirin</span> <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span> + <span class="hl hl-drug" data-drug="klopidogrel">klopidogrel</span> <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span> yükleme; sürdürme dozları başlık 10&#39;da.</li>
+<li><span class="hl hl-term" data-term="abcd" data-abbr="ABCD² = Age, Blood Pressure, Clinical Features, Duration, Diabetes (Yaş, Kan Basıncı, Klinik, Süre, Diyabet)">ABCD</span>² ≥4, <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>, karotis darlığı (%50–99), çoklu <span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span> lezyonu, ilk 72 saatte başvuru veya semptom tekrarı varsa yatış/inme ünitesi ve hızlı etiyoloji (<span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>/monitör, karotis Doppler/<span class="hl hl-term" data-term="cta" data-abbr="CTA = Computed Tomography Angiography (kontrastlı damar BT'si)">CTA</span>, ekokardiyografi) planla.</li>
+<li>Semptom sürüyor veya yeni defisit ekleniyorsa artık <span class="hl hl-term" data-term="tia" data-abbr="TIA = Transient Ischemic Attack (Geçici İskemik Atak)">TIA</span> değildir: <span class="hl hl-term" data-term="akut inme">akut inme</span> protokolü ve tromboliz değerlendirmesi.</li>
+<li>Acilde izlem: Nörolojik muayene ve semptom tekrarını izle; yeni defisit, <span class="hl hl-term" data-term="konusma bozuklugu">konuşma bozukluğu</span> veya <span class="hl hl-term" data-term="bilinc">bilinç</span> değişikliğinde inme protokolü/sevk. Sevk/taburcu: etiyoloji tamamlanmadan taburcu etme; yüksek riskli hasta servis/inme ünitesine, düşük riskli ve planı tamamlanan taburcu (devamı başlık 10&#39;da).</li>
+</ul>
+</div>
+    
+    
+    <details class="howto">
+      <summary>Uygulamaları nasıl yapayım? (manevra, girişim, ilaç uygulama adımları)</summary>
+      <div class="howto-body"><ul>
+<li><strong>İlk değerlendirme:</strong> <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, glukoz, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; son iyi olma zamanı ve semptom süresi kaydedilir; kanama dışlanır (<span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span>). <span class="hl hl-term" data-term="abcd" data-abbr="ABCD² = Age, Blood Pressure, Clinical Features, Duration, Diabetes (Yaş, Kan Basıncı, Klinik, Süre, Diyabet)">ABCD</span>² puanlanır (yaş ≥60, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ≥140/90, tek taraflı güçsüzlük 2, <span class="hl hl-term" data-term="konusma bozuklugu">konuşma bozukluğu</span>, süre ≥60 dk 2, <span class="hl hl-term" data-term="dm" data-abbr="DM = Diabetes Mellitus (Şeker Hastalığı)">DM</span>).</li>
+<li><strong>Antitrombosit uygulaması:</strong> Kanama dışlandıktan sonra <span class="hl hl-drug" data-drug="aspirin">aspirin</span> <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span> <span class="hl hl-route" data-term="po" data-abbr="PO = peroral (ağız yoluyla)">PO</span> yükleme; yüksek riskli <span class="hl hl-term" data-term="tia" data-abbr="TIA = Transient Ischemic Attack (Geçici İskemik Atak)">TIA</span>/minör inme (<span class="hl hl-term" data-term="abcd" data-abbr="ABCD² = Age, Blood Pressure, Clinical Features, Duration, Diabetes (Yaş, Kan Basıncı, Klinik, Süre, Diyabet)">ABCD</span>² ≥4 veya <span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span> ≤3) için <span class="hl hl-drug" data-drug="aspirin">aspirin</span> <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span> + <span class="hl hl-drug" data-drug="klopidogrel">klopidogrel</span> <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span> yükleme, ardından <span class="hl hl-drug" data-drug="aspirin">aspirin</span> <span class="hl hl-dose" data-abbr="mg = miligram">75 mg</span> + <span class="hl hl-drug" data-drug="klopidogrel">klopidogrel</span> 75 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün 21 gün, sonra tek <span class="hl hl-drug" data-drug="antiplatelet">antiplatelet</span>. <span class="hl hl-drug" data-drug="aspirin">Aspirin</span> tok mideye, <span class="hl hl-drug" data-drug="klopidogrel">klopidogrel</span> günlük aynı saatte verilir.</li>
+<li><strong>Etiyolojik tedavi:</strong> <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>&#39;de <span class="hl hl-term" data-term="doac" data-abbr="DOAC = Direct Oral Anticoagulant (Doğrudan Oral Antikoagülan)">DOAC</span> (böbrek fonksiyonuna göre), yüksek yoğunluklu statin. <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>: akut dönemde <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> &gt;220/120 ise kontrollü düşür; uzun vadede &lt;130/80. Semptomatik karotis stenozu %50–99&#39;da 2 hafta içinde endarterektomi/stentleme; nöroloji/kardiyoloji/vasküler cerrahi.</li>
+</ul>
+</div>
+    </details>
+    
+  </section><section class="fsec" id="f-komplikasyon">
+    <h2><span class="fnum">9</span><span>Komplikasyonlar ve prognoz</span></h2>
+    
+    <div class="fbody"><ul>
+<li>Erken rekür en sık ilk 48–72 saat ve 7 günde; inme riski %10–20. Geç: miyokard enfarktüsü, vasküler demans, inme, ölüm.</li>
+<li>Prognoz: <span class="hl hl-term" data-term="abcd" data-abbr="ABCD² = Age, Blood Pressure, Clinical Features, Duration, Diabetes (Yaş, Kan Basıncı, Klinik, Süre, Diyabet)">ABCD</span>² ≥6, <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>, karotis darlığı, <span class="hl hl-term" data-term="dm" data-abbr="DM = Diabetes Mellitus (Şeker Hastalığı)">DM</span> ve uyumsuzluk kötü.</li>
+</ul>
+</div>
+    
+    
+    
+    
+  </section><section class="fsec" id="f-izlem">
+    <h2><span class="fnum">10</span><span>İzlem, tedaviye yanıt, sevk/yatış ve taburculuk planı</span></h2>
+    <div class="phase-note stage-note"><span><strong>Sevk / yatış ve taburculuk planı:</strong> Acilde stabilize edilen hasta için yatırıldığı servis ve yoğun bakımdaki izlem ile taburculuk sonrası hasta/ayaktan plan burada ayrı ayrı verilir. Acil stabilizasyon 8. başlıktadır.</span></div>
+    <div class="fbody"><ul>
+<li>Nörolojik muayene, semptom tekrarı; etyoloji tamamlanana kadar gözlem; defisit gelişirse tromboliz.</li>
+<li>Yatış: yüksek riskli <span class="hl hl-term" data-term="tia" data-abbr="TIA = Transient Ischemic Attack (Geçici İskemik Atak)">TIA</span> (<span class="hl hl-term" data-term="abcd" data-abbr="ABCD² = Age, Blood Pressure, Clinical Features, Duration, Diabetes (Yaş, Kan Basıncı, Klinik, Süre, Diyabet)">ABCD</span>² ≥4, <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>, karotis darlığı, çoklu <span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span>, ilk 72 saat).</li>
+<li>Taburcu: semptomsuz, etiyoloji planlanmış, <span class="hl hl-drug" data-drug="antiplatelet">antiplatelet</span>/statin başlanmış; 24–48 saat ve 7 günde kontrol.</li>
+<li>Konsültasyon: nöroloji, kardiyoloji, vasküler cerrahi.</li>
+</ul>
+</div>
+    
+    
+    
+    <div class="subblock sub-hastane" id="f-hastane">
+      <h3><span class="sb-ico" aria-hidden="true">🏥</span> Hastane, yatış ve yoğun bakım</h3>
+      <div class="fbody"><ul>
+<li>Acilde: <span class="hl hl-term" data-term="abcde" data-abbr="ABCDE = Airway, Breathing, Circulation, Disability, Exposure (Havayolu, Solunum, Dolaşım, Nörolojik Durum, Maruziyet)">ABCDE</span>, monitör, glukoz, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> yol; son iyi olma zamanı ve semptom süresi; tam nörolojik muayene (<span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span> 0), iki kolda <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, <span class="hl hl-term" data-term="nabiz">nabız</span>/<span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>, karotis <span class="hl hl-term" data-term="ufurum">üfürümü</span>; kanama ve <span class="hl hl-term" data-term="hipoglisemi" data-abbr="Glukoz = kan şekeri; hipoglisemi = düşük kan şekeri">hipoglisemi</span> dışlanır.</li>
+<li>Yatış endikasyonları: <span class="hl hl-term" data-term="abcd" data-abbr="ABCD² = Age, Blood Pressure, Clinical Features, Duration, Diabetes (Yaş, Kan Basıncı, Klinik, Süre, Diyabet)">ABCD</span>² ≥4, <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>, karotis darlığı (%50–99), çoklu <span class="hl hl-term" data-term="dwi" data-abbr="DWI = Diffusion-Weighted Imaging (Difüzyon Ağırlıklı Görüntüleme)">DWI</span> lezyonu, ilk 72 saatte başvuru, semptom tekrarı, <span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> kullanan hastada kanama şüphesi, sosyal destek yokluğu → servis/inme ünitesi.</li>
+<li><span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>: progresif defisit/<span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span> artışı, <span class="hl hl-term" data-term="bilinc">bilinç</span> bozulması, büyük damar oklüzyonu veya kanama gelişimi → inme ünitesi/<span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>; tekrarlayan <span class="hl hl-term" data-term="tia" data-abbr="TIA = Transient Ischemic Attack (Geçici İskemik Atak)">TIA</span>&#39;da 24 saat monitör takibi.</li>
+<li>Tedavi/izlem: kanama dışlanınca <span class="hl hl-drug" data-drug="aspirin">aspirin</span> <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span>; yüksek riskli <span class="hl hl-term" data-term="tia" data-abbr="TIA = Transient Ischemic Attack (Geçici İskemik Atak)">TIA</span>&#39;da <span class="hl hl-drug" data-drug="aspirin">aspirin</span>+<span class="hl hl-drug" data-drug="klopidogrel">klopidogrel</span> <span class="hl hl-dose" data-abbr="mg = miligram">75 mg</span> 21 gün, sonra tek <span class="hl hl-drug" data-drug="antiplatelet">antiplatelet</span>; <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>&#39;de <span class="hl hl-term" data-term="doac" data-abbr="DOAC = Direct Oral Anticoagulant (Doğrudan Oral Antikoagülan)">DOAC</span>; statin; <span class="hl hl-term" data-term="sbp" data-abbr="SBP = Systolic Blood Pressure (sistolik kan basıncı)">SBP</span> &gt;220/120&#39;de kontrollü düşürme; semptomatik %50–99 karotis stenozu → 2 hafta içinde endarterektomi/stentleme; izlem: <span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span>, semptom tekrarı, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span>, glukoz; kritik: defisit sürüyor veya tekrarlıyor → tromboliz protokolü ve nöroloji.</li>
+</ul>
+</div>
+    </div>
+    <div class="subblock sub-ayaktan" id="f-ayaktan">
+      <h3><span class="sb-ico" aria-hidden="true">🏠</span> Taburcu ve ayaktan yönetim</h3>
+      <div class="fbody"><ul>
+<li>Taburcu kriterleri: semptomsuz, nörolojik muayene normal (<span class="hl hl-term" data-term="nihss" data-abbr="NIHSS = Ulusal Sağlık Enstitüleri İnme Skalası (National Institutes of Health Stroke Scale)">NIHSS</span> 0), etiyoloji planlanmış (<span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>/monitör, karotis Doppler/<span class="hl hl-term" data-term="cta" data-abbr="CTA = Computed Tomography Angiography (kontrastlı damar BT'si)">CTA</span>, ekokardiyografi), <span class="hl hl-drug" data-drug="antiplatelet">antiplatelet</span>/<span class="hl hl-drug" data-drug="antikoagulan">antikoagülan</span> ve statin başlanmış, <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> planı yapılmış.</li>
+<li>Reçete: <span class="hl hl-drug" data-drug="aspirin">aspirin</span> <span class="hl hl-dose" data-abbr="mg = miligram">300 mg</span> ilk doz sonrası <span class="hl hl-drug" data-drug="aspirin">aspirin</span> 81–100 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/gün (veya <span class="hl hl-drug" data-drug="klopidogrel">klopidogrel</span> <span class="hl hl-dose" data-abbr="mg = miligram">75 mg</span>) ± 21 gün ikili <span class="hl hl-drug" data-drug="antiplatelet">antiplatelet</span>; <span class="hl hl-term" data-term="af" data-abbr="AF = Atriyal Fibrilasyon (düzensiz kalp ritmi)">AF</span>&#39;de <span class="hl hl-term" data-term="doac" data-abbr="DOAC = Direct Oral Anticoagulant (Doğrudan Oral Antikoagülan)">DOAC</span>; yüksek yoğunluklu statin; <span class="hl hl-term" data-term="kb" data-abbr="KB = Kan Basıncı (Arteriyel Tansiyon)">KB</span> ilaçları (uzun vadede hedef &lt;130/80); diyabet tedavisi.</li>
+<li>Kontrol: 24–48 saat ve 7 günde nöroloji/<span class="hl hl-term" data-term="tia" data-abbr="TIA = Transient Ischemic Attack (Geçici İskemik Atak)">TIA</span> kliniği; karotis girişimi için vasküler cerrahi/girişimsel radyoloji randevusu 2 hafta içinde; sürücülük kısıtı; ani güçsüzlük, <span class="hl hl-term" data-term="konusma bozuklugu">konuşma bozukluğu</span> veya <span class="hl hl-term" data-term="gorme kaybi">görme kaybında</span> 112; sigara bırakma, alkol azaltma.</li>
+</ul>
+</div>
+    </div>
+  </section></div>
+  </article>
+  <nav class="pager"><a class="pg prev" href="h-iskemik_inme.html"><small>← Önceki</small><span>Akut İskemik İnme</span></a><a class="pg next" href="h-intrakraniyal_hemoraji.html"><small>Sonraki →</small><span>İntrakraniyal Hemoraji</span></a></nav>
+  <p class="back-cat"><a href="kat-norolojik.html">← Nörolojik Aciller kategorisine dön</a></p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+</footer>
+<script src="assets/acil-drugs.js"></script>
+<script src="assets/acil-terms.js"></script>
+<script src="assets/acil-doses.js"></script>
+<script src="assets/acil-index.js"></script>
+<script src="assets/acil-calc.js"></script>
+<script src="assets/acil.js"></script>
+<script src="assets/acil-ui.js"></script>
+</body>
+</html>
