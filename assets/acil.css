@@ -1927,3 +1927,155 @@ body.modal-open { overflow: hidden; }
   .info-pop .dp-badge { margin-left: 3px; padding: 1px 4px; }
 }
 
+/* ---------------------------------------------------------------------------
+   Düzenli "alt alta madde" listeleri (hastalık bölümleri + bilgi kartları)
+   --------------------------------------------------------------------------- */
+ul.fl, ol.fl-steps {
+  list-style: none;
+  margin: 0.5rem 0 0.55rem;
+  padding: 0;
+}
+ul.fl { display: flex; flex-direction: column; }
+ul.fl > li.fl-block { margin: 0; padding: 0; }
+ul.fl > li.fl-block + li.fl-block {
+  margin-top: 9px;
+  padding-top: 9px;
+  border-top: 1px dashed color-mix(in srgb, var(--line) 88%, transparent);
+}
+.fl-row {
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  padding: 2px 0;
+  line-height: 1.6;
+}
+.fl-dot {
+  flex: none;
+  width: 9px;
+  color: color-mix(in srgb, var(--accent) 78%, var(--ink));
+  font-weight: 800;
+  line-height: 1.5;
+  text-align: center;
+}
+.fl-txt { flex: 1; min-width: 0; overflow-wrap: anywhere; }
+.fl-txt strong { font-weight: 700; }
+.fl-row.fl-head { padding-bottom: 0; }
+.fl-sub {
+  list-style: none;
+  margin: 1px 0 4px;
+  padding: 0 0 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+.fl-sub > li {
+  display: flex;
+  align-items: baseline;
+  gap: 7px;
+  margin: 0;
+  padding: 0;
+  font-size: 0.97em;
+  line-height: 1.56;
+}
+.fl-sdot {
+  flex: none;
+  width: 8px;
+  color: color-mix(in srgb, var(--accent) 55%, var(--muted));
+  font-size: 0.9em;
+  font-weight: 700;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* Numaralı tedavi adımları */
+ol.fl-steps { display: flex; flex-direction: column; gap: 11px; }
+ol.fl-steps > li.fl-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+}
+.fl-stepnum {
+  flex: none;
+  width: 25px;
+  height: 25px;
+  margin-top: 1px;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--accent) 88%, var(--ink));
+  color: #fff;
+  font-size: 0.77rem;
+  font-weight: 750;
+  display: inline-grid;
+  place-items: center;
+  line-height: 1;
+}
+.fl-stepbody { flex: 1; min-width: 0; }
+.fl-steptext { margin: 1px 0 0; line-height: 1.6; }
+ul.fl.fl-instep { margin: 0; }
+ul.fl.fl-instep > li.fl-block { padding: 0; }
+.fl-stepbody .fl-row { padding: 1px 0; }
+
+/* Tanı paragrafı */
+.fbody p.fl-lead { margin: 0; line-height: 1.62; }
+
+/* Mevcut .fbody / details listelerinin özgüllüğünü ez */
+.fbody ul.fl li, .fbody ol.fl-steps li { margin: 0; padding-left: 0; }
+.fbody ul.fl, .fbody ol.fl-steps { margin: 0.45rem 0 0.5rem; padding-left: 0; }
+.fbody ul.fl > li.fl-block + li.fl-block {
+  margin-top: 9px;
+  padding-top: 9px;
+  border-top: 1px dashed color-mix(in srgb, var(--line) 88%, transparent);
+}
+.interp-body ul.fl, .deep-body ul.fl, .howto-body ul.fl {
+  margin: 0.3rem 0 0.35rem;
+  padding-left: 0;
+  list-style: none;
+}
+.interp-body ul.fl li, .deep-body ul.fl li, .howto-body ul.fl li { margin: 0; padding-left: 0; }
+.interp-body ul.fl > li.fl-block + li.fl-block,
+.deep-body ul.fl > li.fl-block + li.fl-block,
+.howto-body ul.fl > li.fl-block + li.fl-block {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed color-mix(in srgb, var(--line) 88%, transparent);
+}
+
+/* Bilgi kartları (terim / ilaç / işlem) — kompakt alt alta maddeler */
+.dp-list dd ul.fl, .dp-list dd ol.fl-steps { margin: 1px 0 0; padding: 0; }
+.dp-list dd ul.fl > li.fl-block + li.fl-block {
+  margin-top: 2px;
+  padding-top: 0;
+  border-top: 0;
+}
+.dp-list dd .fl-row { padding: 1px 0; gap: 6px; line-height: 1.52; }
+.dp-list dd .fl-dot { width: 8px; color: color-mix(in srgb, #475569 72%, var(--ink)); }
+[data-theme="dark"] .dp-list dd .fl-dot { color: #9db2cf; }
+.dp-list dd .fl-sub { padding-left: 14px; margin: 1px 0 2px; gap: 0; }
+.dp-list dd .fl-sub > li { font-size: 0.96em; gap: 5px; line-height: 1.5; }
+.dp-list dd .fl-sdot { width: 7px; color: color-mix(in srgb, #64748b 80%, var(--ink)); }
+[data-theme="dark"] .dp-list dd .fl-sdot { color: #94a3b8; }
+.dp-list dd .fl-steptext { margin: 0; line-height: 1.52; }
+.dp-list dd ol.fl-steps { gap: 7px; }
+.dp-list dd .fl-stepnum {
+  width: 20px;
+  height: 20px;
+  border-radius: 6px;
+  font-size: 0.72em;
+  background: color-mix(in srgb, #3b82f6 16%, transparent);
+  color: color-mix(in srgb, #1d4ed8 85%, var(--ink));
+}
+[data-theme="dark"] .dp-list dd .fl-stepnum { color: #bfdbfe; }
+.dp-list dd .fl-stepbody .fl-row { padding: 1px 0; }
+
+/* Mobil ve baskı */
+@media (max-width: 560px) {
+  .fl-row { gap: 7px; }
+  .fl-sub { padding-left: 15px; }
+  .fl-stepnum { width: 23px; height: 23px; }
+}
+@media print {
+  .fl-block, .fl-step, .fl-row, .fl-sub > li { break-inside: avoid; }
+  .fl-dot { color: #0f766e !important; }
+}
+

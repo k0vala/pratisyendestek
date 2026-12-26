@@ -691,11 +691,16 @@
       note: "Bu etken madde için kayıtlı piyasa bilgisi yok; kullanım yolu ve dozu sayfadaki metne göre uygula."
     };
     var rows = "";
-    rows += rowHtml("Piyasa adları / muadiller", info.brands, "dp-brands-row");
-    rows += rowHtml("Kullanım yolu", info.routes, "dp-route-row");
-    rows += rowHtml("Doz formları", info.forms, "dp-forms-row");
-    if (info.choice) rows += rowHtml("Hangi durumda hangi ilaç?", info.choice, "dp-choice-row");
-    if (info.note) rows += rowHtml("Not", info.note, "dp-note-row");
+    var rich = info.html || {};
+    function drugRow(field, label, cls) {
+      var html = rich[field] || (info[field] ? escHtml(info[field]).replace(/\n/g, "<br>") : "");
+      return html ? rowHtmlRich(label, html, cls) : "";
+    }
+    rows += drugRow("brands", "Piyasa adları / muadiller", "dp-brands-row");
+    rows += drugRow("routes", "Kullanım yolu", "dp-route-row");
+    rows += drugRow("forms", "Doz formları", "dp-forms-row");
+    if (info.choice) rows += drugRow("choice", "Hangi durumda hangi ilaç?", "dp-choice-row");
+    if (info.note) rows += drugRow("note", "Not", "dp-note-row");
     if (ctxEl) {
       var ctx = ctxFor(ctxEl);
       if (ctx) rows += rowHtml("Bu satırda", ctx, "dp-ctx-row");
