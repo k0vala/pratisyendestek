@@ -677,7 +677,7 @@
     salbutamol: "salbutamol", albuterol: "salbutamol", ipratropium: "ipratropium",
     prednizolon: "prednizolon", deksametazon: "deksametazon", seftriakson: "seftriakson",
     parasetamol: "parasetamol", asetaminofen: "parasetamol", ibuprofen: "ibuprofen", ondansetron: "ondansetron",
-    dekstroz: "dextroz50", dextroz: "dextroz50", "dekstroz %50": "dextroz50", "dekstroz %10": "dextroz10", dekstroz10: "dextroz10", glukoz: "dextroz50"
+    dekstroz: "dextroz30", dextroz: "dextroz30", "dekstroz %30": "dextroz30", "dextroz %30": "dextroz30", "dekstroz %10": "dextroz10", dekstroz10: "dextroz10", glukoz: "dextroz30"
   };
   function foldSimple(s) {
     return String(s || "").toLocaleLowerCase("tr").replace(/[çğıöşüâîû]/g, function (c) { return ({ ç: "c", ğ: "g", ı: "i", ö: "o", ş: "s", ü: "u", â: "a", î: "i", û: "u" }[c] || c); });
