@@ -196,8 +196,49 @@
   var FIELD_KEYS = Object.keys(FIELD_LABELS);
   var URGENT_LABEL = { kirmizi: "KIRMIZI", sari: "SARI", yesil: "YEŞİL" };
 
+  // Arama korpusu (acil-search.js) ilk açılışta yüklenmez; boş ekran statik dizinle gelir, yazma/örnek/arama anında
+  // korpus istek üzerine getirilir ve initSearch() yeniden çalışır.
+  function initSearchDeferred() {
+    var input = $("#searchInput");
+    var form = $("#searchForm");
+    var meta = $("#searchMeta");
+    if (!window.ACIL_LAZY) return;
+    var booting = false;
+    function boot() {
+      if (window.ACIL_DATA || booting) return;
+      booting = true;
+      if (meta) meta.textContent = "Arama verileri yükleniyor…";
+      window.ACIL_LAZY.load("assets/acil-search.js").then(function () {
+        booting = false;
+        initSearch();
+      }, function () {
+        booting = false;
+        if (meta) meta.textContent = "Arama verileri yüklenemedi; bağlantını kontrol edip tekrar dene.";
+      });
+    }
+    var initialQ = "";
+    try { initialQ = (new URLSearchParams(location.search).get("q") || "").trim(); } catch (e) {}
+    if (initialQ) { boot(); return; }
+    if (input) {
+      input.addEventListener("focus", boot, { once: true });
+      input.addEventListener("input", function () {
+        if (!window.ACIL_DATA) { clearTimeout(input._acilBootTimer); input._acilBootTimer = setTimeout(boot, 120); }
+      });
+    }
+    if (form) form.addEventListener("submit", function (e) {
+      if (!window.ACIL_DATA) { e.preventDefault(); boot(); }
+    });
+    $$(".qchip[data-q]").forEach(function (chip) {
+      chip.addEventListener("click", function () {
+        if (input) input.value = chip.getAttribute("data-q") || "";
+        boot();
+      });
+    });
+  }
+
   function initSearch() {
-    if (!$("#searchResults") || !window.ACIL_DATA) return;
+    if (!$("#searchResults")) return;
+    if (!window.ACIL_DATA) { initSearchDeferred(); return; }
     var DATA = window.ACIL_DATA;
     var input = $("#searchInput");
     var form = $("#searchForm");
