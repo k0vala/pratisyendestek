@@ -2591,6 +2591,110 @@ ul.fl.fl-instep > li.fl-block { padding: 0; }
 .pref-ver .fbody .fl-row .fl-txt { color: var(--ink); }
 @media (max-width: 560px) { .pref-ver-note { margin-left: 0; } .pref-ver { padding: 12px 12px 6px; } }
 
+/* ---- Hastalık sayfası: açılır bölümler, acil hedefler, ayırıcı tanı butonları ---- */
+.subblock { padding: 0; }
+.subblock-details > summary.subblock-summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 10px 14px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: color-mix(in srgb, var(--sb, var(--accent)) 72%, var(--ink));
+}
+.subblock-details > summary.subblock-summary::-webkit-details-marker { display: none; }
+.subblock-summary .sb-title { flex: 1; min-width: 0; }
+.subblock-summary::after,
+.pref-ver-head::after {
+  content: "Aç ▾";
+  flex: none;
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--sb, #2563eb) 32%, var(--line));
+  background: color-mix(in srgb, var(--sb, #2563eb) 8%, var(--card));
+  color: color-mix(in srgb, var(--sb, #2563eb) 75%, var(--ink));
+}
+.subblock-details[open] > summary.subblock-summary::after,
+.pref-ver[open] > .pref-ver-head::after { content: "Kapat ▴"; }
+.subblock-details[open] > summary.subblock-summary {
+  border-bottom: 1px dashed color-mix(in srgb, var(--sb, var(--accent)) 28%, var(--line));
+  margin-bottom: 6px;
+  padding-bottom: 8px;
+}
+.subblock-content { padding: 0 14px 10px; }
+.subblock .fbody { font-size: 0.91rem; line-height: 1.58; }
+[data-theme="dark"] .subblock-details > summary.subblock-summary { color: color-mix(in srgb, var(--sb, var(--accent)) 55%, #e2e8f0); }
+.acil-key-callouts { margin: 12px 0 2px; }
+.acil-key-callouts .fl-callout { margin: 8px 0 4px; }
+
+/* Sevk öncesi kutu açılır hale getirildi */
+.pref-ver { padding: 0; }
+.pref-ver > .pref-ver-head {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 14px;
+  margin: 0;
+  cursor: pointer;
+}
+.pref-ver > .pref-ver-head::-webkit-details-marker { display: none; }
+.pref-ver-title {
+  flex: 1;
+  min-width: 0;
+  font-size: 1rem;
+  font-weight: 800;
+  color: color-mix(in srgb, #1d4ed8 62%, var(--ink));
+}
+.pref-ver-head::after { --sb: #2563eb; }
+.pref-ver-content { padding: 0 16px 10px; }
+.pref-ver-content .pref-ver-note { margin: 0 0 8px 36px; }
+[data-theme="dark"] .pref-ver-title { color: #93c5fd; }
+
+/* Ayırıcı tanı: her madde için açılır ayrıntı butonu */
+.dd-list { display: flex; flex-direction: column; gap: 7px; }
+.dd-item { border: 1px solid var(--line); border-radius: 10px; background: var(--bg); overflow: hidden; }
+.dd-summary { list-style: none; display: flex; align-items: flex-start; gap: 8px; padding: 8px 10px; cursor: pointer; }
+.dd-summary::-webkit-details-marker { display: none; }
+.dd-summary:hover { background: color-mix(in srgb, var(--accent) 5%, transparent); }
+.dd-main { flex: 1; min-width: 0; font-size: 0.91rem; line-height: 1.55; }
+.dd-main strong { color: var(--ink); }
+.dd-btn {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  padding: 3px 8px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--accent) 38%, var(--line));
+  background: color-mix(in srgb, var(--accent) 8%, var(--card));
+  color: color-mix(in srgb, var(--accent) 78%, var(--ink));
+  white-space: nowrap;
+}
+.dd-item[open] .dd-btn { background: var(--accent); color: #fff; border-color: var(--accent); }
+.dd-body { padding: 8px 11px 10px; border-top: 1px dashed var(--line); background: var(--card); font-size: 0.85rem; line-height: 1.55; }
+.dd-why { margin: 0 0 7px; padding: 6px 8px; border-radius: 7px; background: var(--soft); }
+.dd-block { margin-top: 7px; }
+.dd-block h4 { margin: 0 0 3px; font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+.dd-block ul { margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 3px; }
+.dd-block li { margin: 0; }
+.dd-block:last-child { border-left: 3px solid #d97706; padding-left: 8px; }
+[data-theme="dark"] .dd-block:last-child { border-left-color: #fbbf24; }
+
+@media (max-width: 560px) {
+  .pref-ver-content { padding: 0 12px 8px; }
+  .pref-ver-content .pref-ver-note { margin-left: 0; }
+  .subblock-content { padding: 0 10px 9px; }
+  .dd-summary { align-items: flex-start; }
+  .dd-btn { padding: 2px 6px; font-size: 0.62rem; }
+}
+
 /* ---- Doz hesaplama kartı güvenlik kutusu ---- */
 .dose-safety { margin-top: 12px; padding: 10px 12px 9px; border: 1px solid color-mix(in srgb, #2563eb 28%, var(--line)); border-radius: 10px; background: color-mix(in srgb, #2563eb 5%, var(--card)); }
 .dose-safety h3 { margin: 0 0 6px; font-size: 0.86rem; color: color-mix(in srgb, #1d4ed8 65%, var(--ink)); letter-spacing: 0.005em; }

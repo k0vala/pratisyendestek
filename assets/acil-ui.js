@@ -539,6 +539,30 @@
     });
   }
 
+  function openHashDetails() {
+    var raw = String(location.hash || "").replace(/^#/, "");
+    if (!raw) return;
+    var id = raw;
+    try { id = decodeURIComponent(raw); } catch (e) {}
+    var target = document.getElementById(id);
+    if (!target) return;
+    var opened = false;
+    if (target.tagName === "DETAILS" && !target.open) { target.open = true; opened = true; }
+    var inner = target.querySelector ? target.querySelector("details") : null;
+    if (inner && !inner.open) { inner.open = true; opened = true; }
+    var el = target;
+    while (el) {
+      if (el.tagName === "DETAILS" && !el.open) { el.open = true; opened = true; }
+      el = el.parentElement;
+    }
+    if (opened) {
+      try { target.scrollIntoView({ block: "start" }); } catch (e) {}
+    }
+  }
+  window.addEventListener("hashchange", openHashDetails);
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { setTimeout(openHashDetails, 30); });
+  else setTimeout(openHashDetails, 30);
+
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", initUi);
   else initUi();
 
