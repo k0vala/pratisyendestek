@@ -45,15 +45,35 @@
     if (out.length > 120) out = out.slice(0, 114).replace(/\s+\S*$/, "") + "…";
     return out.replace(/[.;]$/, "").trim();
   }
+  function tierOf(r) {
+    var t = r && r.tier;
+    if (t === "essential" || t === "first" || t === "alt" || t === "addon") return t;
+    var role = (r && r.role) || "";
+    if (/hayat kurtar|kesin(?: endike| gerekli| kullan)|zorunlu|mutlaka|vazgeçilmez/i.test(role)) return "essential";
+    if (/(alternat|yerine|uygun değilse|yetersizse|kullanılamıyorsa)/i.test(role)) return "alt";
+    if (/(ilk tercih|ilk basamak|1\. basamak|birinci basamak|tercih edilen|öncelikli)/i.test(role)) return "first";
+    if (/(ek tedavi|yardımcı|adjuvan|destek)/i.test(role)) return "addon";
+    return "other";
+  }
+  function tierBadges(r) {
+    var t = tierOf(r);
+    var out = "";
+    if (t === "essential") out += '<span class="rg-tier-badge rg-tier-essential">Kesin gerekli</span>';
+    if (t === "first") out += '<span class="rg-tier-badge rg-tier-first">İlk tercih</span>';
+    if (t === "alt") out += '<span class="rg-tier-badge rg-tier-alt">' + esc((r.altOf ? r.altOf : "Diğer ilaçlar") + " alternatifi") + "</span>";
+    if (t === "addon") out += '<span class="rg-tier-badge rg-tier-addon">Ek/yardımcı</span>';
+    if (t !== "alt" && r.altOf) out += '<span class="rg-tier-badge rg-tier-alt">' + esc(r.altOf + " alternatifi") + "</span>";
+    return out;
+  }
   function drugButton(r, i) {
     var s = SAFETY[r.d] || null;
     var name = s && s.name ? s.name : r.d;
     var role = r.role || "";
-    var isAlt = /alternat/i.test(role);
+    var tier = tierOf(r);
     var dose = firstDoseSummary(r);
-    return '<button type="button" class="rg-drug-btn" data-rg-drug="' + esc(r.d) + '" data-rg-i="' + i + '" title="İlaç ayrıntı kartını aç">' +
+    return '<button type="button" class="rg-drug-btn rg-tier-' + esc(tier) + '" data-rg-drug="' + esc(r.d) + '" data-rg-i="' + i + '" title="İlaç ayrıntı kartını aç">' +
       '<span class="rg-drug-btn-top"><span class="rg-drug-btn-name">' + esc(name) + "</span>" +
-      (isAlt ? '<span class="rg-alt-badge">İlaç alternatifi</span>' : "") +
+      tierBadges(r) +
       '<span class="rg-drug-btn-go" aria-hidden="true">Aç →</span></span>' +
       (role ? '<span class="rg-drug-purpose">' + esc(role) + "</span>" : "") +
       (dose ? '<span class="rg-drug-dose"><b>Doz:</b> ' + esc(dose) + "</span>" : "") +
@@ -116,7 +136,9 @@
     if (e.link) h += '<p class="rg-page-link"><a href="' + esc(e.link) + '">Ayrıntılı hastalık sayfası →</a></p>';
     h += '<section class="rg-sec rg-risk"><h4><span aria-hidden="true">🚩</span> Riskli durumlar / önce dışla</h4>' + listHtml(e.risk) + "</section>";
     if (e.order && e.order.length) h += '<section class="rg-sec rg-order"><h4><span aria-hidden="true">🧪</span> Order / tetkik</h4>' + listHtml(e.order) + "</section>";
-    if (rxHtml) h += '<section class="rg-sec rg-rx-sec"><h4><span aria-hidden="true">💊</span> Reçete — ilaçlar, dozlar, güvenlik</h4><div class="rg-drug-list">' + rxHtml + '</div><p class="rg-rx-hint">İlaç adına tıkla: doz, kullanım ve güvenlik kartı açılır.</p></section>';
+    if (rxHtml) h += '<section class="rg-sec rg-rx-sec"><h4><span aria-hidden="true">💊</span> Reçete — ilaçlar, dozlar, güvenlik</h4>' +
+      '<div class="rg-tier-legend" aria-label="İlaç öncelik renkleri"><span class="rg-lg rg-lg-first">● İlk tercih</span><span class="rg-lg rg-lg-essential">● Kesin gerekli</span><span class="rg-lg rg-lg-alt">● Alternatif (hangi ilacın alternatifi kartta yazılı)</span><span class="rg-lg rg-lg-addon">● Ek/yardımcı</span></div>' +
+      '<div class="rg-drug-list">' + rxHtml + '</div><p class="rg-rx-hint">İlaç adına tıkla: doz, kullanım ve güvenlik kartı açılır. İlk tercih/kesin gerekli ilaçlar yeşil, alternatifler amber renkte; her alternatif kartında hangi ilacın alternatifi olduğu yazılıdır.</p></section>';
     if (e.flags && e.flags.length) {
       h += '<div class="rg-flags"><strong>⚠️ Bu reçetede birlikte kullanımda dikkat:</strong><ul>' +
         e.flags.map(function (f) { return '<li class="rg-flag rg-flag-' + esc(f.severity || "mid") + '"><strong>' + esc(f.title) + ":</strong> " + esc(f.detail || "") + "</li>"; }).join("") +
@@ -156,8 +178,7 @@
     function row(label, html, cls) {
       if (html && String(html).trim()) rows += '<div class="dp-row' + (cls ? " " + cls : "") + '"><dt>' + esc(label) + "</dt><dd>" + html + "</dd></div>";
     }
-    var isAlt = /alternat/i.test(r.role || "");
-    if (r.role) row("Bu hastalıkta kullanım amacı", esc(r.role) + (isAlt ? ' <span class="rg-alt-badge">İlaç alternatifi</span>' : ""), "dp-purpose-row");
+    if (r.role) row("Bu hastalıkta kullanım amacı", tierBadges(r) + " " + esc(r.role), "dp-purpose-row");
     if (r.not) row("Bu hastada", r.not, "dp-ctx-row");
     if (s) {
       row("Piyasa / hastane adları", s.brands, "dp-brands-row");

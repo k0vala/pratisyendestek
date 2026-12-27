@@ -2531,9 +2531,17 @@ ul.fl.fl-instep > li.fl-block { padding: 0; }
 
 /* ---- Lab "Beklenen" yön açıklaması ---- */
 .lab-arrow-key { display: block; margin: 8px 0 10px; padding: 8px 11px; border-radius: 9px; border: 1px solid color-mix(in srgb, #2563eb 26%, var(--line)); background: color-mix(in srgb, #2563eb 6%, var(--card)); color: var(--muted); font-size: 0.82rem; line-height: 1.55; }
-.lab-arrow-key .lak-up { color: #1d4ed8; font-weight: 800; }
-.lab-arrow-key .lak-down { color: #b45309; font-weight: 800; }
+.lab-arrow-key .lak-up { color: #1d4ed8; font-weight: 900; font-size: 1.12em; line-height: 1; display: inline-block; }
+.lab-arrow-key .lak-down { color: #b45309; font-weight: 900; font-size: 1.12em; line-height: 1; display: inline-block; }
 .lab-arrow-key .lak-sep { opacity: 0.55; margin: 0 4px; }
+/* Laboratuvar yön okları: renkli, kalın ama abartısız (tüm sayfalarda) */
+.arw { display: inline-block; font-weight: 900; font-size: 1.1em; line-height: 1; vertical-align: -0.04em; padding: 0 0.5px; }
+.arw-up { color: #1d4ed8; }
+.arw-down { color: #b45309; }
+[data-theme="dark"] .arw-up { color: #93c5fd; }
+[data-theme="dark"] .arw-down { color: #fbbf24; }
+[data-theme="dark"] .lab-arrow-key .lak-up { color: #93c5fd; }
+[data-theme="dark"] .lab-arrow-key .lak-down { color: #fbbf24; }
 
 /* ---- Sevk / transfer öncesi koruyucu tedavi ---- */
 .pref-ver { margin: 16px 0 6px; padding: 14px 16px 8px; border: 1px solid color-mix(in srgb, #2563eb 32%, var(--line)); border-radius: 14px; background: color-mix(in srgb, #2563eb 6%, var(--card)); scroll-margin-top: 96px; }
@@ -2615,8 +2623,38 @@ ul.fl.fl-instep > li.fl-block { padding: 0; }
 .rg-drug-purpose { display: block; font-size: 0.84rem; font-weight: 600; color: color-mix(in srgb, #1d4ed8 68%, var(--ink)); line-height: 1.42; }
 .rg-drug-dose { display: block; font-size: 0.78rem; color: var(--muted); line-height: 1.45; }
 .rg-drug-dose b { color: color-mix(in srgb, #0f766e 72%, var(--ink)); font-weight: 700; }
-.rg-alt-badge { display: inline-block; flex: none; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.02em; padding: 2px 7px; border-radius: 999px; color: color-mix(in srgb, #92400e 82%, var(--ink)); background: color-mix(in srgb, #f59e0b 15%, transparent); border: 1px solid color-mix(in srgb, #b45309 32%, transparent); white-space: nowrap; }
-[data-theme="dark"] .rg-alt-badge { color: #fcd34d; }
+.rg-tier-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 1px 0 8px; font-size: 0.72rem; font-weight: 700; line-height: 1.4; color: var(--muted); }
+.rg-lg { display: inline-flex; align-items: center; gap: 2px; }
+.rg-lg-first { color: #0f766e; }
+.rg-lg-essential { color: #047857; }
+.rg-lg-alt { color: #b45309; }
+.rg-lg-addon { color: #64748b; }
+[data-theme="dark"] .rg-lg-first { color: #5eead4; }
+[data-theme="dark"] .rg-lg-essential { color: #6ee7b7; }
+[data-theme="dark"] .rg-lg-alt { color: #fcd34d; }
+[data-theme="dark"] .rg-lg-addon { color: #cbd5e1; }
+.rg-tier-badge { display: inline-block; flex: none; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.01em; padding: 2px 7px; border-radius: 999px; border: 1px solid transparent; line-height: 1.35; white-space: normal; }
+.rg-tier-badge.rg-tier-first { color: #0f766e; background: color-mix(in srgb, #14b8a6 14%, transparent); border-color: color-mix(in srgb, #0f766e 32%, transparent); }
+.rg-tier-badge.rg-tier-essential { color: #ffffff; background: #047857; border-color: #047857; }
+.rg-tier-badge.rg-tier-alt { color: #92400e; background: color-mix(in srgb, #f59e0b 16%, transparent); border-color: color-mix(in srgb, #b45309 34%, transparent); }
+.rg-tier-badge.rg-tier-addon { color: #475569; background: color-mix(in srgb, #64748b 12%, transparent); border-color: color-mix(in srgb, #64748b 28%, transparent); }
+[data-theme="dark"] .rg-tier-badge.rg-tier-first { color: #5eead4; }
+[data-theme="dark"] .rg-tier-badge.rg-tier-essential { color: #06281e; background: #34d399; border-color: #34d399; }
+[data-theme="dark"] .rg-tier-badge.rg-tier-alt { color: #fcd34d; }
+[data-theme="dark"] .rg-tier-badge.rg-tier-addon { color: #cbd5e1; }
+.rg-drug-btn.rg-tier-first { border-color: color-mix(in srgb, #0f766e 48%, var(--line)); background: color-mix(in srgb, #0f766e 6%, var(--card)); }
+.rg-drug-btn.rg-tier-first:hover, .rg-drug-btn.rg-tier-first:focus-visible { border-color: color-mix(in srgb, #0f766e 72%, var(--line)); background: color-mix(in srgb, #0f766e 10%, var(--card)); }
+.rg-drug-btn.rg-tier-first .rg-drug-purpose { color: color-mix(in srgb, #0f766e 74%, var(--ink)); }
+.rg-drug-btn.rg-tier-essential { border-color: color-mix(in srgb, #047857 72%, var(--line)); background: color-mix(in srgb, #047857 9%, var(--card)); box-shadow: inset 3px 0 0 #047857; }
+.rg-drug-btn.rg-tier-essential:hover, .rg-drug-btn.rg-tier-essential:focus-visible { border-color: #047857; background: color-mix(in srgb, #047857 13%, var(--card)); }
+.rg-drug-btn.rg-tier-essential .rg-drug-purpose { color: color-mix(in srgb, #065f46 82%, var(--ink)); }
+.rg-drug-btn.rg-tier-alt { border-color: color-mix(in srgb, #b45309 46%, var(--line)); background: color-mix(in srgb, #f59e0b 8%, var(--card)); }
+.rg-drug-btn.rg-tier-alt:hover, .rg-drug-btn.rg-tier-alt:focus-visible { border-color: color-mix(in srgb, #b45309 68%, var(--line)); background: color-mix(in srgb, #f59e0b 12%, var(--card)); }
+.rg-drug-btn.rg-tier-alt .rg-drug-purpose { color: color-mix(in srgb, #92400e 80%, var(--ink)); }
+.rg-drug-btn.rg-tier-addon { border-style: dashed; background: color-mix(in srgb, #64748b 4%, var(--card)); }
+[data-theme="dark"] .rg-drug-btn.rg-tier-first .rg-drug-purpose { color: #99f6e4; }
+[data-theme="dark"] .rg-drug-btn.rg-tier-essential .rg-drug-purpose { color: #a7f3d0; }
+[data-theme="dark"] .rg-drug-btn.rg-tier-alt .rg-drug-purpose { color: #fcd34d; }
 .rg-drug-btn-go { margin-left: auto; flex: none; font-size: 0.72rem; font-weight: 700; color: color-mix(in srgb, #1d4ed8 72%, var(--ink)); white-space: nowrap; }
 .rg-rx-hint { margin: 7px 0 0; font-size: 0.76rem; color: var(--muted); }
 .dp-purpose-row { background: color-mix(in srgb, #1d4ed8 5%, transparent); }
@@ -2846,4 +2884,55 @@ html.acil-big .head-links a, html.acil-big .head-tools summary { padding-top: 8p
   .quickdec-form, .vd-toolbar, .quiz-topbar, .ix-panel, .rg-actions, .rg-toolbar, .acil-toast, .site-head, .site-foot { display: none !important; }
   .qd-sec, .ix-warn, .quiz-card, .algo-flow, .ortho-guide { break-inside: avoid; box-shadow: none; }
 }
+
+/* Order ve reçete sistemi: ilaç öncelik/alternatif renkleri, order önceliği */
+.rx-color-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 8px 0 0; font-size: 0.76rem; font-weight: 700; line-height: 1.45; }
+.rx-cl-first { color: #0f766e; }
+.rx-cl-essential { color: #047857; }
+.rx-cl-alt { color: #b45309; }
+.rx-cl-addon { color: #64748b; }
+.rx-cl-ord { color: #0f766e; }
+[data-theme="dark"] .rx-cl-first { color: #5eead4; }
+[data-theme="dark"] .rx-cl-essential { color: #6ee7b7; }
+[data-theme="dark"] .rx-cl-alt { color: #fcd34d; }
+[data-theme="dark"] .rx-cl-addon { color: #cbd5e1; }
+[data-theme="dark"] .rx-cl-ord { color: #5eead4; }
+.rx-tier-badge { display: inline-block; margin-left: 4px; font-size: 0.66rem; font-weight: 800; padding: 2px 7px; border-radius: 999px; border: 1px solid transparent; line-height: 1.35; white-space: normal; }
+.rx-tier-badge-first { color: #0f766e; background: color-mix(in srgb, #14b8a6 14%, transparent); border-color: color-mix(in srgb, #0f766e 32%, transparent); }
+.rx-tier-badge-essential { color: #ffffff; background: #047857; border-color: #047857; }
+.rx-tier-badge-alt { color: #92400e; background: color-mix(in srgb, #f59e0b 16%, transparent); border-color: color-mix(in srgb, #b45309 34%, transparent); }
+.rx-tier-badge-addon { color: #475569; background: color-mix(in srgb, #64748b 12%, transparent); border-color: color-mix(in srgb, #64748b 28%, transparent); }
+[data-theme="dark"] .rx-tier-badge-first { color: #5eead4; }
+[data-theme="dark"] .rx-tier-badge-essential { color: #06281e; background: #34d399; border-color: #34d399; }
+[data-theme="dark"] .rx-tier-badge-alt { color: #fcd34d; }
+[data-theme="dark"] .rx-tier-badge-addon { color: #cbd5e1; }
+.rx-drug-item.rx-tier-first { border-left: 3px solid #0d9488; padding-left: 9px; }
+.rx-drug-item.rx-tier-essential { border-left: 3px solid #047857; padding-left: 9px; }
+.rx-drug-item.rx-tier-alt { border-left: 3px solid #d97706; padding-left: 9px; }
+.rx-drug-item.rx-tier-addon { border-left: 3px dashed #94a3b8; padding-left: 9px; }
+.rx-order-list li.rx-ord-prio-first { border-left-color: #0d9488; border-left-width: 3px; }
+.rx-order-list li.rx-ord-prio-addon { border-left-color: color-mix(in srgb, #d97706 55%, transparent); }
+.rx-prio-badge { display: inline-block; margin-left: 5px; font-size: 0.64rem; font-weight: 800; padding: 1px 6px; border-radius: 999px; border: 1px solid transparent; vertical-align: 1px; white-space: nowrap; }
+.rx-prio-badge.rx-prio-first { color: #0f766e; background: color-mix(in srgb, #14b8a6 14%, transparent); border-color: color-mix(in srgb, #0f766e 30%, transparent); }
+.rx-prio-badge.rx-prio-addon { color: #92400e; background: color-mix(in srgb, #f59e0b 16%, transparent); border-color: color-mix(in srgb, #b45309 30%, transparent); }
+[data-theme="dark"] .rx-prio-badge.rx-prio-first { color: #5eead4; }
+[data-theme="dark"] .rx-prio-badge.rx-prio-addon { color: #fcd34d; }
+
+/* Hastalık sayfaları: tedavi basamaklarında ilaç önceliği renkleri */
+.fl-block.fl-prio-first, .fl-step.fl-prio-first { border-left: 3px solid #0d9488; padding-left: 9px; background: color-mix(in srgb, #14b8a6 6%, transparent); border-radius: 4px; }
+.fl-block.fl-prio-essential, .fl-step.fl-prio-essential { border-left: 3px solid #047857; padding-left: 9px; background: color-mix(in srgb, #059669 8%, transparent); border-radius: 4px; }
+.fl-block.fl-prio-alt, .fl-step.fl-prio-alt { border-left: 3px solid #d97706; padding-left: 9px; background: color-mix(in srgb, #f59e0b 7%, transparent); border-radius: 4px; }
+.fl-prio-first .hl-drug { color: #0f766e; background: color-mix(in srgb, #14b8a6 14%, transparent); }
+.fl-prio-essential .hl-drug { color: #065f46; background: color-mix(in srgb, #059669 16%, transparent); }
+.fl-prio-alt .hl-drug { color: #b45309; background: color-mix(in srgb, #f59e0b 16%, transparent); }
+[data-theme="dark"] .fl-prio-first .hl-drug { color: #5eead4; }
+[data-theme="dark"] .fl-prio-essential .hl-drug { color: #6ee7b7; }
+[data-theme="dark"] .fl-prio-alt .hl-drug { color: #fcd34d; }
+.prio-legend { display: flex; flex-wrap: wrap; gap: 4px 12px; margin: 6px 0 0; font-size: 0.76rem; font-weight: 700; line-height: 1.45; color: var(--muted); }
+.prio-legend .pl-first { color: #0f766e; }
+.prio-legend .pl-essential { color: #047857; }
+.prio-legend .pl-alt { color: #b45309; }
+[data-theme="dark"] .prio-legend .pl-first { color: #5eead4; }
+[data-theme="dark"] .prio-legend .pl-essential { color: #6ee7b7; }
+[data-theme="dark"] .prio-legend .pl-alt { color: #fcd34d; }
 
