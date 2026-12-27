@@ -1,4 +1,4 @@
-/* Acil Hekimliği — hastalık sayfası "Hastaya özel AI değerlendirmesi" paneli */
+/* Acil Hekimliği — hastalık sayfası "Hastaya özel AI değerlendirmesi" aşamalı takip paneli */
 (function () {
   "use strict";
   function esc(s) {
@@ -53,6 +53,22 @@
     } catch (e) {}
     done();
   }
+  function shortStageTitle(title, idx) {
+    var t = String(title || "").replace(/\s+/g, " ").trim();
+    t = t.replace(/^(?:aşama|asama|stage)?\s*\d+\s*[\.\)\-—–:]?\s*(?:aşama|asama|stage)?\s*[—–:\-]?\s*/i, "").trim();
+    return t || ("Aşama " + (idx + 1));
+  }
+  var DECISIONS = {
+    takip: { label: "Takip sürüyor", cls: "pai-dec-takip" },
+    yogunlestir: { label: "Yoğunlaştır / YB değerlendir", cls: "pai-dec-yogunlestir" },
+    yatir: { label: "Yatış gerekli", cls: "pai-dec-yatir" },
+    konsultasyon: { label: "Konsültasyon gerekli", cls: "pai-dec-konsultasyon" },
+    taburcu: { label: "Taburcu uygun", cls: "pai-dec-taburcu" },
+    belirsiz: { label: "Ek bilgi gerekli", cls: "pai-dec-belirsiz" }
+  };
+  function decisionInfo(k) {
+    return DECISIONS[k] || DECISIONS.takip;
+  }
 
   function init() {
     var panel = document.querySelector("[data-patient-ai]");
@@ -63,22 +79,27 @@
     var consent = document.getElementById("patientAiConsent");
     var runBtn = document.getElementById("patientAiRun");
     var clearBtn = document.getElementById("patientAiClear");
+    var statusEl = document.getElementById("patientAiStatus");
     var resultEl = document.getElementById("patientAiResult");
+    var labelEl = document.getElementById("patientAiLabel");
     var aiUrl = String(window.ACIL_AI_URL || "https://acil-bot.burakalp61-bc0.workers.dev").replace(/\/$/, "");
     if (!input || !runBtn || !resultEl || !diseaseId) return;
+    var initialPlaceholder = input.getAttribute("placeholder") || "";
+    var initialRunLabel = runBtn.textContent;
+    var stages = [];
     var running = false;
-    var lastText = "";
 
     function setStatus(html, cls) {
-      resultEl.hidden = false;
-      resultEl.className = "pai-result" + (cls ? " " + cls : "");
-      resultEl.innerHTML = html;
+      if (!statusEl) return;
+      statusEl.hidden = false;
+      statusEl.className = "pai-status" + (cls ? " " + cls : "");
+      statusEl.innerHTML = html;
     }
     function clearStatus() {
-      resultEl.hidden = true;
-      resultEl.className = "pai-result";
-      resultEl.innerHTML = "";
-      lastText = "";
+      if (!statusEl) return;
+      statusEl.hidden = true;
+      statusEl.className = "pai-status";
+      statusEl.innerHTML = "";
     }
     function autoResize() {
       try {
@@ -86,8 +107,157 @@
         input.style.height = Math.min(input.scrollHeight || 96, 260) + "px";
       } catch (e) {}
     }
+    function updateControls() {
+      var has = stages.length > 0;
+      if (labelEl) labelEl.textContent = has ? "Yeni veri / sonraki aşama notu" : "Hasta değişkenleri / hekim notu";
+      if (runBtn && !running) runBtn.textContent = has ? "▶ Yeni veriyle ilerlet" : initialRunLabel;
+      input.setAttribute("placeholder", has
+        ? "Yeni veriyi gir: ör. 30 dk sonra TA 118/72, nabız 86, SpO2 %96, ağrı 1/10; adrenalin IM yapıldı, 500 mL sıvı verildi, EKG çekildi…"
+        : initialPlaceholder);
+      if (clearBtn) clearBtn.textContent = has ? "Yeni hasta / sıfırla" : "Temizle";
+    }
 
-    // Panel açıldığında bağlam parçasını arka planda getir (ilk AI isteği beklemesin).
+    function block(title, items, cls) {
+      if (!items.length) return "";
+      return '<div class="pai-block' + (cls ? " " + cls : "") + '"><h4>' + title + '</h4><ul>' +
+        items.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>";
+    }
+    function decisionBadge(karar) {
+      var d = decisionInfo(karar);
+      return '<span class="pai-decision ' + d.cls + '">' + esc(d.label) + '</span>';
+    }
+    function copyStageText(stage, idx) {
+      var r = stage.result || {};
+      var title = shortStageTitle(r.asamaAdi, idx);
+      var d = decisionInfo(r.karar);
+      var lines = [
+        "[" + diseaseName + " · Aşama " + (idx + 1) + " · " + title + "]",
+        "Karar: " + d.label + (stage.timeLabel ? " · " + stage.timeLabel : ""),
+        "",
+        "Hekim girdisi: " + stage.data
+      ];
+      if (r.ozet) lines.push("", "Kısa değerlendirme:", r.ozet);
+      function addList(t, items) {
+        if (!items || !items.length) return;
+        lines.push("", t + ":");
+        items.forEach(function (x) { lines.push("- " + x); });
+      }
+      addList("Ele alınan hasta değişkenleri", r.hastaDegiskenleri);
+      addList("Yapılanlar / uygulananlar", r.yapilanlar);
+      addList("Yeni verilerin yorumu / tedavi yanıtı", r.yanit);
+      addList("Bu aşamada uygulanacaklar / uyarlamalar", r.uyarlamalar);
+      addList("Devam eden takip / sürdürülecekler", r.devamEdilecekler);
+      addList("Sonraki aşamaya geçiş", r.sonrakiAsamayaGecis);
+      addList("Kırmızı uyarılar", r.kirmiziUyarilar);
+      addList("Güvenlik / kontrendikasyon / etkileşim", r.guvenlik);
+      addList("Alternatifler / kaçınılması gerekenler", r.alternatifler);
+      addList("Eksik bilgi / netleştirilecekler", r.eksikBilgi);
+      if (r.literatur) lines.push("", "Literatür / kılavuz perspektifi:", r.literatur);
+      lines.push("", "Not: AI klinik karar desteğidir; doz ve tedavi kararı hekim doğrulamasıyla verilir.");
+      return lines.join("\n");
+    }
+    function renderStageBody(stage, idx) {
+      var r = stage.result || {};
+      var html = '<div class="pai-stage-actions"><span class="pai-stage-meta">' + esc(stage.timeLabel || "") + '</span>' +
+        '<button type="button" class="pai-copy" data-stage-copy="' + idx + '">Aşamayı kopyala</button></div>';
+      html += '<div class="pai-stage-data"><span class="pai-stage-data-lbl">Hekim girdisi:</span> ' + esc(stage.data) + '</div>';
+      if (r.ozet) html += '<div class="pai-block pai-summary"><h4>📌 Bu aşamanın özeti</h4><p>' + esc(r.ozet) + '</p></div>';
+      if (r.hastaDegiskenleri && r.hastaDegiskenleri.length) {
+        html += '<div class="pai-block"><h4>🧬 Ele alınan hasta değişkenleri</h4><div class="pai-tags">' +
+          r.hastaDegiskenleri.map(function (x) { return '<span class="pai-tag">' + esc(x) + '</span>'; }).join("") + '</div></div>';
+      }
+      html += block("🧾 Yapılanlar / uygulananlar", r.yapilanlar || [], "pai-block-done");
+      html += block("📈 Yeni verilerin yorumu / tedavi yanıtı", r.yanit || [], "pai-block-trend");
+      html += block("🛠️ Bu aşamada uygulanacaklar / uyarlamalar", r.uyarlamalar || [], "pai-block-main");
+      html += block("⏳ Devam eden takip / sürdürülecekler", r.devamEdilecekler || (r.izlem || []), "pai-block-follow");
+      html += block("⏭️ Sonraki aşamaya geçiş", r.sonrakiAsamayaGecis || [], "pai-block-next");
+      html += block("🚩 Kırmızı uyarılar / acil dikkat", r.kirmiziUyarilar || [], "pai-block-red");
+      html += block("⚠️ Güvenlik, kontrendikasyon ve etkileşim", r.guvenlik || [], "pai-block-warn");
+      html += block("🔄 Alternatifler / kaçınılması gerekenler", r.alternatifler || []);
+      html += block("❓ Eksik bilgi / netleştirilmesi gerekenler", r.eksikBilgi || []);
+      if (r.literatur) html += '<div class="pai-block pai-block-lit"><h4>📚 Literatür / kılavuz perspektifi</h4><p>' + esc(r.literatur) + '</p></div>';
+      var hasCore = r.ozet || (r.uyarlamalar && r.uyarlamalar.length) || (r.devamEdilecekler && r.devamEdilecekler.length) || (r.yanit && r.yanit.length) || r.literatur;
+      if (!hasCore) html += '<div class="pai-block"><p>AI bu aşama için anlamlı bir öneri döndürmedi; yeni veriyi daha açık yazıp tekrar dene.</p></div>';
+      return html;
+    }
+    function renderStages() {
+      if (!stages.length) {
+        resultEl.hidden = true;
+        resultEl.className = "pai-stages";
+        resultEl.innerHTML = "";
+        return;
+      }
+      var html = '<div class="pai-flow" aria-label="Hasta aşamaları">';
+      stages.forEach(function (s, i) {
+        var r = s.result || {};
+        var d = decisionInfo(r.karar);
+        var title = shortStageTitle(r.asamaAdi, i);
+        if (i) html += '<span class="pai-flow-arrow" aria-hidden="true">→</span>';
+        html += '<button type="button" class="pai-flow-step ' + (i === stages.length - 1 ? "is-current " : "") + d.cls + '" data-stage-jump="' + i + '" title="' + esc(title) + '"><b>' + (i + 1) + '</b><span>' + esc(title) + '</span></button>';
+      });
+      html += '</div>';
+      for (var idx = stages.length - 1; idx >= 0; idx--) {
+        var s = stages[idx];
+        var r = s.result || {};
+        var d = decisionInfo(r.karar);
+        var isCurrent = idx === stages.length - 1;
+        var title = shortStageTitle(r.asamaAdi, idx);
+        var head = '<summary class="pai-stage-head"><span class="pai-stage-no">Aşama ' + (idx + 1) + '</span>' +
+          '<strong class="pai-stage-title">' + esc(title) + '</strong>' + decisionBadge(r.karar) +
+          '<span class="pai-stage-meta">' + esc(s.timeLabel || "") + '</span></summary>';
+        html += '<details class="pai-stage ' + (isCurrent ? "is-current " : "is-old ") + d.cls + '" data-stage-index="' + idx + '"' + (isCurrent ? " open" : "") + '>' +
+          head + '<div class="pai-stage-body">' + renderStageBody(s, idx) + '</div></details>';
+      }
+      html += '<p class="pai-result-foot">Klinik karar desteği; doz/kontrendikasyon ve tedavi kararı hekim tarafından SmPC, kurum protokolü ve gerekirse uzman konsültasyonu ile doğrulanır.</p>';
+      resultEl.hidden = false;
+      resultEl.className = "pai-stages";
+      resultEl.innerHTML = html;
+      updateControls();
+    }
+    function historyPayload() {
+      var recent = stages.slice(-6);
+      var offset = stages.length - recent.length;
+      return recent.map(function (s, k) {
+        var r = s.result || {};
+        return {
+          asama: offset + k + 1,
+          veri: s.data,
+          ai: {
+            asamaAdi: r.asamaAdi || "",
+            karar: r.karar || "",
+            ozet: r.ozet || "",
+            yapilanlar: r.yapilanlar || [],
+            yanit: r.yanit || [],
+            uyarlamalar: r.uyarlamalar || [],
+            devamEdilecekler: r.devamEdilecekler || [],
+            sonrakiAsamayaGecis: r.sonrakiAsamayaGecis || [],
+            kirmiziUyarilar: r.kirmiziUyarilar || [],
+            eksikBilgi: r.eksikBilgi || []
+          }
+        };
+      });
+    }
+    function normalizeResult(j) {
+      return {
+        asamaAdi: String(j.asamaAdi || j.asama_adi || "").trim(),
+        karar: String(j.karar || "takip").trim() || "takip",
+        ozet: String(j.ozet || "").replace(/\s+/g, " ").trim(),
+        hastaDegiskenleri: asList(j.hastaDegiskenleri, 8),
+        yapilanlar: asList(j.yapilanlar, 8),
+        yanit: asList(j.yanit || j.tedaviYaniti, 8),
+        uyarlamalar: asList(j.uyarlamalar, 8),
+        devamEdilecekler: asList(j.devamEdilecekler || j.izlem, 8),
+        sonrakiAsamayaGecis: asList(j.sonrakiAsamayaGecis || j.sonrakiAsama, 8),
+        kirmiziUyarilar: asList(j.kirmiziUyarilar, 8),
+        guvenlik: asList(j.guvenlik, 8),
+        alternatifler: asList(j.alternatifler, 8),
+        eksikBilgi: asList(j.eksikBilgi, 8),
+        literatur: String(j.literatur || "").replace(/\s+/g, " ").trim(),
+        model: j.model || "",
+        cached: !!j.cached
+      };
+    }
+
     panel.addEventListener("toggle", function () {
       if (panel.open) {
         ensureContext(diseaseId).catch(function () {});
@@ -118,75 +288,29 @@
       }
     });
 
-    function block(title, items, cls) {
-      if (!items.length) return "";
-      return '<div class="pai-block' + (cls ? " " + cls : "") + '"><h4>' + title + '</h4><ul>' +
-        items.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul></div>";
-    }
-    function buildCopyText(data) {
-      var lines = [(data.diseaseName || diseaseName) + " — Hastaya özel AI değerlendirmesi"];
-      if (data.ozet) lines.push("", "Kısa değerlendirme:", data.ozet);
-      function addList(title, items) {
-        if (!items.length) return;
-        lines.push("", title + ":");
-        items.forEach(function (x) { lines.push("- " + x); });
+    resultEl.addEventListener("click", function (e) {
+      var copyBtn = e.target.closest ? e.target.closest("[data-stage-copy]") : null;
+      if (copyBtn) {
+        var ci = Number(copyBtn.getAttribute("data-stage-copy"));
+        if (stages[ci]) {
+          var txt = copyStageText(stages[ci], ci);
+          copyText(txt, function () {
+            copyBtn.textContent = "Kopyalandı";
+            setTimeout(function () { copyBtn.textContent = "Aşamayı kopyala"; }, 1500);
+          });
+        }
+        return;
       }
-      addList("Hasta değişkenleri", data.hastaDegiskenleri);
-      addList("Kırmızı uyarılar", data.kirmiziUyarilar);
-      addList("Tedavi ve yönetim uyarlamaları", data.uyarlamalar);
-      addList("Güvenlik / kontrendikasyon / etkileşim", data.guvenlik);
-      addList("Alternatifler / kaçınılması gerekenler", data.alternatifler);
-      addList("İzlem, sevk ve taburculuk", data.izlem);
-      addList("Eksik bilgi / netleştirilmesi gerekenler", data.eksikBilgi);
-      if (data.literatur) lines.push("", "Literatür / kılavuz perspektifi:", data.literatur);
-      lines.push("", "Not: AI klinik karar desteğidir; doz ve tedavi kararı hekim doğrulamasıyla verilir.");
-      return lines.join("\n");
-    }
-    function renderResult(j) {
-      var data = {
-        diseaseName: diseaseName,
-        ozet: String(j.ozet || "").replace(/\s+/g, " ").trim(),
-        hastaDegiskenleri: asList(j.hastaDegiskenleri, 8),
-        uyarlamalar: asList(j.uyarlamalar, 8),
-        guvenlik: asList(j.guvenlik, 8),
-        alternatifler: asList(j.alternatifler, 8),
-        izlem: asList(j.izlem, 8),
-        kirmiziUyarilar: asList(j.kirmiziUyarilar, 8),
-        eksikBilgi: asList(j.eksikBilgi, 8),
-        literatur: String(j.literatur || "").replace(/\s+/g, " ").trim()
-      };
-      lastText = buildCopyText(data);
-      var html = '<div class="ai-panel-head"><strong>🤖 Hastaya özel AI değerlendirmesi · ' + esc(diseaseName) + '</strong>' +
-        '<span class="pai-head-tools"><span class="ai-cache">' + (j.cached ? "önbellekten" : "yeni yanıt") + (j.model ? " · " + esc(j.model) : "") + '</span>' +
-        '<button type="button" class="pai-copy" id="patientAiCopy">Kopyala</button></span></div>';
-      html += '<p class="ai-note">Bu hastalık sayfasının tam içeriği + tıbbi literatür/kılavuz bilgisi ile üretildi; AI önerisi hekim kararının yerine geçmez.</p>';
-      if (data.ozet) html += '<div class="pai-block pai-summary"><h4>📌 Kısa değerlendirme</h4><p>' + esc(data.ozet) + '</p></div>';
-      if (data.hastaDegiskenleri.length) {
-        html += '<div class="pai-block"><h4>🧬 Ele alınan hasta değişkenleri</h4><div class="pai-tags">' +
-          data.hastaDegiskenleri.map(function (x) { return '<span class="pai-tag">' + esc(x) + '</span>'; }).join("") +
-          '</div></div>';
+      var jump = e.target.closest ? e.target.closest("[data-stage-jump]") : null;
+      if (jump) {
+        var ji = jump.getAttribute("data-stage-jump");
+        var card = resultEl.querySelector('details[data-stage-index="' + ji + '"]');
+        if (card) {
+          card.open = true;
+          try { card.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (err) { card.scrollIntoView(); }
+        }
       }
-      html += block("🚩 Kırmızı uyarılar / acil dikkat", data.kirmiziUyarilar, "pai-block-red");
-      html += block("🛠️ Tedavi ve yönetim uyarlamaları", data.uyarlamalar, "pai-block-main");
-      html += block("⚠️ Güvenlik, kontrendikasyon ve etkileşim", data.guvenlik, "pai-block-warn");
-      html += block("🔄 Alternatifler / kaçınılması gerekenler", data.alternatifler);
-      html += block("👁️ İzlem, sevk ve taburculuk", data.izlem);
-      html += block("❓ Eksik bilgi / netleştirilmesi gerekenler", data.eksikBilgi);
-      if (data.literatur) html += '<div class="pai-block pai-block-lit"><h4>📚 Literatür / kılavuz perspektifi</h4><p>' + esc(data.literatur) + '</p></div>';
-      if (!data.ozet && !data.uyarlamalar.length && !data.guvenlik.length && !data.literatur) {
-        html += '<div class="pai-block"><p>AI anlamlı bir öneri döndürmedi; hasta değişkenlerini daha açık yazıp tekrar dene.</p></div>';
-      }
-      html += '<p class="pai-result-foot">Klinik karar desteği; doz/kontrendikasyon ve tedavi kararı hekim tarafından SmPC, kurum protokolü ve gerekirse uzman konsültasyonu ile doğrulanır.</p>';
-      setStatus(html, "is-ok");
-      var copyBtn = document.getElementById("patientAiCopy");
-      if (copyBtn) copyBtn.addEventListener("click", function () {
-        if (!lastText) return;
-        copyText(lastText, function () {
-          copyBtn.textContent = "Kopyalandı";
-          setTimeout(function () { copyBtn.textContent = "Kopyala"; }, 1500);
-        });
-      });
-    }
+    });
 
     function run() {
       if (running) return;
@@ -196,21 +320,23 @@
       }
       var text = String(input.value || "").trim();
       if (text.length < 3) {
-        setStatus('<div class="ai-error">Önce hastadaki değişkenleri yaz (yaş, komorbidite, renal/karaciğer durumu, ilaçlar, vital bulgular…).</div>', "is-warn");
+        setStatus('<div class="ai-error">' + (stages.length ? 'Önce yeni veriyi yaz (vital, lab, tedavi yanıtı, yapılan işlemler…).' : 'Önce hastadaki değişkenleri yaz (yaş, komorbidite, renal/karaciğer durumu, ilaçlar, vital bulgular…).') + '</div>', "is-warn");
         return;
       }
       if (text.length > 2000) text = text.slice(0, 2000);
+      var stageNo = stages.length + 1;
       running = true;
-      var oldLabel = runBtn.textContent;
       runBtn.disabled = true;
       runBtn.textContent = "AI değerlendiriyor…";
-      setStatus('<div class="ai-loading">Bu hastalık sayfasının içeriği ve tıbbi literatür bilgisi değerlendiriliyor… (10–40 sn)</div>', "");
+      setStatus('<div class="ai-loading">' + (stageNo === 1 ? "Bu hastalık sayfasının içeriği ve tıbbi literatür bilgisiyle ilk aşama değerlendiriliyor…" : "Yeni veri önceki aşamalarla karşılaştırılıyor, hasta akışı güncelleniyor…") + ' (10–40 sn)</div>', "");
       ensureContext(diseaseId).then(function (ctx) {
         if (!ctx) throw new Error("Bu hastalık için AI bağlamı bulunamadı.");
+        var payload = { diseaseId: diseaseId, diseaseName: diseaseName, text: text, context: ctx, asama: stageNo };
+        if (stages.length) payload.history = historyPayload();
         return fetch(aiUrl + "/disease-ai", {
           method: "POST",
           headers: { "content-type": "application/json" },
-          body: JSON.stringify({ diseaseId: diseaseId, diseaseName: diseaseName, text: text, context: ctx })
+          body: JSON.stringify(payload)
         });
       }).then(function (r) {
         return r.json().then(function (j) { return { ok: r.ok, status: r.status, json: j || {} }; }, function () { return { ok: false, status: r.status, json: {} }; });
@@ -225,7 +351,14 @@
           else if (j.error === "text_too_long") msg = "Hasta metni çok uzun; kısaltıp tekrar dene.";
           return setStatus('<div class="ai-error">' + msg + '</div>', "is-warn");
         }
-        renderResult(j);
+        var now = new Date();
+        var timeLabel = "";
+        try { timeLabel = now.toLocaleTimeString("tr-TR", { hour: "2-digit", minute: "2-digit" }); } catch (e) {}
+        stages.push({ data: text, result: normalizeResult(j), time: now, timeLabel: timeLabel });
+        input.value = "";
+        try { input.style.height = "auto"; } catch (e) {}
+        clearStatus();
+        renderStages();
       }).catch(function (err) {
         var msg = String(err && err.message || "");
         if (/bağlamı bulunamadı/.test(msg)) setStatus('<div class="ai-error">Hastalık AI bağlamı yüklenemedi; bağlantını kontrol edip tekrar dene.</div>', "is-warn");
@@ -234,17 +367,22 @@
       }).then(function () {
         running = false;
         runBtn.disabled = false;
-        runBtn.textContent = oldLabel;
+        updateControls();
       });
     }
 
     runBtn.addEventListener("click", run);
     if (clearBtn) clearBtn.addEventListener("click", function () {
+      if (stages.length && typeof window.confirm === "function" && !window.confirm("Tüm hasta aşamaları silinecek. Emin misin?")) return;
+      stages = [];
       input.value = "";
       try { input.style.height = ""; } catch (e) {}
       clearStatus();
+      renderStages();
+      updateControls();
       input.focus();
     });
+    updateControls();
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);

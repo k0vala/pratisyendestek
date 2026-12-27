@@ -81,14 +81,14 @@
     <details class="patient-ai" id="patient-ai" data-patient-ai data-disease-id="hepatik_ensefalopati" data-disease-name="Hepatik Ensefalopati">
   <summary class="patient-ai-head">
     <span class="pai-ico" aria-hidden="true">🤖</span>
-    <span class="pai-head-text"><span class="pai-title">Hastaya özel AI değerlendirmesi</span><span class="pai-sub">Değişkenleri yaz · tedavi, doz, risk ve izlem uyarlaması</span></span>
+    <span class="pai-head-text"><span class="pai-title">Hastaya özel AI değerlendirmesi</span><span class="pai-sub">Hasta akışını adım adım ilerlet · her yeni veride aşamayı güncelle</span></span>
   </summary>
   <div class="patient-ai-body">
-    <p class="pai-note">Hastadaki yaş, gebelik, renal/karaciğer fonksiyonu, komorbidite, alerji, eşlik eden ilaç, vital veya klinik şiddet değişkenlerini yaz. AI; bu hastalık sayfasının tamamını (tedavi, kriter, ayırıcı, sevk/taburcu, tür rehberi) ve kılavuz/literatür bilgisini kullanarak bu hastaya özel uyarlama önerir.</p>
+    <p class="pai-note">İlk hasta verisini yaz; AI ilk aşamayı ve planı çıkarır. Sonra her yeni vital, lab, tedavi yanıtı veya yapılan müdahaleyi girerek hastayı aşamalı ilerlet: yapılanlar, süren takip ve sonraki aşamaya geçiş adımları güncellenir. AI bu hastalık sayfasının tamamını (tedavi, kriter, ayırıcı, sevk/taburcu, tür rehberi) ve kılavuz/literatür bilgisini kullanır.</p>
     <div class="pai-chips" aria-label="Hızlı hasta değişkeni ekle">
       <button type="button" class="pai-chip" data-pai-chip="Gebelik: (hafta / trimester) ">Gebelik</button><button type="button" class="pai-chip" data-pai-chip="Pediatrik hasta (yaş, kilo): ">Pediatrik hasta</button><button type="button" class="pai-chip" data-pai-chip="Yaşlı hasta (yaş): ">Yaşlı hasta</button><button type="button" class="pai-chip" data-pai-chip="KBH / diyaliz (CrCl: mL/dk): ">KBH / diyaliz</button><button type="button" class="pai-chip" data-pai-chip="Karaciğer yetmezliği: ">Karaciğer yetmezliği</button><button type="button" class="pai-chip" data-pai-chip="Kullandığı ilaçlar / etkileşim: ">İlaç etkileşimi</button><button type="button" class="pai-chip" data-pai-chip="Alerji öyküsü: ">Alerji</button><button type="button" class="pai-chip" data-pai-chip="Kritik vital / şiddet: ">Kritik vital</button>
     </div>
-    <label class="pai-label" for="patientAiInput">Hasta değişkenleri / hekim notu</label>
+    <label class="pai-label" id="patientAiLabel" for="patientAiInput">Hasta değişkenleri / hekim notu</label>
     <textarea id="patientAiInput" class="pai-input" rows="4" maxlength="1800" spellcheck="false" placeholder="Örn: 78 yaş erkek, KOAH + KBH (CrCl 25 mL/dk), warfarin kullanıyor; SpO2 %86, TA 100/60, ateş 38,6, son 2 gündür balgam pürülan…"></textarea>
     <div class="pai-actions">
       <label class="pai-consent"><input type="checkbox" id="patientAiConsent"> Hasta metnini AI sunucusuna göndermeyi onaylıyorum (onay vermeden veri cihazdan çıkmaz).</label>
@@ -97,8 +97,9 @@
         <button type="button" class="pai-clear" id="patientAiClear">Temizle</button>
       </div>
     </div>
-    <div id="patientAiResult" class="pai-result" aria-live="polite" hidden></div>
-    <p class="pai-foot">Bu sayfada hasta metni saklanmaz. AI önerisi klinik karar desteğidir; doz, kontrendikasyon ve tedavi kararı hekim tarafından SmPC, kurum protokolü ve gerekirse uzman konsültasyonu ile doğrulanır.</p>
+    <div id="patientAiStatus" class="pai-status" aria-live="polite" hidden></div>
+    <div id="patientAiResult" class="pai-stages" aria-live="polite" hidden></div>
+    <p class="pai-foot">Aşamalar bu sayfa açık kaldığı sürece tarayıcı belleğinde tutulur; sayfa yenilenince veya sayfadan çıkılınca silinir, kalıcı kayıt tutulmaz. AI önerisi klinik karar desteğidir; doz, kontrendikasyon ve tedavi kararı hekim tarafından SmPC, kurum protokolü ve gerekirse uzman konsültasyonu ile doğrulanır.</p>
   </div>
 </details>
     <div class="fields"><section class="fsec" id="f-tani">
