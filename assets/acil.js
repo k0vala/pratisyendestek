@@ -797,8 +797,8 @@
     rows += drugRow("choice", "Hangi durumda hangi ilaç?", "dp-choice-row");
     rows += drugRow("adult", "Yetişkin doz", "dp-adult-row");
     rows += drugRow("perKg", "Kilo başına doz", "dp-perkg-row");
-    rows += drugRow("child", "Çocuk / yaş sınırı", "dp-child-row");
-    rows += drugRow("preg", "Gebelik / emzirme", "dp-preg-row");
+    rows += drugRow("child", "Çocuk / yaş sınırı uyarıları", "dp-child-row");
+    rows += drugRow("preg", "Gebelik / emzirme uyarıları", "dp-preg-row");
     rows += drugRow("avoid", "Kaçın / kontrendikasyon", "dp-avoid-row");
     rows += drugRow("side", "Yan etkiler", "dp-side-row");
     rows += drugRow("monitor", "İzlem / etkileşim", "dp-monitor-row");
@@ -1126,46 +1126,52 @@
     });
   }
 
-  function initInfoCards() {
-    function setupTrigger(el, kind) {
-      el.setAttribute("tabindex", "0");
-      el.setAttribute("role", "button");
-      el.setAttribute("aria-expanded", "false");
-      var label = el.textContent.trim();
-      el.setAttribute("aria-label", label + (kind === "drug" ? " — ilaç bilgisi için tıkla" : " — ayrıntılı bilgi için tıkla"));
-      function activate(e) {
-        if (e) { e.preventDefault(); e.stopPropagation(); }
-        if (ABBR_TIP) ABBR_TIP.hidden = true;
-        var go = function () {
-          var content = kind === "drug" ? drugCardContent(el) : termCardContent(el);
-          if (!content) return;
-          openInfoCard(el, content);
-        };
-        if (kind === "drug") ensureDrugData(el.getAttribute("data-drug") || el.textContent.trim(), go);
-        else ensureTermData(el.getAttribute("data-term"), go);
-      }
-      el.addEventListener("click", activate);
-      el.addEventListener("keydown", function (e) {
-        if (e.key === "Enter" || e.key === " ") activate(e);
-      });
+  function wireInfoTrigger(el, kind) {
+    if (el._acilTrigger) return;
+    el._acilTrigger = true;
+    el.setAttribute("tabindex", "0");
+    el.setAttribute("role", "button");
+    el.setAttribute("aria-expanded", "false");
+    var label = el.textContent.trim();
+    el.setAttribute("aria-label", label + (kind === "drug" ? " — ilaç bilgisi için tıkla" : " — ayrıntılı bilgi için tıkla"));
+    function activate(e) {
+      if (e) { e.preventDefault(); e.stopPropagation(); }
+      if (ABBR_TIP) ABBR_TIP.hidden = true;
+      var go = function () {
+        var content = kind === "drug" ? drugCardContent(el) : termCardContent(el);
+        if (!content) return;
+        openInfoCard(el, content);
+      };
+      if (kind === "drug") ensureDrugData(el.getAttribute("data-drug") || el.textContent.trim(), go);
+      else ensureTermData(el.getAttribute("data-term"), go);
     }
-    $$(".hl-drug[data-drug]").forEach(function (el) { setupTrigger(el, "drug"); });
-    $$(".hl-term[data-term], .hl-crit[data-term], .hl-route[data-term]").forEach(function (el) { setupTrigger(el, "term"); });
+    el.addEventListener("click", activate);
+    el.addEventListener("keydown", function (e) {
+      if (e.key === "Enter" || e.key === " ") activate(e);
+    });
+    // Üzerine gelince / dokununca / odaklanınca veri dizinini önden yükle (tıklama beklemesin)
+    var prefetched = false;
+    function prefetch() {
+      if (prefetched || !window.ACIL_LAZY) return;
+      prefetched = true;
+      try {
+        if (kind === "drug") { if (!window.ACIL_DRUGS) window.ACIL_LAZY.drugs(); }
+        else if (!window.ACIL_TERMS) window.ACIL_LAZY.terms();
+      } catch (err) {}
+    }
+    el.addEventListener("pointerenter", prefetch, { passive: true, once: true });
+    el.addEventListener("touchstart", prefetch, { passive: true, once: true });
+    el.addEventListener("focus", prefetch, { once: true });
+  }
+  // Sayfadaki mevcut ve sonradan eklenen (ör. reçete rehberi kartı) renkli ilaç/terim bağlantılarını tıklanabilir yapar
+  function bindInfoTriggers(root) {
+    if (!root) root = document;
+    Array.prototype.forEach.call(root.querySelectorAll(".hl-drug[data-drug]"), function (el) { wireInfoTrigger(el, "drug"); });
+    Array.prototype.forEach.call(root.querySelectorAll(".hl-term[data-term], .hl-crit[data-term], .hl-route[data-term]"), function (el) { wireInfoTrigger(el, "term"); });
+  }
 
-    // Üzerine gelince / odaklanınca (veya dokununca) veriyi önden yüklemeye başla; tıklama beklemesin
-    function prefetchOnIntent(sel, loader) {
-      var els = $$(sel);
-      if (!els.length || !window.ACIL_LAZY) return;
-      var started = false;
-      function kick() { if (started) return; started = true; try { loader(); } catch (err) {} }
-      els.forEach(function (el) {
-        el.addEventListener("pointerenter", kick, { passive: true, once: true });
-        el.addEventListener("touchstart", kick, { passive: true, once: true });
-        el.addEventListener("focus", kick, { once: true });
-      });
-    }
-    prefetchOnIntent(".hl-drug[data-drug]", function () { window.ACIL_LAZY.drugs(); });
-    prefetchOnIntent(".hl-term[data-term], .hl-crit[data-term], .hl-route[data-term]", function () { window.ACIL_LAZY.terms(); });
+  function initInfoCards() {
+    bindInfoTriggers(document);
     if (window.ACIL_LAZY) window.ACIL_LAZY.idle(function () {
       if ($(".hl-drug[data-drug]") && !window.ACIL_DRUGS) window.ACIL_LAZY.drugs();
       if ($(".hl-term[data-term], .hl-crit[data-term], .hl-route[data-term]") && !window.ACIL_TERMS) window.ACIL_LAZY.terms();
@@ -1250,7 +1256,15 @@
         openInfoCard(null, content, anchorEl);
       });
       return true;
-    }
+    },
+    // Sayfa içindeki herhangi bir tetikleyiciden (ör. reçete rehberi ilaç düğmesi) içerik kartı açar
+    openHtmlCard: function (trigger, content, anchor) {
+      if (!content) return false;
+      openInfoCard(trigger || null, content, anchor || trigger || null);
+      return true;
+    },
+    // Sonradan HTML'e eklenen renkli terim/ilaç bağlantılarını (data-term / data-drug) tıklanabilir karta bağlar
+    bindTriggers: bindInfoTriggers
   };
 
   initInfoCards();

@@ -759,8 +759,8 @@
       var sfRows = [
         ["Kaçın / kontrendikasyon", sf.avoid, "avoid"],
         ["Yan etkiler", sf.side, "side"],
-        ["Gebelik / emzirme", sf.preg, "preg"],
-        ["Çocuk / yaş sınırı", sf.child, "child"],
+        ["Gebelik / emzirme uyarıları", sf.preg, "preg"],
+        ["Çocuk / yaş sınırı uyarıları", sf.child, "child"],
         ["İzlem / etkileşim", sf.monitor, "monitor"]
       ].filter(function (x) { return x[1]; }).map(function (x) {
         return '<p class="dose-safety-row dose-safety-' + x[2] + '"><strong>' + x[0] + ':</strong> ' + esc(x[1]) + "</p>";
