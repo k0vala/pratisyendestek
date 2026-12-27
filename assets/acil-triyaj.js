@@ -21,12 +21,16 @@
     zzpnomoni: "pnömoni", zztuberkuloz: "tüberküloz", zzsarilik: "sarılık", zzepistaksis: "burun kanaması", zzhemoptizi: "hemoptizi",
     zzdizuri: "idrar yaparken yanma / dizüri", zzkirik: "kırık", zzcikik: "çıkık", zzyanik: "yanık", zzyara: "yara",
     zzgebelik: "gebelik", zzdogum: "doğum", zzdusuk: "düşük", zzdehidratasyon: "dehidratasyon", zzidraryapamama: "idrar yapamama",
-    zzzehirlenme: "zehirlenme", "kalp": "kalp"
+    zzensesertligi: "ense sertliği", zzfotofobi: "ışık hassasiyeti / fotofobi", zzpetesi: "peteşi / purpura", zzfontanelbombe: "fontanel bombeliği",
+    zzfontanelcokuk: "fontanel çöküklüğü", zzsirtagrisi: "sırt ağrısı / sırta yayılım", zzgozyasiyok: "göz yaşı yokluğu",
+    zzagizkurulugu: "ağız kuruluğu", zzidraraz: "az idrar / oligüri", zzantikoagulan: "antikoagülan kullanımı", zzantiplatelet: "antiplatelet kullanımı",
+    zzkafatravmasi: "kafa travması", zzkolkbfarki: "iki kol arası tansiyon/nabız farkı", zztoksik: "toksik görünüm",
+    zznabizyok: "nabız yok / kardiyak arrest", zzsolunumyok: "solunum yok / apne", "kalp": "kalp"
   };
 
   // Sohbet/bağlam dışı kelimeler
   var STOP = {};
-  ("hasta hasta hasta kadin erkek kiz bayan bay yas yasinda yaslarinda aylik aylik gunluk gunluk sabah aksam gece gunduz dun bugun suanda simdi cok az biraz siddetli hafif orta var yok ile ve veya ama fakat ancak icin gibi kadar sonra once beri halen hala daha en cok cok cok iyi kotu iyilesme sikayet sikayeti nedeniyle dolayi acile acil servise geldi getirildi basvurdu biliniyor bilinmiyor bilinmeyen o ö şu bu bir iki uc dort bes alti yedi sekiz dokuz on tane kisi bebek cocuk yetiskin hastasi oykusu oykusunde mevcut degil mi mu mudur midir ve/veya çok").split(/\s+/).forEach(function (w) { STOP[w] = true; });
+  ("hasta hasta hasta kadin erkek kiz bayan bay yas yasinda yaslarinda aylik aylik gunluk gunluk sabah aksam gece gunduz dun bugun suanda simdi cok az biraz siddetli hafif orta var yok ile ve veya ama fakat ancak icin gibi kadar sonra once beri halen hala daha en cok cok cok iyi kotu iyilesme sikayet sikayeti nedeniyle dolayi acile acil servise geldi getirildi basvurdu biliniyor bilinmiyor bilinmeyen o ö şu bu bir iki uc dort bes alti yedi sekiz dokuz on tane kisi bebek cocuk yetiskin hastasi oykusu oykusunde mevcut degil mi mu mudur midir ve/veya çok sadece yalniz yalnizca baska diger").split(/\s+/).forEach(function (w) { STOP[w] = true; });
 
   var util = function () { return window.ACIL_SEARCH_UTIL || null; };
   var INDEX = null;
@@ -42,7 +46,7 @@
 
   function buildIndex() {
     if (INDEX) return INDEX;
-    var DATA = window.ACIL_DATA;
+    var DATA = window.ACIL_TRIAGE_DATA || window.ACIL_DATA;
     if (!DATA) return [];
     var fieldWeights = {
       name: 14, aka: 11, red: 8, klinik: 10, tani: 7, anamnez: 5, fizik: 5, kriter: 3, lab: 1.8,
@@ -92,6 +96,7 @@
     if ((m = f.match(/(\d{1,3})\s*(?:yas|yasinda|yaslarinda|y)\b/))) v.age = parseInt(m[1], 10);
     if (v.age == null && (m = f.match(/(\d{1,2})\s*(?:aylik|ay)\b/))) { v.ageMonths = parseInt(m[1], 10); v.age = Math.round(v.ageMonths / 12 * 10) / 10; }
     if (v.age == null && /(yenidogan|yeni dogan)/.test(f)) { v.age = 0; v.neonate = true; }
+    if (v.age != null && v.ageMonths == null) v.ageMonths = Math.round(v.age * 12);
     if (/\b(?:kadin|kiz|bayan)\b/.test(f) && !/\b(?:erkek)\b/.test(f)) v.sex = "female";
     if (/\b(?:erkek|bay)\b/.test(f)) v.sex = "male";
     if (/(gebe|hamile|gebelik|pregnan)/.test(f)) v.pregnant = true;
@@ -127,54 +132,248 @@
     return null;
   }
 
-  function detectRedFlags(rawText, v) {
-    var f = fold(rawText);
-    var n = normalize(rawText);
+  // ---------------------------------------------------------------------------
+  // Negasyon, yazım hatası toleransı ve yapılandırılmış kırmızı bayraklar
+  // ---------------------------------------------------------------------------
+  function editDistLocal(a, b) {
+    if (a === b) return 0;
+    var m = a.length, n = b.length, i, j;
+    if (!m) return n;
+    if (!n) return m;
+    var prev = [], cur = [];
+    for (j = 0; j <= n; j++) prev[j] = j;
+    for (i = 1; i <= m; i++) {
+      cur[0] = i;
+      for (j = 1; j <= n; j++) cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      var tmp = prev; prev = cur; cur = tmp;
+    }
+    return prev[n];
+  }
+  function splitNegated(folded) {
+    var raw = String(folded || "").replace(/\b(var|vardir|mevcut)\b/g, function (x) { return x + " |"; });
+    var parts = raw.split(/([,;.!?|]+|\b(?:ama|ancak|fakat|lakin|oysa|halbuki)\b)/i);
+    var positive = [], negatives = [];
+    var NEG = /\b(?:yok|yoktur|yoktu|degil|degildir|olmayan|olmayacak|olmad\w*|bulunm\w*|gorul\w*|cikmad\w*|yapm\w*yor|kullanm\w*yor|kullanmad\w*|icm\w*yor|icmedi|alm\w*yor|almadi|gelmedi|gelmiyor|tarif\s+etmiyor|tarif\s+etmedi|mevcut\s+degil|gorulmemis|yapilmamis)\b/;
+    var PROTECTED = /\b(?:goz\s+yasi\s+(?:yok\w*|gelmiyor|yoklugu)|gozlerde\s+yas\s+yok\w*|idrar\s+(?:yok\w*|az\w*|cikmiyor|yapmiyor|gelmiyor)|idrari\s+(?:yok\w*|az\w*)|az\s+idrar|oliguri\w*|anuri\w*|nabiz\s+(?:yok\w*|yoktur|almiyor)|nabzi\s+yok\w*|solunum\s+(?:yok\w*|durdu|almiyor)|solunumu\s+yok\w*|nefes\s+(?:almiyor|durdu|yok\w*)|bilinc\w*\s+(?:yok\w*|kapali)|bilinci\s+kapali|uyanik\s+degil)\b/;
+    for (var i = 0; i < parts.length; i++) {
+      var seg = parts[i];
+      if (!seg || /^[\s,;.!?|]+$/.test(seg)) continue;
+      if (/^\s*(?:ama|ancak|fakat|lakin|oysa|halbuki)\s*$/i.test(seg)) continue;
+      var trimmed = seg.trim();
+      if (!trimmed) continue;
+      if (NEG.test(seg) && !PROTECTED.test(seg)) negatives.push(trimmed);
+      else positive.push(trimmed);
+    }
+    return { positive: positive.join(" ").replace(/\s+/g, " ").trim(), negatives: negatives };
+  }
+  var FUZZY_TERMS = [
+    "gogus agrisi", "gogus sikismasi", "nefes darligi", "nefes yetmezligi", "karin agrisi", "bas agrisi", "bas donmesi", "bogaz agrisi",
+    "idrar yaparken yanma", "idrar yanmasi", "sik idrara cikma", "kalp krizi", "kalp yetmezligi", "tansiyon dusuk", "tansiyon yuksek",
+    "bayilma", "bilinc bozuklugu", "bilinc bulanikligi", "ates", "oksuruk", "balgam", "bulanti", "kusma", "ishal", "kabizlik", "halsizlik",
+    "titreme", "terleme", "sislik", "kizariklik", "dokuntu", "kasilma", "nobet", "havale", "felc", "inme", "yuz kaymasi", "konusma bozuklugu",
+    "gorme bulanikligi", "ense sertligi", "isiga bakamama", "fotofobi", "sirt agrisi", "sirta yayilan agri", "goz yasi yok", "agiz kurulugu",
+    "az idrar", "dehidratasyon", "kanama", "kanli kusma", "kanli ishal", "siyah diski", "hematemez", "melena", "hemoptizi", "burun kanamasi",
+    "yara", "kirik", "cikik", "yanik", "gebe", "hamile", "dogum", "dusuk", "zehirlenme", "ilac icti", "uyusturucu", "intihar", "kendine zarar",
+    "ajitasyon", "saldirganlik", "halusinasyon", "nabiz yok", "solunum durdu", "nefes almiyor", "kardiyak arrest", "sarilik", "anemi",
+    "bogaz sisligi", "dil sisligi", "dudak sisligi", "ses kisikligi", "yutma guclugu", "tukuruk yutamama", "carpinti", "duzensiz nabiz",
+    "epigastrik agri", "goz arkasinda agri", "ani gorme kaybi", "kol gucsuzlugu", "bacak gucsuzlugu", "uyusma", "karincalanma", "konusamama",
+    "ense sertlesmesi", "kasik agrisi", "yan agri", "kostovertebral hassasiyet", "yuksek ates", "hizli nefes", "hizli nabiz", "yavas nabiz",
+    "cok su icme", "asiri susama", "gece terlemesi", "kas agrisi", "eklem agrisi", "bel agrisi", "boyun agrisi", "yutkunma guclugu"
+  ];
+  var FUZZY_INDEX = null;
+  function getFuzzyIndex() {
+    if (FUZZY_INDEX) return FUZZY_INDEX;
+    var u = util();
+    var normFn = function (s) { return u ? u.normalizeText(s) : fold(s); };
+    FUZZY_INDEX = FUZZY_TERMS.map(function (term) {
+      var ff = fold(term);
+      return { words: ff.split(/\s+/).filter(Boolean), mapped: normFn(term) };
+    });
+    return FUZZY_INDEX;
+  }
+  function fuzzyAddTokens(foldedText, baseNorm) {
+    var idx = getFuzzyIndex();
+    var words = String(foldedText || "").replace(/[^a-z0-9\s]/g, " ").split(/\s+/).filter(function (w) { return w.length >= 3 && !/^\d+$/.test(w) && !STOP[w]; });
+    var added = [], present = " " + String(baseNorm || "") + " ";
+    for (var i = 0; i < words.length; i++) {
+      for (var n = 1; n <= 2; n++) {
+        if (i + n > words.length) continue;
+        var candWords = words.slice(i, i + n);
+        var cand = candWords.join(" ");
+        if (cand.length < 4) continue;
+        for (var j = 0; j < idx.length; j++) {
+          var term = idx[j];
+          if (term.words.length !== n) continue;
+          var target = term.words.join(" ");
+          if (target.length < 4 || target[0] !== cand[0]) continue;
+          if (present.indexOf(" " + term.mapped + " ") !== -1) continue;
+          if (cand === target) continue;
+          var ratio = 1 - editDistLocal(cand, target) / Math.max(cand.length, target.length);
+          if ((n === 1 && target.length >= 4 && ratio >= 0.80) || (n === 2 && ratio >= 0.82)) {
+            added.push(term.mapped);
+            present += " " + term.mapped + " ";
+          }
+        }
+      }
+    }
+    var uniq = [];
+    added.forEach(function (x) { if (uniq.indexOf(x) === -1) uniq.push(x); });
+    return uniq.join(" ");
+  }
+
+  function detectRedFlags(rawText, v, normText, posFold) {
+    var f = posFold != null ? posFold : fold(rawText);
+    var n = normText != null ? normText : normalize(rawText);
     var flags = [];
     var warnings = [];
     function add(level, title, detail) { flags.push({ level: level, title: title, detail: detail || "" }); }
+    function warn(title, detail) { warnings.push({ title: title, detail: detail || "" }); }
+    function has(t) { return (" " + n + " ").indexOf(" " + t + " ") !== -1; }
+    function anyHas(arr) { for (var i = 0; i < arr.length; i++) if (has(arr[i])) return true; return false; }
     var clearMental = /(bilinci?\s+(?:acik|yerinde|normal|korumus)|tam\s+oryante|\boryante\b|\bkoopere\b)/.test(f) &&
       !/(konfu|deliry|letarj|stupor|koma|uykuya|sopor|dezoryante|oryantasyon\s+bozuk|bilinc\w*\s+(?:bozuk|bulan|kapali|kaybi|degisikligi))/.test(f);
     var alteredMental = !clearMental && (/(konfu|deliry|letarj|stupor|koma|uykuya|sopor|dezoryante|oryantasyon\s+bozuk|bilinc\w*\s+(?:bozuk|bulan|kapali|kaybi|degisikligi))/.test(f) || (v.gks != null && v.gks < 15));
-    if (alteredMental && (v.gks == null || v.gks >= 13)) warnings.push({ title: "Bilinç değişikliği", detail: "Hipoglisemi, hipoksi, inme, intoksikasyon, sepsis ve metabolik nedenleri dışla; GKS takibi." });
+    var mentalPos = alteredMental || (!clearMental && (has("zzkonfuzyon") || has("zzbilinc")));
+    if (alteredMental && (v.gks == null || v.gks >= 13)) warn("Bilinç değişikliği", "Hipoglisemi, hipoksi, inme, intoksikasyon, sepsis ve metabolik nedenleri dışla; GKS takibi.");
+
+    var months = v.ageMonths != null ? v.ageMonths : (v.age != null ? Math.round(v.age * 12) : null);
+    var isChild = months != null && months < 144;
+
+    // Kan basıncı / MAP / şok indeksi
     if (v.sbp != null && v.sbp < 90) add("danger", "Hipotansiyon", "SKB " + v.sbp + " mmHg (<90): şok/hipoperfüzyon yönünden acil değerlendirme.");
-    else if (v.sbp != null && v.sbp >= 180) warnings.push({ title: "Yüksek kan basıncı", detail: "SKB " + v.sbp + " mmHg; hedef organ hasarı (nörolojik defisit, göğüs ağrısı, dispne, görme kaybı) araştırılmalı." });
-    if (v.dbp != null && v.dbp >= 120) warnings.push({ title: "Diyastolik KB ≥120 mmHg", detail: "Hedef organ hasarı açısından acil değerlendirme gerekir." });
+    else if (v.sbp != null && v.sbp >= 180) warn("Yüksek kan basıncı", "SKB " + v.sbp + " mmHg; hedef organ hasarı (nörolojik defisit, göğüs ağrısı, dispne, görme kaybı) araştırılmalı.");
+    if (v.dbp != null && v.dbp >= 120) warn("Diyastolik KB ≥120 mmHg", "Hedef organ hasarı açısından acil değerlendirme gerekir.");
+    if (isChild && v.sbp != null) {
+      var pedLow = months < 12 ? 70 : (v.age <= 10 ? 70 + 2 * v.age : 90);
+      if (v.sbp < pedLow) add("danger", "Çocukta yaşa göre hipotansiyon", "SKB " + v.sbp + " mmHg; yaşa göre eşik ~" + Math.round(pedLow) + " mmHg (PALS): sıvı/resüsitasyon ve sepsis değerlendirmesi.");
+    }
+    if (v.sbp != null && v.dbp != null) {
+      var mapv = Math.round((v.sbp + 2 * v.dbp) / 3);
+      v.map = mapv;
+      if (mapv < 65) add("danger", "Düşük ortalama arter basıncı (MAP)", "MAP ~" + mapv + " mmHg (<65): doku perfüzyonu ve şok değerlendirmesi.");
+      else if (mapv < 70) warn("Sınırda MAP", "MAP ~" + mapv + " mmHg; yakın izlem ve sıvı yanıtı değerlendirmesi.");
+    }
+    if (v.hr != null && v.sbp != null && v.sbp > 0) {
+      var si = Math.round((v.hr / v.sbp) * 100) / 100;
+      v.shockIndex = si;
+      if (si >= 1.3) add("danger", "Yüksek şok indeksi", "Nabız/SKB = " + si + " (≥1.3): hipoperfüzyon/şok değerlendirmesi.");
+      else if (si >= 1.0) warn("Şok indeksi yüksek", "Nabız/SKB = " + si + " (≥1.0): yakın monitör, sıvı yanıtı ve laktat değerlendirmesi.");
+    }
     if (v.spo2 != null && v.spo2 < 90) add("danger", "Hipoksemi", "SpO₂ %" + v.spo2 + " (<%90): oksijen ve hava yolu/solunum değerlendirmesi.");
+    else if (v.spo2 != null && v.spo2 < 94) warn("Hafif-orta hipoksemi", "SpO₂ %" + v.spo2 + " (%94 altı): oksijen ihtiyacı, akciğer oskültasyonu ve sepsis/PE değerlendirmesi.");
     if (v.gks != null && v.gks <= 8) add("danger", "Ağır bilinç bozukluğu", "GKS " + v.gks + " (≤8): hava yolu korunamaz; entübasyon/YB değerlendirmesi.");
-    else if (v.gks != null && v.gks <= 12) warnings.push({ title: "Bilinç düzeyi azalmış", detail: "GKS " + v.gks + "; hipoglisemi, hipoksi, intoksikasyon, inme ve sepsis araştırılmalı." });
-    if (v.hr != null && (v.hr > 130 || v.hr < 40)) add("danger", "Ciddi taşikardi/bradikardi", "Nabız " + v.hr + "/dk: hemodinamik bozulma riski, EKG ve monitorizasyon.");
-    else if (v.hr != null && (v.hr > 110 || v.hr < 50)) warnings.push({ title: "Nabız anormalliği", detail: "Nabız " + v.hr + "/dk; EKG ve vital takibi." });
-    if (v.rr != null && v.rr >= 30) add("danger", "Ağır takipne", "Solunum sayısı " + v.rr + "/dk (≥30): solunum yetmezliği/sepsis/PE araştırılmalı.");
-    else if (v.rr != null && v.rr >= 22) warnings.push({ title: "Takipne", detail: "Solunum sayısı " + v.rr + "/dk; hipoksi ve sepsis açısından değerlendir." });
-    if (v.temp != null && v.temp >= 40) warnings.push({ title: "Yüksek ateş", detail: "Vücut sıcaklığı " + v.temp + "°C; sepsis, menenjit ve hipertermi sendromları araştırılmalı." });
-    if (v.temp != null && v.temp < 35) warnings.push({ title: "Hipotermi", detail: "Vücut sıcaklığı " + v.temp + "°C; hipotermi ve sepsis değerlendirilmeli." });
-    if (v.glucose != null && v.glucose < 54) add("danger", "Hipoglisemi", "Glukoz " + v.glucose + " mg/dL (<54): hemen glukoz replasmanı ve neden araştırması.");
+    else if (v.gks != null && v.gks <= 12) warn("Bilinç düzeyi azalmış", "GKS " + v.gks + "; hipoglisemi, hipoksi, intoksikasyon, inme ve sepsis araştırılmalı.");
+
+    // Nabız / solunum: çocukta yaşa özel eşikler
+    if (isChild) {
+      var hrHi, hrLo, rrHi;
+      if (months < 1) { hrHi = 180; hrLo = 100; rrHi = 60; }
+      else if (months < 12) { hrHi = 160; hrLo = 90; rrHi = 50; }
+      else if (v.age < 3) { hrHi = 150; hrLo = 80; rrHi = 40; }
+      else if (v.age < 6) { hrHi = 140; hrLo = 75; rrHi = 34; }
+      else { hrHi = 130; hrLo = 70; rrHi = 28; }
+      if (v.hr != null) {
+        if (v.hr > hrHi) {
+          if (v.hr > hrHi + 30) add("danger", "Çocukta belirgin taşikardi", "Nabız " + v.hr + "/dk; yaşa göre üst sınır ~" + hrHi + "/dk: hipoksi, dehidratasyon, sepsis veya aritmi değerlendir.");
+          else warn("Çocukta taşikardi", "Nabız " + v.hr + "/dk; yaşa göre üst sınır ~" + hrHi + "/dk.");
+        } else if (v.hr < hrLo) {
+          if (v.hr < hrLo - 20) add("danger", "Çocukta belirgin bradikardi", "Nabız " + v.hr + "/dk; yaşa göre alt sınır ~" + hrLo + "/dk: hipoksi, soğuk, ilaç veya kalp bloğu araştır.");
+          else warn("Çocukta bradikardi", "Nabız " + v.hr + "/dk; yaşa göre alt sınır ~" + hrLo + "/dk.");
+        }
+      }
+      if (v.rr != null && v.rr > rrHi) {
+        if (v.rr >= rrHi + 12) add("danger", "Çocukta ağır takipne", "Solunum " + v.rr + "/dk; yaşa göre üst sınır ~" + rrHi + "/dk: solunum sıkıntısı/sepsis değerlendirmesi.");
+        else warn("Çocukta takipne", "Solunum " + v.rr + "/dk; yaşa göre üst sınır ~" + rrHi + "/dk.");
+      }
+    } else {
+      if (v.hr != null && (v.hr > 130 || v.hr < 40)) add("danger", "Ciddi taşikardi/bradikardi", "Nabız " + v.hr + "/dk: hemodinamik bozulma riski, EKG ve monitorizasyon.");
+      else if (v.hr != null && (v.hr > 110 || v.hr < 50)) warn("Nabız anormalliği", "Nabız " + v.hr + "/dk; EKG ve vital takibi.");
+      if (v.rr != null && v.rr >= 30) add("danger", "Ağır takipne", "Solunum sayısı " + v.rr + "/dk (≥30): solunum yetmezliği/sepsis/PE araştırılmalı.");
+      else if (v.rr != null && v.rr >= 22) warn("Takipne", "Solunum sayısı " + v.rr + "/dk; hipoksi ve sepsis açısından değerlendir.");
+    }
+    if (v.temp != null && v.temp >= 40) warn("Yüksek ateş", "Vücut sıcaklığı " + v.temp + "°C; sepsis, menenjit ve hipertermi sendromları araştırılmalı.");
+    if (v.temp != null && v.temp < 35) warn("Hipotermi", "Vücut sıcaklığı " + v.temp + "°C; hipotermi ve sepsis değerlendirilmeli.");
+    if (v.glucose != null && v.glucose < 54) add("danger", "Hipoglisemi", "Glukoz " + v.glucose + " mg/dL (<54): K kontrolü, hemen glukoz replasmanı ve neden araştırması.");
+    else if (v.glucose != null && v.glucose < 70) warn("Sınırda hipoglisemi", "Glukoz " + v.glucose + " mg/dL (<70): semptom, K ve tekrarlayan ölçüm değerlendirmesi.");
     if (v.lactate != null && v.lactate >= 4) add("danger", "Yüksek laktat", "Laktat " + v.lactate + " mmol/L (≥4): doku hipoperfüzyonu/şok açısından acil değerlendirme.");
+    else if (v.lactate != null && v.lactate >= 2) warn("Laktat yüksekliği", "Laktat " + v.lactate + " mmol/L (≥2): hipoperfüzyon, sepsis ve doku hipoksisi araştırılmalı.");
+
+    // Enfeksiyon bağlamı + qSOFA
+    var infectionContext = has("zzates") || has("zzenfeksiyon") || anyHas(["zzdizuri", "zzidrarsikligi", "zzpnomoni", "zzbalgam", "zzishal", "zzdokuntu", "zzoksuruk"]) || (v.temp != null && v.temp >= 38);
+    var q = 0;
+    if (v.rr != null && v.rr >= 22) q++;
+    if (v.sbp != null && v.sbp <= 100) q++;
+    if (mentalPos) q++;
+    v.qsofa = infectionContext ? q : null;
+    if (infectionContext && q >= 2) add("danger", "Sepsis / qSOFA ≥2", "qSOFA " + q + "/3 (RR ≥22, SKB ≤100, GKS <15/bilinç değişikliği): sepsis protokolü, laktat, kan kültürü, kaynak arama ve ilk 1 saatte antibiyotik değerlendirmesi.");
+    if (infectionContext && ((v.sbp != null && v.sbp < 90) || (v.lactate != null && v.lactate >= 2) || mentalPos || anyHas(["zzsok", "zzhipotansiyon"]))) add("danger", "Sepsis / septik şok değerlendirmesi", "Enfeksiyon + hipotansiyon/laktat ≥2/bilinç değişikliği: 30 mL/kg dengeli kristalloid, kültür sonrası uygun antibiyotik, vazopresör ve YB değerlendirmesi.");
 
     // Semptom kümeleri
-    var hasChest = /(gogus agri|gogus sikis|prekordiyal|kalp krizi|chest pain)/.test(f) || /zzgogusagrisi/.test(n);
-    var hasDyspnea = /(nefes darl|nefes alam|dispne|solunum sikinti|solunum zorlugu|chest pain|zzdispne)/.test(f) || /zzdispne/.test(n);
-    if (hasChest) add("danger", "Göğüs ağrısı", "Akut koroner sendrom, aort diseksiyonu, PE veya perikardit dışlanana kadar acil değerlendirme; hemen 12 derivasyon EKG.");
-    if (hasDyspnea && !hasChest) warnings.push({ title: "Nefes darlığı", detail: "SpO₂, solunum işi ve akciğer oskültasyonu; hipoksi varsa kırmızı öncelik." });
-    var neuro = /(felc|inme|yuz kayma|yuz kaymasi|kol(da)?\s*gucsuz|bacak(ta)?\s*gucsuz|konusma bozuk|afazi|dizartri|hemiparezi|uyusma|karincalanma)/.test(f) || /zzinme/.test(n);
+    var hasChest = has("zzgogusagrisi") || /(gogus agri|gogus sikis|prekordiyal|kalp krizi|chest pain)/.test(f);
+    var hasDyspnea = has("zzdispne") || has("zzsolunumyetmezligi") || /(nefes darl|nefes alam|dispne|solunum sikinti|solunum zorlugu|chest pain|zzdispne)/.test(f);
+    if (hasChest) add("danger", "Göğüs ağrısı", "Akut koroner sendrom, aort diseksiyonu, PE veya perikardit dışlanana kadar acil değerlendirme; ≤10 dakikada 12 derivasyon EKG ve troponin.");
+    if (hasDyspnea && !hasChest) warn("Nefes darlığı", "SpO₂, solunum işi ve akciğer oskültasyonu; hipoksi varsa kırmızı öncelik.");
+    var hasBackPain = has("zzsirtagrisi") || /(sirtina|sirtina|sirt|arkasina|kurek arasina|omuzlar arasina).{0,25}(yayil|agri)/.test(f);
+    var armBpDiff = has("zzkolkbfarki") || /(iki|her iki)\s*kol.{0,30}(tansiyon|kb|nabiz).{0,20}fark/.test(f) || /(tansiyon|kb|nabiz).{0,15}farki/.test(f);
+    if ((hasChest && hasBackPain) || (hasBackPain && (has("zzsenkop") || has("zzinme"))) || (armBpDiff && (hasChest || hasBackPain))) {
+      add("danger", "Aort diseksiyonu düşündüren bulgular", (hasBackPain ? "Göğüs/sırt ağrısı sırta yayılıyor" : "Vasküler ağrı") + (armBpDiff ? "; iki kol arası tansiyon/nabız farkı var" : "") + ": iki koldan TA, EKG, damar yolu ve acil BT anjiyografi; kardiyovasküler/cerrahi konsültasyon. Analjezi ve kalp hızı/TA kontrolü (kontrendikasyon yoksa beta blokör).");
+    }
+    var neuro = has("zzinme") || /(felc|inme|yuz kayma|yuz kaymasi|kol(da)?\s*gucsuz|bacak(ta)?\s*gucsuz|konusma bozuk|afazi|dizartri|hemiparezi|uyusma|karincalanma)/.test(f);
     if (neuro) add("danger", "Fokal nörolojik bulgu", "Ani fokal defisit: inme protokolü, son iyi olma zamanı, kan şekeri, acil BT ve tromboliz/trombektomi değerlendirmesi.");
-    if (/(anafilak|dudak.*sis|dil.*sis|bogaz.*sis|urtiker.*(nefes|tansiyon|bas donme)|alerji.*(hipotansiyon|nefes darlig))/.test(f)) add("danger", "Anafilaksi olasılığı", "Solunum/dolaşım tutulumu varsa adrenalin 0,5 mg IM (çocuk 0,01 mg/kg) gecikmeden; ABCDE.");
-    if (/(nobet|havale|status epileptik|kasilma.*(bilinc|uzun)|konvulziyon)/.test(f) || /zznobet/.test(n)) add("danger", "Nöbet", "Aktif nöbet veya ilk nöbet: hava yolu, glukoz, benzodiazepin protokolü; 5 dakikadan uzun sürerse status epileptikus.");
-    if (/(hematemez|kanli kusma|melena|hematokezya|kanli ishal|mide kanamasi|vaginal kanama|gebe.*kanama|kanama.*gebe)/.test(f) || (/zzkanama/.test(n) && /(gogus|karin|kafa|gebe|vajin|makattan|kanli)/.test(f))) warnings.push({ title: "Kanama", detail: "Kanama miktarı ve odağı, vital bulgular; gebelikte vajinal kanama acil obstetrik değerlendirme." });
-    if (v.pregnant && /(bas agri|gorme|gorne|karin agri|epigastrik|sislik|kanama|nobet)/.test(f)) add("danger", "Gebelikte uyarıcı belirtiler", "Gebelik + baş ağrısı/görme bozukluğu/karın ağrısı/kanama/nöbet: preeklampsi, eklampsi, ablasyon veya ektopik gebelik acil obstetrik değerlendirme.");
-    if (/(karin agri|karin sert|defans|rebound)/.test(f) && /(gebe|hamile)/.test(f)) add("danger", "Gebelikte karın ağrısı", "Ektopik gebelik, ablasyon, apandisit gibi nedenler için acil obstetrik/klinik değerlendirme.");
+    var meningeal = anyHas(["zzensesertligi", "zzfotofobi", "zzpetesi"]);
+    if (meningeal && (has("zzates") || has("zzbasagrisi") || alteredMental || has("zzensesertligi") || has("zzpetesi"))) {
+      add("danger", "Menenjit/ensefalit düşündüren bulgular", "Ateş + ense sertliği/ışık hassasiyeti/bilinç değişikliği: kan kültürü, vakit kaybetmeden seftriakson + vankomisin (± ampisilin) ve lomber ponksiyon/KİBAS değerlendirmesi; antibiyotiği LP veya BT için geciktirme.");
+    }
+    if (has("zzpetesi") && (has("zzates") || alteredMental || has("zzhipotansiyon"))) add("danger", "Meningokoksemi / purpura fulminans", "Ateş + peteşi/purpura ± hipotansiyon: damar yolu, hızlı antibiyotik, temaslı profilaksisi ve halk sağlığı bildirimi.");
+    var anaphylaxis = /(anafilak|dudak.*sis|dil.*sis|bogaz.*sis|urtiker.*(nefes|tansiyon|bas donme)|alerji.*(hipotansiyon|nefes darlig))/.test(f) ||
+      ((has("zzdispne") || has("zzhipotansiyon") || has("zzdispne") || has("zzsislik")) && /(dudak|dil|bogaz|ses kis|yutma|tukuruk|kurdesen|urtiker|alerji)/.test(f));
+    if (anaphylaxis) add("danger", "Anafilaksi/şiddetli alerjik reaksiyon", "Solunum/dolaşım tutulumu varsa adrenalin 0,5 mg IM (1:1000, uyluk dış yüzü; çocuk 0,01 mg/kg, en fazla 0,5 mg) gecikmeden, 5-10 dakikada tekrar; ABCDE, O2, 20 mL/kg kristalloid. Antihistaminik tek başına yeterli değildir.");
+    if (has("zznobet") || /(nobet|havale|status epileptik|kasilma.*(bilinc|uzun)|konvulziyon)/.test(f)) {
+      add("danger", "Nöbet", "Aktif nöbet veya ilk nöbet: hava yolu, kapiller glukoz, benzodiazepin protokolü; 5 dakikadan uzun sürerse status epileptikus.");
+      if (/status|5\s*dakik|uzun\s+sur|tekrarlayan|(?:[5-9]|[1-9]\d)\s*(?:dakika|dk)/.test(f)) add("danger", "Status epileptikus riski", "5 dakika üstü veya bilinç açılmadan tekrarlayan nöbet: ikinci basamak antiepileptik, entübasyon hazırlığı ve YB değerlendirmesi.");
+    }
+    if (/(hematemez|kanli kusma|melena|hematokezya|kanli ishal|mide kanamasi|vaginal kanama|gebe.*kanama|kanama.*gebe)/.test(f) || (has("zzkanama") && /(gogus|karin|kafa|gebe|vajin|makattan|kanli)/.test(f)) || has("zzkanama")) {
+      var bleedUnstable = (v.sbp != null && v.sbp < 90) || (v.hr != null && v.hr > 110) || has("zzsenkop") || (v.shockIndex != null && v.shockIndex >= 1.0);
+      if (bleedUnstable) add("danger", "Masif kanama / hemorajik şok", "Kanama + hipotansiyon/taşikardi/bayılma: 2 geniş IV yol, kan grubu/çapraz, transfüzyon protokolü, proksimal organ kaynağına hedefe yönelik yönetim.");
+      else warn("Kanama", "Kanama miktarı ve odağı, vital bulgular; gebelikte vajinal kanama acil obstetrik değerlendirme.");
+    }
+    if (v.pregnant) {
+      var pregHighRisk = has("zzbasagrisi") || has("zzgorme") || /epigastrik|karin ust|mide agri/.test(f) || (v.sbp != null && v.sbp >= 140) || (v.dbp != null && v.dbp >= 90);
+      if (pregHighRisk) add("danger", "Gebelikte preeklampsi/HELLP uyarıcı bulguları", "Gebelik + baş ağrısı/görme bozukluğu/epigastrik ağrı/TA ≥140/90: acil obstrerik değerlendirme, proteinüri, trombosit, AST/ALT, LDH, kreatinin ve fetal izlem.");
+      if (has("zzkanama") || /(kanama|vajinal kanama)/.test(f)) add("danger", "Gebelikte vajinal kanama", "Plasenta previa/ablasyon, ektopik gebelik veya erken doğum tehdidi: acil obstetrik değerlendirme, beta-hCG/ultrason, iki geniş IV yol ve kan hazırlığı.");
+      if (has("zzkarinagrisi") || has("zzsenkop") || has("zzhipotansiyon")) add("danger", "Gebelikte karın ağrısı/bayılma", "Ektopik gebelik, ablasyon, uterus rüptürü veya apandisit dışlanana kadar acil obstetrik/klinik değerlendirme; beta-hCG ve obstetrik ultrason.");
+      if (has("zznobet")) add("danger", "Gebelikte nöbet", "Eklampsi/status epileptikus dışlanmalı: acil obstetrik ekip, magnezyum sülfat, kan basıncı ve fetal izlem.");
+    }
+    var dehydSigns = 0;
+    if (has("zzgozyasiyok")) dehydSigns++;
+    if (has("zzagizkurulugu")) dehydSigns++;
+    if (has("zzidraraz")) dehydSigns++;
+    if (has("zzfontanelcokuk")) dehydSigns++;
+    if (has("zzdehidratasyon")) dehydSigns += 2;
+    if (dehydSigns >= 1) {
+      if (dehydSigns >= 2 || isChild) add("danger", "Dehidratasyon bulguları", "Ağız kuruluğu/göz yaşı yokluğu/az idrar/fontanel çöküklüğü: kilo, oral alım, kapiller dolum ve idrar çıkışını değerlendir; çocukta ağızdan alamıyorsa 10-20 mL/kg IV/IO sıvı, elektrolit ve glukoz takibi.");
+      else warn("Dehidratasyon bulgusu", "Sıvı kaybı/az oral alım, idrar çıkışı ve elektrolitleri değerlendir.");
+    }
+    if ((has("zzantikoagulan") || has("zzantiplatelet") || /varfarin|warfarin|apiksaban|rivaroksaban|dabigatran|edoksaban|klopidogrel|tikagrelor|prasugrel|aspirin kull/.test(f)) && (has("zzkafatravmasi") || /(kafa|bas|kafaya).{0,25}(travma|darbe|vur|carpm)/.test(f))) {
+      add("danger", "Antikoagülan/antiplatelet + kafa travması", "Kanama riski yüksek: acil kraniyal BT, INR/aPTZ veya DOAC düzeyi/ilaç bilgisi, nörolojik izlem ve antagonizasyon değerlendirmesi.");
+    }
+    if (has("zzzehirlenme") || /(zehirlen|intoksikasyon|overdose|doz asimi|asiri doz)/.test(f)) {
+      if (alteredMental || (v.spo2 != null && v.spo2 < 90) || (v.sbp != null && v.sbp < 90)) add("danger", "Zehirlenme / doz aşımı", "Hava yolu ve solunum desteği, glukoz, EKG ve laktat; toksik doz/etken ve antidot (NAC, nalokson, flumazenil seçilmez, bikarbonat vb.) değerlendirmesi; zehir danışma.");
+      else warn("Zehirlenme / doz aşımı", "Etken, doz, alım zamanı ve EKG/laktat; tedavi ve gözlem süresi riskine göre planlanmalı.");
+    }
     if (/(intihar|kendine zarar|kendimi oldur|yasamak istemiyorum)/.test(f)) add("danger", "İntihar/kendine zarar riski", "Güvenlik değerlendirmesi, psikiyatri konsültasyonu ve intihar riski protokolü.");
-    if (/(solunum durdu|nabiz yok|kardiyak arrest|bilinc yok.*solunum)/.test(f)) add("danger", "Kardiyopulmoner arrest", "Hemen KPR başlat, 112/acil ekip ve defibrilatör; nabız ve solunum değerlendirmesini geciktirme.");
-    if (/(alerji|kurdesen|urtiker|dokuntu|kizariklik|anjiyo)/.test(f) && /(nefes|hipotansiyon|bas don|bayil|ses kis|dudak.*sis|dil.*sis|bogaz.*sis)/.test(f)) add("danger", "Anafilaksi/şiddetli alerjik reaksiyon", "Adrenalin IM ve ABCDE; antihistaminik tek başına yeterli değildir.");
+    if (has("zznabizyok") || has("zzsolunumyok") || /(solunum durdu|nabiz yok|kardiyak arrest|kardiyopulmoner arrest|apne)/.test(f)) add("danger", "Kardiyopulmoner arrest", "Hemen KPR başlat, 112/acil ekip ve defibrilatör; nabız ve solunum değerlendirmesini geciktirme.");
+    if (/(testis|skrotal).{0,25}agri|haydar|testis torsiyonu/.test(f)) warn("Akut skrotal ağrı", "Testis torsiyonu cerrahi acildir; Doppler/üroloji değerlendirmesi geciktirilmesin.");
     // Aynı başlık tekrarını kaldır
     var seen = {};
     flags = flags.filter(function (x) { if (seen[x.title]) return false; seen[x.title] = 1; return true; });
+    seen = {};
+    warnings = warnings.filter(function (x) { if (seen[x.title]) return false; seen[x.title] = 1; return true; });
     return { flags: flags, warnings: warnings };
   }
 
-  function extractTokens(rawText) {
-    var n = normalize(rawText).replace(/\b\d{1,3}\s*(?:dk|dakika|dakikadir|dakikalardir|saat|saattir|saatlerdir|saatlik|gun|gundur|gunluk|hafta|haftadir|haftalik|ay|aydir|aylik|yil|yildir|yillik)\b/g, " ");
+  function extractTokens(rawText, normText) {
+    var n = (normText != null ? normText : normalize(rawText)).replace(/\b\d{1,3}\s*(?:dk|dakika|dakikadir|dakikalardir|saat|saattir|saatlerdir|saatlik|gun|gundur|gunluk|hafta|haftadir|haftalik|ay|aydir|aylik|yil|yildir|yillik)\b/g, " ");
     var words = n.replace(/[^a-z0-9.\s]/g, " ").split(/\s+/).filter(Boolean);
     var tokens = [];
     var seen = {};
@@ -211,11 +410,95 @@
     return TOKEN_LABELS[t] || t.replace(/^zz/, "");
   }
 
+  function getMissingInfo(v) {
+    var out = [];
+    if (v.age == null) out.push("Yaş");
+    if (v.sex == null) out.push("Cinsiyet");
+    if (v.pregnant !== true && (v.sex === "female" || v.sex == null) && (v.age == null || (v.age >= 12 && v.age <= 55))) out.push("Gebelik olasılığı / beta-hCG");
+    if (v.sbp == null && v.dbp == null) out.push("Tansiyon");
+    if (v.spo2 == null) out.push("SpO2");
+    if (v.hr == null) out.push("Nabız");
+    if (v.rr == null) out.push("Solunum sayısı");
+    if (v.temp == null) out.push("Ateş");
+    if (v.gks == null) out.push("Bilinç / GKS");
+    if (v.durationDays == null) out.push("Semptom süresi");
+    return out.slice(0, 8);
+  }
+
+  function computeConfidence(results, tokens, flags) {
+    if (!results || !results.length) return { level: "low", label: "Düşük (yeterli eşleşme yok)" };
+    var top = results[0], second = results[1];
+    var gap = second ? top.rawScore - second.rawScore : 99;
+    var danger = flags && flags.flags && flags.flags.some(function (x) { return x.level === "danger"; });
+    if (tokens.length < 2) return { level: "low", label: "Düşük (belirti az)" };
+    if (top.score >= 65 && gap >= 8) return { level: "high", label: "Yüksek (yüksek uyum, net ayrım)", gap: Math.round(gap * 10) / 10 };
+    if ((top.score >= 42 && (gap >= 4 || !second)) || (top.score >= 50 && danger)) return { level: "medium", label: "Orta (uyum var, ayırıcılar yakın)", gap: Math.round(gap * 10) / 10 };
+    if (top.score >= 30) return { level: "low", label: "Düşük-orta (ek bilgiyle netleşir)", gap: Math.round(gap * 10) / 10 };
+    return { level: "low", label: "Düşük (belirsiz; ek bilgi gerekli)", gap: Math.round(gap * 10) / 10 };
+  }
+
+  function buildFollowups(tokens, v, flags, results) {
+    var t = {};
+    tokens.forEach(function (x) { t[x] = 1; });
+    var qs = [], seen = {};
+    function add(q) { if (!seen[q] && qs.length < 4) { seen[q] = 1; qs.push(q); } }
+    if (t.zzgogusagrisi) {
+      add("Ağrı ani mi başladı; sırt, omuzlar arası veya çeneye yayılıyor mu?");
+      if (!t.zzkolkbfarki) add("İki koldan tansiyon ölçüldü mü; iki kol arasında fark var mı?");
+      add("EKG ve troponin alındı mı; ağrı eforla mı, dinlenmekle mi gelişiyor?");
+    }
+    if (t.zzbasagrisi || t.zzensesertligi || t.zzfotofobi) {
+      add("Baş ağrısı ani/şimşek çakması gibi mi başladı; şiddeti 10 üzerinden kaç?");
+      if (!t.zzensesertligi && !t.zzfotofobi) add("Ense sertliği, ateş veya ışık hassasiyeti eşlik ediyor mu?");
+      if (v.pregnant) add("Gebelik haftası, tansiyon ve idrarda protein bakıldı mı?");
+      if (t.zzkafatravmasi || t.zzantikoagulan || t.zzantiplatelet) add("Kafa travması sonrası ani mı; antikoagülan/antiplatelet kullanıyor mu?");
+    }
+    if (t.zzkarinagrisi) {
+      if (v.pregnant !== true) add("Gebelik ihtimali var mı (beta-hCG); adet gecikmesi oldu mu?");
+      add("Defans/rebound veya yaygın hassasiyet var mı; kusma/kanama eşlik ediyor mu?");
+    }
+    if (t.zzdispne || t.zzhirilti) {
+      add("Oda havasında SpO₂ kaç, solunum sayısı ve konuşmakta güçlük var mı?");
+      if (!t.zzgogusagrisi) add("Göğüs ağrısı, tek bacakta şişlik/immobilizasyon veya gebelik var mı?");
+    }
+    if (t.zzates || t.zzenfeksiyon) {
+      add("Ateşin odağı (idrar, solunum, cilt, karın, kateter) ve süresi ne?");
+      if (!t.zzdizuri && !t.zzoksuruk) add("İdrar yaparken yanma, öksürük/balgam veya ishal eşlik ediyor mu?");
+    }
+    if (t.zzdehidratasyon || t.zzgozyasiyok || t.zzagizkurulugu || t.zzidraraz || (v.age != null && v.age < 5)) {
+      add("Çocuk ise kilo, son 8 saatte idrar sayısı, emme/oral alım ve fontanel/turgor nasıl?");
+    }
+    if (t.zztasikardi || t.zzsenkop || t.zzvertigo) {
+      add("EKG'de ritim ve nabız düzenli mi; bayılma sırasında yaralanma veya göğüs ağrısı oldu mu?");
+    }
+    if (t.zznobet) add("Nöbet süresi, bilinç açılma süresi ve ateş/baş travması var mı?");
+    if (!qs.length) add("Vital bulguları (TA, SpO₂, nabız, solunum, ateş, GKS), gebelik/alerji/ilaç kullanımı ve semptom süresini ekle.");
+    return qs.slice(0, 4);
+  }
+
   function analyze(rawText) {
     var v = parseVitals(rawText);
-    var flags = detectRedFlags(rawText, v);
-    var rawTokens = extractTokens(rawText);
-    var f = fold(rawText);
+    var foldedRaw = fold(rawText);
+    var neg = splitNegated(foldedRaw);
+    var baseNorm = neg.positive ? normalize(neg.positive) : "";
+    if (baseNorm && neg.positive) {
+      var extraFuzzy = fuzzyAddTokens(neg.positive, baseNorm);
+      if (extraFuzzy) baseNorm = (baseNorm + " " + extraFuzzy).trim();
+    }
+    var normText = baseNorm.replace(/\s+/g, " ").trim();
+    var flags = detectRedFlags(rawText, v, normText, neg.positive || foldedRaw);
+    var rawTokens = extractTokens(rawText, normText);
+    var negativeLabels = [];
+    (neg.negatives || []).forEach(function (cl) {
+      var nt = normalize(cl);
+      nt.split(/\s+/).forEach(function (tok) {
+        if (tok.indexOf("zz") === 0) {
+          var lab = tokenLabel(tok);
+          if (negativeLabels.indexOf(lab) === -1) negativeLabels.push(lab);
+        }
+      });
+    });
+    var f = neg.positive || "";
     var clearMental = /(bilinci?\s+(?:acik|yerinde|normal|korumus)|tam\s+oryante|\boryante\b|\bkoopere\b)/.test(f) &&
       !/(konfu|deliry|letarj|stupor|koma|uykuya|sopor|dezoryante|oryantasyon\s+bozuk|bilinc\w*\s+(?:bozuk|bulan|kapali|kaybi|degisiklik))/.test(f);
     var SOFT_QUERY_TOKENS = { zzopasite: 1, zzral: 1, zzcrpyuksek: 1 };
@@ -287,6 +570,7 @@
         if (alarmContext) score += tier === 0 ? 5 : tier === 1 ? 3 : tier === 2 ? 0 : -3;
         else score += tier === 0 ? 18 : tier === 1 ? 10 : tier === 2 ? 0 : -40;
         // yaş / cinsiyet / gebelik bağlamı
+        var ruleCap = 99;
         var nameFold = fold(d.name);
         var pedDisease = d.cat === "pediatri" || /(cocuk|yenidogan|bebek|sut cocugu|krup|bronsiyolit|atesli nobet|invajinasyon|intususepsiyon|pilor stenozu|pediatrik)/.test(nameFold);
         if (v.age != null && v.age < 18 && pedDisease) score += 6;
@@ -304,7 +588,6 @@
         }
         // ---- klinik uyumluluk kuralları: süre, zorunlu/çekirdek bulgular, tipik olmayan bulgular ----
         var notes = [];
-        var ruleCap = 99;
         var tset = {};
         tokens.forEach(function (t) { tset[t] = 1; });
         function has(t) { return !!tset[t]; }
@@ -367,6 +650,24 @@
         if (d.id === "solunum_yetmezligi" && !has("zzdispne") && !has("zzsolunumyetmezligi")) {
           score -= 16; notes.push("Solunum yetmezliği için dispne / hipoksi / solunum yetmezliği bulgusu yok (−16)");
         }
+        if (d.id === "aort_diseksiyonu" && has("zzgogusagrisi") && (has("zzsirtagrisi") || has("zzkolkbfarki"))) {
+          score += 34; notes.push("Göğüs ağrısı + sırta yayılım / iki kol farkı aort diseksiyonunu destekliyor (+34)");
+        }
+        if (/menenjit|ensefalit/.test(d.id) && (has("zzensesertligi") || has("zzfotofobi")) && (has("zzates") || has("zzbasagrisi") || has("zzbilinc"))) {
+          score += 30; notes.push("Ateş/baş ağrısı + ense sertliği / ışık hassasiyeti meningeal tutulumu destekliyor (+30)");
+        }
+        if (d.id === "notropenik_ates" && !/(notropeni|kemoterapi|immunsupres|immunsupres|bagisiklik|mutlak notrofil|wbc|beyaz kan|kanser|transplant)/.test(f)) {
+          score -= 28; ruleCap = Math.min(ruleCap, 60); notes.push("Nötropeni/immünsüpresyon bağlamı yok (−28)");
+        }
+        if (d.id === "akut_pyelonefrit" && has("zzates") && (has("zzdizuri") || has("zzidrarsikligi") || has("zzkarinagrisi"))) {
+          score += 18; notes.push("Ateş + üriner semptomlar pyelonefriti destekliyor (+18)");
+        }
+        if ((d.id === "cocuk_dehidratasyonu" || d.id === "akut_gastroenterit") && (has("zzgozyasiyok") || has("zzagizkurulugu") || has("zzidraraz") || has("zzdehidratasyon"))) {
+          score += 22; notes.push("Dehidratasyon bulguları (+22)");
+        }
+        if ((d.id === "sepsis" || d.id === "septik_sok") && flags.flags.some(function (x) { return /Sepsis/.test(x.title); })) {
+          score += 14; notes.push("qSOFA/hipoperfüzyon sepsis değerlendirmesini destekliyor (+14)");
+        }
         score = Math.min(score, ruleCap);
         var rawScore = score;
         var displayScore = Math.max(1, Math.min(99, Math.round(score)));
@@ -379,7 +680,10 @@
     var danger = flags.flags.filter(function (x) { return x.level === "danger"; });
     var tone = danger.length ? "danger" : (flags.warnings.length || (top[0] && top[0].rec.d.urgent === "kirmizi") ? "warn" : (top.length ? "ok" : "info"));
     var activeFlagTitles = top.slice(0, 3).filter(function (x) { return x.rec.d.urgent === "kirmizi"; }).map(function (x) { return x.rec.d.name; });
-    return { vitals: v, flags: flags, tokens: tokens, mainTokens: mainTokens, softTokens: softTokens, results: top, allCount: results.length, tone: tone, activeFlagTitles: activeFlagTitles };
+    var missing = getMissingInfo(v);
+    var confidence = computeConfidence(top, tokens, flags);
+    var followups = buildFollowups(tokens, v, flags, top);
+    return { vitals: v, flags: flags, tokens: tokens, mainTokens: mainTokens, softTokens: softTokens, results: top, allCount: results.length, tone: tone, activeFlagTitles: activeFlagTitles, missing: missing, negatives: negativeLabels, confidence: confidence, followups: followups };
   }
 
   var FREQ_LABEL = { 0: "Çok sık", 1: "Sık", 2: "Orta", 3: "Az görülen" };
@@ -409,7 +713,7 @@
     var v = res.vitals;
     var vit = renderVitalChips(v);
     var html = "";
-    if (!res.tokens.length && !vit.length && !res.flags.flags.length) {
+    if (!res.tokens.length && !vit.length && !res.flags.flags.length && !(res.negatives && res.negatives.length)) {
       out.innerHTML = '<div class="triage-empty">Hasta bilgisini yazın (yaş, cinsiyet, şikâyet, vital bulgular) veya örneklerden birini seçin.</div>';
       return;
     }
@@ -419,6 +723,9 @@
       '<div class="triage-summary-head"><span class="triage-badge">Ön triyaj</span><strong>' + esc(triageLabel) + "</strong></div>" +
       '<p class="triage-disclaimer">Bu ekran bir tanı aracı değil, yazdığınız bilgilerden çıkarılan ön değerlendirme ve hatırlatmadır. Kesin değerlendirme hekim muayenesi, vital bulgular, EKG/lab/görüntüleme ve kurum protokolüyle yapılır.</p>' +
       (vit.length ? '<div class="triage-chips"><span class="triage-chips-label">Çıkarılan bilgiler:</span>' + vit.map(function (x) { return '<span class="t-chip">' + esc(x) + "</span>"; }).join("") + "</div>" : "") +
+      (res.negatives && res.negatives.length ? '<div class="triage-chips triage-negatives"><span class="triage-chips-label">Olumsuz / yok sayılan belirtiler:</span>' + res.negatives.map(function (x) { return '<span class="t-chip neg">' + esc(x) + "</span>"; }).join("") + "</div>" : "") +
+      (res.missing && res.missing.length ? '<div class="triage-chips triage-missing"><span class="triage-chips-label">Eksik bilgiler (eklemek doğruluğu artırır):</span>' + res.missing.map(function (x) { return '<span class="t-chip warn">' + esc(x) + "</span>"; }).join("") + "</div>" : "") +
+      (res.confidence ? '<div class="triage-confidence conf-' + esc(res.confidence.level) + '"><span class="triage-chips-label">Kanıt gücü:</span> ' + esc(res.confidence.label) + "</div>" : "") +
       "</div>";
     if (res.flags.flags.length || res.flags.warnings.length) {
       html += '<div class="triage-flags">';
@@ -442,7 +749,7 @@
         var mainMatched = (res.mainTokens || res.tokens).filter(function (t) { return item.matched.indexOf(t) !== -1; }).map(tokenLabel);
         var softMatched = (res.softTokens || []).filter(function (t) { return item.matched.indexOf(t) !== -1; }).map(tokenLabel);
         html += '<li class="triage-item">' +
-          '<div class="triage-item-head"><span class="triage-rank">' + (i + 1) + '</span><div class="triage-item-title"><a href="' + esc(d.href) + '">' + esc(d.name) + '</a><span class="urgent ' + urgentClass(d.urgent) + '">' + badgename(d.urgent) + '</span><span class="triage-cat">' + esc(item.rec.d.cat || "") + '</span>' + (d.freq != null ? '<span class="triage-freq freq-' + d.freq + '" title="Acil başvuruda görülme sıklığı (pratik sıralama)">' + esc(FREQ_LABEL[d.freq] || "") + '</span>' : "") + '</div><span class="triage-score">' + item.score + '<small>% uyum</small></span></div>' +
+          '<div class="triage-item-head"><span class="triage-rank">' + (i + 1) + '</span><div class="triage-item-title"><a href="' + esc(d.href) + '">' + esc(d.name) + '</a><span class="urgent ' + urgentClass(d.urgent) + '">' + badgename(d.urgent) + '</span><span class="triage-cat">' + esc(item.rec.d.cat || "") + '</span>' + (d.freq != null ? '<span class="triage-freq freq-' + d.freq + '" title="Acil başvuruda görülme sıklığı (pratik sıralama)">' + esc(FREQ_LABEL[d.freq] || "") + '</span>' : "") + '</div><span class="triage-score">' + item.score + '<small>/100 uyum skoru</small></span></div>' +
           '<div class="triage-bar"><span style="width:' + item.score + '%"></span></div>' +
           '<div class="triage-matchline"><strong>Eşleşen:</strong> ' + ((mainMatched.length || softMatched.length) ? mainMatched.concat(softMatched).map(function (x) { return '<span class="t-chip ok">' + esc(x) + "</span>"; }).join("") : "—") + "</div>" +
           (item.notes && item.notes.length ? '<div class="triage-notes">' + item.notes.map(function (n) { return '<span class="triage-note' + (/uyumsuz|−\d/.test(n) ? " is-warn" : "") + '">' + esc(n) + "</span>"; }).join("") + "</div>" : "") +
@@ -454,6 +761,11 @@
     } else {
       html += '<div class="triage-empty">Yazdığınız bilgilerden eşleşen bir hastalık bulunamadı. Belirtileri daha açık yazabilir veya <a href="arama.html">tüm acillerde arama</a> yapabilirsin. Kırmızı bayrak varsa acil değerlendirmeyi geciktirme.</div>';
     }
+    if (res.followups && res.followups.length) {
+      html += '<div class="triage-followups"><h2>🔎 Netleştirmek için sorulacaklar</h2><ul>' +
+        res.followups.map(function (q) { return "<li>" + esc(q) + "</li>"; }).join("") +
+        '</ul><p class="triage-followups-note">Yanıtları hasta bilgisine ekleyip tekrar değerlendirin; bu bilgiler sıralamayı belirgin değiştirebilir.</p></div>';
+    }
     out.innerHTML = html;
     out.dataset.lastText = rawText;
     out.dataset.lastSummary = buildSummary(rawText, res);
@@ -463,6 +775,9 @@
     var lines = ["ACİL ÖN DEĞERLENDİRME NOTU", "Tarih: " + new Date().toLocaleString("tr-TR")];
     var vit = renderVitalChips(res.vitals);
     if (vit.length) lines.push("Çıkarılan bilgiler: " + vit.join(", "));
+    if (res.negatives && res.negatives.length) lines.push("Olumsuz / yok sayılan belirtiler: " + res.negatives.join(", "));
+    if (res.missing && res.missing.length) lines.push("Eksik bilgiler: " + res.missing.join(", "));
+    if (res.confidence) lines.push("Kanıt gücü: " + res.confidence.label);
     lines.push("Hasta ifadesi: " + rawText.trim());
     if (res.flags.flags.length) {
       lines.push("", "Kırmızı bayraklar:");
@@ -480,8 +795,46 @@
         if (x.matched.length) lines.push("   Eşleşen: " + x.matched.map(tokenLabel).join(", "));
       });
     }
+    if (res.followups && res.followups.length) {
+      lines.push("", "Netleştirmek için sorulacaklar:");
+      res.followups.forEach(function (q) { lines.push("- " + q); });
+    }
     lines.push("", "Not: Bu ön değerlendirme tanı koydurmaz; hekim muayenesi ve klinik karar esastır.");
     return lines.join("\n");
+  }
+
+  function renderAiHtml(text) {
+    return esc(String(text || ""))
+      .replace(/\*\*([^*\n]+)\*\*/g, "<b>$1</b>")
+      .replace(/^#{1,6}\s*(.+)$/gm, "<b>$1</b>")
+      .replace(/\r?\n/g, "<br>");
+  }
+  function fileToResizedDataUrl(file, maxDim) {
+    return new Promise(function (resolve, reject) {
+      var img = new Image();
+      var objectUrl = URL.createObjectURL(file);
+      img.onload = function () {
+        try {
+          var w = img.naturalWidth || img.width, h = img.naturalHeight || img.height;
+          var scale = Math.min(1, maxDim / Math.max(w, h));
+          var canvas = document.createElement("canvas");
+          canvas.width = Math.max(1, Math.round(w * scale));
+          canvas.height = Math.max(1, Math.round(h * scale));
+          var ctx = canvas.getContext("2d");
+          if (!ctx) throw new Error("Canvas desteklenmiyor");
+          ctx.fillStyle = "#ffffff";
+          ctx.fillRect(0, 0, canvas.width, canvas.height);
+          ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+          var q = 0.86;
+          var dataUrl = canvas.toDataURL("image/jpeg", q);
+          while (dataUrl.length > 3000000 && q > 0.5) { q -= 0.1; dataUrl = canvas.toDataURL("image/jpeg", q); }
+          try { URL.revokeObjectURL(objectUrl); } catch (e) {}
+          resolve({ dataUrl: dataUrl, mime: "image/jpeg", b64: dataUrl.split(",")[1] || "" });
+        } catch (err) { reject(err); }
+      };
+      img.onerror = function () { try { URL.revokeObjectURL(objectUrl); } catch (e) {} reject(new Error("Görsel açılamadı")); };
+      img.src = objectUrl;
+    });
   }
 
   function initTriage() {
@@ -497,13 +850,32 @@
     var copyBtn = $("#triageCopy");
     var printBtn = $("#triagePrint");
     var photoNote = $("#triagePhotoNote");
+    var aiBtn = $("#triageAiBtn");
+    var photoAiBtn = $("#triagePhotoAiBtn");
+    var aiConsent = $("#triageAiConsent");
+    var aiResultEl = $("#triageAiResult");
+    var aiUrl = String(window.ACIL_AI_URL || "https://acil-bot.burakalp61-bc0.workers.dev").replace(/\/$/, "");
     var chips = $$(".triage-example");
     var timer = null;
 
+    function setAiStatus(html, cls) {
+      if (!aiResultEl) return;
+      aiResultEl.hidden = false;
+      aiResultEl.className = "triage-ai-result" + (cls ? " " + cls : "");
+      aiResultEl.innerHTML = html;
+    }
+    function clearAi() {
+      if (!aiResultEl) return;
+      aiResultEl.hidden = true;
+      aiResultEl.className = "triage-ai-result";
+      aiResultEl.innerHTML = "";
+    }
+
     function renderPhotos() {
       if (!photoList) return;
-      if (!photos.length) { photoList.innerHTML = ""; if (photoNote) photoNote.hidden = true; return; }
+      if (!photos.length) { photoList.innerHTML = ""; if (photoNote) photoNote.hidden = true; if (photoAiBtn) photoAiBtn.hidden = true; return; }
       if (photoNote) photoNote.hidden = false;
+      if (photoAiBtn) photoAiBtn.hidden = false;
       photoList.innerHTML = photos.map(function (p, i) {
         return '<div class="photo-item" data-i="' + i + '"><img src="' + esc(p.url) + '" alt="Eklenen fotoğraf ' + (i + 1) + '"><div class="photo-meta"><select data-photo-type="' + i + '"><option value="other">Tür seç…</option>' + ["EKG", "Döküntü / yara", "Röntgen / USG / BT", "Lab / reçete", "Diğer"].map(function (t) { return '<option value="' + t + '"' + (p.type === t ? " selected" : "") + ">" + t + "</option>"; }).join("") + '</select><button type="button" class="photo-remove" data-remove="' + i + '" aria-label="Fotoğrafı kaldır">×</button></div></div>';
       }).join("");
@@ -512,7 +884,7 @@
     if (fileInput) fileInput.addEventListener("change", function () {
       Array.prototype.forEach.call(fileInput.files || [], function (file) {
         if (!/^image\//.test(file.type)) return;
-        photos.push({ name: file.name, url: URL.createObjectURL(file), type: "other" });
+        photos.push({ name: file.name, url: URL.createObjectURL(file), file: file, type: "other" });
       });
       fileInput.value = "";
       renderPhotos();
@@ -529,15 +901,15 @@
       });
     }
     var dataWaiting = false;
-    // Arama korpusu (window.ACIL_DATA) ilk açılışta yüklenmez; değerlendirme anında gerekirse getirilir.
+    // Kompakt triyaj korpusu (window.ACIL_TRIAGE_DATA) değerlendirme anında gerekirse getirilir.
     function ensureData(cb) {
-      if (window.ACIL_DATA) return cb();
+      if (window.ACIL_TRIAGE_DATA || window.ACIL_DATA) return cb();
       if (!window.ACIL_LAZY) return cb();
       if (!dataWaiting) {
         dataWaiting = true;
-        if (resultEl) resultEl.innerHTML = '<div class="triage-empty">Hastalık verileri yükleniyor…</div>';
+        if (resultEl) resultEl.innerHTML = '<div class="triage-empty">Triyaj verileri yükleniyor…</div>';
       }
-      window.ACIL_LAZY.load("assets/acil-search.js").then(function () {
+      window.ACIL_LAZY.load("assets/acil-triage-data.js").then(function () {
         dataWaiting = false;
         cb();
       }, function () {
@@ -548,7 +920,7 @@
     function run() {
       var raw = (input.value || "").trim();
       if (!raw) { resultEl.innerHTML = '<div class="triage-empty">Hasta bilgisini yazın veya örneklerden birini seçin.</div>'; return; }
-      if (!window.ACIL_DATA) {
+      if (!window.ACIL_TRIAGE_DATA && !window.ACIL_DATA) {
         ensureData(function () { if ((input.value || "").trim()) run(); });
         return;
       }
@@ -559,7 +931,7 @@
     input.addEventListener("input", schedule);
     if (btn) btn.addEventListener("click", function () { clearTimeout(timer); run(); });
     if (clearBtn) clearBtn.addEventListener("click", function () {
-      input.value = ""; photos.forEach(function (p) { try { URL.revokeObjectURL(p.url); } catch (e) {} }); photos = []; renderPhotos();
+      input.value = ""; photos.forEach(function (p) { try { URL.revokeObjectURL(p.url); } catch (e) {} }); photos = []; renderPhotos(); clearAi();
       if (resultEl) resultEl.innerHTML = '<div class="triage-empty">Hasta bilgisini yazın (yaş, cinsiyet, şikâyet, vital bulgular) veya örneklerden birini seçin.</div>';
       input.focus();
     });
@@ -583,10 +955,84 @@
       else { try { var ta = document.createElement("textarea"); ta.value = txt; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); } catch (err) {} done(); }
     });
     if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
+    if (aiBtn) aiBtn.addEventListener("click", function () {
+      if (!aiConsent || !aiConsent.checked) return setAiStatus('<div class="ai-error">AI kullanmak için önce onay kutusunu işaretle. Onay vermeden hasta bilgisi cihazdan çıkmaz.</div>', "is-warn");
+      var raw = (input.value || "").trim();
+      if (!raw) return setAiStatus('<div class="ai-error">Önce hasta bilgisini yaz.</div>', "is-warn");
+      var original = aiBtn.textContent;
+      aiBtn.disabled = true;
+      aiBtn.textContent = "AI düşünüyor…";
+      setAiStatus('<div class="ai-loading">AI serbest metni yapılandırıyor ve yerel sıralamayı yeniden değerlendiriyor… (5-15 sn)</div>', "");
+      fetch(aiUrl + "/triage-ai", {
+        method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ text: raw })
+      }).then(function (r) {
+        return r.json().then(function (j) { return { ok: r.ok, status: r.status, json: j || {} }; }, function () { return { ok: false, status: r.status, json: {} }; });
+      }).then(function (out) {
+        var j = out.json || {};
+        if (!out.ok || !j.ok) {
+          var msg = "AI şu an yanıt veremedi; yerel değerlendirme geçerli.";
+          if (j.error === "rate_limit") msg = "AI limiti doldu (" + esc(j.reason || "limit") + "); lütfen biraz sonra dene. Yerel değerlendirme geçerli.";
+          else if (j.error === "origin_not_allowed") msg = "Bu adres AI sunucusuna erişemiyor (origin izni yok).";
+          else if (j.error === "ai_disabled") msg = "AI şu an kapalı; yerel değerlendirme geçerli.";
+          return setAiStatus('<div class="ai-error">' + msg + '</div>', "is-warn");
+        }
+        var html = '<div class="ai-panel-head"><strong>🤖 AI destekli yeniden değerlendirme</strong><span class="ai-cache">' + (j.cached ? "önbellekten" : "yeni yanıt") + (j.model ? " · " + esc(j.model) : "") + '</span></div>';
+        html += '<p class="ai-note">AI yalnızca serbest metni yapılandırdı; aşağıdaki sıralama yerel kural motoruyla yeniden hesaplandı. Tanı/tedavi dozu kaynağı değildir.</p>';
+        html += '<div class="ai-block"><strong>Yapılandırılmış metin:</strong> ' + renderAiHtml(j.normalizedText || "") + '</div>';
+        if (j.negatives && j.negatives.length) html += '<div class="ai-block"><strong>Olumsuz belirtiler:</strong> ' + j.negatives.map(function (x) { return '<span class="t-chip neg">' + esc(x) + '</span>'; }).join(" ") + '</div>';
+        if (j.redFlags && j.redFlags.length) html += '<div class="ai-block ai-redflags"><strong>AI ek uyarıları:</strong><ul>' + j.redFlags.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul></div>';
+        if (j.missingInfo && j.missingInfo.length) html += '<div class="ai-block"><strong>Eksik bilgiler:</strong> ' + j.missingInfo.map(function (x) { return '<span class="t-chip warn">' + esc(x) + '</span>'; }).join(" ") + '</div>';
+        if (j.questions && j.questions.length) html += '<div class="ai-block"><strong>Netleştirici sorular:</strong><ul>' + j.questions.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul></div>';
+        setAiStatus(html, "is-ok");
+        var combined = raw + (j.normalizedText ? " " + j.normalizedText : "");
+        try { renderResult(raw, analyze(combined)); } catch (e) {}
+      }).catch(function () {
+        setAiStatus('<div class="ai-error">AI sunucusuna ulaşılamadı (çevrimdışı olabilirsin); yerel değerlendirme geçerli.</div>', "is-warn");
+      }).then(function () {
+        aiBtn.disabled = false;
+        aiBtn.textContent = original;
+      });
+    });
+    if (photoAiBtn) photoAiBtn.addEventListener("click", function () {
+      if (!aiConsent || !aiConsent.checked) return setAiStatus('<div class="ai-error">Görsel AI analizi için önce onay kutusunu işaretle. Onay vermeden fotoğraf cihazdan çıkmaz.</div>', "is-warn");
+      if (!photos.length) return setAiStatus('<div class="ai-error">Önce bir fotoğraf ekle.</div>', "is-warn");
+      var p = photos[0];
+      if (!p.file) return setAiStatus('<div class="ai-error">Fotoğraf dosyası okunamadı; kaldırıp tekrar ekle.</div>', "is-warn");
+      var original = photoAiBtn.textContent;
+      photoAiBtn.disabled = true;
+      photoAiBtn.textContent = "Görsel inceleniyor…";
+      setAiStatus('<div class="ai-loading">Fotoğraf küçültülüp Cloudflare Worker üzerinden görsel modele gönderiliyor… (10-20 sn)</div>', "");
+      fileToResizedDataUrl(p.file, 1400).then(function (img) {
+        var note = (p.type && p.type !== "other" ? "Görsel türü: " + p.type + ". " : "") + ((input.value || "").trim().slice(0, 300));
+        return fetch(aiUrl + "/triage-vision", {
+          method: "POST", headers: { "content-type": "application/json" },
+          body: JSON.stringify({ imageBase64: img.b64, mime: img.mime, note: note })
+        });
+      }).then(function (r) {
+        return r.json().then(function (j) { return { ok: r.ok, status: r.status, json: j || {} }; }, function () { return { ok: false, status: r.status, json: {} }; });
+      }).then(function (out) {
+        var j = out.json || {};
+        if (!out.ok || !j.ok) {
+          var msg = "Görsel AI analizi yapılamadı; yerel değerlendirme geçerli.";
+          if (j.error === "rate_limit") msg = "Görsel AI limiti doldu (" + esc(j.reason || "limit") + "); biraz sonra tekrar dene.";
+          else if (j.error === "ai_disabled") msg = "Görsel AI şu an kapalı.";
+          return setAiStatus('<div class="ai-error">' + msg + '</div>', "is-warn");
+        }
+        var html = '<div class="ai-panel-head"><strong>🖼️ Görsel / EKG AI ön değerlendirmesi</strong><span class="ai-cache">' + esc(j.model || "") + '</span></div>';
+        html += '<p class="ai-note">Model ön izlenimidir; hekim değerlendirmesi, orijinal 12 derivasyon EKG ve gerekirse tekrar çekim zorunludur. Görsel yalnızca bu istekle sunucuya gönderildi, sitede saklanmaz.</p>';
+        html += '<div class="ai-output">' + renderAiHtml(j.raw || "") + '</div>';
+        setAiStatus(html, "is-ok");
+      }).catch(function () {
+        setAiStatus('<div class="ai-error">Görsel AI sunucusuna ulaşılamadı (çevrimdışı olabilirsin) veya görsel işlenemedi.</div>', "is-warn");
+      }).then(function () {
+        photoAiBtn.disabled = false;
+        photoAiBtn.textContent = original;
+      });
+    });
     renderPhotos();
     run();
-    if (window.ACIL_LAZY && !window.ACIL_DATA) window.ACIL_LAZY.idle(function () {
-      if (!window.ACIL_DATA) window.ACIL_LAZY.load("assets/acil-search.js").catch(function () {});
+    if (window.ACIL_LAZY && !window.ACIL_TRIAGE_DATA && !window.ACIL_DATA) window.ACIL_LAZY.idle(function () {
+      if (!window.ACIL_TRIAGE_DATA && !window.ACIL_DATA) window.ACIL_LAZY.load("assets/acil-triage-data.js").catch(function () {});
     }, 1500);
   }
 

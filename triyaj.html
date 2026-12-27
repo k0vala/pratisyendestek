@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Semptom Triyaj Sihirbazı • Acil Hekimliği</title>
-<meta name="description" content="Serbest metin hasta bilgisinden semptom, vital bulgu ve kırmızı bayrakları çıkarıp olası ön tanıları sıralayan yerel triyaj sihirbazı." />
+<meta name="description" content="Serbest metin hasta bilgisinden semptom, vital bulgu ve kırmızı bayrakları çıkarıp olası ön tanıları sıralayan yerel triyaj sihirbazı; negasyon, eksik bilgi, takip soruları ve opsiyonel AI/görsel ön değerlendirme." />
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#0f1c2e" />
 <meta name="acil-updated" content="2026-12-27" />
@@ -56,7 +56,7 @@
   <header class="tools-head">
     <span class="freq-kicker">Araçlar • ön değerlendirme</span>
     <h1>Semptom triyaj sihirbazı</h1>
-    <p>Aklında ne varsa tek kutuya yaz: yaş, cinsiyet, şikâyetler, süre, vital bulgular (TA, ateş, SpO₂, nabız, solunum, GKS) ve laboratuvar/görüntüleme bulguları. Sihirbaz bilgileri ayıklar, kırmızı bayrakları gösterir ve olası ön tanıları belirti uyumu, acilde görülme sıklığı ve her hastalığın kendi tipik semptom süresiyle birlikte değerlendirerek sıralar. İstersen fotoğraf da ekleyebilirsin.</p>
+    <p>Aklında ne varsa tek kutuya yaz: yaş, cinsiyet, şikâyetler, süre, vital bulgular (TA, ateş, SpO₂, nabız, solunum, GKS) ve laboratuvar/görüntüleme bulguları. Sihirbaz bilgileri ayıklar; olumsuz ifadeleri (ör. “göğüs ağrısı yok”) dışlar, kırmızı bayrakları gösterir, olası ön tanıları belirti uyumu + acilde görülme sıklığı + tipik semptom süresiyle sıralar, eksik bilgi ve netleştirici soruları listeler. Fotoğraf ekleyebilir; istersen onay vererek AI ile metni yapılandırabilir veya EKG/görsel ön değerlendirmesi alabilirsin. Onay vermezsen veriler cihazdan çıkmaz.</p>
   </header>
   <section class="triage-layout">
     <div class="triage-form-card">
@@ -73,9 +73,16 @@
       <div class="triage-photo-row">
         <button type="button" class="btn-secondary" id="triagePhotoBtn">📷 Fotoğraf ekle</button>
         <input type="file" id="triagePhotos" accept="image/*" multiple hidden>
-        <span id="triagePhotoNote" class="photo-note" hidden>Fotoğraflar yalnızca bu oturumda cihazda tutulur; otomatik görüntü analizi sonraki sürümde eklenecek, şimdilik özet/kayıt amacıyla eklenir.</span>
+        <span id="triagePhotoNote" class="photo-note" hidden>Fotoğraflar yalnızca bu oturumda cihazda tutulur. AI görsel ön değerlendirmesi isteğe bağlıdır; onay kutusunu işaretleyip düğmeye basmadan görsel sunucuya gönderilmez.</span>
       </div>
       <div id="photoList" class="photo-list" aria-live="polite"></div>
+      <div class="triage-ai-box">
+        <label class="ai-consent"><input type="checkbox" id="triageAiConsent"> İsteğe bağlı AI için hasta metnini/görseli Cloudflare Worker'a göndermeyi kabul ediyorum; kimlik bilgisi (ad, TC, telefon) yazmadım. Onaylamazsam veri cihazdan çıkmaz.</label>
+        <div class="triage-ai-actions">
+          <button type="button" class="btn-secondary" id="triageAiBtn">🤖 AI ile derinleştir (opsiyonel)</button>
+          <button type="button" class="btn-secondary" id="triagePhotoAiBtn" hidden>🖼️ Fotoğrafı AI ile ön değerlendir</button>
+        </div>
+      </div>
       <div class="triage-actions">
         <button type="button" class="btn-primary" id="triageAnalyze">Ön değerlendir</button>
         <button type="button" class="btn-secondary" id="triageClear">Temizle</button>
@@ -87,7 +94,8 @@
       <div class="triage-empty">Hasta bilgisini yazın (yaş, cinsiyet, şikâyet, vital bulgular) veya örneklerden birini seçin.</div>
     </div>
   </section>
-  <p class="tool-note">Bu sihirbaz bir tanı aracı değil, hekim ön değerlendirmesine yardımcı bir hatırlatıcıdır. Sıralamada belirti uyumunun yanı sıra acil başvurularda görülme sıklığı (Türkiye acil pratiği için pratik sıklık sıralaması) ve her hastalığın kendi tipik semptom süresi profili dikkate alınır: 2 günlük şikâyet bir hastalık için tipik (ör. ÜSYE, apandisit, pnömoni) iken diğerinde uyumsuz olabilir (ör. tüberküloz, panik atak, akut koroner sendrom). Nadir hastalıklar ancak güçlü uyumla yükselir; süre uyumsuzluğu ceza olarak gösterilir. Kırmızı bayrak varsa acil değerlendirmeyi geciktirme. Tüm veriler cihazında işlenir; sunucuya/tarayıcı dışına gönderilmez.</p>
+  <section id="triageAiResult" class="triage-ai-result" aria-live="polite" hidden></section>
+  <p class="tool-note">Bu sihirbaz bir tanı aracı değil, hekim ön değerlendirmesine yardımcı bir hatırlatıcıdır. Sıralamada belirti uyumunun yanı sıra acil başvurularda görülme sıklığı (Türkiye acil pratiği için pratik sıklık sıralaması) ve her hastalığın kendi tipik semptom süresi profili dikkate alınır; olumsuz ifadeler dışlanır, çocuk/gebelik özel eşikleri ve qSOFA/MAP/şok indeksi gibi vital uyarıları değerlendirilir. Sıralama kesin tanı olasılığı değildir; kırmızı bayrak varsa acil değerlendirmeyi geciktirme. Yerel hesaplama cihazında yapılır; AI düğmesine basıp onay vermeden sunucuya veri gönderilmez.</p>
 </main>
 <footer class="site-foot">
   <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
@@ -101,6 +109,6 @@
 <script src="assets/acil.js" defer></script>
 <script src="assets/acil-ui.js" defer></script>
 <script src="assets/acil-types-ui.js" defer></script>
-<script src="assets/acil-triyaj.js" defer></script>
+<script>window.ACIL_AI_URL = "https://acil-bot.burakalp61-bc0.workers.dev";</script><script src="assets/acil-triyaj.js" defer></script>
 </body>
 </html>
