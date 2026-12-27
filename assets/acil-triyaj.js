@@ -150,20 +150,97 @@
     return prev[n];
   }
   function splitNegated(folded) {
-    var raw = String(folded || "").replace(/\b(var|vardir|mevcut)\b/g, function (x) { return x + " |"; });
-    var parts = raw.split(/([,;.!?|]+|\b(?:ama|ancak|fakat|lakin|oysa|halbuki)\b)/i);
+    var raw = String(folded || "");
     var positive = [], negatives = [];
-    var NEG = /\b(?:yok|yoktur|yoktu|degil|degildir|olmayan|olmayacak|olmad\w*|bulunm\w*|gorul\w*|cikmad\w*|yapm\w*yor|kullanm\w*yor|kullanmad\w*|icm\w*yor|icmedi|alm\w*yor|almadi|gelmedi|gelmiyor|tarif\s+etmiyor|tarif\s+etmedi|mevcut\s+degil|gorulmemis|yapilmamis)\b/;
-    var PROTECTED = /\b(?:goz\s+yasi\s+(?:yok\w*|gelmiyor|yoklugu)|gozlerde\s+yas\s+yok\w*|idrar\s+(?:yok\w*|az\w*|cikmiyor|yapmiyor|gelmiyor)|idrari\s+(?:yok\w*|az\w*)|az\s+idrar|oliguri\w*|anuri\w*|nabiz\s+(?:yok\w*|yoktur|almiyor)|nabzi\s+yok\w*|solunum\s+(?:yok\w*|durdu|almiyor)|solunumu\s+yok\w*|nefes\s+(?:almiyor|durdu|yok\w*)|bilinc\w*\s+(?:yok\w*|kapali)|bilinci\s+kapali|uyanik\s+degil)\b/;
-    for (var i = 0; i < parts.length; i++) {
-      var seg = parts[i];
-      if (!seg || /^[\s,;.!?|]+$/.test(seg)) continue;
-      if (/^\s*(?:ama|ancak|fakat|lakin|oysa|halbuki)\s*$/i.test(seg)) continue;
-      var trimmed = seg.trim();
-      if (!trimmed) continue;
-      if (NEG.test(seg) && !PROTECTED.test(seg)) negatives.push(trimmed);
-      else positive.push(trimmed);
+    var NEG_SRC = "\\b(?:yok(?:tur|tu|mus|muydu)?|degil(?:dir|mis)?|olmayan|olmayacak|olmad\\w*|olmuyor|olmamis|bulunm\\w*|gorulm\\w*|cikm[ai]\\w*|yapmad\\w*|yapmiyor|yapmamis|yapmayacak|yapilm\\w*|kullanm\\w*yor|kullanmad\\w*|kullanilm\\w*|icm\\w*yor|icmedi|icmemis|icilm\\w*|alm\\w*yor|almadi|almamis|alinm\\w*|gelmedi|gelmiyor|gelmemis|tarif\\s+etm\\w*|mevcut\\s+degil|saptanm\\w*|rastlanm\\w*|izlenm\\w*)\\b";
+    var POS_SRC = "\\b(?:var|vardir|varmis|mevcut)\\b";
+    var PROT_SRC = "\\b(?:goz\\s+yasi\\s+(?:yok\\w*|gelmiyor|yoklugu)|gozlerde\\s+yas\\s+yok\\w*|idrar\\s+(?:yok\\w*|az\\w*|cikmiyor|yapmiyor|gelmiyor)|idrari\\s+(?:yok\\w*|az\\w*)|az\\s+idrar|oliguri\\w*|anuri\\w*|nabiz\\s+(?:yok\\w*|yoktur|almiyor)|nabzi\\s+yok\\w*|solunum\\s+(?:yok\\w*|durdu|almiyor)|solunumu\\s+yok\\w*|nefes\\s+(?:almiyor|durdu|yok\\w*)|bilinc\\w*\\s+(?:yok\\w*|kapali)|bilinci\\s+kapali|uyanik\\s+degil)\\b";
+    var EDGE_CONN = /^(?:[-–,;.!?|]|\b(?:ve|veya|ile)\b)\s*/i;
+    var EDGE_CONN_END = /\s*(?:[-–,;.!?|]|\b(?:ve|veya|ile)\b)$/i;
+    function clean(s) { return String(s || "").replace(/\s+/g, " ").trim(); }
+    function addPos(s) {
+      s = clean(s).replace(EDGE_CONN, "").replace(EDGE_CONN_END, "").trim();
+      if (s) positive.push(s);
     }
+    function addNeg(s) {
+      s = clean(s).replace(EDGE_CONN, "").replace(EDGE_CONN_END, "").trim();
+      if (s) negatives.push(s);
+    }
+    function markerList(text) {
+      var protRanges = [];
+      var re = new RegExp(PROT_SRC, "gi");
+      var m;
+      while ((m = re.exec(text))) {
+        if (!m[0].length) { re.lastIndex++; continue; }
+        protRanges.push({ start: m.index, end: m.index + m[0].length });
+      }
+      function insideProt(s, e) {
+        for (var p = 0; p < protRanges.length; p++) {
+          if (s < protRanges[p].end && e > protRanges[p].start) return true;
+        }
+        return false;
+      }
+      var markers = [];
+      protRanges.forEach(function (r) { markers.push({ start: r.end, end: r.end, kind: "pos" }); });
+      re = new RegExp(NEG_SRC, "gi");
+      while ((m = re.exec(text))) {
+        if (!m[0].length) { re.lastIndex++; continue; }
+        if (insideProt(m.index, m.index + m[0].length)) continue;
+        markers.push({ start: m.index, end: m.index + m[0].length, kind: "neg" });
+      }
+      re = new RegExp(POS_SRC, "gi");
+      while ((m = re.exec(text))) {
+        if (!m[0].length) { re.lastIndex++; continue; }
+        if (insideProt(m.index, m.index + m[0].length)) continue;
+        var after = text.slice(m.index + m[0].length, m.index + m[0].length + 20);
+        if (/^\s*(?:degil|olmayan|yok)\b/i.test(after)) continue;
+        markers.push({ start: m.index, end: m.index + m[0].length, kind: "pos" });
+      }
+      markers.sort(function (a, b) { return a.start - b.start || a.end - b.end; });
+      var out = [];
+      markers.forEach(function (mk) {
+        var last = out[out.length - 1];
+        if (last && mk.start < last.end) return;
+        out.push(mk);
+      });
+      return out;
+    }
+    function processClause(text) {
+      text = clean(text);
+      if (!text) return;
+      var markers = markerList(text);
+      if (!markers.length) { addPos(text); return; }
+      var cursor = 0;
+      markers.forEach(function (mk) {
+        var seg = text.slice(cursor, mk.start);
+        if (mk.kind === "neg") addNeg(seg); else addPos(seg);
+        cursor = mk.end;
+      });
+      var tail = text.slice(cursor);
+      if (clean(tail)) addPos(tail);
+    }
+    var chunks = raw.split(/(?:[;.!?\n]+|\b(?:ama|ancak|fakat|lakin|oysa|halbuki)\b)/i);
+    chunks.forEach(function (chunk) {
+      chunk = clean(chunk);
+      if (!chunk) return;
+      var subs = chunk.split(/\s*,\s*/).map(clean).filter(Boolean);
+      var groups = subs.map(function (s) { return { text: s, markers: markerList(s) }; });
+      // Virgülle sıralanmış çıplak belirtileri izleyen olumsuz ifadeye bağla: "ateş, öksürük yok" → ikisi de yok
+      for (var i = groups.length - 2; i >= 0; i--) {
+        var cur = groups[i], nxt = groups[i + 1];
+        if (!cur.text || !nxt.text) continue;
+        var curBare = cur.markers.length === 0 && !/\d/.test(cur.text) &&
+          !/(?:yuksek|dusuk|pozitif|negatif|var|yok|mevcut|cok|siddetli|hafif|orta|normal|anormal)/i.test(cur.text);
+        var nextHasNeg = nxt.markers.some(function (m) { return m.kind === "neg"; });
+        var nextLastKind = nxt.markers.length ? nxt.markers[nxt.markers.length - 1].kind : "";
+        if (curBare && nextHasNeg && nextLastKind === "neg") {
+          nxt.text = cur.text + ", " + nxt.text;
+          nxt.markers = markerList(nxt.text);
+          cur.text = "";
+        }
+      }
+      groups.forEach(function (g) { if (g.text) processClause(g.text); });
+    });
     return { positive: positive.join(" ").replace(/\s+/g, " ").trim(), negatives: negatives };
   }
   var FUZZY_TERMS = [
@@ -377,7 +454,7 @@
     var words = n.replace(/[^a-z0-9.\s]/g, " ").split(/\s+/).filter(Boolean);
     var tokens = [];
     var seen = {};
-    var ignore = /^(?:\d+(?:[.,]\d+)?|\d+x\d+|[a-z]|ta|tansiyon|kb|sbp|dbp|skb|dkb|spo2|sat|o2|hr|kp|pulse|nabiz|nabzi|rr|ss|solunum|ates|isi|temp|gks|gcs|seker|glukoz|glu|laktat|lac|kg|cm|mmhg|mg|mcg|dl|ml|dk|saat|saattir|sattir|dakika|dakikadir|gun|gundur|hafta|haftadir|haftalik|ay|aydir|yil|yildir|yas|yasinda|aylik|erkek|kadin|bayan|kiz|gebe|hamile|gebelik|hasta|ve|ile|veya|ama|fakat|ancak|yok|var|bir|bu|su|o|icin|gibi|kadar|sonra|once|beri|sure|suresi|suredir|cok|az|hafif|orta|siddetli|acil|servis|acile|geldi|getirildi|basvurdu|bilinc|uyanik|oryante|koopere|acik|normal|stabil|sinirlarda|olculdu|bulundu|iyi|kotu|birkac|yaklasik|baskaca|diger|ayrica|ani|gecirdi|geciriyor|oldu|olmus|yasadigi|uykuya|egilimli|sag|sol|sagda|solda|rontgen|rontgende|grafide|grafisinde|grafisi|bt|crp|tomografi|usg|akciger|alt|zonlarda|ince|temiz|artmis|artar|fizik|farenks|hiperemik|hiperemi|sesleri|ses|lobda|lob|lobunda|kasik|idrara|cikma|sik|sikayet\w*|varmis|varmi|serumla|serum|rahatladi|rahatlama|alanlar|alan|kirginlik|kirgin)$/i;
+    var ignore = /^(?:\d+(?:[.,]\d+)?|\d+x\d+|[a-z]|ta|tansiyon|kb|sbp|dbp|skb|dkb|spo2|sat|o2|hr|kp|pulse|nabiz|nabzi|rr|ss|solunum|ates|isi|temp|gks|gcs|seker|glukoz|glu|laktat|lac|kg|cm|mmhg|mg|mcg|dl|ml|dk|saat|saattir|sattir|dakika|dakikadir|gun|gundur|hafta|haftadir|haftalik|ay|aydir|yil|yildir|yas|yasinda|aylik|erkek|kadin|bayan|kiz|gebe|hamile|gebelik|hasta|ve|ile|veya|ama|fakat|ancak|yok|var|bir|bu|su|o|icin|gibi|kadar|sonra|once|beri|sure|suresi|suredir|cok|az|hafif|orta|siddetli|acil|servis|acile|geldi|getirildi|basvurdu|bilinc|uyanik|oryante|koopere|acik|normal|stabil|sinirlarda|olculdu|bulundu|iyi|kotu|birkac|yaklasik|baskaca|diger|ayrica|ani|gecirdi|geciriyor|oldu|olmus|goruldu|gorulmus|saptandi|saptanmis|mevcut|yasadigi|uykuya|egilimli|sag|sol|sagda|solda|rontgen|rontgende|grafide|grafisinde|grafisi|bt|crp|tomografi|usg|akciger|alt|zonlarda|ince|temiz|artmis|artar|fizik|farenks|hiperemik|hiperemi|sesleri|ses|lobda|lob|lobunda|kasik|idrara|cikma|sik|sikayet\w*|varmis|varmi|serumla|serum|rahatladi|rahatlama|alanlar|alan|kirginlik|kirgin)$/i;
     words.forEach(function (raw) {
       var w = raw.replace(/^\.+|\.+$/g, "");
       if (w.indexOf("zz") !== 0 && w.length < 3) return;

@@ -56,7 +56,7 @@
   <header class="tools-head">
     <span class="freq-kicker">Araçlar • ön değerlendirme</span>
     <h1>Semptom triyaj sihirbazı</h1>
-    <p>Aklında ne varsa tek kutuya yaz: yaş, cinsiyet, şikâyetler, süre, vital bulgular (TA, ateş, SpO₂, nabız, solunum, GKS) ve laboratuvar/görüntüleme bulguları. Sihirbaz bilgileri ayıklar; olumsuz ifadeleri (ör. “göğüs ağrısı yok”) dışlar, kırmızı bayrakları gösterir, olası ön tanıları belirti uyumu + acilde görülme sıklığı + tipik semptom süresiyle sıralar, eksik bilgi ve netleştirici soruları listeler. Fotoğraf ekleyebilir; istersen onay vererek AI ile metni yapılandırabilir veya EKG/görsel ön değerlendirmesi alabilirsin. Onay vermezsen veriler cihazdan çıkmaz.</p>
+    <p>Aklında ne varsa tek kutuya yaz: yaş, cinsiyet, şikâyetler, süre, vital bulgular (TA, ateş, SpO₂, nabız, solunum, GKS) ve laboratuvar/görüntüleme bulguları. Sihirbaz yalnızca açıkça yazdığın olumlu bulguları kullanır; yazmadığın belirti olumlu sayılmaz. Ayrıca “göğüs ağrısı yok” gibi özellikle vurguladığın olumsuz ifadeleri de tanır, bunları olumlu bulgulara katmaz. Kırmızı bayrakları gösterir, olası ön tanıları belirti uyumu + acilde görülme sıklığı + tipik semptom süresiyle sıralar, eksik bilgi ve netleştirici soruları listeler. Fotoğraf ekleyebilir; istersen onay vererek AI ile metni yapılandırabilir veya EKG/görsel ön değerlendirmesi alabilirsin. Onay vermezsen veriler cihazdan çıkmaz.</p>
   </header>
   <section class="triage-layout">
     <div class="triage-form-card">
@@ -95,7 +95,7 @@
     </div>
   </section>
   <section id="triageAiResult" class="triage-ai-result" aria-live="polite" hidden></section>
-  <p class="tool-note">Bu sihirbaz bir tanı aracı değil, hekim ön değerlendirmesine yardımcı bir hatırlatıcıdır. Sıralamada belirti uyumunun yanı sıra acil başvurularda görülme sıklığı (Türkiye acil pratiği için pratik sıklık sıralaması) ve her hastalığın kendi tipik semptom süresi profili dikkate alınır; olumsuz ifadeler dışlanır, çocuk/gebelik özel eşikleri ve qSOFA/MAP/şok indeksi gibi vital uyarıları değerlendirilir. Sıralama kesin tanı olasılığı değildir; kırmızı bayrak varsa acil değerlendirmeyi geciktirme. Yerel hesaplama cihazında yapılır; AI düğmesine basıp onay vermeden sunucuya veri gönderilmez.</p>
+  <p class="tool-note">Bu sihirbaz bir tanı aracı değil, hekim ön değerlendirmesine yardımcı bir hatırlatıcıdır. Yalnızca açıkça yazılan olumlu bulgular ve açıkça “yok” denilen olumsuz belirtiler işlenir; yazılmayan belirtiler olumlu sayılmaz. Sıralamada belirti uyumunun yanı sıra acil başvurularda görülme sıklığı (Türkiye acil pratiği için pratik sıklık sıralaması) ve her hastalığın kendi tipik semptom süresi profili dikkate alınır; açıkça olumsuz denilen ifadeler dışlanır, çocuk/gebelik özel eşikleri ve qSOFA/MAP/şok indeksi gibi vital uyarıları değerlendirilir. Sıralama kesin tanı olasılığı değildir; kırmızı bayrak varsa acil değerlendirmeyi geciktirme. Yerel hesaplama cihazında yapılır; AI düğmesine basıp onay vermeden sunucuya veri gönderilmez.</p>
 </main>
 <footer class="site-foot">
   <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
