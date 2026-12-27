@@ -78,6 +78,29 @@
     
     
     <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
+    <details class="patient-ai" id="patient-ai" data-patient-ai data-disease-id="hiperkalsemi" data-disease-name="Hiperkalsemi">
+  <summary class="patient-ai-head">
+    <span class="pai-ico" aria-hidden="true">🤖</span>
+    <span class="pai-head-text"><span class="pai-title">Hastaya özel AI değerlendirmesi</span><span class="pai-sub">Değişkenleri yaz · tedavi, doz, risk ve izlem uyarlaması</span></span>
+  </summary>
+  <div class="patient-ai-body">
+    <p class="pai-note">Hastadaki yaş, gebelik, renal/karaciğer fonksiyonu, komorbidite, alerji, eşlik eden ilaç, vital veya klinik şiddet değişkenlerini yaz. AI; bu hastalık sayfasının tamamını (tedavi, kriter, ayırıcı, sevk/taburcu, tür rehberi) ve kılavuz/literatür bilgisini kullanarak bu hastaya özel uyarlama önerir.</p>
+    <div class="pai-chips" aria-label="Hızlı hasta değişkeni ekle">
+      <button type="button" class="pai-chip" data-pai-chip="Gebelik: (hafta / trimester) ">Gebelik</button><button type="button" class="pai-chip" data-pai-chip="Pediatrik hasta (yaş, kilo): ">Pediatrik hasta</button><button type="button" class="pai-chip" data-pai-chip="Yaşlı hasta (yaş): ">Yaşlı hasta</button><button type="button" class="pai-chip" data-pai-chip="KBH / diyaliz (CrCl: mL/dk): ">KBH / diyaliz</button><button type="button" class="pai-chip" data-pai-chip="Karaciğer yetmezliği: ">Karaciğer yetmezliği</button><button type="button" class="pai-chip" data-pai-chip="Kullandığı ilaçlar / etkileşim: ">İlaç etkileşimi</button><button type="button" class="pai-chip" data-pai-chip="Alerji öyküsü: ">Alerji</button><button type="button" class="pai-chip" data-pai-chip="Kritik vital / şiddet: ">Kritik vital</button>
+    </div>
+    <label class="pai-label" for="patientAiInput">Hasta değişkenleri / hekim notu</label>
+    <textarea id="patientAiInput" class="pai-input" rows="4" maxlength="1800" spellcheck="false" placeholder="Örn: 78 yaş erkek, KOAH + KBH (CrCl 25 mL/dk), warfarin kullanıyor; SpO2 %86, TA 100/60, ateş 38,6, son 2 gündür balgam pürülan…"></textarea>
+    <div class="pai-actions">
+      <label class="pai-consent"><input type="checkbox" id="patientAiConsent"> Hasta metnini AI sunucusuna göndermeyi onaylıyorum (onay vermeden veri cihazdan çıkmaz).</label>
+      <div class="pai-btns">
+        <button type="button" class="pai-run" id="patientAiRun">🤖 AI ile değerlendir</button>
+        <button type="button" class="pai-clear" id="patientAiClear">Temizle</button>
+      </div>
+    </div>
+    <div id="patientAiResult" class="pai-result" aria-live="polite" hidden></div>
+    <p class="pai-foot">Bu sayfada hasta metni saklanmaz. AI önerisi klinik karar desteğidir; doz, kontrendikasyon ve tedavi kararı hekim tarafından SmPC, kurum protokolü ve gerekirse uzman konsültasyonu ile doğrulanır.</p>
+  </div>
+</details>
     <div class="fields"><section class="fsec" id="f-tani">
     <h2><span class="fnum">1</span><span>Tanı</span></h2>
     
@@ -217,6 +240,6 @@
 <script src="assets/acil.js" defer></script>
 <script src="assets/acil-ui.js" defer></script>
 <script src="assets/acil-types-ui.js" defer></script>
-
+<script src="assets/acil-disease-ai.js" defer></script>
 </body>
 </html>
