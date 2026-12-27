@@ -768,8 +768,12 @@
       if (sfRows) {
         card.insertAdjacentHTML("beforeend", '<div class="dose-safety"><h3>Güvenlik: kontrendikasyonlar ve yan etkiler</h3>' + sfRows + (sf.src ? '<p class="dose-safety-src"><strong>Kaynak:</strong> ' + esc(sf.src) + "</p>" : "") + "</div>");
       }
+      var pw = document.createElement("div");
+      pw.className = "dose-profile-warn";
+      pw.hidden = true;
+      card.appendChild(pw);
       cardsWrap.appendChild(card);
-      cards.push({ drug: drug, el: card });
+      cards.push({ drug: drug, el: card, warnEl: pw });
     });
     var refs = document.createElement("section");
     refs.className = "dose-refs";
@@ -778,6 +782,73 @@
       return '<li><a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.title) + "</a></li>";
     }).join("") + "</ol>";
     cardsWrap.appendChild(refs);
+    // --- Hasta profili (yaş, gebelik, renal, karaciğer) uyarıları ---
+    var dpAge = document.getElementById("dpAge"), dpPreg = document.getElementById("dpPreg"), dpCrcl = document.getElementById("dpCrcl"), dpLiver = document.getElementById("dpLiver"), dpSummary = document.getElementById("dpSummary"), dpAgeNote = document.getElementById("dpAgeNote");
+    function pickSentence(text, re) {
+      var t = String(text || "").replace(/\s+/g, " ").trim();
+      if (!t) return "";
+      var parts = t.split(/(?<=[.!?])\s+/);
+      var hit = parts.filter(function (s) { return re.test(s); });
+      if (hit.length) return hit.slice(0, 2).join(" ").slice(0, 260);
+      return t.slice(0, 220) + (t.length > 220 ? "…" : "");
+    }
+    function profileWarnings(drug) {
+      var out = [], sf = drug.safety || {};
+      var age = parseFloat(String(dpAge && dpAge.value || "").replace(",", "."));
+      var preg = dpPreg ? dpPreg.value : "";
+      var crcl = parseFloat(String(dpCrcl && dpCrcl.value || "").replace(",", "."));
+      var liver = dpLiver ? dpLiver.value : "";
+      if (isFinite(age) && age >= 0 && age < 18 && sf.child) out.push("Çocuk yaş (" + age + "): " + sf.child);
+      if (isFinite(age) && age >= 0 && age < 0.08 && sf.child) out.push("Yenidoğan dönemi: doz ve izlem için yenidoğan verileri ve uzman görüşü gerekir.");
+      if (preg && sf.preg) out.push((preg === "emzirme" ? "Emzirme" : "Gebelik (" + preg + ". trimester)") + ": " + sf.preg);
+      var renalRe = /renal|CrCl|böbrek|kreatinin|nefro|diyaliz/i;
+      if (isFinite(crcl) && crcl > 0 && crcl < 60) {
+        var rt = pickSentence((sf.monitor || "") + ". " + (sf.avoid || ""), renalRe);
+        if (renalRe.test((sf.monitor || "") + " " + (sf.avoid || ""))) out.push("Böbrek fonksiyonu (CrCl " + crcl + " mL/dk): " + rt);
+        else if (crcl < 30) out.push("CrCl <30 mL/dk: renal doz ayarı gerekebilir; ilaç kartındaki kaçın/izlem notunu ve resmi kılavuzu kontrol et.");
+      }
+      var liverRe = /karaciğer|hepat|Child|portal|siroz/i;
+      if (liver) {
+        var lt = pickSentence((sf.avoid || "") + ". " + (sf.monitor || ""), liverRe);
+        if (liverRe.test((sf.avoid || "") + " " + (sf.monitor || ""))) out.push("Karaciğer yetmezliği (" + (liver === "severe" ? "ciddi" : "hafif") + "): " + lt);
+        else if (sf.avoid) out.push("Karaciğer yetmezliği: doz/ kontrendikasyon açısından ilaç kartındaki kaçın ve izlem notunu kontrol et.");
+      }
+      return out;
+    }
+    function updateProfile() {
+      var age = parseFloat(String(dpAge && dpAge.value || "").replace(",", "."));
+      var preg = dpPreg ? dpPreg.value : "";
+      var crcl = parseFloat(String(dpCrcl && dpCrcl.value || "").replace(",", "."));
+      var liver = dpLiver ? dpLiver.value : "";
+      if (dpAgeNote) dpAgeNote.textContent = isFinite(age) && age >= 0 && age < 18 ? "Çocuk hasta: çocuk/ kilo başına doz alanlarını kullan." : "";
+      var count = 0, active = [];
+      cards.forEach(function (item) {
+        var ws = profileWarnings(item.drug);
+        if (ws.length) {
+          count++;
+          item.el.classList.add("has-profile-warn");
+          item.warnEl.hidden = false;
+          item.warnEl.innerHTML = '<h4>🩺 Hasta profili uyarıları</h4><ul>' + ws.map(function (w) { return "<li>" + esc(w) + "</li>"; }).join("") + "</ul>";
+        } else {
+          item.el.classList.remove("has-profile-warn");
+          item.warnEl.hidden = true;
+          item.warnEl.innerHTML = "";
+        }
+      });
+      if (dpSummary) {
+        var bits = [];
+        if (isFinite(age) && age >= 0) bits.push(age < 1 ? Math.round(age * 12) + " ay" : age + " yaş");
+        if (preg) bits.push(preg === "emzirme" ? "emzirme" : preg + ". trimester gebe");
+        if (isFinite(crcl) && crcl > 0) bits.push("CrCl " + crcl + " mL/dk");
+        if (liver) bits.push((liver === "severe" ? "ciddi" : "hafif") + " karaciğer yetmezliği");
+        dpSummary.innerHTML = bits.length
+          ? "Profil: <strong>" + esc(bits.join(" • ")) + "</strong> — <strong>" + count + "</strong> ilaçta profil uyarısı var (kartlarda işaretli)." + (active.length ? "" : "")
+          : "İsteğe bağlı: yaş, gebelik, CrCl veya karaciğer bilgisini girince ilaç kartlarında ilgili uyarılar öne çıkarılır.";
+      }
+    }
+    [dpAge, dpCrcl].forEach(function (el) { if (el) el.addEventListener("input", updateProfile); });
+    [dpPreg, dpLiver].forEach(function (el) { if (el) el.addEventListener("change", updateProfile); });
+    updateProfile();
     function weightVal() {
       var w = parseFloat((weightEl.value || "").replace(",", "."));
       return (isFinite(w) && w > 0 && w <= 300) ? w : null;

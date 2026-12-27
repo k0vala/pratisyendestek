@@ -2605,15 +2605,23 @@ ul.fl.fl-instep > li.fl-block { padding: 0; }
 .rg-sevk h4 { color: color-mix(in srgb, #1d4ed8 68%, var(--ink)); }
 .rg-izlem { border-color: color-mix(in srgb, #64748b 30%, var(--line)); }
 .rg-drug-role { font-size: 0.68rem; font-weight: 700; color: color-mix(in srgb, #1d4ed8 72%, var(--ink)); background: color-mix(in srgb, #1d4ed8 10%, transparent); border: 1px solid color-mix(in srgb, #1d4ed8 24%, transparent); padding: 2px 7px; border-radius: 999px; }
-/* Reçete bölümü: ilaçlar kompakt düğmeler; tıklayınca ayrıntı kartı açılır */
-.rg-drug-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 6px; margin-top: 8px; }
-.rg-drug-btn { appearance: none; display: flex; align-items: center; gap: 6px; width: 100%; min-width: 0; padding: 7px 10px; border: 1px solid color-mix(in srgb, #1d4ed8 22%, var(--line)); border-radius: 10px; background: var(--card); color: var(--ink); font: inherit; font-size: 0.82rem; line-height: 1.3; text-align: left; cursor: pointer; transition: border-color 0.12s ease, background 0.12s ease; }
-.rg-drug-btn:hover, .rg-drug-btn:focus-visible { border-color: color-mix(in srgb, #1d4ed8 55%, var(--line)); background: color-mix(in srgb, #1d4ed8 5%, var(--card)); }
-.rg-drug-btn[aria-expanded="true"] { border-color: color-mix(in srgb, #1d4ed8 58%, var(--line)); background: color-mix(in srgb, #1d4ed8 9%, var(--card)); }
-.rg-drug-btn-name { flex: none; font-weight: 700; color: var(--ink); }
-.rg-drug-btn .rg-drug-role { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.rg-drug-btn-go { margin-left: auto; flex: none; font-size: 0.7rem; font-weight: 700; color: color-mix(in srgb, #1d4ed8 72%, var(--ink)); white-space: nowrap; }
-.rg-rx-hint { margin: 7px 0 0; font-size: 0.74rem; color: var(--muted); }
+/* Reçete bölümü: ilaçlar kompakt ama okunaklı düğmeler (amaç + doz görünür); tıklayınca ayrıntı kartı açılır */
+.rg-drug-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(285px, 1fr)); gap: 9px; margin-top: 9px; }
+.rg-drug-btn { appearance: none; display: flex; flex-direction: column; align-items: stretch; gap: 3px; width: 100%; min-width: 0; padding: 10px 12px 9px; border: 1px solid color-mix(in srgb, #1d4ed8 24%, var(--line)); border-radius: 12px; background: var(--card); color: var(--ink); font: inherit; font-size: 0.88rem; line-height: 1.4; text-align: left; cursor: pointer; transition: border-color 0.12s ease, background 0.12s ease, box-shadow 0.12s ease; }
+.rg-drug-btn:hover, .rg-drug-btn:focus-visible { border-color: color-mix(in srgb, #1d4ed8 55%, var(--line)); background: color-mix(in srgb, #1d4ed8 5%, var(--card)); box-shadow: 0 3px 10px color-mix(in srgb, #1d4ed8 10%, transparent); }
+.rg-drug-btn[aria-expanded="true"] { border-color: color-mix(in srgb, #1d4ed8 58%, var(--line)); background: color-mix(in srgb, #1d4ed8 8%, var(--card)); }
+.rg-drug-btn-top { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+.rg-drug-btn-name { font-weight: 750; color: var(--ink); font-size: 0.94rem; line-height: 1.3; }
+.rg-drug-purpose { display: block; font-size: 0.84rem; font-weight: 600; color: color-mix(in srgb, #1d4ed8 68%, var(--ink)); line-height: 1.42; }
+.rg-drug-dose { display: block; font-size: 0.78rem; color: var(--muted); line-height: 1.45; }
+.rg-drug-dose b { color: color-mix(in srgb, #0f766e 72%, var(--ink)); font-weight: 700; }
+.rg-alt-badge { display: inline-block; flex: none; font-size: 0.66rem; font-weight: 800; letter-spacing: 0.02em; padding: 2px 7px; border-radius: 999px; color: color-mix(in srgb, #92400e 82%, var(--ink)); background: color-mix(in srgb, #f59e0b 15%, transparent); border: 1px solid color-mix(in srgb, #b45309 32%, transparent); white-space: nowrap; }
+[data-theme="dark"] .rg-alt-badge { color: #fcd34d; }
+.rg-drug-btn-go { margin-left: auto; flex: none; font-size: 0.72rem; font-weight: 700; color: color-mix(in srgb, #1d4ed8 72%, var(--ink)); white-space: nowrap; }
+.rg-rx-hint { margin: 7px 0 0; font-size: 0.76rem; color: var(--muted); }
+.dp-purpose-row { background: color-mix(in srgb, #1d4ed8 5%, transparent); }
+.dp-purpose-row dd { font-weight: 600; }
+@media (max-width: 620px) { .rg-drug-list { grid-template-columns: 1fr; } .rg-drug-btn { padding: 11px 12px; } }
 .rg-src { margin: 12px 0 0; font-size: 0.75rem; color: var(--muted); line-height: 1.5; }
 .rg-empty { margin: 18px 0; padding: 16px; border: 1px dashed var(--line); border-radius: 12px; text-align: center; color: var(--muted); }
 @media (max-width: 620px) {
@@ -2630,3 +2638,212 @@ ul.fl.fl-instep > li.fl-block { padding: 0; }
   .rg-grid { display: block; }
   .rg-card { margin-bottom: 8px; }
 }
+
+
+/* ===================== 2026-12 geliştirme paketi ===================== */
+/* Hastalık sayfası güncelleme + favori */
+.d-updated { margin: 8px 0 0; font-size: 0.74rem; color: var(--muted); }
+.fav-btn { display: inline-flex; align-items: center; gap: 4px; border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 3px 10px; font: inherit; font-size: 0.78rem; font-weight: 700; cursor: pointer; }
+.fav-btn:hover { border-color: color-mix(in srgb, #b45309 45%, var(--line)); }
+.fav-btn.is-fav { background: color-mix(in srgb, #f59e0b 16%, var(--card)); border-color: color-mix(in srgb, #b45309 45%, var(--line)); color: color-mix(in srgb, #92400e 80%, var(--ink)); }
+[data-theme="dark"] .fav-btn.is-fav { color: #fcd34d; }
+.fav-chip { display: inline-flex; align-items: center; gap: 2px; }
+.fav-chip-x { border: 0; background: transparent; color: var(--muted); cursor: pointer; font-size: 1rem; line-height: 1; padding: 2px 4px; border-radius: 6px; }
+.fav-chip-x:hover { color: #b91c1c; background: color-mix(in srgb, #b91c1c 8%, transparent); }
+.home-fav-sec .pop-list { margin-top: 2px; }
+
+/* Hastalık sayfası algoritma akışı */
+.algo-flow { margin: 14px 0 6px; padding: 13px 14px 10px; border: 1px solid color-mix(in srgb, #1d4ed8 28%, var(--line)); border-radius: 14px; background: color-mix(in srgb, #1d4ed8 4%, var(--card)); }
+.algo-title { margin: 0 0 10px; font-size: 1rem; color: color-mix(in srgb, #1d4ed8 62%, var(--ink)); }
+.algo-steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 8px; }
+.algo-steps li { border: 1px solid color-mix(in srgb, #1d4ed8 18%, var(--line)); border-left: 4px solid #1d4ed8; border-radius: 10px; padding: 8px 10px; background: var(--card); font-size: 0.82rem; line-height: 1.45; overflow-wrap: anywhere; }
+.algo-steps li strong { display: block; color: var(--ink); font-size: 0.84rem; margin-bottom: 2px; }
+.algo-steps li span { color: var(--ink); }
+.algo-note { margin: 8px 0 0; font-size: 0.72rem; color: var(--muted); }
+
+/* Ortopedik görsel rehberler */
+.ortho-guide { margin: 14px 0 6px; padding: 13px 14px 10px; border: 1px solid color-mix(in srgb, #0d9488 30%, var(--line)); border-radius: 14px; background: color-mix(in srgb, #0d9488 4%, var(--card)); }
+.ortho-title { margin: 0 0 4px; font-size: 1rem; color: color-mix(in srgb, #0f766e 70%, var(--ink)); }
+.ortho-summary { margin: 0 0 8px; font-size: 0.86rem; color: var(--ink); line-height: 1.55; }
+.ortho-fig { margin: 0 0 8px; }
+.ortho-fig img { display: block; width: 100%; max-width: 960px; height: auto; border-radius: 12px; border: 1px solid var(--line); background: #fff; }
+.ortho-fig figcaption { margin-top: 4px; font-size: 0.75rem; color: var(--muted); }
+.ortho-guide details.ortho-steps, .ortho-card details { border: 1px solid var(--line); border-radius: 10px; padding: 6px 10px; background: var(--card); }
+.ortho-guide details.ortho-steps summary, .ortho-card details summary { cursor: pointer; font-weight: 700; font-size: 0.85rem; color: var(--ink); }
+.ortho-step-list { margin: 8px 0 6px; padding-left: 20px; }
+.ortho-step-list li { margin: 5px 0; line-height: 1.55; font-size: 0.86rem; }
+.ortho-step-list li strong { display: block; color: var(--ink); }
+.ortho-alerts { margin: 6px 0 2px; padding-left: 18px; font-size: 0.83rem; }
+.ortho-alerts li { margin: 4px 0; color: color-mix(in srgb, #92400e 75%, var(--ink)); }
+.ortho-more { margin: 8px 0 0; font-size: 0.8rem; }
+.ortho-page { max-width: 1020px; }
+.ortho-toc { display: flex; flex-wrap: wrap; gap: 7px; margin: 0 0 16px; }
+.ortho-toc a { padding: 6px 11px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--ink); text-decoration: none; font-size: 0.82rem; font-weight: 600; }
+.ortho-toc a:hover { border-color: color-mix(in srgb, #0d9488 45%, var(--line)); }
+.ortho-group { margin: 0 0 22px; }
+.ortho-group h2 { margin: 0 0 2px; font-size: 1.15rem; }
+.ortho-group-desc { margin: 0 0 10px; font-size: 0.84rem; color: var(--muted); }
+.ortho-card { border: 1px solid var(--line); border-radius: 14px; background: var(--card); padding: 13px 14px 11px; margin: 0 0 14px; box-shadow: var(--shadow); scroll-margin-top: 90px; }
+.ortho-card header h3 { margin: 0 0 2px; font-size: 1.02rem; color: var(--ink); }
+.ortho-card header p { margin: 0 0 8px; font-size: 0.8rem; color: var(--muted); }
+.ortho-card .ortho-step-list { font-size: 0.87rem; }
+
+/* Hızlı karar kartı */
+.quickdec-page { max-width: 1100px; }
+.quickdec-form { border: 1px solid var(--line); border-radius: 14px; background: var(--card); padding: 12px 14px; margin: 0 0 14px; box-shadow: var(--shadow); }
+.qd-row { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 9px; margin-bottom: 9px; }
+.qd-row label, .qd-text { display: flex; flex-direction: column; gap: 4px; font-size: 0.78rem; font-weight: 700; color: var(--muted); }
+.qd-row input, .qd-row select, .qd-text textarea { font: inherit; font-size: 0.9rem; font-weight: 500; padding: 8px 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); }
+.qd-text { margin-bottom: 8px; }
+.qd-examples { margin-bottom: 8px; }
+.qd-status { font-size: 0.8rem; color: var(--muted); align-self: center; }
+.qd-result { margin-top: 3px; }
+.qd-sec { margin: 12px 0; padding: 12px 14px; border: 1px solid var(--line); border-radius: 13px; background: var(--card); }
+.qd-sec h2 { margin: 0 0 7px; font-size: 0.98rem; color: var(--ink); display: flex; align-items: center; gap: 6px; }
+.qd-redflags.has-flag { border-color: color-mix(in srgb, #b42318 38%, var(--line)); background: color-mix(in srgb, #b42318 4%, var(--card)); }
+.qd-flag-list { margin: 0; padding-left: 18px; }
+.qd-flag { margin: 5px 0; line-height: 1.55; font-size: 0.88rem; }
+.qd-flag.danger strong { color: color-mix(in srgb, #b42318 78%, var(--ink)); }
+.qd-check { margin: 0; padding-left: 20px; }
+.qd-check li { margin: 5px 0; font-size: 0.87rem; line-height: 1.55; }
+.qd-dx-list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.qd-dx { border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; background: var(--bg); }
+.qd-dx-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 4px; }
+.qd-rank { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 8px; background: color-mix(in srgb, #1d4ed8 14%, transparent); color: color-mix(in srgb, #1d4ed8 78%, var(--ink)); font-weight: 800; font-size: 0.82rem; }
+.qd-dx-name { font-weight: 800; color: var(--ink); font-size: 0.95rem; }
+.qd-score { font-size: 0.75rem; color: var(--muted); font-weight: 700; }
+.qd-match { margin: 3px 0; font-size: 0.8rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.qd-redflag-line { margin: 5px 0; padding: 6px 8px; border-left: 3px solid #b42318; border-radius: 6px; background: color-mix(in srgb, #b42318 5%, transparent); font-size: 0.83rem; line-height: 1.5; }
+.qd-block { margin: 5px 0; font-size: 0.84rem; }
+.qd-block ul { margin: 3px 0 0; padding-left: 18px; }
+.qd-block li { margin: 2px 0; line-height: 1.5; }
+.qd-links { margin: 6px 0 0; font-size: 0.8rem; font-weight: 600; }
+.qd-links a { color: color-mix(in srgb, #1d4ed8 78%, var(--ink)); text-decoration: none; }
+.qd-links a:hover { text-decoration: underline; }
+.qd-sevk { border-color: color-mix(in srgb, #2563eb 34%, var(--line)); background: color-mix(in srgb, #2563eb 5%, var(--card)); }
+.qd-footnote, .qd-muted { margin: 8px 0 0; font-size: 0.78rem; color: var(--muted); line-height: 1.5; }
+
+/* Doz hesaplama hasta profili */
+.dose-profile { margin: 10px 0 4px; padding: 11px 13px 9px; border: 1px solid color-mix(in srgb, #7c3aed 26%, var(--line)); border-radius: 13px; background: color-mix(in srgb, #7c3aed 4%, var(--card)); }
+.dp-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px; margin-bottom: 7px; }
+.dp-head strong { font-size: 0.92rem; color: var(--ink); }
+.dp-head span { font-size: 0.76rem; color: var(--muted); }
+.dp-fields { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 8px; }
+.dp-fields label { display: flex; flex-direction: column; gap: 3px; font-size: 0.76rem; font-weight: 700; color: var(--muted); }
+.dp-fields input, .dp-fields select { font: inherit; font-size: 0.86rem; font-weight: 500; padding: 7px 9px; border-radius: 9px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); }
+.dp-fields small { font-weight: 600; font-size: 0.7rem; color: color-mix(in srgb, #b45309 80%, var(--ink)); }
+.dp-summary { margin: 7px 0 0; font-size: 0.79rem; color: var(--muted); }
+.dose-profile-warn { margin: 8px 0 0; padding: 9px 11px; border: 1px solid color-mix(in srgb, #b45309 40%, var(--line)); border-left: 4px solid #b45309; border-radius: 10px; background: color-mix(in srgb, #f59e0b 8%, var(--card)); font-size: 0.82rem; line-height: 1.5; }
+.dose-profile-warn h4 { margin: 0 0 4px; font-size: 0.82rem; color: color-mix(in srgb, #92400e 82%, var(--ink)); }
+.dose-profile-warn ul { margin: 0; padding-left: 17px; }
+.dose-profile-warn li { margin: 3px 0; }
+.dose-card.has-profile-warn { border-color: color-mix(in srgb, #b45309 38%, var(--line)); }
+
+/* İlaç etkileşim ve alerji sayfası */
+.ix-panel { display: grid; gap: 10px; margin: 0 0 12px; }
+.ix-pick, .ix-allergy { border: 1px solid var(--line); border-radius: 14px; background: var(--card); padding: 12px 14px; box-shadow: var(--shadow); }
+.ix-pick h2, .ix-allergy h2 { margin: 0 0 8px; font-size: 0.98rem; color: var(--ink); }
+.ix-suggest { display: grid; gap: 5px; margin: 6px 0; max-height: 260px; overflow: auto; }
+.ix-sug { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 5px 10px; text-align: left; width: 100%; padding: 7px 10px; border: 1px solid var(--line); border-radius: 9px; background: var(--bg); color: var(--ink); font: inherit; font-size: 0.85rem; cursor: pointer; }
+.ix-sug:hover, .ix-sug:focus-visible { border-color: color-mix(in srgb, #b45309 50%, var(--line)); background: color-mix(in srgb, #f59e0b 6%, var(--card)); }
+.ix-sug span { color: var(--muted); font-size: 0.76rem; }
+.ix-no, .ix-empty { color: var(--muted); font-size: 0.82rem; }
+.ix-selected { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; min-height: 28px; }
+.ix-chip { display: inline-flex; align-items: center; gap: 3px; padding: 3px 4px 3px 10px; border-radius: 999px; border: 1px solid color-mix(in srgb, #b45309 34%, var(--line)); background: color-mix(in srgb, #f59e0b 9%, var(--card)); font-size: 0.82rem; }
+.ix-chip strong { font-weight: 700; color: var(--ink); }
+.ix-chip-x { border: 0; background: transparent; cursor: pointer; color: var(--muted); font-size: 1rem; line-height: 1; padding: 1px 5px; border-radius: 999px; }
+.ix-chip-x:hover { color: #b91c1c; }
+.ix-hint { margin: 4px 0 0; font-size: 0.79rem; color: var(--muted); }
+.ix-checks { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 6px 12px; }
+.ix-check { display: flex; align-items: flex-start; gap: 7px; font-size: 0.85rem; color: var(--ink); cursor: pointer; }
+.ix-check input { margin-top: 3px; accent-color: #b45309; }
+.ix-summary { margin: 0 0 10px; padding: 10px 12px; border-radius: 11px; border: 1px solid var(--line); background: var(--card); font-size: 0.88rem; line-height: 1.5; }
+.ix-summary.has-high { border-color: color-mix(in srgb, #b45309 45%, var(--line)); background: color-mix(in srgb, #f59e0b 7%, var(--card)); }
+.ix-summary.has-mid { border-color: color-mix(in srgb, #2563eb 32%, var(--line)); background: color-mix(in srgb, #2563eb 5%, var(--card)); }
+.ix-summary.is-ok { border-color: color-mix(in srgb, #0d9488 32%, var(--line)); background: color-mix(in srgb, #0d9488 5%, var(--card)); }
+.ix-allergy-count { color: color-mix(in srgb, #b42318 80%, var(--ink)); }
+.ix-muted { color: var(--muted); font-size: 0.82rem; }
+.ix-sec { margin: 0 0 12px; }
+.ix-sec > h2 { margin: 0 0 7px; font-size: 0.98rem; color: var(--ink); }
+.ix-warn { margin: 0 0 8px; padding: 9px 11px; border: 1px solid var(--line); border-radius: 11px; background: var(--card); border-left: 4px solid #2563eb; font-size: 0.85rem; line-height: 1.55; }
+.ix-warn.high { border-left-color: #b45309; background: color-mix(in srgb, #f59e0b 6%, var(--card)); }
+.ix-warn h3 { margin: 0 0 3px; font-size: 0.9rem; color: var(--ink); }
+.ix-warn p { margin: 3px 0; }
+.ix-matched { font-size: 0.78rem; color: var(--muted); }
+.ix-drug-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 8px; }
+.ix-drug-card { border: 1px solid var(--line); border-radius: 11px; background: var(--card); padding: 9px 11px; font-size: 0.82rem; line-height: 1.5; }
+.ix-drug-card h3 { margin: 0 0 2px; font-size: 0.9rem; color: var(--ink); }
+.ix-brands { margin: 0 0 4px; color: var(--muted); font-size: 0.76rem; }
+.ix-avoid { margin: 4px 0; padding-left: 7px; border-left: 3px solid #b45309; }
+.ix-monitor { margin: 4px 0; padding-left: 7px; border-left: 3px solid #2563eb; }
+.ix-note { margin: 4px 0; color: var(--ink); }
+
+/* Vaka soruları */
+.quiz-topbar { display: flex; flex-wrap: wrap; align-items: center; gap: 9px; margin: 0 0 12px; }
+.quiz-topbar .tool-search { flex: 1 1 240px; }
+.quiz-score { font-size: 0.82rem; color: var(--muted); }
+.quiz-score strong { color: var(--ink); }
+.quiz-list { display: grid; gap: 12px; }
+.quiz-card { border: 1px solid var(--line); border-radius: 14px; background: var(--card); padding: 13px 15px 12px; box-shadow: var(--shadow); }
+.quiz-card.is-correct { border-color: color-mix(in srgb, #0d9488 42%, var(--line)); }
+.quiz-card.is-wrong { border-color: color-mix(in srgb, #b45309 42%, var(--line)); }
+.quiz-card-head { display: flex; align-items: center; gap: 8px; margin-bottom: 5px; }
+.quiz-cat { font-size: 0.68rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.04em; color: color-mix(in srgb, #4338ca 75%, var(--ink)); background: color-mix(in srgb, #4338ca 9%, transparent); border-radius: 999px; padding: 2px 8px; }
+.quiz-no { font-size: 0.72rem; color: var(--muted); margin-left: auto; }
+.quiz-card h2 { margin: 0 0 9px; font-size: 0.94rem; font-weight: 650; line-height: 1.55; color: var(--ink); }
+.quiz-opts { display: grid; gap: 6px; }
+.quiz-opt { display: flex; align-items: flex-start; gap: 8px; width: 100%; text-align: left; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--bg); color: var(--ink); font: inherit; font-size: 0.86rem; line-height: 1.45; cursor: pointer; }
+.quiz-opt:hover:not(:disabled), .quiz-opt:focus-visible:not(:disabled) { border-color: color-mix(in srgb, #4338ca 45%, var(--line)); background: color-mix(in srgb, #4338ca 5%, var(--card)); }
+.quiz-opt:disabled { cursor: default; }
+.quiz-opt.is-correct { border-color: color-mix(in srgb, #0d9488 55%, var(--line)); background: color-mix(in srgb, #0d9488 9%, var(--card)); font-weight: 650; }
+.quiz-opt.is-wrong { border-color: color-mix(in srgb, #b45309 55%, var(--line)); background: color-mix(in srgb, #f59e0b 8%, var(--card)); }
+.quiz-opt.is-dim { opacity: 0.62; }
+.quiz-letter { flex: none; display: inline-grid; place-items: center; width: 21px; height: 21px; border-radius: 6px; background: color-mix(in srgb, #4338ca 10%, transparent); font-size: 0.72rem; font-weight: 800; color: color-mix(in srgb, #4338ca 80%, var(--ink)); }
+.quiz-mark { margin-left: auto; font-weight: 800; flex: none; }
+.quiz-feedback { margin-top: 9px; padding: 9px 11px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); font-size: 0.85rem; line-height: 1.55; }
+.quiz-feedback.is-ok { border-color: color-mix(in srgb, #0d9488 38%, var(--line)); background: color-mix(in srgb, #0d9488 6%, var(--card)); }
+.quiz-feedback.is-no { border-color: color-mix(in srgb, #b45309 38%, var(--line)); background: color-mix(in srgb, #f59e0b 6%, var(--card)); }
+.quiz-feedback p { margin: 4px 0 0; }
+.quiz-link { margin: 6px 0 0 !important; font-weight: 700; }
+.quiz-link a { color: color-mix(in srgb, #1d4ed8 78%, var(--ink)); text-decoration: none; }
+.quiz-link a:hover { text-decoration: underline; }
+
+/* Son aramalar */
+.recent-search { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 0 0 10px; }
+.recent-search[hidden] { display: none; }
+.rs-label { font-size: 0.78rem; color: var(--muted); font-weight: 700; }
+.rs-clear { border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 0.75rem; text-decoration: underline; cursor: pointer; padding: 2px 4px; }
+
+/* Reçete rehberi: etkileşim uyarıları, kopyalama düğmeleri, hastalık bağlantısı */
+.rg-flags { margin: 10px 0 0; padding: 10px 12px 8px; border: 1px solid color-mix(in srgb, #b45309 38%, var(--line)); border-left: 4px solid #b45309; border-radius: 11px; background: color-mix(in srgb, #f59e0b 6%, var(--card)); font-size: 0.84rem; line-height: 1.55; }
+.rg-flags strong { color: color-mix(in srgb, #92400e 85%, var(--ink)); }
+[data-theme="dark"] .rg-flags strong { color: #fcd34d; }
+.rg-flags ul { margin: 5px 0 0; padding-left: 18px; }
+.rg-flags li { margin: 4px 0; }
+.rg-flag-high strong { color: color-mix(in srgb, #b42318 80%, var(--ink)); }
+.rg-actions { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 0; }
+.rg-actions .btn-secondary { font-size: 0.8rem; padding: 6px 10px; }
+.hl-disease { color: inherit; text-decoration: underline; text-decoration-style: dotted; text-decoration-color: color-mix(in srgb, #0d9488 70%, transparent); text-underline-offset: 2px; font-weight: 600; }
+.hl-disease:hover { text-decoration-style: solid; color: color-mix(in srgb, #0f766e 75%, var(--ink)); }
+
+/* Çevrimdışı ilerleme + bildirim */
+.offline-progress { margin: 8px 0; padding: 9px 11px; border: 1px solid color-mix(in srgb, #2563eb 30%, var(--line)); border-radius: 11px; background: color-mix(in srgb, #2563eb 5%, var(--card)); }
+.offline-progress-line { margin: 0 0 5px; font-size: 0.84rem; }
+.offline-progress progress { width: 100%; height: 10px; accent-color: #1d4ed8; }
+.offline-actions { margin-top: 7px; }
+.offline-updated { font-size: 0.8rem; color: var(--muted); }
+.acil-toast { position: fixed; left: 50%; bottom: 22px; transform: translate(-50%, 16px); z-index: 1200; max-width: min(92vw, 420px); padding: 9px 14px; border-radius: 11px; background: #0f1c2e; color: #f8fafc; font-size: 0.84rem; line-height: 1.45; box-shadow: 0 10px 28px rgba(0, 0, 0, 0.28); opacity: 0; pointer-events: none; transition: opacity 0.18s ease, transform 0.18s ease; }
+.acil-toast.show { opacity: 1; transform: translate(-50%, 0); }
+
+/* Büyük yazı / buton modu */
+html.acil-big-pre, html.acil-big { font-size: 114%; }
+html.acil-big .btn-primary, html.acil-big .btn-secondary, html.acil-big .rg-tab, html.acil-big .rx-scn-btn, html.acil-big .qchip, html.acil-big .quiz-opt, html.acil-big .fav-btn, html.acil-big .triage-actions button { min-height: 42px; }
+html.acil-big .head-links a, html.acil-big .head-tools summary { padding-top: 8px; padding-bottom: 8px; }
+.theme-btn.is-active { border-color: color-mix(in srgb, #1d4ed8 55%, var(--line)); color: color-mix(in srgb, #1d4ed8 78%, var(--ink)); background: color-mix(in srgb, #1d4ed8 8%, var(--card)); }
+
+/* Yazdırma */
+@media print {
+  .quickdec-form, .vd-toolbar, .quiz-topbar, .ix-panel, .rg-actions, .rg-toolbar, .acil-toast, .site-head, .site-foot { display: none !important; }
+  .qd-sec, .ix-warn, .quiz-card, .algo-flow, .ortho-guide { break-inside: avoid; box-shadow: none; }
+}
+

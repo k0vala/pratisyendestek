@@ -7,7 +7,8 @@
 <meta name="description" content="Paralitik İleus: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#0f1c2e" />
-<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<meta name="acil-updated" content="2026-12-27" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;var b=localStorage.getItem('acil-big');if(b==='1')document.documentElement.classList.add('acil-big-pre');}catch(e){}</script>
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="apple-touch-icon" href="assets/icon-192.png" />
@@ -33,17 +34,21 @@
       <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
       <div class="head-tools-menu">
         <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="hizli-karar.html"><span>⚡</span> Hızlı karar kartı</a>
         <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="etkilesim.html"><span>⚗️</span> İlaç etkileşim / alerji</a>
         <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
         <a href="order-recete.html"><span>🧾</span> Order ve reçete</a>
         <a href="recete-rehberi.html"><span>📜</span> Reçete rehberi (131 başlık)</a>
         <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <a href="gorsel-rehberler.html"><span>🦴</span> Görsel rehberler</a>
         <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
         <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
       </div>
     </details>
     <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
     <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+    <button class="theme-btn big-btn" id="bigToggle" type="button" aria-label="Büyük yazı modunu aç/kapat" title="Büyük yazı / buton modu" aria-pressed="false">A</button>
   </div>
 </header>
 <main class="wrap disease-wrap">
@@ -53,6 +58,7 @@
       <div class="d-badges">
         <a class="cat-pill" href="kat-cerrahi.html" style="--cat:#9a3412"><span>🏥</span>Cerrahi Aciller</a>
         <span class="urgent urgent-yellow">SARI</span>
+        <button type="button" class="fav-btn" id="favToggle" data-fav-id="paralitik_ileus" data-fav-name="Paralitik İleus" data-fav-href="h-paralitik_ileus.html" aria-pressed="false" title="Favorilere ekle / çıkar">☆ Favori</button>
       </div>
       <h1>Paralitik İleus</h1>
       <p class="d-aka">Fonksiyonel (adinamik) ileus; postoperatif ileus; kolon psödobstrüksiyonu</p>
@@ -66,7 +72,10 @@
         <span class="hl hl-term">Terim / değer</span>
         <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
       </div>
+      <p class="d-updated">Son güncelleme: 2026-12-27 · Kaynaklar sayfa içinde ve kaynakça bölümünde belirtilmiştir.</p>
     </header>
+    
+    
     
     <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
     <div class="fields"><section class="fsec" id="f-tani">
@@ -153,7 +162,7 @@
     <div class="pref-ver" id="f-sevk-oncesi">
       <div class="pref-ver-head"><span class="pref-ver-ico" aria-hidden="true">🚑</span><h3>Sevk / transfer öncesi koruyucu tedavi</h3></div>
       <p class="pref-ver-note">Sevk veya başka bölüme yatış gerekiyorsa, hastayı özellikle uzun ambulans nakline çıkarmadan önce uygulanacak stabilizasyon ve koruyucu tedavi.</p>
-      <div class="fbody pref-ver-body"><ul class="fl"><li class="fl-block"><div class="fl-row fl-head"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><strong>Tetikleyiciyi düzelt:</strong></span></div><ul class="fl-sub"><li><span class="fl-sdot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-drug" data-drug="opioid">Opioid</span>/ <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span>/ elektrolit bozukluğu (özellikle <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span>, <span class="hl hl-term" data-term="hipomagnezemi">hipomagnezemi</span>), postoperatif durum, <span class="hl hl-term" data-term="sepsis">sepsis</span>, pankreatit, hipotiroidi</span></li><li><span class="fl-sdot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-term" data-term="npo" data-abbr="NPO = Nil Per Os (Ağızdan Hiçbir Şey Verme)">NPO</span>, NGS dekompresyon, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı-elektrolit</span></li></ul></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Parsiyel/ mekanik obstrüksiyon ve iskemi dışlanmalı.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Gerektiğinde kontrastlı <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span></span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Prokinetik (<span class="hl hl-drug" data-drug="metoklopramid">metoklopramid</span>) yalnız dikkatli/tetikleyici düzeltildikten sonra (obstrüksiyon ekarte edilmişse), <span class="hl hl-drug" data-drug="nalokson">nalokson</span>/ <span class="hl hl-drug" data-drug="opioid">opioid</span> antagonisti <span class="hl hl-drug" data-drug="opioid">opioid</span> ilişkiliyse düşünülebilir.</span></div></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Elektrolit replasmanı (<span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>), glukoz kontrolü, sıvı dengesi ve idrar çıkışı</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-term" data-term="karin distansiyonu">Karın distansiyonu</span>/ solunum sıkıntısı varsa NGS veya dekompresyon</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Gereksiz laparotomi yapma</span></div></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Uzun transferde NGS, <span class="hl hl-term" data-term="npo" data-abbr="NPO = Nil Per Os (Ağızdan Hiçbir Şey Verme)">NPO</span>, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı elektrlolit, tam kan/ <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span>/laktat, monitör</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Altta yatan nedenin tedavisi</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Cerrahi ön bilgisi</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Transportta aspirasyon/ karın basıncı ve sıvı-elektrolit takibi</span></div></li></ul></div>
+      <div class="fbody pref-ver-body"><ul class="fl"><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><strong>Tetikleyiciyi düzelt:</strong> <span class="hl hl-drug" data-drug="opioid">Opioid</span> veya <span class="hl hl-drug" data-drug="antikolinerjik">antikolinerjik</span> kullanımı, elektrolit bozukluğu (özellikle <span class="hl hl-term" data-term="hipokalemi" data-abbr="K = Potasyum; hipokalemi = serum K düşüklüğü">hipokalemi</span>, <span class="hl hl-term" data-term="hipomagnezemi">hipomagnezemi</span>), postoperatif durum, <span class="hl hl-term" data-term="sepsis">sepsis</span>, pankreatit, hipotiroidi</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-term" data-term="npo" data-abbr="NPO = Nil Per Os (Ağızdan Hiçbir Şey Verme)">NPO</span> uygula, NGS dekompresyonu yap ve <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı-elektrolit ver.</span></div></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Parsiyel veya mekanik obstrüksiyon ve iskemi dışlanmalıdır.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Gerektiğinde kontrastlı <span class="hl hl-term" data-term="bt" data-abbr="BT = Bilgisayarlı Tomografi (Kesitsel Görüntüleme)">BT</span> çekilir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Prokinetik (<span class="hl hl-drug" data-drug="metoklopramid">metoklopramid</span>) yalnızca dikkatle ve tetikleyici düzeltildikten sonra (obstrüksiyon ekarte edilmişse) verilir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-drug" data-drug="opioid">Opioid</span> ilişkiliyse <span class="hl hl-drug" data-drug="nalokson">nalokson</span> veya <span class="hl hl-drug" data-drug="opioid">opioid</span> antagonisti düşünülebilir.</span></div></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Elektrolit replasmanı (<span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>), glukoz kontrolü, sıvı dengesi ve idrar çıkışı sağla.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-term" data-term="karin distansiyonu">Karın distansiyonu</span> veya solunum sıkıntısı varsa NGS ya da dekompresyon uygula.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Gereksiz laparotomi yapma</span></div></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Uzun transferde NGS, <span class="hl hl-term" data-term="npo" data-abbr="NPO = Nil Per Os (Ağızdan Hiçbir Şey Verme)">NPO</span>, <span class="hl hl-route" data-term="iv" data-abbr="IV = intravenöz (damar içi)">IV</span> sıvı ve elektrolit, tam kan, <span class="hl hl-term" data-term="crp" data-abbr="CRP = C-Reactive Protein (C-reaktif protein)">CRP</span> ve laktat sonuçları ile monitör hazır olsun</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Altta yatan nedenin tedavisi sürdürülsün</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Cerrahiye ön bilgi verilsin</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Transportta aspirasyon, karın basıncı ve sıvı-elektrolit takibi yapılsın</span></div></li></ul></div>
     </div>
     
     
@@ -196,7 +205,8 @@
 </main>
 <footer class="site-foot">
   <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
-  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="order-recete.html">Order ve reçete</a> · <a href="recete-rehberi.html">Reçete rehberi</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="hizli-karar.html">Hızlı karar kartı</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="etkilesim.html">İlaç etkileşimi</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="order-recete.html">Order ve reçete</a> · <a href="recete-rehberi.html">Reçete rehberi</a> · <a href="terimler.html">Terim kartları</a> · <a href="gorsel-rehberler.html">Görsel rehberler</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+  <p class="foot-updated">Son güncelleme: 2026-12-27</p>
 </footer>
 <script src="assets/acil-lazy.js" defer></script>
 <script src="assets/acil-doses.js" defer></script>

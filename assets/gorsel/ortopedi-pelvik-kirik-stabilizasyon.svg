@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Pelvik Kırık — Pelvik Kuşak ve Resüsitasyon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef2f6"/></linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect x="18" y="18" width="924" height="504" rx="18" fill="#fff" stroke="#d7dee8" stroke-width="2"/>
+  <rect x="18" y="18" width="924" height="88" rx="18" fill="#b42318" opacity=".10"/>
+  <text x="42" y="56" font-size="25" font-weight="800" fill="#0f172a">Pelvik Kırık — Pelvik Kuşak ve Resüsitasyon</text>
+  <text x="42" y="82" font-size="14" fill="#475569">Yüksek enerjili travma • erken kanama kontrolü</text>
+  <g transform="translate(30,100)">
+    <defs>
+      <marker id="ah" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#b42318"/></marker>
+      <marker id="ahr" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#b42318"/></marker>
+    </defs>
+      <path d="M90 140 Q200 90 310 140 Q330 230 250 250 Q200 225 150 250 Q60 230 90 140 Z" fill="#e7e2d6" stroke="#64748b" stroke-width="3"/>
+      <ellipse cx="200" cy="210" rx="42" ry="30" fill="#cbd5e1" stroke="#64748b" stroke-width="2"/>
+      <rect x="70" y="230" width="260" height="30" rx="8" fill="#b42318" opacity=".85"/>
+      <text x="118" y="250" font-size="14" fill="#fff" font-weight="700">Pelvik kuşak / bağlama</text>
+      <path d="M160 175 L240 175" stroke="#b42318" stroke-width="4" marker-start="url(#ah)" marker-end="url(#ah)"/>
+      <text x="55" y="330" font-size="14" fill="#b42318" font-weight="700">Pelvik kuşak büyük trokanterler hizasında sıkıca bağlanır</text>
+      <text x="55" y="356" font-size="13" fill="#475569">Damar yolu, sıvı/ kan; mesane kateteri ve nörolojik muayene.</text></g>
+  <line x1="512" y1="118" x2="512" y2="510" stroke="#e2e8f0" stroke-width="2"/>
+  <circle cx="530" cy="145" r="13" fill="#b42318"/><text x="530" y="150" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">1</text>
+  <text x="552" y="151" font-size="14" font-weight="800" fill="#0f172a">1. ABCDE + 2 geniş IV</text>
+  <text x="552" y="172" font-size="12" fill="#334155">O2, monitor, ısıtma; kanama kontrolü. Masif transfüzyon protokolü</text>
+  <text x="552" y="188" font-size="12" fill="#334155">1:1:1, TXA 1 g ilk 3 saatte, kalsiyum ve hipotermi önleme.</text>
+  <circle cx="530" cy="207" r="13" fill="#b42318"/><text x="530" y="212" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">2</text>
+  <text x="552" y="213" font-size="14" font-weight="800" fill="#0f172a">2. Pelvik kuşak</text>
+  <text x="552" y="234" font-size="12" fill="#334155">Trokanterler hizasında pelvik kuşak veya battaniye sıkıca uygulanır;</text>
+  <text x="552" y="250" font-size="12" fill="#334155">kanama azalır. Kuşak uzun süreli bırakılmaz, açıklığı</text>
+  <text x="552" y="266" font-size="12" fill="#334155">değerlendirilir.</text>
+  <circle cx="530" cy="285" r="13" fill="#b42318"/><text x="530" y="290" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">3</text>
+  <text x="552" y="291" font-size="14" font-weight="800" fill="#0f172a">3. Kanama kaynağı</text>
+  <text x="552" y="312" font-size="12" fill="#334155">FAST ve batın değerlendirmesi. Batın içi kanama → laparotomi;</text>
+  <text x="552" y="328" font-size="12" fill="#334155">retroperitoneal kanama → anjiyoembolizasyon veya eksternal</text>
+  <text x="552" y="344" font-size="12" fill="#334155">fiksasyon/tamponad. Üretra yaralanması → Foley/üroloji.</text>
+  <circle cx="530" cy="363" r="13" fill="#b42318"/><text x="530" y="368" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">4</text>
+  <text x="552" y="369" font-size="14" font-weight="800" fill="#0f172a">4. Tetkik + destek</text>
+  <text x="552" y="390" font-size="12" fill="#334155">Grafi/BT uygun hastada; analjezi, DVT proflaksisi, tetanoz,</text>
+  <text x="552" y="406" font-size="12" fill="#334155">hipotermi ve asidoz yönetimi. YB izlemi planlanır.</text>
+  <circle cx="530" cy="425" r="13" fill="#b42318"/><text x="530" y="430" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">5</text>
+  <text x="552" y="431" font-size="14" font-weight="800" fill="#0f172a">5. Kesin tedavi</text>
+  <text x="552" y="452" font-size="12" fill="#334155">Ortopedi/travma cerrahisi ile eksternal fiksasyon veya definitif</text>
+  <text x="552" y="468" font-size="12" fill="#334155">cerrahi; açık pelvik yara varsa debridman ve tamponad. Mesane/üretra</text>
+  <text x="552" y="484" font-size="12" fill="#334155">yaralanmasında üroloji.</text>
+  <text x="42" y="512" font-size="11" fill="#64748b">Şematik hatırlatıcıdır; uygulama öncesi güncel kılavuz, grafi ve uzman/ ortopedi değerlendirmesi gerekir. • Acil Hekimliği</text>
+</svg>

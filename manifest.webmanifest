@@ -30,6 +30,16 @@
   ],
   "shortcuts": [
     {
+      "name": "Hızlı karar kartı",
+      "url": "hizli-karar.html",
+      "icons": [
+        {
+          "src": "assets/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
       "name": "Klinik hesaplamalar",
       "url": "hesaplamalar.html",
       "icons": [
@@ -42,6 +52,16 @@
     {
       "name": "Doz hesaplama",
       "url": "doz-hesaplama.html",
+      "icons": [
+        {
+          "src": "assets/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "İlaç etkileşimi",
+      "url": "etkilesim.html",
       "icons": [
         {
           "src": "assets/icon-192.png",

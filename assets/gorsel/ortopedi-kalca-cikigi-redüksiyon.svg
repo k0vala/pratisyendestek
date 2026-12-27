@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Kalça Çıkığı — Posterior Kapalı Redüksiyon">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef2f6"/></linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect x="18" y="18" width="924" height="504" rx="18" fill="#fff" stroke="#d7dee8" stroke-width="2"/>
+  <rect x="18" y="18" width="924" height="88" rx="18" fill="#0d9488" opacity=".10"/>
+  <text x="42" y="56" font-size="25" font-weight="800" fill="#0f172a">Kalça Çıkığı — Posterior Kapalı Redüksiyon</text>
+  <text x="42" y="82" font-size="14" fill="#475569">Allis manevrası • erken redüksiyon</text>
+  <g transform="translate(30,100)">
+    <defs>
+      <marker id="ah" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#0d9488"/></marker>
+      <marker id="ahr" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#b42318"/></marker>
+    </defs>
+      <path d="M80 120 Q170 85 280 115 Q250 210 180 200 Q120 195 80 120 Z" fill="#e7e2d6" stroke="#64748b" stroke-width="3"/>
+      <circle cx="165" cy="185" r="26" fill="#cbd5e1" stroke="#64748b" stroke-width="3"/>
+      <circle cx="212" cy="228" r="24" fill="#e7e2d6" stroke="#64748b" stroke-width="3"/>
+      <line x1="212" y1="228" x2="260" y2="345" stroke="#e7e2d6" stroke-width="16" stroke-linecap="round"/>
+      <circle cx="165" cy="185" r="34" fill="none" stroke="#0d9488" stroke-width="3" stroke-dasharray="6 5"/>
+      <path d="M212 228 Q190 212 172 195" fill="none" stroke="#0d9488" stroke-width="4" marker-end="url(#ah)"/>
+      <path d="M110 270 L300 270" stroke="#0d9488" stroke-width="4" marker-end="url(#ah)"/>
+      <text x="105" y="305" font-size="14" fill="#0d9488" font-weight="700">Aksiyel traksiyon + iç rotasyon/fleksiyon</text>
+      <text x="105" y="330" font-size="13" fill="#475569">Posterior çıkıkta sedasyon/ kas gevşemesi ve grafi sonrası redüksiyon.</text></g>
+  <line x1="512" y1="118" x2="512" y2="510" stroke="#e2e8f0" stroke-width="2"/>
+  <circle cx="530" cy="145" r="13" fill="#0d9488"/><text x="530" y="150" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">1</text>
+  <text x="552" y="151" font-size="14" font-weight="800" fill="#0f172a">1. Acil tanı + hazırlık</text>
+  <text x="552" y="172" font-size="12" fill="#334155">Kalça fleksiyon-addüksiyon-internal rotasyonda kilitli, bacak</text>
+  <text x="552" y="188" font-size="12" fill="#334155">kısalmış; siyatik sinir ve popliteal nabız kontrol edilir. Monitor,</text>
+  <text x="552" y="204" font-size="12" fill="#334155">2 geniş IV, analjezi/sedasyon.</text>
+  <circle cx="530" cy="223" r="13" fill="#0d9488"/><text x="530" y="228" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">2</text>
+  <text x="552" y="229" font-size="14" font-weight="800" fill="#0f172a">2. Allis traksiyonu</text>
+  <text x="552" y="250" font-size="12" fill="#334155">Hasta supin; asistan pelvise sabit basınç uygular. Kalça ve diz 90°</text>
+  <text x="552" y="266" font-size="12" fill="#334155">fleksiyonda, femur aksı boyunca yukarı doğru sürekli aksiyel</text>
+  <text x="552" y="282" font-size="12" fill="#334155">traksiyon.</text>
+  <circle cx="530" cy="301" r="13" fill="#0d9488"/><text x="530" y="306" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">3</text>
+  <text x="552" y="307" font-size="14" font-weight="800" fill="#0f172a">3. Yönlendirme</text>
+  <text x="552" y="328" font-size="12" fill="#334155">Traksiyon sürerken hafif addüksiyon ve internal rotasyonla femoral</text>
+  <text x="552" y="344" font-size="12" fill="#334155">başın asetabuluma girmesi sağlanır. Zorlama yok; redüksiyon sonrası</text>
+  <text x="552" y="360" font-size="12" fill="#334155">nazik muayenede kalça stabil olmalı.</text>
+  <circle cx="530" cy="379" r="13" fill="#0d9488"/><text x="530" y="384" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">4</text>
+  <text x="552" y="385" font-size="14" font-weight="800" fill="#0f172a">4. Redüksiyon sonrası kontrol</text>
+  <text x="552" y="406" font-size="12" fill="#334155">NV ve nabız tekrarlanır; grafi ve BT ile konsantrik redüksiyon,</text>
+  <text x="552" y="422" font-size="12" fill="#334155">femoral baş/boyun kırığı ve eklem içi fragman dışlanır.</text>
+  <circle cx="530" cy="441" r="13" fill="#0d9488"/><text x="530" y="446" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">5</text>
+  <text x="552" y="447" font-size="14" font-weight="800" fill="#0f172a">5. Sonrası</text>
+  <text x="552" y="468" font-size="12" fill="#334155">Erken redüksiyon (&lt;6 saat) avasküler nekroz riskini azaltır. 6–8</text>
+  <text x="552" y="484" font-size="12" fill="#334155">hafta yük vermeden mobilize et; DVT proflaksisi, analjezi ve</text>
+  <text x="552" y="500" font-size="12" fill="#334155">ortopedi takibi.</text>
+  <text x="42" y="512" font-size="11" fill="#64748b">Şematik hatırlatıcıdır; uygulama öncesi güncel kılavuz, grafi ve uzman/ ortopedi değerlendirmesi gerekir. • Acil Hekimliği</text>
+</svg>

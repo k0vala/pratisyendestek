@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Kompartman Sendromu — Tanı ve Fasyotomi">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef2f6"/></linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect x="18" y="18" width="924" height="504" rx="18" fill="#fff" stroke="#d7dee8" stroke-width="2"/>
+  <rect x="18" y="18" width="924" height="88" rx="18" fill="#b42318" opacity=".10"/>
+  <text x="42" y="56" font-size="25" font-weight="800" fill="#0f172a">Kompartman Sendromu — Tanı ve Fasyotomi</text>
+  <text x="42" y="82" font-size="14" fill="#475569">6P • pasif germe ağrısı • acil fasyotomi</text>
+  <g transform="translate(30,100)">
+    <defs>
+      <marker id="ah" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#b42318"/></marker>
+      <marker id="ahr" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#b42318"/></marker>
+    </defs>
+      <circle cx="200" cy="200" r="105" fill="#cbd5e1" opacity=".4" stroke="#64748b" stroke-width="2.5"/>
+      <line x1="200" y1="100" x2="200" y2="300" stroke="#64748b" stroke-width="3"/>
+      <line x1="100" y1="200" x2="300" y2="200" stroke="#64748b" stroke-width="3"/>
+      <circle cx="168" cy="165" r="34" fill="none" stroke="#b42318" stroke-width="3" stroke-dasharray="5 4"/>
+      <circle cx="232" cy="165" r="34" fill="none" stroke="#b42318" stroke-width="3" stroke-dasharray="5 4"/>
+      <circle cx="168" cy="235" r="34" fill="none" stroke="#b42318" stroke-width="3" stroke-dasharray="5 4"/>
+      <circle cx="232" cy="235" r="34" fill="none" stroke="#b42318" stroke-width="3" stroke-dasharray="5 4"/>
+      <line x1="110" y1="200" x2="290" y2="200" stroke="#b42318" stroke-width="4"/>
+      <line x1="200" y1="110" x2="200" y2="290" stroke="#b42318" stroke-width="4"/>
+      <text x="70" y="340" font-size="14" fill="#b42318" font-weight="700">Dört kompartman açılır (çift insizyon); fasyotomi geciktirilmez</text>
+      <text x="70" y="366" font-size="13" fill="#475569">Nabız olması kompartman sendromunu dışlamaz; nörovasküler izlem.</text></g>
+  <line x1="512" y1="118" x2="512" y2="510" stroke="#e2e8f0" stroke-width="2"/>
+  <circle cx="530" cy="145" r="13" fill="#b42318"/><text x="530" y="150" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">1</text>
+  <text x="552" y="151" font-size="14" font-weight="800" fill="#0f172a">1. Klinik tanı (6P)</text>
+  <text x="552" y="172" font-size="12" fill="#334155">Ağrı (pasif germeyle artar), parestezi, solukluk, paralizi, nabız</text>
+  <text x="552" y="188" font-size="12" fill="#334155">kaybı, poikilotermi. Nabızların varlığı kompartmanı dışlamaz; erken</text>
+  <text x="552" y="204" font-size="12" fill="#334155">dönemde nabızlar genellikle açıktır.</text>
+  <circle cx="530" cy="223" r="13" fill="#b42318"/><text x="530" y="228" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">2</text>
+  <text x="552" y="229" font-size="14" font-weight="800" fill="#0f172a">2. Basınç + tetikleyici</text>
+  <text x="552" y="250" font-size="12" fill="#334155">Ekstremite kalp seviyesinde tutulur; atel, sıkı bandaj ve bası</text>
+  <text x="552" y="266" font-size="12" fill="#334155">gevşetilir. Klinik şüphede basınç ölçümü (kompartman basıncı &gt;30</text>
+  <text x="552" y="282" font-size="12" fill="#334155">mmHg veya delta &lt;30 mmHg destekler); tanı klinik.</text>
+  <circle cx="530" cy="301" r="13" fill="#b42318"/><text x="530" y="306" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">3</text>
+  <text x="552" y="307" font-size="14" font-weight="800" fill="#0f172a">3. Acil fasyotomi</text>
+  <text x="552" y="328" font-size="12" fill="#334155">Gecikme yok: tüm kompartmanlar açılır (ör. bacak: 2 insizyon, 4</text>
+  <text x="552" y="344" font-size="12" fill="#334155">kompartman). Cilt açık bırakılır, kanama kontrol edilir; ekstansör</text>
+  <text x="552" y="360" font-size="12" fill="#334155">restrüksiyon? — nörovasküler yapılar korunur.</text>
+  <circle cx="530" cy="379" r="13" fill="#b42318"/><text x="530" y="384" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">4</text>
+  <text x="552" y="385" font-size="14" font-weight="800" fill="#0f172a">4. Sonrası izlem</text>
+  <text x="552" y="406" font-size="12" fill="#334155">Yara pansumanı, elevasyon, analjezi, tetanoz; reperfüzyon takibi.</text>
+  <text x="552" y="422" font-size="12" fill="#334155">İkinci bakı ve kapatma planlanır; rabdomiyoliz ve akut böbrek hasarı</text>
+  <text x="552" y="438" font-size="12" fill="#334155">izlenir.</text>
+  <circle cx="530" cy="457" r="13" fill="#b42318"/><text x="530" y="462" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">5</text>
+  <text x="552" y="463" font-size="14" font-weight="800" fill="#0f172a">5. Rabdomiyoliz / AKI</text>
+  <text x="552" y="484" font-size="12" fill="#334155">CPK, potasyum, kreatinin, idrar çıkışı; agresif sıvı ve idrar hedefi</text>
+  <text x="552" y="500" font-size="12" fill="#334155">1–2 mL/kg/saat (elektrik/rabdomiyoliz). Hiperkalemi ve aritmi</text>
+  <text x="552" y="516" font-size="12" fill="#334155">riskine dikkat.</text>
+  <text x="42" y="512" font-size="11" fill="#64748b">Şematik hatırlatıcıdır; uygulama öncesi güncel kılavuz, grafi ve uzman/ ortopedi değerlendirmesi gerekir. • Acil Hekimliği</text>
+</svg>

@@ -7,7 +7,8 @@
 <meta name="description" content="Yenidoğan ateşi, çocuk sepsis, solunum, nöbet, dehidratasyon ve çocuk istismarı." />
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#0f1c2e" />
-<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<meta name="acil-updated" content="2026-12-27" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;var b=localStorage.getItem('acil-big');if(b==='1')document.documentElement.classList.add('acil-big-pre');}catch(e){}</script>
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="apple-touch-icon" href="assets/icon-192.png" />
@@ -33,17 +34,21 @@
       <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
       <div class="head-tools-menu">
         <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="hizli-karar.html"><span>⚡</span> Hızlı karar kartı</a>
         <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="etkilesim.html"><span>⚗️</span> İlaç etkileşim / alerji</a>
         <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
         <a href="order-recete.html"><span>🧾</span> Order ve reçete</a>
         <a href="recete-rehberi.html"><span>📜</span> Reçete rehberi (131 başlık)</a>
         <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <a href="gorsel-rehberler.html"><span>🦴</span> Görsel rehberler</a>
         <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
         <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
       </div>
     </details>
     <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
     <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+    <button class="theme-btn big-btn" id="bigToggle" type="button" aria-label="Büyük yazı modunu aç/kapat" title="Büyük yazı / buton modu" aria-pressed="false">A</button>
   </div>
 </header>
 <main class="wrap">
@@ -130,7 +135,8 @@
 </main>
 <footer class="site-foot">
   <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
-  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="order-recete.html">Order ve reçete</a> · <a href="recete-rehberi.html">Reçete rehberi</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="hizli-karar.html">Hızlı karar kartı</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="etkilesim.html">İlaç etkileşimi</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="order-recete.html">Order ve reçete</a> · <a href="recete-rehberi.html">Reçete rehberi</a> · <a href="terimler.html">Terim kartları</a> · <a href="gorsel-rehberler.html">Görsel rehberler</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+  <p class="foot-updated">Son güncelleme: 2026-12-27</p>
 </footer>
 <script src="assets/acil-lazy.js" defer></script>
 <script src="assets/acil-doses.js" defer></script>

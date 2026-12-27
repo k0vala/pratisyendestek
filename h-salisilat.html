@@ -7,7 +7,8 @@
 <meta name="description" content="Salisilat Zehirlenmesi: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#0f1c2e" />
-<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<meta name="acil-updated" content="2026-12-27" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;var b=localStorage.getItem('acil-big');if(b==='1')document.documentElement.classList.add('acil-big-pre');}catch(e){}</script>
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="apple-touch-icon" href="assets/icon-192.png" />
@@ -33,17 +34,21 @@
       <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
       <div class="head-tools-menu">
         <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="hizli-karar.html"><span>⚡</span> Hızlı karar kartı</a>
         <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="etkilesim.html"><span>⚗️</span> İlaç etkileşim / alerji</a>
         <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
         <a href="order-recete.html"><span>🧾</span> Order ve reçete</a>
         <a href="recete-rehberi.html"><span>📜</span> Reçete rehberi (131 başlık)</a>
         <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <a href="gorsel-rehberler.html"><span>🦴</span> Görsel rehberler</a>
         <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
         <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
       </div>
     </details>
     <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
     <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+    <button class="theme-btn big-btn" id="bigToggle" type="button" aria-label="Büyük yazı modunu aç/kapat" title="Büyük yazı / buton modu" aria-pressed="false">A</button>
   </div>
 </header>
 <main class="wrap disease-wrap">
@@ -53,6 +58,7 @@
       <div class="d-badges">
         <a class="cat-pill" href="kat-toksikoloji.html" style="--cat:#6d28d9"><span>🧪</span>Toksikoloji ve Zehirlenmeler</a>
         <span class="urgent urgent-red">KIRMIZI</span>
+        <button type="button" class="fav-btn" id="favToggle" data-fav-id="salisilat" data-fav-name="Salisilat Zehirlenmesi" data-fav-href="h-salisilat.html" aria-pressed="false" title="Favorilere ekle / çıkar">☆ Favori</button>
       </div>
       <h1>Salisilat Zehirlenmesi</h1>
       <p class="d-aka">Aspirin zehirlenmesi</p>
@@ -66,7 +72,10 @@
         <span class="hl hl-term">Terim / değer</span>
         <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
       </div>
+      <p class="d-updated">Son güncelleme: 2026-12-27 · Kaynaklar sayfa içinde ve kaynakça bölümünde belirtilmiştir.</p>
     </header>
+    
+    
     
     <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
     <div class="fields"><section class="fsec" id="f-tani">
@@ -153,7 +162,7 @@
     <div class="pref-ver" id="f-sevk-oncesi">
       <div class="pref-ver-head"><span class="pref-ver-ico" aria-hidden="true">🚑</span><h3>Sevk / transfer öncesi koruyucu tedavi</h3></div>
       <p class="pref-ver-note">Sevk veya başka bölüme yatış gerekiyorsa, hastayı özellikle uzun ambulans nakline çıkarmadan önce uygulanacak stabilizasyon ve koruyucu tedavi.</p>
-      <div class="fbody pref-ver-body"><ul class="fl"><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Kan gazı, elektrolit, glukoz, üre/ kreatinin, salisilat düzeyi ve karaciğer testleri</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Aktif kömür (hava yolu korunuyorsa; yıka, tekrarlayan doz düşünülebilir)</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Hidrasyon, potasyum replasmanı ve idrar alkalinizasyonu (hedef idrar <span class="hl hl-term" data-term="ph" data-abbr="pH = Potential of Hydrogen (asitlik-bazlık göstergesi)">pH</span> 7,5–8) için <span class="hl hl-drug" data-drug="sodyum bikarbonat">sodyum bikarbonat</span> protokolü</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Asidoz/ beyin tutulumu riski nedeniyle hızlı düzeltme ve sık kan gazı</span></div></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span>/ akut akciğer hasarı için dikkatli sıvı, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>/ solunum desteği</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Sodyum yükü (bikarbonat) ve <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span> izlemi</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Hemodiyaliz endikasyonları (<span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>/ <span class="hl hl-crit" data-term="koma">koma</span>, <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span>, refrakter asidoz, böbrek yetmezliği, düzey &gt;100 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL veya yükselen düzey) için erken nefroloji çağrısı</span></div></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Antasit/ enterik kaplı form/ yavaş salınım öyküsü ve tekrarlayan düzey takibi</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Kan şekeri ve elektrolit (<span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>) izlemi</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Uzun transferde idrar <span class="hl hl-term" data-term="ph" data-abbr="pH = Potential of Hydrogen (asitlik-bazlık göstergesi)">pH</span>/ kan gazı/ salisilat/ <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> kaydı, bikarbonat infüzyonu, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span>, monitör</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Toksikoloji/ <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span>/ nefroloji ön bilgisi</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Transportta asidoz/ <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span> ve nörolojik bozukluk takibi</span></div></li></ul></div>
+      <div class="fbody pref-ver-body"><ul class="fl"><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Kan gazı, elektrolit, glukoz, üre, kreatinin, salisilat düzeyi ve karaciğer testleri istenir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Hava yolu korunuyorsa aktif kömür düşünülür.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Yıkanır ve tekrarlayan doz değerlendirilebilir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Hidrasyon, potasyum replasmanı ve idrar alkalinizasyonu (hedef idrar <span class="hl hl-term" data-term="ph" data-abbr="pH = Potential of Hydrogen (asitlik-bazlık göstergesi)">pH</span> 7,5–8) için <span class="hl hl-drug" data-drug="sodyum bikarbonat">sodyum bikarbonat</span> protokolü uygulanır.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Asidoz veya beyin tutulumu riski nedeniyle hızlı düzeltme yapılır ve kan gazı sık izlenir.</span></div></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-crit" data-term="hipotansiyon">Hipotansiyon</span> veya akut akciğer hasarı için dikkatli sıvı ve <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> ile solunum desteği sağlanır.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Sodyum yükü (bikarbonat) ve <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span> izlenir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Hemodiyaliz endikasyonları (<span class="hl hl-crit" data-term="konfuzyon">konfüzyon</span>, <span class="hl hl-crit" data-term="koma">koma</span>, <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span>, refrakter asidoz, böbrek yetmezliği, düzey &gt;100 <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">mg</span>/dL veya yükselen düzey) açısından erken nefroloji çağrılır.</span></div></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Antasit, enterik kaplı form veya yavaş salınım öyküsü alınır ve düzey tekrarlayan şekilde takip edilir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Kan şekeri ve elektrolit (<span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span>, <span class="hl hl-term" data-term="na" data-abbr="Na = Natrium (sodyum)">Na</span>, <span class="hl hl-term" data-term="mg" data-abbr="MG = Myasthenia Gravis (Miyastenia Gravis; otoimmün nöromüsküler hastalık)">Mg</span>) izlenir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Uzun transferde idrar <span class="hl hl-term" data-term="ph" data-abbr="pH = Potential of Hydrogen (asitlik-bazlık göstergesi)">pH</span>, kan gazı, salisilat ve <span class="hl hl-term" data-term="k" data-abbr="K = Kalium (potasyum)">K</span> kaydı tutulur.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Bikarbonat infüzyonu, <span class="hl hl-term" data-term="o2" data-abbr="O2 = Oxygen (Oksijen)">O2</span> ve monitör sürdürülür.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Toksikoloji, <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> ve nefrolojiye ön bilgi verilir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Transportta asidoz, <span class="hl hl-term" data-term="pulmoner odem">pulmoner ödem</span> ve nörolojik bozukluk takip edilir.</span></div></li></ul></div>
     </div>
     
     
@@ -196,7 +205,8 @@
 </main>
 <footer class="site-foot">
   <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
-  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="order-recete.html">Order ve reçete</a> · <a href="recete-rehberi.html">Reçete rehberi</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="hizli-karar.html">Hızlı karar kartı</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="etkilesim.html">İlaç etkileşimi</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="order-recete.html">Order ve reçete</a> · <a href="recete-rehberi.html">Reçete rehberi</a> · <a href="terimler.html">Terim kartları</a> · <a href="gorsel-rehberler.html">Görsel rehberler</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+  <p class="foot-updated">Son güncelleme: 2026-12-27</p>
 </footer>
 <script src="assets/acil-lazy.js" defer></script>
 <script src="assets/acil-doses.js" defer></script>

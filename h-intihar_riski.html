@@ -7,7 +7,8 @@
 <meta name="description" content="İntihar Riski: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#0f1c2e" />
-<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<meta name="acil-updated" content="2026-12-27" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;var b=localStorage.getItem('acil-big');if(b==='1')document.documentElement.classList.add('acil-big-pre');}catch(e){}</script>
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="apple-touch-icon" href="assets/icon-192.png" />
@@ -33,17 +34,21 @@
       <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
       <div class="head-tools-menu">
         <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="hizli-karar.html"><span>⚡</span> Hızlı karar kartı</a>
         <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="etkilesim.html"><span>⚗️</span> İlaç etkileşim / alerji</a>
         <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
         <a href="order-recete.html"><span>🧾</span> Order ve reçete</a>
         <a href="recete-rehberi.html"><span>📜</span> Reçete rehberi (131 başlık)</a>
         <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <a href="gorsel-rehberler.html"><span>🦴</span> Görsel rehberler</a>
         <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
         <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
       </div>
     </details>
     <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
     <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+    <button class="theme-btn big-btn" id="bigToggle" type="button" aria-label="Büyük yazı modunu aç/kapat" title="Büyük yazı / buton modu" aria-pressed="false">A</button>
   </div>
 </header>
 <main class="wrap disease-wrap">
@@ -53,6 +58,7 @@
       <div class="d-badges">
         <a class="cat-pill" href="kat-psikiyatri.html" style="--cat:#334155"><span>🧩</span>Psikiyatrik Aciller</a>
         <span class="urgent urgent-red">KIRMIZI</span>
+        <button type="button" class="fav-btn" id="favToggle" data-fav-id="intihar_riski" data-fav-name="İntihar Riski" data-fav-href="h-intihar_riski.html" aria-pressed="false" title="Favorilere ekle / çıkar">☆ Favori</button>
       </div>
       <h1>İntihar Riski</h1>
       <p class="d-aka">İntihar düşüncesi; kendine zarar verme; suicidality</p>
@@ -66,7 +72,10 @@
         <span class="hl hl-term">Terim / değer</span>
         <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
       </div>
+      <p class="d-updated">Son güncelleme: 2026-12-27 · Kaynaklar sayfa içinde ve kaynakça bölümünde belirtilmiştir.</p>
     </header>
+    
+    
     
     <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
     <div class="fields"><section class="fsec" id="f-tani">
@@ -153,7 +162,7 @@
     <div class="pref-ver" id="f-sevk-oncesi">
       <div class="pref-ver-head"><span class="pref-ver-ico" aria-hidden="true">🚑</span><h3>Sevk / transfer öncesi koruyucu tedavi</h3></div>
       <p class="pref-ver-note">Sevk veya başka bölüme yatış gerekiyorsa, hastayı özellikle uzun ambulans nakline çıkarmadan önce uygulanacak stabilizasyon ve koruyucu tedavi.</p>
-      <div class="fbody pref-ver-body"><ul class="fl"><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Doğrudan sor (düşünce, plan, yöntem/ ulaşabilirlik, önceki deneme, niyet), güvenli ortam ve birebir gözetim</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Kesici alet/ ilaç/ <span class="hl hl-term" data-term="ip" data-abbr="IP = Interphalangeal Joint (İnterfaalangeal Eklem)">ip</span> gibi araçlara erişimi engelle.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Hasta onayı varsa yakınlarına bilgi ver, güvenlik planı ve başvuru yolları</span></div></li><li class="fl-block"><div class="fl-row fl-head"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><strong>Tıbbi stabilizasyon:</strong></span></div><ul class="fl-sub"><li><span class="fl-sdot" aria-hidden="true">•</span><span class="fl-txt">Olası intoksikasyon/ ilaç aşımı için vital, glukoz, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>/ <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span>, <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span>/ salisilat düzeyi, karaciğer/ böbrek</span></li><li><span class="fl-sdot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-term" data-term="yara">Yaralanma</span> varsa tedavi</span></li><li><span class="fl-sdot" aria-hidden="true">•</span><span class="fl-txt">Alkol/ madde etkisi geçene kadar yakın izlem</span></li></ul></li><li class="fl-block"><div class="fl-row fl-head"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><strong>Psikiyatrik değerlendirme:</strong></span></div><ul class="fl-sub"><li><span class="fl-sdot" aria-hidden="true">•</span><span class="fl-txt">Psikiyatri konsültasyonu, depresyon/ <span class="hl hl-term" data-term="psikoz">psikoz</span>/ bipolar/ alkol değerlendirmesi</span></li><li><span class="fl-sdot" aria-hidden="true">•</span><span class="fl-txt">Gerekirse düşük doz <span class="hl hl-drug" data-drug="antipsikotik">antipsikotik</span>/ sedasyon ve <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span> kontrolü</span></li><li><span class="fl-sdot" aria-hidden="true">•</span><span class="fl-txt">Antidepresan başlangıcında yakın izlem (ilk 2 hafta ve &lt;25 yaş)</span></li><li><span class="fl-sdot" aria-hidden="true">•</span><span class="fl-txt">Taburcu için güvenlik planı, aile/ sosyal destek ve acil başvuru bilgisi zorunlu</span></li></ul></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Uzun transferde birebir gözetim ve güvenli transport (keskin/ ilaç uzakta, refakatçi), yapılan tıbbi tetkikler/ ilaç düzeyi/ <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span>, psikiyatri notu</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Acil psikiyatri servisi/ <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> ön bilgisi</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Transportta ani <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span> veya tekrarlayan intihar girişimine hazırlık</span></div></li></ul></div>
+      <div class="fbody pref-ver-body"><ul class="fl"><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><strong>Doğrudan sorulur:</strong> Düşünce, plan, yöntem veya ulaşabilirlik, önceki deneme ve niyet değerlendirilir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Güvenli ortam sağlanır ve birebir gözetim uygulanır.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Kesici alet, ilaç veya <span class="hl hl-term" data-term="ip" data-abbr="IP = Interphalangeal Joint (İnterfaalangeal Eklem)">ip</span> gibi araçlara erişim engellenir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Hasta onayı varsa yakınlarına bilgi verilir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Güvenlik planı ve başvuru yolları anlatılır.</span></div></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><strong>Tıbbi stabilizasyon sağlanır:</strong> Olası intoksikasyon veya ilaç aşımı için <span class="hl hl-term" data-term="vital bulgular">vital bulgular</span>, glukoz, <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ve <span class="hl hl-term" data-term="qrs" data-abbr="QRS = QRS kompleksi (ventrikül depolarizasyonu)">QRS</span>, <span class="hl hl-drug" data-drug="parasetamol">parasetamol</span> veya salisilat düzeyi, karaciğer ve böbrek fonksiyonları değerlendirilir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-term" data-term="yara">Yaralanma</span> varsa tedavi edilir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Alkol veya madde etkisi geçene kadar yakın izlem yapılır.</span></div></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><strong>Psikiyatrik değerlendirme yapılır:</strong> Psikiyatri konsültasyonu istenir ve depresyon, <span class="hl hl-term" data-term="psikoz">psikoz</span>, bipolar bozukluk veya alkol kullanımı değerlendirilir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Gerekirse düşük doz <span class="hl hl-drug" data-drug="antipsikotik">antipsikotik</span> veya sedasyon ile <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span> kontrolü sağlanır.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Antidepresan başlangıcında (ilk 2 hafta ve &lt;25 yaş) yakın izlem gerekir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Taburcu için güvenlik planı, aile veya sosyal destek ve acil başvuru bilgisi zorunludur.</span></div></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Uzun transferde birebir gözetim ve güvenli transport sağlanır (keskin alet ve ilaçlar uzakta tutulur, refakatçi bulunur).</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Yapılan tıbbi tetkikler, ilaç düzeyi ve <span class="hl hl-term" data-term="ekg" data-abbr="EKG = Elektrokardiyografi (kalbin elektriksel kaydı)">EKG</span> ile psikiyatri notu taşınır.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Acil psikiyatri servisi veya <span class="hl hl-term" data-term="yb" data-abbr="YB = Yoğun Bakım (Yoğun Bakım Ünitesi)">YB</span> önceden bilgilendirilir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Transportta ani <span class="hl hl-term" data-term="ajitasyon">ajitasyon</span> veya tekrarlayan intihar girişimine hazırlıklı olunur.</span></div></li></ul></div>
     </div>
     
     
@@ -196,7 +205,8 @@
 </main>
 <footer class="site-foot">
   <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
-  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="order-recete.html">Order ve reçete</a> · <a href="recete-rehberi.html">Reçete rehberi</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="hizli-karar.html">Hızlı karar kartı</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="etkilesim.html">İlaç etkileşimi</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="order-recete.html">Order ve reçete</a> · <a href="recete-rehberi.html">Reçete rehberi</a> · <a href="terimler.html">Terim kartları</a> · <a href="gorsel-rehberler.html">Görsel rehberler</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+  <p class="foot-updated">Son güncelleme: 2026-12-27</p>
 </footer>
 <script src="assets/acil-lazy.js" defer></script>
 <script src="assets/acil-doses.js" defer></script>

@@ -33,13 +33,77 @@
     if (!arr || !arr.length) return "";
     return '<ul class="rg-list">' + arr.map(function (x) { return "<li>" + x + "</li>"; }).join("") + "</ul>";
   }
+  function firstDoseSummary(r) {
+    var s = plain(r.not || "");
+    if (!/\d/.test(s)) {
+      var sf = SAFETY[r.d];
+      if (sf && sf.adult) s = plain(sf.adult);
+    }
+    if (!s) return "";
+    var m = s.match(/^(.{1,116}?)(?:[.;]\s|$)/);
+    var out = m ? m[1] : s;
+    if (out.length > 120) out = out.slice(0, 114).replace(/\s+\S*$/, "") + "…";
+    return out.replace(/[.;]$/, "").trim();
+  }
   function drugButton(r, i) {
     var s = SAFETY[r.d] || null;
     var name = s && s.name ? s.name : r.d;
+    var role = r.role || "";
+    var isAlt = /alternat/i.test(role);
+    var dose = firstDoseSummary(r);
     return '<button type="button" class="rg-drug-btn" data-rg-drug="' + esc(r.d) + '" data-rg-i="' + i + '" title="İlaç ayrıntı kartını aç">' +
-      '<span class="rg-drug-btn-name">' + esc(name) + "</span>" +
-      (r.role ? '<span class="rg-drug-role">' + esc(r.role) + "</span>" : "") +
-      '<span class="rg-drug-btn-go" aria-hidden="true">Aç →</span></button>';
+      '<span class="rg-drug-btn-top"><span class="rg-drug-btn-name">' + esc(name) + "</span>" +
+      (isAlt ? '<span class="rg-alt-badge">İlaç alternatifi</span>' : "") +
+      '<span class="rg-drug-btn-go" aria-hidden="true">Aç →</span></span>' +
+      (role ? '<span class="rg-drug-purpose">' + esc(role) + "</span>" : "") +
+      (dose ? '<span class="rg-drug-dose"><b>Doz:</b> ' + esc(dose) + "</span>" : "") +
+      "</button>";
+  }
+  function plain(html) {
+    return stripHtml(html).replace(/\s+([,.;:!?])/g, "$1").replace(/(\()\s+/g, "$1").replace(/\s+\)/g, ")").replace(/\s+/g, " ").trim();
+  }
+  function copyText(txt) {
+    if (navigator.clipboard && navigator.clipboard.writeText) return navigator.clipboard.writeText(txt).then(function () { return true; }, function () { return legacyCopy(txt); });
+    return Promise.resolve(legacyCopy(txt));
+  }
+  function legacyCopy(txt) {
+    try {
+      var ta = document.createElement("textarea"); ta.value = txt; ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta); ta.select(); var ok = document.execCommand("copy"); ta.remove(); return ok;
+    } catch (e) { return false; }
+  }
+  function buildCopyText(kind, e) {
+    var lines = [];
+    if (kind === "rx") {
+      lines.push("REÇETE TASLAĞI — " + e.name);
+      (e.rx || []).forEach(function (r) {
+        var s = SAFETY[r.d] || null;
+        var name = s && s.name ? s.name : r.d;
+        lines.push("- " + name + (r.role ? " (" + r.role + ")" : "") + (r.not ? ": " + plain(r.not) : ""));
+      });
+      if (e.flags && e.flags.length) {
+        lines.push("", "Uyarılar:");
+        e.flags.forEach(function (f) { lines.push("- " + f.title + ": " + (f.detail || "")); });
+      }
+      lines.push("", "Not: Dozlar örnektir; hasta özellikleri (yaş, kilo, gebelik, renal/karaciğer fonksiyonu, alerji, etkileşim) ve güncel kılavuz/kurum protokolüne göre doğrulanmalıdır.");
+    } else if (kind === "sevk") {
+      lines.push("SEVK / TRANSFER ÖNCESİ KORUYUCU TEDAVİ — " + e.name);
+      (e.sevk || []).forEach(function (x) { lines.push("- " + plain(x)); });
+      lines.push("", "Not: Sevk kararı ve uygulanacak ilaç/dozlar hasta kliniği, vital bulguları ve alıcı merkezle görüşülerek netleştirilmelidir.");
+    } else {
+      lines.push("HASTA BİLGİ / TABURCULUK ÖZETİ — " + e.name);
+      if (e.ozet) lines.push("", plain(e.ozet));
+      if (e.destek && e.destek.length) {
+        lines.push("", "Kendine bakım ve ilaç dışı öneriler:");
+        e.destek.forEach(function (x) { lines.push("- " + plain(x)); });
+      }
+      if (e.izlem && e.izlem.length) {
+        lines.push("", "İzlem ve taburculuk:");
+        e.izlem.forEach(function (x) { lines.push("- " + plain(x)); });
+      }
+      lines.push("", "Not: Bu metin genel bilgi amaçlıdır; kişisel tanı/tedavi değildir. Şikâyet artarsa veya yeni belirti gelişirse sağlık kuruluşuna başvurun.");
+    }
+    return lines.join("\n");
   }
   function renderBody(card) {
     if (card._rendered) return;
@@ -53,9 +117,18 @@
     h += '<section class="rg-sec rg-risk"><h4><span aria-hidden="true">🚩</span> Riskli durumlar / önce dışla</h4>' + listHtml(e.risk) + "</section>";
     if (e.order && e.order.length) h += '<section class="rg-sec rg-order"><h4><span aria-hidden="true">🧪</span> Order / tetkik</h4>' + listHtml(e.order) + "</section>";
     if (rxHtml) h += '<section class="rg-sec rg-rx-sec"><h4><span aria-hidden="true">💊</span> Reçete — ilaçlar, dozlar, güvenlik</h4><div class="rg-drug-list">' + rxHtml + '</div><p class="rg-rx-hint">İlaç adına tıkla: doz, kullanım ve güvenlik kartı açılır.</p></section>';
+    if (e.flags && e.flags.length) {
+      h += '<div class="rg-flags"><strong>⚠️ Bu reçetede birlikte kullanımda dikkat:</strong><ul>' +
+        e.flags.map(function (f) { return '<li class="rg-flag rg-flag-' + esc(f.severity || "mid") + '"><strong>' + esc(f.title) + ":</strong> " + esc(f.detail || "") + "</li>"; }).join("") +
+        "</ul></div>";
+    }
     if (e.destek && e.destek.length) h += '<section class="rg-sec rg-destek"><h4><span aria-hidden="true">🧊</span> İlaç dışı / destek tedavi</h4>' + listHtml(e.destek) + "</section>";
     if (e.sevk && e.sevk.length) h += '<section class="rg-sec rg-sevk"><h4><span aria-hidden="true">🚑</span> Sevk / transfer öncesi koruyucu tedavi</h4>' + listHtml(e.sevk) + "</section>";
     if (e.izlem && e.izlem.length) h += '<section class="rg-sec rg-izlem"><h4><span aria-hidden="true">📋</span> İzlem / taburculuk</h4>' + listHtml(e.izlem) + "</section>";
+    h += '<div class="rg-actions"><button type="button" class="btn-secondary rg-copy" data-copy="rx">📋 Reçeteyi kopyala</button>' +
+      '<button type="button" class="btn-secondary rg-copy" data-copy="sevk">🚑 Sevk notunu kopyala</button>' +
+      '<button type="button" class="btn-secondary rg-copy" data-copy="discharge">📄 Taburculuk özeti kopyala</button>' +
+      '<button type="button" class="btn-secondary rg-copy" data-copy="print">🖨 Yazdır</button></div>';
     if (e.kaynak) h += '<p class="rg-src"><b>Kaynak:</b> ' + esc(e.kaynak) + "</p>";
     bodyEl.innerHTML = h;
     card._rendered = true;
@@ -83,6 +156,8 @@
     function row(label, html, cls) {
       if (html && String(html).trim()) rows += '<div class="dp-row' + (cls ? " " + cls : "") + '"><dt>' + esc(label) + "</dt><dd>" + html + "</dd></div>";
     }
+    var isAlt = /alternat/i.test(r.role || "");
+    if (r.role) row("Bu hastalıkta kullanım amacı", esc(r.role) + (isAlt ? ' <span class="rg-alt-badge">İlaç alternatifi</span>' : ""), "dp-purpose-row");
     if (r.not) row("Bu hastada", r.not, "dp-ctx-row");
     if (s) {
       row("Piyasa / hastane adları", s.brands, "dp-brands-row");
@@ -125,6 +200,22 @@
     });
   });
   grid.addEventListener("click", function (ev) {
+    var cp = ev.target.closest ? ev.target.closest(".rg-copy") : null;
+    if (cp) {
+      ev.preventDefault();
+      ev.stopPropagation();
+      var kind = cp.getAttribute("data-copy");
+      if (kind === "print") { window.print(); return; }
+      var card = cp.closest(".rg-card");
+      var e = card ? ENTRY[card.getAttribute("data-rg-id")] : null;
+      if (!e) return;
+      var orig = cp.textContent;
+      copyText(buildCopyText(kind, e)).then(function (ok) {
+        cp.textContent = ok ? "Kopyalandı ✓" : "Kopyalanamadı";
+        setTimeout(function () { cp.textContent = orig; }, 1600);
+      });
+      return;
+    }
     var btn = ev.target.closest ? ev.target.closest(".rg-drug-btn") : null;
     if (!btn) return;
     ev.preventDefault();

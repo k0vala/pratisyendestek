@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Femur Kırığı — Traksiyon Ateli ve İlk Yönetim">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef2f6"/></linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect x="18" y="18" width="924" height="504" rx="18" fill="#fff" stroke="#d7dee8" stroke-width="2"/>
+  <rect x="18" y="18" width="924" height="88" rx="18" fill="#b45309" opacity=".10"/>
+  <text x="42" y="56" font-size="25" font-weight="800" fill="#0f172a">Femur Kırığı — Traksiyon Ateli ve İlk Yönetim</text>
+  <text x="42" y="82" font-size="14" fill="#475569">Thomas ateli • kanama ve kompartman kontrolü</text>
+  <g transform="translate(30,100)">
+    <defs>
+      <marker id="ah" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#b45309"/></marker>
+      <marker id="ahr" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#b42318"/></marker>
+    </defs>
+      <line x1="110" y1="90" x2="290" y2="310" stroke="#e7e2d6" stroke-width="20" stroke-linecap="round"/>
+      <line x1="110" y1="90" x2="290" y2="310" stroke="#64748b" stroke-width="2" stroke-dasharray="5 5"/>
+      <circle cx="110" cy="90" r="20" fill="#e7e2d6" stroke="#64748b" stroke-width="3"/>
+      <rect x="80" y="110" width="240" height="200" fill="none" stroke="#b45309" stroke-width="4" stroke-dasharray="10 6" rx="12" transform="rotate(45 200 210)"/>
+      <path d="M300 330 L390 390" stroke="#b45309" stroke-width="5" marker-end="url(#ah)"/>
+      <path d="M40 260 L180 380" stroke="#b45309" stroke-width="5" marker-end="url(#ah)"/>
+      <text x="48" y="430" font-size="14" fill="#b45309" font-weight="700">Traksiyon ateli (Hare/ Thomas) ile uzun eksende traksiyon ve tespit</text>
+      <text x="48" y="456" font-size="13" fill="#475569">Femoral nabız ve nörovasküler muayene; erken ağrı kontrolü.</text></g>
+  <line x1="512" y1="118" x2="512" y2="510" stroke="#e2e8f0" stroke-width="2"/>
+  <circle cx="530" cy="145" r="13" fill="#b45309"/><text x="530" y="150" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">1</text>
+  <text x="552" y="151" font-size="14" font-weight="800" fill="#0f172a">1. Resüsitasyon</text>
+  <text x="552" y="172" font-size="12" fill="#334155">ABCDE, 2 geniş IV; şokta 1:1:1 MTP, TXA. Femur kırığı 1–1,5 L gizli</text>
+  <text x="552" y="188" font-size="12" fill="#334155">kan kaybı yapabilir; hızlı değerlendirme ve analjezi.</text>
+  <circle cx="530" cy="207" r="13" fill="#b45309"/><text x="530" y="212" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">2</text>
+  <text x="552" y="213" font-size="14" font-weight="800" fill="#0f172a">2. Thomas ateli + traksiyon</text>
+  <text x="552" y="234" font-size="12" fill="#334155">Uyluk posterior atel üzerine alınır; ayak bileği cildinden veya</text>
+  <text x="552" y="250" font-size="12" fill="#334155">ayakkabı/bottan aksiyel traksiyon uygulanır. Kısalık ve rotasyon</text>
+  <text x="552" y="266" font-size="12" fill="#334155">düzeltilir.</text>
+  <circle cx="530" cy="285" r="13" fill="#b45309"/><text x="530" y="290" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">3</text>
+  <text x="552" y="291" font-size="14" font-weight="800" fill="#0f172a">3. Analjezi + dolaşım</text>
+  <text x="552" y="312" font-size="12" fill="#334155">IV opioid/fentanil veya femoral sinir bloğu; gerekiyorsa ketamin.</text>
+  <text x="552" y="328" font-size="12" fill="#334155">Ayak nabızları, kapiller dolum, his ve kompartman düzenli kontrol</text>
+  <text x="552" y="344" font-size="12" fill="#334155">edilir.</text>
+  <circle cx="530" cy="363" r="13" fill="#b45309"/><text x="530" y="368" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">4</text>
+  <text x="552" y="369" font-size="14" font-weight="800" fill="#0f172a">4. Açık kırık + kompartman</text>
+  <text x="552" y="390" font-size="12" fill="#334155">Açık kırıkta steril örtü, ilk saatte antibiyotik + tetanoz, acil</text>
+  <text x="552" y="406" font-size="12" fill="#334155">debridman. Kompartman bulgusu veya NV defisiti → acil ortopedi/damar</text>
+  <text x="552" y="422" font-size="12" fill="#334155">cerrahisi.</text>
+  <circle cx="530" cy="441" r="13" fill="#b45309"/><text x="530" y="446" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">5</text>
+  <text x="552" y="447" font-size="14" font-weight="800" fill="#0f172a">5. Kesin tedavi</text>
+  <text x="552" y="468" font-size="12" fill="#334155">Stabilse erken intramedüller çivi; yaşlıda erken cerrahi. DVT</text>
+  <text x="552" y="484" font-size="12" fill="#334155">proflaksisi; Hb &lt;7 g/dL veya semptomatikse transfüzyon. Bası yarası</text>
+  <text x="552" y="500" font-size="12" fill="#334155">ve deliryum önleme.</text>
+  <text x="42" y="512" font-size="11" fill="#64748b">Şematik hatırlatıcıdır; uygulama öncesi güncel kılavuz, grafi ve uzman/ ortopedi değerlendirmesi gerekir. • Acil Hekimliği</text>
+</svg>

@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>İlaç Etkileşim ve Alerji Kontrolü • Acil Hekimliği</title>
+<meta name="description" content="Seçilen ilaç kombinasyonlarını QT, kanama, serotonin, nefrotoksisite, hiperkalemi ve sedasyon riskleri ile alerji grupları açısından değerlendiren etkileşim kontrol aracı." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<meta name="acil-updated" content="2026-12-27" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;var b=localStorage.getItem('acil-big');if(b==='1')document.documentElement.classList.add('acil-big-pre');}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+</head>
+<body class="tools-page-body" style="--accent:#b45309">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="hizli-karar.html"><span>⚡</span> Hızlı karar kartı</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="etkilesim.html"><span>⚗️</span> İlaç etkileşim / alerji</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="order-recete.html"><span>🧾</span> Order ve reçete</a>
+        <a href="recete-rehberi.html"><span>📜</span> Reçete rehberi (131 başlık)</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <a href="gorsel-rehberler.html"><span>🦴</span> Görsel rehberler</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+    <button class="theme-btn big-btn" id="bigToggle" type="button" aria-label="Büyük yazı modunu aç/kapat" title="Büyük yazı / buton modu" aria-pressed="false">A</button>
+  </div>
+</header>
+<main class="wrap tools-page ix-page">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><span>İlaç etkileşim ve alerji kontrolü</span></nav>
+  <header class="tools-head">
+    <span class="freq-kicker">Araçlar • ilaç güvenliği</span>
+    <h1>İlaç etkileşim ve alerji kontrolü</h1>
+    <p>Birden fazla ilaç seç ve alerji öyküsünü işaretle: QT uzaması, kanama, serotonin sendromu, nefrotoksisite, hiperkalemi, sedasyon/solunum depresyonu ve çoğaltılmış tedavi riskleri değerlendirilir; beta-laktam, NSAID, sülfa gibi gruplarda çapraz reaksiyon uyarısı verilir. Sonuçlar seçtiğin ilaçların kaçın/ izlem notlarıyla birlikte gösterilir.</p>
+  </header>
+  <section class="ix-panel">
+    <div class="ix-pick">
+      <h2>1. İlaçları seç</h2>
+      <label class="tool-search"><span aria-hidden="true">⌕</span><input type="search" id="ixDrugSearch" placeholder="İlaç veya etken madde ara… (ör. varfarin, ibuprofen, sertralin)" autocomplete="off"></label>
+      <div id="ixSuggest" class="ix-suggest" role="listbox" aria-label="İlaç önerileri"></div>
+      <div id="ixSelected" class="ix-selected" aria-live="polite"></div>
+      <p class="ix-hint">Seçili ilaç yok. Eklemek için arama kutusuna yazıp listeden seç; birden çok ilaç ekleyebilirsin.</p>
+    </div>
+    <div class="ix-allergy">
+      <h2>2. Allerji öyküsü (varsa işaretle)</h2>
+      <div id="ixAllergyList" class="ix-checks"></div>
+    </div>
+  </section>
+  <section id="ixResult" class="ix-result" aria-live="polite"><div class="triage-empty">Henüz ilaç seçilmedi. Yukarıdan ilaç ekleyince etkileşim ve alerji değerlendirmesi burada oluşur.</div></section>
+  <p class="tool-note">Bu araç sık görülen riskli kombinasyonları hatırlatır; tüm etkileşimleri kapsamaz. Karar öncesi güncel SmPC/ ilaç kılavuzu, eczacı ve uzman değerlendirmesi esastır. Kurallar 2026-12-27 tarihli veri kümesine dayanır.</p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="hizli-karar.html">Hızlı karar kartı</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="etkilesim.html">İlaç etkileşimi</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="order-recete.html">Order ve reçete</a> · <a href="recete-rehberi.html">Reçete rehberi</a> · <a href="terimler.html">Terim kartları</a> · <a href="gorsel-rehberler.html">Görsel rehberler</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+  <p class="foot-updated">Son güncelleme: 2026-12-27</p>
+</footer>
+<script src="assets/acil-lazy.js" defer></script>
+<script src="assets/acil-doses.js" defer></script>
+<script src="assets/acil-index.js" defer></script>
+<script src="assets/acil-calc.js" defer></script>
+<script src="assets/acil.js" defer></script>
+<script src="assets/acil-ui.js" defer></script>
+<script src="assets/acil-types-ui.js" defer></script>
+<script src="assets/acil-interactions.js" defer></script>
+<script src="assets/acil-interaction-page.js" defer></script>
+</body>
+</html>

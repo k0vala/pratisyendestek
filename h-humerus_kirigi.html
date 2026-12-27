@@ -7,7 +7,8 @@
 <meta name="description" content="Humerus Kırığı: tanı, klinik bulgular, anamnez, fizik muayene, ayırıcı tanı, lab, kriter, tedavi, komplikasyon ve izlem." />
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#0f1c2e" />
-<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
+<meta name="acil-updated" content="2026-12-27" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;var b=localStorage.getItem('acil-big');if(b==='1')document.documentElement.classList.add('acil-big-pre');}catch(e){}</script>
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
 <link rel="manifest" href="manifest.webmanifest" />
 <link rel="apple-touch-icon" href="assets/icon-192.png" />
@@ -33,17 +34,21 @@
       <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
       <div class="head-tools-menu">
         <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="hizli-karar.html"><span>⚡</span> Hızlı karar kartı</a>
         <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="etkilesim.html"><span>⚗️</span> İlaç etkileşim / alerji</a>
         <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
         <a href="order-recete.html"><span>🧾</span> Order ve reçete</a>
         <a href="recete-rehberi.html"><span>📜</span> Reçete rehberi (131 başlık)</a>
         <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <a href="gorsel-rehberler.html"><span>🦴</span> Görsel rehberler</a>
         <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
         <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
       </div>
     </details>
     <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
     <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+    <button class="theme-btn big-btn" id="bigToggle" type="button" aria-label="Büyük yazı modunu aç/kapat" title="Büyük yazı / buton modu" aria-pressed="false">A</button>
   </div>
 </header>
 <main class="wrap disease-wrap">
@@ -53,6 +58,7 @@
       <div class="d-badges">
         <a class="cat-pill" href="kat-ortopedi.html" style="--cat:#1d4ed8"><span>🦴</span>Ortopedik Aciller</a>
         <span class="urgent urgent-yellow">SARI</span>
+        <button type="button" class="fav-btn" id="favToggle" data-fav-id="humerus_kirigi" data-fav-name="Humerus Kırığı" data-fav-href="h-humerus_kirigi.html" aria-pressed="false" title="Favorilere ekle / çıkar">☆ Favori</button>
       </div>
       <h1>Humerus Kırığı</h1>
       <p class="d-aka">Humerus kırığı; proksimal, diafiz ve distal humerus kırıkları</p>
@@ -66,7 +72,10 @@
         <span class="hl hl-term">Terim / değer</span>
         <span class="legend-hint">Kısaltmanın açılımı için üzerine gel · ayrıntılı kart için tıkla (kartı sürükleyebilir, 📌 ile sabitleyebilirsin).</span>
       </div>
+      <p class="d-updated">Son güncelleme: 2026-12-27 · Kaynaklar sayfa içinde ve kaynakça bölümünde belirtilmiştir.</p>
     </header>
+    
+    
     
     <nav class="quicknav" aria-label="Bu hastalıkta 10 başlık"><a href="#f-tani"><b>1</b><span>Tanı</span></a><a href="#f-klinik"><b>2</b><span>Klinik</span></a><a href="#f-anamnez"><b>3</b><span>Anamnez</span></a><a href="#f-fizik"><b>4</b><span>Fizik</span></a><a href="#f-ayirici"><b>5</b><span>Ayırıcı</span></a><a href="#f-lab"><b>6</b><span>Lab</span></a><a href="#f-kriter"><b>7</b><span>Kriter</span></a><a href="#f-tedavi"><b>8</b><span>Tedavi</span></a><a href="#f-komplikasyon"><b>9</b><span>Komplikasyon</span></a><a href="#f-izlem"><b>10</b><span>İzlem</span></a></nav>
     <div class="fields"><section class="fsec" id="f-tani">
@@ -153,7 +162,7 @@
     <div class="pref-ver" id="f-sevk-oncesi">
       <div class="pref-ver-head"><span class="pref-ver-ico" aria-hidden="true">🚑</span><h3>Sevk / transfer öncesi koruyucu tedavi</h3></div>
       <p class="pref-ver-note">Sevk veya başka bölüme yatış gerekiyorsa, hastayı özellikle uzun ambulans nakline çıkarmadan önce uygulanacak stabilizasyon ve koruyucu tedavi.</p>
-      <div class="fbody pref-ver-body"><ul class="fl"><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-term" data-term="deformite">Deformite</span>, açık <span class="hl hl-term" data-term="yara">yara</span>, <span class="hl hl-term" data-term="norovaskuler">nörovasküler</span> muayene (radial sinir- el bileği düşüklüğü/ birinci dorsal aralık <span class="hl hl-term" data-term="duyu">duyusu</span>, radial <span class="hl hl-term" data-term="nabiz">nabız</span>) ve grafiler (<span class="hl hl-term" data-term="ap" data-abbr="AP = Anteroposterior (Ön-Arka Grafi)">AP</span>/ lateral, omuz/ dirsek dahil)</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-term" data-term="atel">Atel</span>/ askı (sling ve gövdeye tespit)</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Analjezi</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-term" data-term="acik kirik">Açık kırıkta</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span>/ tetanoz</span></div></li><li class="fl-block"><div class="fl-row fl-head"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><strong>Cerrahi endikasyonlar:</strong></span></div><ul class="fl-sub"><li><span class="fl-sdot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-term" data-term="acik kirik">Açık kırık</span>, damar <span class="hl hl-term" data-term="yara">yaralanması</span>, radial sinir felci (kapalı <span class="hl hl-term" data-term="kirik">kırıkta</span> erken açma tartışmalı, çoğu konservatif iyileşir), deplasman/ kısalma/ segmental <span class="hl hl-term" data-term="kirik">kırık</span>, başarısız kapalı redüksiyon, proksimal humerus başın ayrılmış kırığı</span></li><li><span class="fl-sdot" aria-hidden="true">•</span><span class="fl-txt">Hastaneye/ ortopedi sevki</span></li></ul></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Osteoporoz değerlendirmesi</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Humerus diyafiz kırığında radial sinir izlemi</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-crit" data-term="kompartman sendromu">Kompartman sendromu</span> nadir ama izlenmeli.</span></div></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Uzun transferde <span class="hl hl-term" data-term="atel">atel</span>/ sling açık <span class="hl hl-term" data-term="yara">yara</span> pansumanı, <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> ilk dozu, <span class="hl hl-term" data-term="norovaskuler">nörovasküler</span> durum, grafi/ tetanoz kaydı, analjezi</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Ortopedi ön bilgisi</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Transportta radial sinir/ damar durumu ve <span class="hl hl-term" data-term="kompartman">kompartman</span> bulguları takibi</span></div></li></ul></div>
+      <div class="fbody pref-ver-body"><ul class="fl"><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-term" data-term="deformite">Deformite</span>, açık <span class="hl hl-term" data-term="yara">yara</span> ve <span class="hl hl-term" data-term="norovaskuler">nörovasküler</span> muayene (radial sinir; el bileği düşüklüğü veya birinci dorsal aralık <span class="hl hl-term" data-term="duyu">duyusu</span>, radial <span class="hl hl-term" data-term="nabiz">nabız</span>) yapılır.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Grafiler (<span class="hl hl-term" data-term="ap" data-abbr="AP = Anteroposterior (Ön-Arka Grafi)">AP</span> ve lateral, omuz ve dirsek dahil) çekilir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-term" data-term="atel">Atel</span> veya askı (sling ve gövdeye tespit) uygulanır, analjezi verilir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-term" data-term="acik kirik">Açık kırıkta</span> <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> ve tetanoz profilaksisi yapılır.</span></div></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Cerrahi endikasyonlar <span class="hl hl-term" data-term="acik kirik">açık kırık</span>, damar <span class="hl hl-term" data-term="yara">yaralanması</span>, radial sinir felci (kapalı <span class="hl hl-term" data-term="kirik">kırıkta</span> erken açma tartışmalıdır, çoğu konservatif iyileşir), deplasman, kısalma veya segmental <span class="hl hl-term" data-term="kirik">kırık</span>, başarısız kapalı redüksiyon ve proksimal humerus başın ayrılmış kırığıdır.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Hastaneye ve ortopediye sevk edilir.</span></div></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Osteoporoz değerlendirmesi yapılır.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Humerus diyafiz kırığında radial sinir izlenir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt"><span class="hl hl-crit" data-term="kompartman sendromu">Kompartman sendromu</span> nadirdir <span class="hl hl-term" data-term="anca" data-abbr="ANCA = Antineutrophil Cytoplasmic Antibody (anti-nötrofil sitoplazmik antikor)">ancak</span> izlenmelidir.</span></div></li><li class="fl-block"><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Uzun transferde <span class="hl hl-term" data-term="atel">atel</span> veya sling, açık <span class="hl hl-term" data-term="yara">yara</span> pansumanı, <span class="hl hl-drug" data-drug="antibiyotik">antibiyotik</span> ilk dozu, <span class="hl hl-term" data-term="norovaskuler">nörovasküler</span> durum, grafi ve tetanoz kaydı ile analjezi bilgileri yer alır.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Ortopedi önceden bilgilendirilir.</span></div><div class="fl-row"><span class="fl-dot" aria-hidden="true">•</span><span class="fl-txt">Transportta radial sinir ve damar durumu ile <span class="hl hl-term" data-term="kompartman">kompartman</span> bulguları takip edilir.</span></div></li></ul></div>
     </div>
     
     
@@ -196,7 +205,8 @@
 </main>
 <footer class="site-foot">
   <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
-  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="order-recete.html">Order ve reçete</a> · <a href="recete-rehberi.html">Reçete rehberi</a> · <a href="terimler.html">Terim kartları</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="hizli-karar.html">Hızlı karar kartı</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="etkilesim.html">İlaç etkileşimi</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="order-recete.html">Order ve reçete</a> · <a href="recete-rehberi.html">Reçete rehberi</a> · <a href="terimler.html">Terim kartları</a> · <a href="gorsel-rehberler.html">Görsel rehberler</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+  <p class="foot-updated">Son güncelleme: 2026-12-27</p>
 </footer>
 <script src="assets/acil-lazy.js" defer></script>
 <script src="assets/acil-doses.js" defer></script>

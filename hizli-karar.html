@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Hızlı Karar Kartı — Şimdi ne yapmalıyım? • Acil Hekimliği</title>
+<meta name="description" content="Yaş, cinsiyet, gebelik ve kısa hasta bilgisinden kırmızı bayrakları, ilk 5 dakika adımlarını, olası ön tanıları, ilk tetkik/tedavi özetini ve sevk hatırlatmasını tek kartta gösteren hızlı karar aracı." />
+<meta name="color-scheme" content="light dark" />
+<meta name="theme-color" content="#0f1c2e" />
+<meta name="acil-updated" content="2026-12-27" />
+<script>try{var t=localStorage.getItem('acil-theme');if(t)document.documentElement.dataset.theme=t;var b=localStorage.getItem('acil-big');if(b==='1')document.documentElement.classList.add('acil-big-pre');}catch(e){}</script>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="apple-touch-icon" href="assets/icon-192.png" />
+<link rel="stylesheet" href="assets/acil.css" />
+</head>
+<body class="tools-page-body" style="--accent:#0f766e">
+<header class="site-head">
+  <div class="head-in">
+    <a class="brand" href="index.html" aria-label="Ana sayfa">
+      <span class="brand-mark" aria-hidden="true"><img src="assets/icon.svg" alt="" width="34" height="34"></span>
+      <span class="brand-text"><strong>Acil Hekimliği</strong><small>pratisyen hekim rehberi</small></span>
+    </a>
+    <form class="head-search" action="arama.html" method="get" role="search">
+      <span class="hs-ico" aria-hidden="true">⌕</span>
+      <input type="search" name="q" placeholder="Tüm acillerde ara: hastalık, belirti, ilaç, order…" autocomplete="off" />
+    </form>
+    <nav class="head-links" aria-label="Ana menü">
+      <a href="index.html">Ana sayfa</a>
+      <a href="arama.html">Tüm aciller</a>
+      <a href="siklik.html">Sıklığa göre</a>
+    </nav>
+    <details class="head-tools">
+      <summary title="Araçlar: hesaplamalar, doz, triyaj, kısayollar">Araçlar ▾</summary>
+      <div class="head-tools-menu">
+        <a href="hesaplamalar.html"><span>🧮</span> Klinik hesaplamalar</a>
+        <a href="hizli-karar.html"><span>⚡</span> Hızlı karar kartı</a>
+        <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
+        <a href="etkilesim.html"><span>⚗️</span> İlaç etkileşim / alerji</a>
+        <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
+        <a href="order-recete.html"><span>🧾</span> Order ve reçete</a>
+        <a href="recete-rehberi.html"><span>📜</span> Reçete rehberi (131 başlık)</a>
+        <a href="terimler.html"><span>📖</span> Terim kartları</a>
+        <a href="gorsel-rehberler.html"><span>🦴</span> Görsel rehberler</a>
+        <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
+        <button type="button" data-open-offline><span>📴</span> Çevrimdışı / uygulamayı yükle</button>
+      </div>
+    </details>
+    <button class="cmd-btn" id="cmdBtn" type="button" aria-label="Komut paletini aç (Ctrl+K)" title="Komut paleti (Ctrl+K)"><span aria-hidden="true">⌘</span>K</button>
+    <button class="theme-btn" id="themeToggle" type="button" aria-label="Tema değiştir" title="Açık / koyu tema">🌙</button>
+    <button class="theme-btn big-btn" id="bigToggle" type="button" aria-label="Büyük yazı modunu aç/kapat" title="Büyük yazı / buton modu" aria-pressed="false">A</button>
+  </div>
+</header>
+<main class="wrap tools-page quickdec-page">
+  <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><span>Hızlı karar kartı</span></nav>
+  <header class="tools-head">
+    <span class="freq-kicker">Araçlar • “Şimdi ne yapmalıyım?”</span>
+    <h1>Hızlı karar kartı</h1>
+    <p>Yaşı, cinsiyeti, gebelik durumunu ve kısa hasta bilgisini (şikâyet, süre, vital bulgular, lab/ görüntüleme) yaz. Tek kartta <strong>kırmızı bayraklar</strong>, <strong>ilk 5 dakika kontrol listesi</strong>, olası ön tanılar, ilk tetkik/tedavi özeti ve sevk hatırlatması gösterilir. Değerlendirme cihazında yapılır; veri dışarı gönderilmez.</p>
+  </header>
+  <section class="quickdec-form">
+    <div class="qd-row">
+      <label><span>Yaş</span><input type="number" id="qdAge" min="0" max="120" step="0.1" inputmode="decimal" placeholder="ör. 62"></label>
+      <label><span>Cinsiyet</span><select id="qdSex"><option value="">Belirtilmedi</option><option value="erkek">Erkek</option><option value="kadın">Kadın</option></select></label>
+      <label><span>Gebelik</span><select id="qdPreg"><option value="">Yok / belirtilmedi</option><option value="1. trimester gebe">1. trimester gebe</option><option value="2. trimester gebe">2. trimester gebe</option><option value="3. trimester gebe">3. trimester gebe</option><option value="emziriyor">Emziriyor</option></select></label>
+    </div>
+    <label class="qd-text"><span>Hasta bilgisi</span><textarea id="qdText" rows="4" spellcheck="false" placeholder="Örn: 2 saattir göğüs ağrısı ve terleme; TA 85/50, SpO2 88, nabız 118, solunum 24, bilinci açık."></textarea></label>
+    <div class="triage-examples qd-examples">
+      <span>Örnek:</span>
+      <button type="button" class="triage-example" data-text="2 saattir göğüs ağrısı ve terleme; TA 85/50, SpO2 88, nabız 118, solunum 24">Göğüs ağrısı + hipotansiyon</button>
+      <button type="button" class="triage-example" data-text="30 dakikadır ateş, ense sertliği, ışığa bakamama, TA 90/60, nabız 112">Ateş + ense sertliği</button>
+      <button type="button" class="triage-example" data-text="6 aylık bebek, 3 gündür ishal ve kusma, ağız kuruluğu, göz yaşı yok, az idrar">Bebekte dehidratasyon</button>
+      <button type="button" class="triage-example" data-text="28 yaş kadın, 8 haftalık gebe, ani sol alt karın ağrısı, bayılma, TA 80/45">Gebe + karın ağrısı</button>
+    </div>
+    <div class="triage-actions">
+      <button type="button" class="btn-primary" id="qdRun">Şimdi ne yapmalıyım?</button>
+      <button type="button" class="btn-secondary" id="qdClear">Temizle</button>
+      <button type="button" class="btn-secondary" id="qdCopy">Özeti kopyala</button>
+      <button type="button" class="btn-secondary" id="qdPrint">Yazdır</button>
+      <span class="qd-status" id="qdStatus"></span>
+    </div>
+  </section>
+  <section id="qdResult" class="qd-result triage-result" aria-live="polite"><div class="triage-empty">Hasta bilgisini yazıp “Şimdi ne yapmalıyım?” düğmesine bas.</div></section>
+  <p class="tool-note">Bu kart tanı aracı değildir; ön değerlendirme ve hatırlatıcıdır. Kırmızı bayrak varsa değerlendirmeyi geciktirme. Kesin karar hekim muayenesi, vital bulgular, EKG/lab/görüntüleme ve kurum protokolüyle verilir.</p>
+</main>
+<footer class="site-foot">
+  <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="hizli-karar.html">Hızlı karar kartı</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="etkilesim.html">İlaç etkileşimi</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="order-recete.html">Order ve reçete</a> · <a href="recete-rehberi.html">Reçete rehberi</a> · <a href="terimler.html">Terim kartları</a> · <a href="gorsel-rehberler.html">Görsel rehberler</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+  <p class="foot-updated">Son güncelleme: 2026-12-27</p>
+</footer>
+<script src="assets/acil-lazy.js" defer></script>
+<script src="assets/acil-doses.js" defer></script>
+<script src="assets/acil-index.js" defer></script>
+<script src="assets/acil-calc.js" defer></script>
+<script src="assets/acil.js" defer></script>
+<script src="assets/acil-ui.js" defer></script>
+<script src="assets/acil-types-ui.js" defer></script>
+<script src="assets/acil-hizli-karar.js" defer></script>
+</body>
+</html>

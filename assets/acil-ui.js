@@ -26,7 +26,9 @@
     { type: "tool", icon: "📊", title: "Sıklığa göre tüm aciller", sub: "En sık görülen acillerden nadirlere sıralı liste", href: "siklik.html", k: "siklik frekans liste aciller" },
     { type: "tool", icon: "🧭", title: "Kısayollar ve kullanım yardımı", sub: "Ctrl+K, /, ?, 1-0, [ ] ve daha fazlası", action: "help", k: "kisayol shortcut yardim help klavye" },
     { type: "tool", icon: "📴", title: "Çevrimdışı kullanım / uygulamayı yükle", sub: "Service worker, önbellek ve PWA kurulum durumu", action: "offline", k: "cevrimdisi offline indir pwa kur uygulama" },
-    { type: "tool", icon: "🌙", title: "Tema değiştir (açık / koyu)", sub: "Ekran parlaklığına göre tema", action: "theme", k: "tema dark light koyu acik gece" }
+    { type: "tool", icon: "🌙", title: "Tema değiştir (açık / koyu)", sub: "Ekran parlaklığına göre tema", action: "theme", k: "tema dark light koyu acik gece" },
+    { type: "tool", icon: "🔠", title: "Büyük yazı / buton modu", sub: "Acil kullanım için yazı ve dokunma alanlarını büyüt", action: "bigmode", k: "buyuk yazi punto font modu erisilebilirlik" },
+    { type: "tool", icon: "🔆", title: "Ekranı açık tut (Wake Lock)", sub: "Cihaz ekranı kendiliğinden kapanmasın", action: "wakelock", k: "ekran acik tut wake lock uyanik" }
   ];
 
   var ITEMS = null;
@@ -214,6 +216,8 @@
     if (it.action === "help") { closePalette(); openHelp(); return; }
     if (it.action === "offline") { closePalette(); openOffline(); return; }
     if (it.action === "theme") { closePalette(); var tb = $("#themeToggle"); if (tb) tb.click(); return; }
+    if (it.action === "bigmode") { closePalette(); toggleBigMode(); return; }
+    if (it.action === "wakelock") { closePalette(); toggleWakeLock(); return; }
     if (it.type === "term" || it.type === "drug") {
       closePalette();
       if (window.ACIL_UI) {
@@ -301,7 +305,98 @@
     var b = helpModal.querySelector("#helpOpenPalette"); if (b) b.addEventListener("click", function () { closeHelp(); openPalette(); });
   }
 
-  var offlineModal = null, deferredPrompt = null, swStatus = "service worker henüz kaydedilmedi.";
+  // ------------------------------------------------------------------ büyük yazı modu, ekranı açık tut, favoriler/son kullanılanlar
+  function readList(key) { try { var v = JSON.parse(localStorage.getItem(key) || "[]"); return Array.isArray(v) ? v : []; } catch (e) { return []; } }
+  function writeList(key, v) { try { localStorage.setItem(key, JSON.stringify(v)); } catch (e) {} }
+  function isBigMode() { return document.documentElement.classList.contains("acil-big"); }
+  function applyBigMode(on) {
+    document.documentElement.classList.toggle("acil-big", !!on);
+    document.documentElement.classList.remove("acil-big-pre");
+    try { localStorage.setItem("acil-big", on ? "1" : "0"); } catch (e) {}
+    var b = $("#bigToggle");
+    if (b) { b.setAttribute("aria-pressed", on ? "true" : "false"); b.classList.toggle("is-active", !!on); b.title = on ? "Büyük yazı modu açık — kapat" : "Büyük yazı / buton modu"; }
+  }
+  function toggleBigMode() { applyBigMode(!isBigMode()); showToast(isBigMode() ? "Büyük yazı / buton modu açıldı." : "Normal yazı boyutuna dönüldü."); }
+  var wakeLock = null, wakeWanted = false, toastTimer = null;
+  function showToast(msg) {
+    var t = $("#acilToast");
+    if (!t) { t = document.createElement("div"); t.id = "acilToast"; t.className = "acil-toast"; t.setAttribute("role", "status"); t.setAttribute("aria-live", "polite"); document.body.appendChild(t); }
+    t.textContent = msg; t.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove("show"); }, 3000);
+  }
+  function acquireWake() {
+    if (!(navigator.wakeLock && navigator.wakeLock.request)) { showToast("Bu tarayıcı ekranı açık tutmayı (Wake Lock) desteklemiyor."); wakeWanted = false; return; }
+    navigator.wakeLock.request("screen").then(function (sentinel) {
+      wakeLock = sentinel; wakeWanted = true;
+      sentinel.addEventListener("release", function () { if (wakeLock === sentinel) wakeLock = null; });
+      showToast("Ekran açık tutuluyor (sekme görünür kaldığı sürece).");
+    }).catch(function () { wakeWanted = false; showToast("Ekranı açık tutma başlatılamadı (tarayıcı izni veya sekme görünürlüğü)."); });
+  }
+  function releaseWake() { wakeWanted = false; if (wakeLock) { try { wakeLock.release(); } catch (e) {} wakeLock = null; } }
+  function toggleWakeLock() {
+    if (wakeLock || wakeWanted) { releaseWake(); showToast("Ekranı açık tutma kapatıldı."); }
+    else acquireWake();
+  }
+  function renderHomeLists() {
+    var favWrap = $("#homeFavList"), recWrap = $("#homeRecentList");
+    if (favWrap) {
+      var favs = readList("acil-favs").filter(function (x) { return x && x.id && x.name && x.href; });
+      var sec = $("#homeFavSec");
+      if (favs.length) {
+        favWrap.innerHTML = favs.map(function (x) {
+          return '<span class="fav-chip"><a class="pop-chip" href="' + esc(x.href) + '">★ ' + esc(x.name) + '</a><button type="button" class="fav-chip-x" data-fav-remove="' + esc(x.id) + '" aria-label="Favoriden çıkar" title="Favoriden çıkar">×</button></span>';
+        }).join("");
+        if (sec) sec.hidden = false;
+      } else { favWrap.innerHTML = ""; if (sec) sec.hidden = true; }
+    }
+    if (recWrap) {
+      var rec = readList("acil-recent").filter(function (x) { return x && x.id && x.name && x.href; });
+      var sec2 = $("#homeRecentSec");
+      if (rec.length) {
+        recWrap.innerHTML = rec.map(function (x) { return '<a class="pop-chip" href="' + esc(x.href) + '">🕘 ' + esc(x.name) + "</a>"; }).join("");
+        if (sec2) sec2.hidden = false;
+      } else { recWrap.innerHTML = ""; if (sec2) sec2.hidden = true; }
+    }
+  }
+  function initFavorites() {
+    var favBtn = $("#favToggle");
+    if (favBtn) {
+      var item = { id: favBtn.getAttribute("data-fav-id"), name: favBtn.getAttribute("data-fav-name"), href: favBtn.getAttribute("data-fav-href") };
+      if (item.id && item.name && item.href) {
+        (function () {
+          function syncFav() {
+            var favs = readList("acil-favs");
+            var on = favs.some(function (x) { return x && x.id === item.id; });
+            favBtn.textContent = on ? "★ Favoride" : "☆ Favori";
+            favBtn.classList.toggle("is-fav", on);
+            favBtn.setAttribute("aria-pressed", on ? "true" : "false");
+          }
+          favBtn.addEventListener("click", function () {
+            var favs = readList("acil-favs").filter(function (x) { return x && x.id; });
+            var idx = favs.findIndex(function (x) { return x.id === item.id; });
+            if (idx >= 0) favs.splice(idx, 1); else favs.unshift(item);
+            writeList("acil-favs", favs.slice(0, 50)); syncFav();
+            showToast(idx >= 0 ? "Favorilerden çıkarıldı." : "Favorilere eklendi.");
+          });
+          syncFav();
+          var rec = readList("acil-recent").filter(function (x) { return x && x.id && x.id !== item.id; });
+          rec.unshift(item); writeList("acil-recent", rec.slice(0, 10));
+        })();
+      }
+    }
+    var favWrap = $("#homeFavList");
+    if (favWrap) favWrap.addEventListener("click", function (e) {
+      var b = e.target.closest ? e.target.closest("[data-fav-remove]") : null;
+      if (!b) return;
+      var id = b.getAttribute("data-fav-remove");
+      writeList("acil-favs", readList("acil-favs").filter(function (x) { return x && x.id !== id; }));
+      renderHomeLists();
+    });
+    renderHomeLists();
+  }
+
+  var offlineModal = null, deferredPrompt = null, swStatus = "service worker henüz kaydedilmedi.", swInfo = null;
   function openOffline() { if (!offlineModal) createOffline(); renderOffline(); openModal(offlineModal); }
   function createOffline() {
     offlineModal = modalShell("offlineModal", "Çevrimdışı kullanım ve uygulama kurulumu");
@@ -312,13 +407,35 @@
     var body = offlineModal.querySelector("#offlineBody");
     var online = navigator.onLine !== false;
     var installBtn = deferredPrompt ? '<button type="button" class="btn-primary" id="offlineInstall">Uygulamayı yükle</button>' : "";
+    var updMeta = document.querySelector('meta[name="acil-updated"]');
+    var upd = (swInfo && swInfo.updated) || (updMeta && updMeta.getAttribute("content")) || "";
+    var prog = "";
+    if (swInfo && swInfo.total) {
+      var done = Math.min(swInfo.total, swInfo.done || 0);
+      var stateTxt = swInfo.running ? "indiriliyor…" : (swInfo.finished || done >= swInfo.total ? "tamamlandı ✓" : "bekliyor");
+      prog = '<div class="offline-progress"><p class="offline-progress-line"><strong>Çevrimdışı paket:</strong> ' + done + " / " + swInfo.total + " sayfa hazır (" + stateTxt + ")</p>" +
+        '<progress max="' + swInfo.total + '" value="' + done + '" aria-label="Çevrimdışı önbellek ilerlemesi"></progress>' +
+        '<div class="modal-actions offline-actions"><button type="button" class="btn-secondary" id="offlineSeed"' + (swInfo.running ? " disabled" : "") + '>Tüm sayfaları şimdi indir</button></div></div>';
+    }
     body.innerHTML =
       '<p class="offline-state ' + (online ? "is-online" : "is-offline") + '"><strong>Durum:</strong> ' + (online ? "Çevrimiçi" : "Çevrimdışı — önbellekteki sayfalar kullanılıyor") + "</p>" +
-      '<p><strong>Çevrimdışı kullanım nasıl çalışır?</strong> Site ilk kez bir http(s) adresinden açıldığında tüm hastalık sayfaları, hesaplayıcılar, terim/ilaç kartları, arama verisi ve görseller cihazın tarayıcı önbelleğine alınır. Sonrasında internet olmasa bile aynı adres üzerinden tüm içerik açılır. (Dosyayı doğrudan <code>file://</code> ile açtığınızda da sayfalar yerel olarak çalışır; otomatik PWA önbelleği yalnızca http/https üzerinde devreye girer.)</p>' +
-      '<ul class="offline-list"><li>Telefona/tablete kurmak için tarayıcı menüsünden <strong>“Uygulamayı yükle”</strong> veya <strong>“Ana ekrana ekle”</strong> seçeneğini kullan.</li><li>Güncelleme yayımlandığında sayfayı bir kez çevrimiçi açman yeterli; service worker yeni sürümü arka planda önbelleğe alır.</li><li>Hasta bilgisi veya fotoğraflar hiçbir sunucuya gönderilmez; triyaj sihirbazındaki fotoğraflar yalnızca o oturumda cihazda tutulur.</li></ul>' +
+      '<p class="offline-updated"><strong>Son güncelleme:</strong> ' + esc(upd || "—") + "</p>" +
+      '<p><strong>Çevrimdışı kullanım nasıl çalışır?</strong> Site ilk kez bir http(s) adresinden açıldığında çekirdek sayfalar ve varlıklar hemen önbelleğe alınır; kalan hastalık/kategori sayfaları arka planda sırayla indirilir. Terim/ilaç kart verileri ve reçete rehberi içeriği kullanıldıkça önbelleğe eklenir. Sonrasında internet olmasa bile aynı adres üzerinden açılır. (Dosyayı doğrudan <code>file://</code> ile açtığınızda da sayfalar yerel olarak çalışır; otomatik PWA önbelleği yalnızca http/https üzerinde devreye girer.)</p>' +
+      prog +
+      '<ul class="offline-list"><li>Telefona/tablete kurmak için tarayıcı menüsünden <strong>“Uygulamayı yükle”</strong> veya <strong>“Ana ekrana ekle”</strong> seçeneğini kullan.</li><li>Güncelleme yayımlandığında sayfayı bir kez çevrimiçi açman yeterli; service worker yeni sürümü arka planda önbelleğe alır. “Tüm sayfaları şimdi indir” ile kalan sayfaları hemen tamamlayabilirsin.</li><li>Hasta bilgisi veya fotoğraflar hiçbir sunucuya gönderilmez; triyaj sihirbazındaki fotoğraflar yalnızca o oturumda cihazda tutulur.</li></ul>' +
       '<p class="offline-meta"><strong>Service worker:</strong> ' + esc(swStatus) + "</p>" +
       '<div class="modal-actions">' + installBtn + '<button type="button" class="btn-secondary" id="offlineClose">Kapat</button></div>';
     var b = body.querySelector("#offlineClose"); if (b) b.addEventListener("click", function () { closeModal(offlineModal); });
+    var seedBtn = body.querySelector("#offlineSeed");
+    if (seedBtn) seedBtn.addEventListener("click", function () {
+      try {
+        var ctrl = navigator.serviceWorker && navigator.serviceWorker.controller;
+        var regP = navigator.serviceWorker.ready;
+        (ctrl ? Promise.resolve(ctrl) : regP.then(function (r) { return r.active; })).then(function (w) {
+          if (w) { w.postMessage({ type: "acil-seed-all" }); swStatus = "tüm sayfalar indiriliyor…"; renderOffline(); }
+        });
+      } catch (e) {}
+    });
     var install = body.querySelector("#offlineInstall");
     if (install) install.addEventListener("click", function () {
       if (!deferredPrompt) return;
@@ -329,6 +446,13 @@
 
   // ------------------------------------------------------------------ init
   function initUi() {
+    initFavorites();
+    applyBigMode(localStorage.getItem("acil-big") === "1");
+    var bigBtn = $("#bigToggle");
+    if (bigBtn) bigBtn.addEventListener("click", toggleBigMode);
+    document.addEventListener("visibilitychange", function () {
+      if (document.visibilityState === "visible" && wakeWanted && !wakeLock) acquireWake();
+    });
     // Footer/ana sayfa butonları
     $$("#shortcutHelpLink, [data-open-shortcuts]").forEach(function (el) {
       el.addEventListener("click", function (e) { e.preventDefault(); openHelp(); });
@@ -342,10 +466,23 @@
     // Service worker + PWA
     if ("serviceWorker" in navigator && /^https?:$/.test(location.protocol)) {
       swStatus = "kaydediliyor…";
+      navigator.serviceWorker.addEventListener("message", function (ev) {
+        var d = ev.data || {};
+        if (d.type === "acil-sw-progress" || d.type === "acil-sw-done") {
+          if (d.info) swInfo = d.info;
+          if (swInfo) {
+            swStatus = swInfo.finished ? "etkin — çevrimdışı paket hazır (" + swInfo.total + " sayfa)." : (swInfo.running ? "etkin — arka planda indiriliyor (" + swInfo.done + "/" + swInfo.total + ")…" : "etkin — çevrimdışı için hazırlanıyor…");
+          }
+          if (offlineModal && !offlineModal.hidden) renderOffline();
+        }
+      });
       window.addEventListener("load", function () {
         navigator.serviceWorker.register("sw.js").then(function (reg) {
-          swStatus = "etkin — sayfalar çevrimdışı için önbelleğe alındı.";
+          swStatus = "etkin — çevrimdışı paket hazırlanıyor…";
           if (offlineModal && !offlineModal.hidden) renderOffline();
+          navigator.serviceWorker.ready.then(function (r) {
+            if (r.active) r.active.postMessage({ type: "acil-sw-status" });
+          }).catch(function () {});
         }).catch(function (err) {
           swStatus = "kayıt başarısız: " + (err && err.message ? err.message : "bilinmeyen hata");
           if (offlineModal && !offlineModal.hidden) renderOffline();

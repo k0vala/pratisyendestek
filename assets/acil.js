@@ -267,6 +267,38 @@
       };
     });
 
+    var globalText = rows.map(function (r) { return r.segs.map(function (s) { return s.t; }).join(" "); }).join(" ");
+    var vocabCache = null;
+    function getVocab() {
+      if (vocabCache) return vocabCache;
+      var seen = {}, words = globalText.split(/[^a-z0-9]+/);
+      for (var i = 0; i < words.length; i++) if (words[i].length >= 4) seen[words[i]] = true;
+      vocabCache = Object.keys(seen);
+      return vocabCache;
+    }
+    function editDist1(a, b) {
+      if (a === b) return true;
+      var la = a.length, lb = b.length;
+      if (Math.abs(la - lb) > 1) return false;
+      if (la === lb) { var d = 0; for (var i = 0; i < la; i++) if (a[i] !== b[i]) d++; return d <= 1; }
+      var s = la < lb ? a : b, l = la < lb ? b : a, si = 0, li = 0, sk = 0;
+      while (si < s.length && li < l.length) {
+        if (s[si] === l[li]) { si++; li++; }
+        else { sk++; li++; if (sk > 1) return false; }
+      }
+      return true;
+    }
+    function fuzzyFixToken(tok) {
+      if (tok.length < 4) return null;
+      var words = getVocab(), best = null;
+      for (var i = 0; i < words.length; i++) {
+        var w = words[i];
+        if (Math.abs(w.length - tok.length) > 1 || w[0] !== tok[0]) continue;
+        if (editDist1(tok, w)) { if (!best || w.length < best.length || w === tok) { best = w; if (w.length === tok.length) break; } }
+      }
+      return best && best !== tok ? best : null;
+    }
+
     function highlight(raw, terms) {
       var text = String(raw == null ? "" : raw);
       var safe = (terms || []).filter(function (t) { return t && t.length >= 2; }).sort(function (a, b) { return b.length - a.length; });
@@ -317,8 +349,18 @@
 
     function searchDiseases(rawQ) {
       var q = normalizeQuery(rawQ);
-      if (!q) return { tokens: [], full: [], partial: [], q: "" };
+      if (!q) return { tokens: [], full: [], partial: [], q: "", fuzzy: [] };
       var tokens = q.split(/\s+/).filter(Boolean).filter(function (t, i, arr) { return arr.indexOf(t) === i; });
+      // yazım hatası toleransı: sitede hiç geçmeyen sözcük için 1 harf farklı en yakın sözcüğü dene
+      var fuzzyNotes = [];
+      tokens = tokens.map(function (tok) {
+        if (tok.length >= 4 && globalText.indexOf(tok) === -1) {
+          var fix = fuzzyFixToken(tok);
+          if (fix) { fuzzyNotes.push(tok + " → " + fix); return fix; }
+        }
+        return tok;
+      });
+      q = tokens.join(" ");
       var out = [];
       rows.forEach(function (r) {
         var total = 0;
@@ -366,7 +408,7 @@
       var partial = out.filter(function (x) { return !x.all; }).sort(function (a, b) {
         return b.matchedTokens.length - a.matchedTokens.length || b.score - a.score || a.r.d.name.localeCompare(b.r.d.name, "tr");
       });
-      return { tokens: tokens, full: full.slice(0, 60), partial: partial.slice(0, 40), q: q };
+      return { tokens: tokens, full: full.slice(0, 60), partial: partial.slice(0, 40), q: q, fuzzy: fuzzyNotes };
     }
 
     function findMentions(term, limit) {
@@ -527,6 +569,34 @@
       } catch (e) {}
     }
 
+    // son aramalar (cihazda saklanır)
+    var recentWrap = $("#recentSearchWrap");
+    function readRecent() { try { var v = JSON.parse(localStorage.getItem("acil-recent-search") || "[]"); return Array.isArray(v) ? v : []; } catch (e) { return []; } }
+    function writeRecent(v) { try { localStorage.setItem("acil-recent-search", JSON.stringify(v)); } catch (e) {} }
+    function saveRecent(q) {
+      q = String(q || "").trim(); if (q.length < 2) return;
+      var list = readRecent().filter(function (x) { return x && String(x).toLocaleLowerCase("tr") !== q.toLocaleLowerCase("tr"); });
+      list.unshift(q); writeRecent(list.slice(0, 8)); renderRecent();
+    }
+    function renderRecent() {
+      if (!recentWrap) return;
+      var list = readRecent();
+      if (!list.length) { recentWrap.hidden = true; recentWrap.innerHTML = ""; return; }
+      recentWrap.hidden = false;
+      recentWrap.innerHTML = '<span class="rs-label">🕘 Son aramaların:</span>' +
+        list.map(function (x) { return '<button type="button" class="qchip recent-q" data-rq="' + escHtml(x) + '">' + escHtml(x) + "</button>"; }).join("") +
+        '<button type="button" class="rs-clear" id="recentClear">Temizle</button>';
+    }
+    if (recentWrap) recentWrap.addEventListener("click", function (e) {
+      var b = e.target.closest ? e.target.closest("[data-rq]") : null;
+      if (b) {
+        input.value = b.getAttribute("data-rq") || "";
+        if ((input.value || "").trim()) kickReverseData();
+        clearTimeout(timer); render(); saveRecent(input.value); input.focus(); return;
+      }
+      if (e.target && e.target.id === "recentClear") { writeRecent([]); renderRecent(); }
+    });
+
     function render() {
       var rawQ = (input.value || "").trim();
       if (!rawQ) {
@@ -567,6 +637,7 @@
         html = '<div class="search-empty">“' + escHtml(rawQ) + '” için sonuç bulunamadı.<br><span style="font-size:.82rem">Farklı bir kelime dene: belirti, ilaç, kısaltma veya hastalık adı. Birden fazla belirtiyi boşlukla yazabilirsin (ör. ateş karın ağrısı kusma).</span></div>';
       }
       var metaParts = [];
+      if (ds.fuzzy && ds.fuzzy.length) metaParts.push("Yakın arama: " + ds.fuzzy.join(", "));
       if (ds.full.length) metaParts.push(ds.full.length + " tam");
       if (ds.partial.length) metaParts.push(ds.partial.length + " kısmi");
       if (rev.drugs.length) metaParts.push(rev.drugs.length + " ilaç");
@@ -588,17 +659,23 @@
     try { initial = new URLSearchParams(location.search).get("q") || ""; } catch (e) {}
     if (initial) input.value = initial;
 
-    var timer = null;
+    var timer = null, saveTimer = null;
+    function scheduleSaveRecent() {
+      clearTimeout(saveTimer);
+      saveTimer = setTimeout(function () { var v = (input.value || "").trim(); if (v.length >= 3) saveRecent(v); }, 700);
+    }
     input.addEventListener("input", function () {
       if ((input.value || "").trim()) kickReverseData();
       clearTimeout(timer);
       timer = setTimeout(render, 90);
+      scheduleSaveRecent();
     });
     if (form) {
       form.addEventListener("submit", function (e) {
         e.preventDefault();
         clearTimeout(timer);
         render();
+        saveRecent(input.value);
       });
     }
     $$(".qchip[data-q]").forEach(function (c) {
@@ -606,9 +683,13 @@
         input.value = c.getAttribute("data-q") || "";
         clearTimeout(timer);
         render();
+        saveRecent(input.value);
         input.focus();
       });
     });
+    renderRecent();
+    var initQ = (input.value || "").trim();
+    if (initQ.length >= 3) saveRecent(initQ);
     render();
   }
 
@@ -727,7 +808,7 @@
     add(richOf("definition", "Tanım", "dp-def-row", 20));
     if (info.image) {
       var cap = rich.imageCaption || (info.imageCaption ? escHtml(info.imageCaption) : "");
-      add({ order: 25, html: '<div class="dp-row dp-fig-row"><dt>Görsel</dt><dd><figure class="dp-fig"><img src="' + escHtml(info.image) + '" alt="' + escHtml(info.imageCaption || info.name || key) + '">' + (cap ? "<figcaption>" + cap + "</figcaption>" : "") + "</figure></dd></div>" });
+      add({ order: 25, html: '<div class="dp-row dp-fig-row"><dt>Görsel</dt><dd><figure class="dp-fig"><img src="' + escHtml(info.image) + '" alt="' + escHtml(info.imageCaption || info.name || key) + '" loading="lazy" decoding="async">' + (cap ? "<figcaption>" + cap + "</figcaption>" : "") + "</figure></dd></div>" });
     }
     if (kind === "İşlem") {
       if (info.steps && info.steps.length) {

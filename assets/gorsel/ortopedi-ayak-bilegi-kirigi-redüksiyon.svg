@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" width="960" height="540" role="img" aria-label="Ayak Bileği Kırığı — Redüksiyon + Uzun Bacak Atel">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f8fafc"/><stop offset="1" stop-color="#eef2f6"/></linearGradient>
+  </defs>
+  <rect width="960" height="540" fill="url(#bg)"/>
+  <rect x="18" y="18" width="924" height="504" rx="18" fill="#fff" stroke="#d7dee8" stroke-width="2"/>
+  <rect x="18" y="18" width="924" height="88" rx="18" fill="#b45309" opacity=".10"/>
+  <text x="42" y="56" font-size="25" font-weight="800" fill="#0f172a">Ayak Bileği Kırığı — Redüksiyon + Uzun Bacak Atel</text>
+  <text x="42" y="82" font-size="14" fill="#475569">Kırık-dislokasyon • cilt ve NV takibi</text>
+  <g transform="translate(30,100)">
+    <defs>
+      <marker id="ah" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#b45309"/></marker>
+      <marker id="ahr" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L7,3 L0,6 Z" fill="#b42318"/></marker>
+    </defs>
+      <line x1="170" y1="60" x2="185" y2="205" stroke="#e7e2d6" stroke-width="17" stroke-linecap="round"/>
+      <line x1="200" y1="70" x2="208" y2="200" stroke="#e7e2d6" stroke-width="11" stroke-linecap="round"/>
+      <path d="M185 205 Q270 180 320 230 Q330 260 285 275 Q225 265 190 235 Z" fill="#cbd5e1" stroke="#64748b" stroke-width="2.5"/>
+      <path d="M190 205 Q215 220 235 240" stroke="#b42318" stroke-width="3" fill="none"/>
+      <path d="M275 200 Q245 205 225 215" fill="none" stroke="#b45309" stroke-width="4" marker-end="url(#ah)"/>
+      <text x="55" y="360" font-size="14" fill="#b45309" font-weight="700">Ayak bileği dorsifleksiyon/ nötral redüksiyon, medial malleol stabilize</text>
+      <text x="55" y="386" font-size="13" fill="#475569">Lateral malleol kırığı düzeltilir; nörovasküler izlem ve tespit.</text></g>
+  <line x1="512" y1="118" x2="512" y2="510" stroke="#e2e8f0" stroke-width="2"/>
+  <circle cx="530" cy="145" r="13" fill="#b45309"/><text x="530" y="150" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">1</text>
+  <text x="552" y="151" font-size="14" font-weight="800" fill="#0f172a">1. Değerlendirme</text>
+  <text x="552" y="172" font-size="12" fill="#334155">Ottawa kuralları/grafi; açık kırık, cilt bülü, nörovasküler ve</text>
+  <text x="552" y="188" font-size="12" fill="#334155">kompartman muayenesi. Kırık-dislokasyon acil redüksiyon gerektirir.</text>
+  <circle cx="530" cy="207" r="13" fill="#b45309"/><text x="530" y="212" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">2</text>
+  <text x="552" y="213" font-size="14" font-weight="800" fill="#0f172a">2. Analjezi + traksiyon</text>
+  <text x="552" y="234" font-size="12" fill="#334155">Monitor altında analjezi/sedasyon. Ayak aksiyel traksiyonla nötral</text>
+  <text x="552" y="250" font-size="12" fill="#334155">pozisyona getirilir; tibia distalinden sabitleme sağlanır.</text>
+  <circle cx="530" cy="269" r="13" fill="#b45309"/><text x="530" y="274" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">3</text>
+  <text x="552" y="275" font-size="14" font-weight="800" fill="#0f172a">3. Deformitenin tersine redüksiyon</text>
+  <text x="552" y="296" font-size="12" fill="#334155">Tibia sabitken ayak, deplasmanın tersine nazikçe düzeltilir. Cilt</text>
+  <text x="552" y="312" font-size="12" fill="#334155">gerginliği ve bül azalmalı; tekrarlayan zorlamadan kaçınılır.</text>
+  <circle cx="530" cy="331" r="13" fill="#b45309"/><text x="530" y="336" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">4</text>
+  <text x="552" y="337" font-size="14" font-weight="800" fill="#0f172a">4. Uzun bacak posterior atel</text>
+  <text x="552" y="358" font-size="12" fill="#334155">Bilek nötral pozisyonda, diz hafif fleksiyonda uzun bacak posterior</text>
+  <text x="552" y="374" font-size="12" fill="#334155">atel; parmaklar serbest. Elevasyon, buz, analjezi; NV + grafi</text>
+  <text x="552" y="390" font-size="12" fill="#334155">kontrolü.</text>
+  <circle cx="530" cy="409" r="13" fill="#b45309"/><text x="530" y="414" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">5</text>
+  <text x="552" y="415" font-size="14" font-weight="800" fill="#0f172a">5. Cerrahi / ortopedi</text>
+  <text x="552" y="436" font-size="12" fill="#334155">Bimalleol/trimalleol, Weber C, sindesmoz, talus kayması &gt;1–2 mm,</text>
+  <text x="552" y="452" font-size="12" fill="#334155">açık kırık veya başarısız redüksiyon → ortopedi (ORIF). Nondeplase</text>
+  <text x="552" y="468" font-size="12" fill="#334155">izole fibula: atel/aircast 4–6 hafta.</text>
+  <text x="42" y="512" font-size="11" fill="#64748b">Şematik hatırlatıcıdır; uygulama öncesi güncel kılavuz, grafi ve uzman/ ortopedi değerlendirmesi gerekir. • Acil Hekimliği</text>
+</svg>
