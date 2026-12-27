@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Acil ve Poliklinik Reçete Rehberi • Acil Hekimliği</title>
-<meta name="description" content="Acil ve poliklinikte sık karşılaşılan 131 başlık için ayrıntılı reçete rehberi: riskli durumlar, order, ilaçların piyasa adları, kilo bazlı doz, çocuk yaş sınırı, gebelik trimesteri, kontrendikasyonlar, yan etkiler, izlem ve sevk öncesi koruyucu tedavi." />
+<title>Reçete ve Tedavi Rehberi • Acil Hekimliği</title>
+<meta name="description" content="131 başlık için reçete ve tedavi rehberi: riskli durumlar, order, serum/acil uygulama, taburcu reçetesi, ilaç doz ve güvenlik bilgileri, iki dilli sevk ve taburculuk özeti." />
 <meta name="color-scheme" content="light dark" />
 <meta name="theme-color" content="#0f1c2e" />
 <meta name="acil-updated" content="2026-12-27" />
@@ -38,8 +38,8 @@
         <a href="doz-hesaplama.html"><span>💉</span> Doz hesaplama</a>
         <a href="etkilesim.html"><span>⚗️</span> İlaç etkileşim / alerji</a>
         <a href="triyaj.html"><span>🩺</span> Semptom triyajı</a>
-        <a href="order-recete.html"><span>🧾</span> Order ve reçete</a>
-        <a href="recete-rehberi.html"><span>📜</span> Reçete rehberi (131 başlık)</a>
+        <a href="order-recete.html"><span>🧾</span> Order, serum, reçete</a>
+        <a href="recete-rehberi.html"><span>📜</span> Reçete ve tedavi rehberi (131)</a>
         <a href="terimler.html"><span>📖</span> Terim kartları</a>
         <a href="gorsel-rehberler.html"><span>🦴</span> Görsel rehberler</a>
         <button type="button" data-open-shortcuts><span>⌨️</span> Klavye kısayolları</button>
@@ -54,951 +54,815 @@
 <main class="wrap tools-page rg-page">
   <nav class="crumbs"><a href="index.html">Ana sayfa</a><span>/</span><span>Reçete rehberi</span></nav>
   <header class="tools-head">
-    <span class="freq-kicker">Araçlar • acil + poliklinik reçete rehberi</span>
-    <h1>Acil ve Poliklinik Reçete Rehberi</h1>
-    <p>İçindekiler listesindeki tüm başlıklar (acil ve poliklinik) için tek tek reçete/order/risk/sevk özeti. Bir başlığa tıkla: önce dışlanacak riskli durumlar, istenecek tetkikler, reçete edilecek ilaçlar; her ilacın piyasa/hastane adları, yetişkin ve kilo başına dozu, çocuk yaş sınırı, gebelik trimester bilgisi, kaçınılması gereken durumlar, yan etkileri ve izlemi açılır. En altta sevk/transfer öncesi koruyucu tedavi yer alır.</p>
+    <span class="freq-kicker">Araçlar • reçete ve tedavi rehberi</span>
+    <h1>Reçete ve Tedavi Rehberi</h1>
+    <p>131 başlık tek listede; başvuru yerine göre ayrım yapılmaz. Her başlıkta önce dışlanacak riskli durumlar, ardından <strong>şimdi / acil: order ve serum uygulaması (anlık rahatlama)</strong> ile <strong>taburcu reçetesi (ileride rahatlama ve tedavi)</strong> ayrı bölümlerde verilir. İlaç adına tıklayınca doz, kullanım, güvenlik ve etkileşim kartı açılır; sevk notu ve taburculuk özeti hem hastaya anlatılacak sade dille hem de hekimden hekime ayrı ayrı kopyalanabilir.</p>
   </header>
   <div class="rg-stats">
     <span class="rg-stat"><b>131</b> başlık</span>
-    <span class="rg-stat"><b>44</b> acil</span>
-    <span class="rg-stat"><b>88</b> poliklinik</span>
+    <span class="rg-stat"><b>102</b> başlıkta serum/acil uygulama</span>
+    <span class="rg-stat"><b>123</b> başlıkta taburcu reçetesi</span>
     <span class="rg-stat"><b>206</b> ilaç güvenlik kaydı</span>
   </div>
   <div class="rx-disclaimer"><strong>Güvenli kullanım:</strong> Dozlar yetişkin acil pratiği içindir; çocuk, gebe, emziren, yaşlı ve böbrek/karaciğer yetmezliği olan hastada ayrıca değerlendirilmelidir. Reçete öncesi endikasyon, kontrendikasyon, gebelik trimester bilgisi, alerji/etkileşim ve güncel SmPC/kılavuz doğrulanmalıdır. Bu rehber tanı koydurmaz; kritik hastada stabilizasyon ve sevk geciktirilmez.</div>
   <div class="rg-toolbar">
-    <div class="rg-tabs" role="tablist" aria-label="Grup filtresi">
-      <button type="button" class="rg-tab active" data-rg-group="all" aria-selected="true">Tümü (131)</button>
-      <button type="button" class="rg-tab" data-rg-group="acil" aria-selected="false">Acil (44)</button>
-      <button type="button" class="rg-tab" data-rg-group="poliklinik" aria-selected="false">Poliklinik (88)</button>
-    </div>
     <label class="tool-search rg-search"><span aria-hidden="true">⌕</span><input type="search" id="rgSearch" placeholder="Başlık, hastalık, ilaç, belirti ara… (ör. anafilaksi, amoksisilin, kreatinin)" autocomplete="off"></label>
     <button type="button" class="btn-secondary rg-toggle-all" id="rgToggleAll">Tümünü aç</button>
     <span class="tool-count" id="rgCount"></span>
   </div>
-  <div class="rg-grid" id="rgGrid"><details class="rg-card" id="recete-anafilaksi" data-groups="acil" data-rg-id="anafilaksi">
+  <div class="rg-grid" id="rgGrid"><details class="rg-card" id="recete-anafilaksi" data-rg-id="anafilaksi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Anafilaksi</span><span class="rg-sub">Alerji / kritik · Acil s. 4</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Anafilaksi</span><span class="rg-sub">Alerji / kritik</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-angina_pectoris" data-groups="acil" data-rg-id="angina_pectoris">
+    </details><details class="rg-card" id="recete-angina_pectoris" data-rg-id="angina_pectoris">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Angina pectoris</span><span class="rg-sub">Kardiyovasküler · Acil s. 4</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Angina pectoris</span><span class="rg-sub">Kardiyovasküler</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-akciger_odemi" data-groups="acil" data-rg-id="akciger_odemi">
+    </details><details class="rg-card" id="recete-akciger_odemi" data-rg-id="akciger_odemi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Akciğer ödemi (akut kardiyojenik)</span><span class="rg-sub">Kardiyovasküler · Acil s. 5</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Akciğer ödemi (akut kardiyojenik)</span><span class="rg-sub">Kardiyovasküler</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-akut_batin" data-groups="acil" data-rg-id="akut_batin">
+    </details><details class="rg-card" id="recete-akut_batin" data-rg-id="akut_batin">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Akut batın</span><span class="rg-sub">Cerrahi / gastrointestinal · Acil s. 5</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Akut batın</span><span class="rg-sub">Cerrahi / gastrointestinal</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-aort_diseksiyonu" data-groups="acil" data-rg-id="aort_diseksiyonu">
+    </details><details class="rg-card" id="recete-aort_diseksiyonu" data-rg-id="aort_diseksiyonu">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Aort diseksiyonu / aort anevrizması</span><span class="rg-sub">Kardiyovasküler · Acil s. 5</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Aort diseksiyonu / aort anevrizması</span><span class="rg-sub">Kardiyovasküler</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-astim" data-groups="acil" data-rg-id="astim">
+    </details><details class="rg-card" id="recete-astim" data-rg-id="astim">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Astım atağı</span><span class="rg-sub">Solunum · Acil s. 6</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Astım atağı</span><span class="rg-sub">Solunum</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-ates" data-groups="acil" data-rg-id="ates">
+    </details><details class="rg-card" id="recete-ates" data-rg-id="ates">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Ateş (yetişkin)</span><span class="rg-sub">Enfeksiyon / semptom · Acil s. 6</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Ateş (yetişkin)</span><span class="rg-sub">Enfeksiyon / semptom</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-epistaksis" data-groups="acil" data-rg-id="epistaksis">
+    </details><details class="rg-card" id="recete-epistaksis" data-rg-id="epistaksis">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Burun kanaması</span><span class="rg-sub">KBB · Acil s. 7</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Burun kanaması</span><span class="rg-sub">KBB</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-bradikardi" data-groups="acil" data-rg-id="bradikardi">
+    </details><details class="rg-card" id="recete-bradikardi" data-rg-id="bradikardi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Bradikardi ve AV blok</span><span class="rg-sub">Kardiyovasküler · Acil s. 7</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Bradikardi ve AV blok</span><span class="rg-sub">Kardiyovasküler</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-bas_agrisi" data-groups="acil poliklinik" data-rg-id="bas_agrisi">
+    </details><details class="rg-card" id="recete-bas_agrisi" data-rg-id="bas_agrisi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Baş ağrısı</span><span class="rg-sub">Nöroloji · Acil s. 7 · Poliklinik s. 28</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Baş ağrısı</span><span class="rg-sub">Nöroloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-cocukta_solunum_sikintisi" data-groups="acil" data-rg-id="cocukta_solunum_sikintisi">
+    </details><details class="rg-card" id="recete-cocukta_solunum_sikintisi" data-rg-id="cocukta_solunum_sikintisi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Çocukta solunum sıkıntısı</span><span class="rg-sub">Pediatri · Acil s. 8</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Çocukta solunum sıkıntısı</span><span class="rg-sub">Pediatri</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-dokuntulu_cocuk" data-groups="acil" data-rg-id="dokuntulu_cocuk">
+    </details><details class="rg-card" id="recete-dokuntulu_cocuk" data-rg-id="dokuntulu_cocuk">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Döküntülü çocuk</span><span class="rg-sub">Pediatri / dermato-enfeksiyon · Acil s. 8</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Döküntülü çocuk</span><span class="rg-sub">Pediatri / dermato-enfeksiyon</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-dka" data-groups="acil" data-rg-id="dka">
+    </details><details class="rg-card" id="recete-dka" data-rg-id="dka">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Diyabetik ketoasidoz (DKA)</span><span class="rg-sub">Endokrin · Acil s. 8</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Diyabetik ketoasidoz (DKA)</span><span class="rg-sub">Endokrin</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-dusme" data-groups="acil" data-rg-id="dusme">
+    </details><details class="rg-card" id="recete-dusme" data-rg-id="dusme">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Düşme (yaşlı/erişkin)</span><span class="rg-sub">Travma / geriatri · Acil s. 9</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Düşme (yaşlı/erişkin)</span><span class="rg-sub">Travma / geriatri</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-atesli_nobet" data-groups="acil" data-rg-id="atesli_nobet">
+    </details><details class="rg-card" id="recete-atesli_nobet" data-rg-id="atesli_nobet">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Febril konvülsiyon</span><span class="rg-sub">Pediatri · Acil s. 9</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Febril konvülsiyon</span><span class="rg-sub">Pediatri</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-gis_kanamasi" data-groups="acil" data-rg-id="gis_kanamasi">
+    </details><details class="rg-card" id="recete-gis_kanamasi" data-rg-id="gis_kanamasi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">GİS kanaması (üst/alt)</span><span class="rg-sub">Gastrointestinal · Acil s. 9</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">GİS kanaması (üst/alt)</span><span class="rg-sub">Gastrointestinal</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-akut_glokom" data-groups="acil" data-rg-id="akut_glokom">
+    </details><details class="rg-card" id="recete-akut_glokom" data-rg-id="akut_glokom">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Glokom krizi (akut açı kapanması)</span><span class="rg-sub">Göz · Acil s. 10</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Glokom krizi (akut açı kapanması)</span><span class="rg-sub">Göz</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-hematuri" data-groups="acil" data-rg-id="hematuri">
+    </details><details class="rg-card" id="recete-hematuri" data-rg-id="hematuri">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Hematüri</span><span class="rg-sub">Üroloji / nefroloji · Acil s. 10</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Hematüri</span><span class="rg-sub">Üroloji / nefroloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-hipertansif_acil" data-groups="acil" data-rg-id="hipertansif_acil">
+    </details><details class="rg-card" id="recete-hipertansif_acil" data-rg-id="hipertansif_acil">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Hipertansiyon / hipertansif acil</span><span class="rg-sub">Kardiyovasküler · Acil s. 11</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Hipertansiyon / hipertansif acil</span><span class="rg-sub">Kardiyovasküler</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-hipoglisemi" data-groups="acil" data-rg-id="hipoglisemi">
+    </details><details class="rg-card" id="recete-hipoglisemi" data-rg-id="hipoglisemi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Hipoglisemi</span><span class="rg-sub">Endokrin · Acil s. 11</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Hipoglisemi</span><span class="rg-sub">Endokrin</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-hipotansiyon" data-groups="acil" data-rg-id="hipotansiyon">
+    </details><details class="rg-card" id="recete-hipotansiyon" data-rg-id="hipotansiyon">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Hipotansiyon</span><span class="rg-sub">Kritik / semptom · Acil s. 12</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Hipotansiyon</span><span class="rg-sub">Kritik / semptom</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-hiperglisemi" data-groups="acil" data-rg-id="hiperglisemi">
+    </details><details class="rg-card" id="recete-hiperglisemi" data-rg-id="hiperglisemi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Hiperglisemi</span><span class="rg-sub">Endokrin · Acil s. 12</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Hiperglisemi</span><span class="rg-sub">Endokrin</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-infantil_kolik" data-groups="acil" data-rg-id="infantil_kolik">
+    </details><details class="rg-card" id="recete-infantil_kolik" data-rg-id="infantil_kolik">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">İnfantil kolik</span><span class="rg-sub">Pediatri · Acil s. 12</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">İnfantil kolik</span><span class="rg-sub">Pediatri</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-konvulziyon" data-groups="acil" data-rg-id="konvulziyon">
+    </details><details class="rg-card" id="recete-konvulziyon" data-rg-id="konvulziyon">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Konvülziyon (erişkin/çocuk)</span><span class="rg-sub">Nöroloji · Acil s. 12</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Konvülziyon (erişkin/çocuk)</span><span class="rg-sub">Nöroloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-koah" data-groups="acil" data-rg-id="koah">
+    </details><details class="rg-card" id="recete-koah" data-rg-id="koah">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">KOAH alevlenmesi</span><span class="rg-sub">Solunum · Acil s. 13</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">KOAH alevlenmesi</span><span class="rg-sub">Solunum</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-kibas" data-groups="acil" data-rg-id="kibas">
+    </details><details class="rg-card" id="recete-kibas" data-rg-id="kibas">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">KİBAS (kafa içi basınç artışı)</span><span class="rg-sub">Nöroloji / kritik · Acil s. 14</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">KİBAS (kafa içi basınç artışı)</span><span class="rg-sub">Nöroloji / kritik</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-bakteriyel_menenjit" data-groups="acil" data-rg-id="bakteriyel_menenjit">
+    </details><details class="rg-card" id="recete-bakteriyel_menenjit" data-rg-id="bakteriyel_menenjit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Menenjit</span><span class="rg-sub">Enfeksiyon · Acil s. 14</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Menenjit</span><span class="rg-sub">Enfeksiyon</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-mi" data-groups="acil" data-rg-id="mi">
+    </details><details class="rg-card" id="recete-mi" data-rg-id="mi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Miyokard infarktüsü (MI)</span><span class="rg-sub">Kardiyovasküler · Acil s. 15</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Miyokard infarktüsü (MI)</span><span class="rg-sub">Kardiyovasküler</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-migren" data-groups="acil" data-rg-id="migren">
+    </details><details class="rg-card" id="recete-migren" data-rg-id="migren">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Migren</span><span class="rg-sub">Nöroloji · Acil s. 15</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Migren</span><span class="rg-sub">Nöroloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-preeklampsi" data-groups="acil" data-rg-id="preeklampsi">
+    </details><details class="rg-card" id="recete-preeklampsi" data-rg-id="preeklampsi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Preeklampsi / eklampsi</span><span class="rg-sub">Kadın doğum · Acil s. 15</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Preeklampsi / eklampsi</span><span class="rg-sub">Kadın doğum</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-pulmoner_emboli" data-groups="acil" data-rg-id="pulmoner_emboli">
+    </details><details class="rg-card" id="recete-pulmoner_emboli" data-rg-id="pulmoner_emboli">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Pulmoner emboli</span><span class="rg-sub">Kardiyovasküler / solunum · Acil s. 16</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Pulmoner emboli</span><span class="rg-sub">Kardiyovasküler / solunum</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-renal_kolik" data-groups="acil" data-rg-id="renal_kolik">
+    </details><details class="rg-card" id="recete-renal_kolik" data-rg-id="renal_kolik">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Renal kolik</span><span class="rg-sub">Üroloji · Acil s. 16</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Renal kolik</span><span class="rg-sub">Üroloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-sivi_elektrolit" data-groups="acil" data-rg-id="sivi_elektrolit">
+    </details><details class="rg-card" id="recete-sivi_elektrolit" data-rg-id="sivi_elektrolit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Sıvı elektrolit tedavisi</span><span class="rg-sub">Metabolik / kritik · Acil s. 17</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Sıvı elektrolit tedavisi</span><span class="rg-sub">Metabolik / kritik</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-svo" data-groups="acil" data-rg-id="svo">
+    </details><details class="rg-card" id="recete-svo" data-rg-id="svo">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">SVO (akut iskemik inme)</span><span class="rg-sub">Nöroloji · Acil s. 18</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">SVO (akut iskemik inme)</span><span class="rg-sub">Nöroloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-sepsis" data-groups="acil" data-rg-id="sepsis">
+    </details><details class="rg-card" id="recete-sepsis" data-rg-id="sepsis">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Sepsis ve septik şok</span><span class="rg-sub">Kritik / enfeksiyon · Acil s. 18</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Sepsis ve septik şok</span><span class="rg-sub">Kritik / enfeksiyon</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-senkop" data-groups="acil" data-rg-id="senkop">
+    </details><details class="rg-card" id="recete-senkop" data-rg-id="senkop">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Senkop</span><span class="rg-sub">Kardiyovasküler · Acil s. 20</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Senkop</span><span class="rg-sub">Kardiyovasküler</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-status_epileptikus" data-groups="acil" data-rg-id="status_epileptikus">
+    </details><details class="rg-card" id="recete-status_epileptikus" data-rg-id="status_epileptikus">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Status epilepticus</span><span class="rg-sub">Nöroloji · Acil s. 20</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Status epilepticus</span><span class="rg-sub">Nöroloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-sok" data-groups="acil" data-rg-id="sok">
+    </details><details class="rg-card" id="recete-sok" data-rg-id="sok">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Şok (genel yaklaşım)</span><span class="rg-sub">Kritik · Acil s. 20</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Şok (genel yaklaşım)</span><span class="rg-sub">Kritik</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-bilinc_bozuklugu" data-groups="acil" data-rg-id="bilinc_bozuklugu">
+    </details><details class="rg-card" id="recete-bilinc_bozuklugu" data-rg-id="bilinc_bozuklugu">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Şuur bozuklukları</span><span class="rg-sub">Nöroloji / kritik · Acil s. 20</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Şuur bozuklukları</span><span class="rg-sub">Nöroloji / kritik</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-tasikardi" data-groups="acil" data-rg-id="tasikardi">
+    </details><details class="rg-card" id="recete-tasikardi" data-rg-id="tasikardi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Taşikardi</span><span class="rg-sub">Kardiyovasküler · Acil s. 21</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Taşikardi</span><span class="rg-sub">Kardiyovasküler</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-travmali_hasta" data-groups="acil" data-rg-id="travmali_hasta">
+    </details><details class="rg-card" id="recete-travmali_hasta" data-rg-id="travmali_hasta">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Travma (genel yaklaşım)</span><span class="rg-sub">Travma · Acil s. 21</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Travma (genel yaklaşım)</span><span class="rg-sub">Travma</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-akut_urtiker" data-groups="acil" data-rg-id="akut_urtiker">
+    </details><details class="rg-card" id="recete-akut_urtiker" data-rg-id="akut_urtiker">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Ürtiker</span><span class="rg-sub">Alerji / dermatoloji · Acil s. 21</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Ürtiker</span><span class="rg-sub">Alerji / dermatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-vaginal_kanama" data-groups="acil" data-rg-id="vaginal_kanama">
+    </details><details class="rg-card" id="recete-vaginal_kanama" data-rg-id="vaginal_kanama">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Vajinal kanama (gebelik/ jinekolojik)</span><span class="rg-sub">Kadın doğum · Acil s. 22</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Vajinal kanama (gebelik/ jinekolojik)</span><span class="rg-sub">Kadın doğum</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-yanik" data-groups="acil" data-rg-id="yanik">
+    </details><details class="rg-card" id="recete-yanik" data-rg-id="yanik">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Yanık</span><span class="rg-sub">Travma · Acil s. 22</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-acil">Acil</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Yanık</span><span class="rg-sub">Travma</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-anemi" data-groups="poliklinik" data-rg-id="anemi">
+    </details><details class="rg-card" id="recete-anemi" data-rg-id="anemi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Anemi</span><span class="rg-sub">Hematoloji · Acil s. 24</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Anemi</span><span class="rg-sub">Hematoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-allerjik_rinit" data-groups="poliklinik" data-rg-id="allerjik_rinit">
+    </details><details class="rg-card" id="recete-allerjik_rinit" data-rg-id="allerjik_rinit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Alerjik rinit</span><span class="rg-sub">KBB / alerji · Acil s. 24</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Alerjik rinit</span><span class="rg-sub">KBB / alerji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-akut_gastroenterit" data-groups="poliklinik" data-rg-id="akut_gastroenterit">
+    </details><details class="rg-card" id="recete-akut_gastroenterit" data-rg-id="akut_gastroenterit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Akut gastroenterit</span><span class="rg-sub">Gastrointestinal / enfeksiyon · Acil s. 25</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Akut gastroenterit</span><span class="rg-sub">Gastrointestinal / enfeksiyon</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-arpacik" data-groups="poliklinik" data-rg-id="arpacik">
+    </details><details class="rg-card" id="recete-arpacik" data-rg-id="arpacik">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Arpacık (hordeolum)</span><span class="rg-sub">Göz · Acil s. 27</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Arpacık (hordeolum)</span><span class="rg-sub">Göz</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-aft" data-groups="poliklinik" data-rg-id="aft">
+    </details><details class="rg-card" id="recete-aft" data-rg-id="aft">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Aft (reküren aftöz stomatit)</span><span class="rg-sub">Ağız / diş · Acil s. 27</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Aft (reküren aftöz stomatit)</span><span class="rg-sub">Ağız / diş</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-romatizmal_ates" data-groups="poliklinik" data-rg-id="romatizmal_ates">
+    </details><details class="rg-card" id="recete-romatizmal_ates" data-rg-id="romatizmal_ates">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Akut romatizmal ateş</span><span class="rg-sub">Romatoloji / kardiyoloji · Acil s. 27</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Akut romatizmal ateş</span><span class="rg-sub">Romatoloji / kardiyoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-anal_fissur" data-groups="poliklinik" data-rg-id="anal_fissur">
+    </details><details class="rg-card" id="recete-anal_fissur" data-rg-id="anal_fissur">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Anal fissür</span><span class="rg-sub">Genel cerrahi / gastroenteroloji · Acil s. 27</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Anal fissür</span><span class="rg-sub">Genel cerrahi / gastroenteroloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-bel_agrisi" data-groups="poliklinik" data-rg-id="bel_agrisi">
+    </details><details class="rg-card" id="recete-bel_agrisi" data-rg-id="bel_agrisi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Bel ağrısı (lumbalji)</span><span class="rg-sub">Ortopedi · Acil s. 28</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Bel ağrısı (lumbalji)</span><span class="rg-sub">Ortopedi</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-bocek_isirigi" data-groups="poliklinik" data-rg-id="bocek_isirigi">
+    </details><details class="rg-card" id="recete-bocek_isirigi" data-rg-id="bocek_isirigi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Böcek sokması</span><span class="rg-sub">Alerji / dermatoloji · Acil s. 28</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Böcek sokması</span><span class="rg-sub">Alerji / dermatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-ayak_bilegi_burkulmasi" data-groups="poliklinik" data-rg-id="ayak_bilegi_burkulmasi">
+    </details><details class="rg-card" id="recete-ayak_bilegi_burkulmasi" data-rg-id="ayak_bilegi_burkulmasi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Burkulma (ayak bileği)</span><span class="rg-sub">Ortopedi · Acil s. 28</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Burkulma (ayak bileği)</span><span class="rg-sub">Ortopedi</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-bulanti" data-groups="poliklinik" data-rg-id="bulanti">
+    </details><details class="rg-card" id="recete-bulanti" data-rg-id="bulanti">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Bulantı / kusma (ayaktan)</span><span class="rg-sub">Gastrointestinal / semptom · Acil s. 29</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Bulantı / kusma</span><span class="rg-sub">Gastrointestinal / semptom</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-buson" data-groups="poliklinik" data-rg-id="buson">
+    </details><details class="rg-card" id="recete-buson" data-rg-id="buson">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Buşon (kulak kiri tıkacı)</span><span class="rg-sub">KBB · Acil s. 29</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Buşon (kulak kiri tıkacı)</span><span class="rg-sub">KBB</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-bronsiyolit" data-groups="poliklinik" data-rg-id="bronsiyolit">
+    </details><details class="rg-card" id="recete-bronsiyolit" data-rg-id="bronsiyolit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Bronşiyolit</span><span class="rg-sub">Pediatri · Acil s. 29</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Bronşiyolit</span><span class="rg-sub">Pediatri</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-bit" data-groups="poliklinik" data-rg-id="bit">
+    </details><details class="rg-card" id="recete-bit" data-rg-id="bit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Bit (pediküloz)</span><span class="rg-sub">Dermatoloji / pediatri · Acil s. 29</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Bit (pediküloz)</span><span class="rg-sub">Dermatoloji / pediatri</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-blefarit" data-groups="poliklinik" data-rg-id="blefarit">
+    </details><details class="rg-card" id="recete-blefarit" data-rg-id="blefarit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Blefarit</span><span class="rg-sub">Göz · Acil s. 30</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Blefarit</span><span class="rg-sub">Göz</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-basi_yarasi" data-groups="poliklinik" data-rg-id="basi_yarasi">
+    </details><details class="rg-card" id="recete-basi_yarasi" data-rg-id="basi_yarasi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Bası yarası (dekübit)</span><span class="rg-sub">Dermatoloji / bakım · Acil s. 30</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Bası yarası (dekübit)</span><span class="rg-sub">Dermatoloji / bakım</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-d_vit" data-groups="poliklinik" data-rg-id="d_vit">
+    </details><details class="rg-card" id="recete-d_vit" data-rg-id="d_vit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">D vitamini eksikliği</span><span class="rg-sub">Endokrin / metabolik · Acil s. 30</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">D vitamini eksikliği</span><span class="rg-sub">Endokrin / metabolik</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-diz_agrisi" data-groups="poliklinik" data-rg-id="diz_agrisi">
+    </details><details class="rg-card" id="recete-diz_agrisi" data-rg-id="diz_agrisi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Diz ağrısı</span><span class="rg-sub">Ortopedi · Acil s. 30</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Diz ağrısı</span><span class="rg-sub">Ortopedi</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-dis_apsesi" data-groups="poliklinik" data-rg-id="dis_apsesi">
+    </details><details class="rg-card" id="recete-dis_apsesi" data-rg-id="dis_apsesi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Dental apse</span><span class="rg-sub">Diş / ağız cerrahisi · Acil s. 30</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Dental apse</span><span class="rg-sub">Diş / ağız cerrahisi</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-dismenore" data-groups="poliklinik" data-rg-id="dismenore">
+    </details><details class="rg-card" id="recete-dismenore" data-rg-id="dismenore">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Dismenore</span><span class="rg-sub">Kadın doğum · Acil s. 31</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Dismenore</span><span class="rg-sub">Kadın doğum</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-dakriyosistit" data-groups="poliklinik" data-rg-id="dakriyosistit">
+    </details><details class="rg-card" id="recete-dakriyosistit" data-rg-id="dakriyosistit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Dakriyosistit (yenidoğan/ çocuk)</span><span class="rg-sub">Göz · Acil s. 31</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Dakriyosistit (yenidoğan/ çocuk)</span><span class="rg-sub">Göz</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-diaper_dermatit" data-groups="poliklinik" data-rg-id="diaper_dermatit">
+    </details><details class="rg-card" id="recete-diaper_dermatit" data-rg-id="diaper_dermatit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Diaper dermatit (bez dermatiti)</span><span class="rg-sub">Pediatri / dermatoloji · Acil s. 31</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Diaper dermatit (bez dermatiti)</span><span class="rg-sub">Pediatri / dermatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-dvt" data-groups="poliklinik" data-rg-id="dvt">
+    </details><details class="rg-card" id="recete-dvt" data-rg-id="dvt">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Derin ven trombozu (DVT)</span><span class="rg-sub">Kardiyovasküler / hematoloji · Acil s. 31</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Derin ven trombozu (DVT)</span><span class="rg-sub">Kardiyovasküler / hematoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-disk_hernisi" data-groups="poliklinik" data-rg-id="disk_hernisi">
+    </details><details class="rg-card" id="recete-disk_hernisi" data-rg-id="disk_hernisi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Lomber disk hernisi</span><span class="rg-sub">Ortopedi / nöroşirürji · Acil s. 31</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Lomber disk hernisi</span><span class="rg-sub">Ortopedi / nöroşirürji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-egzema" data-groups="poliklinik" data-rg-id="egzema">
+    </details><details class="rg-card" id="recete-egzema" data-rg-id="egzema">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Egzema (atopik dermatit)</span><span class="rg-sub">Dermatoloji · Acil s. 32</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Egzema (atopik dermatit)</span><span class="rg-sub">Dermatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-eklem_agrisi" data-groups="poliklinik" data-rg-id="eklem_agrisi">
+    </details><details class="rg-card" id="recete-eklem_agrisi" data-rg-id="eklem_agrisi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Eklem ağrısı (artralji)</span><span class="rg-sub">Romatoloji / ortopedi · Acil s. 32</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Eklem ağrısı (artralji)</span><span class="rg-sub">Romatoloji / ortopedi</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-farenjit" data-groups="poliklinik" data-rg-id="farenjit">
+    </details><details class="rg-card" id="recete-farenjit" data-rg-id="farenjit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Farenjit (akut)</span><span class="rg-sub">KBB / enfeksiyon · Acil s. 32</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Farenjit (akut)</span><span class="rg-sub">KBB / enfeksiyon</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-folikulit" data-groups="poliklinik" data-rg-id="folikulit">
+    </details><details class="rg-card" id="recete-folikulit" data-rg-id="folikulit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Folikülit</span><span class="rg-sub">Dermatoloji · Acil s. 32</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Folikülit</span><span class="rg-sub">Dermatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-periferik_yuz_felci" data-groups="poliklinik" data-rg-id="periferik_yuz_felci">
+    </details><details class="rg-card" id="recete-periferik_yuz_felci" data-rg-id="periferik_yuz_felci">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Fasiyal paralizi (periferik)</span><span class="rg-sub">Nöroloji · Acil s. 32</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Fasiyal paralizi (periferik)</span><span class="rg-sub">Nöroloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-fronkul_karbonkul" data-groups="poliklinik" data-rg-id="fronkul_karbonkul">
+    </details><details class="rg-card" id="recete-fronkul_karbonkul" data-rg-id="fronkul_karbonkul">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Fronkül / karbonkül</span><span class="rg-sub">Dermatoloji · Acil s. 33</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Fronkül / karbonkül</span><span class="rg-sub">Dermatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-fmf_atagi" data-groups="poliklinik" data-rg-id="fmf_atagi">
+    </details><details class="rg-card" id="recete-fmf_atagi" data-rg-id="fmf_atagi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">FMF atağı (Ailevi Akdeniz Ateşi)</span><span class="rg-sub">Romatoloji · Acil s. 33</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">FMF atağı (Ailevi Akdeniz Ateşi)</span><span class="rg-sub">Romatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-gastrit" data-groups="poliklinik" data-rg-id="gastrit">
+    </details><details class="rg-card" id="recete-gastrit" data-rg-id="gastrit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Gastrit / dispepsi</span><span class="rg-sub">Gastrointestinal · Acil s. 33</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Gastrit / dispepsi</span><span class="rg-sub">Gastrointestinal</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-gaz_flatus" data-groups="poliklinik" data-rg-id="gaz_flatus">
+    </details><details class="rg-card" id="recete-gaz_flatus" data-rg-id="gaz_flatus">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Gaz (flatus) / şişkinlik</span><span class="rg-sub">Gastrointestinal · Acil s. 33</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Gaz (flatus) / şişkinlik</span><span class="rg-sub">Gastrointestinal</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-gonartroz" data-groups="poliklinik" data-rg-id="gonartroz">
+    </details><details class="rg-card" id="recete-gonartroz" data-rg-id="gonartroz">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Gonartroz (diz osteoartriti)</span><span class="rg-sub">Ortopedi / romatoloji · Acil s. 33</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Gonartroz (diz osteoartriti)</span><span class="rg-sub">Ortopedi / romatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-genital_ulser_sigil" data-groups="poliklinik" data-rg-id="genital_ulser_sigil">
+    </details><details class="rg-card" id="recete-genital_ulser_sigil" data-rg-id="genital_ulser_sigil">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Genital ülser / siğil</span><span class="rg-sub">Kadın doğum / dermatoloji · Acil s. 34</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Genital ülser / siğil</span><span class="rg-sub">Kadın doğum / dermatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-genital_akinti" data-groups="poliklinik" data-rg-id="genital_akinti">
+    </details><details class="rg-card" id="recete-genital_akinti" data-rg-id="genital_akinti">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Genital akıntı</span><span class="rg-sub">Kadın doğum / üroloji · Acil s. 34</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Genital akıntı</span><span class="rg-sub">Kadın doğum / üroloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-goz_kurulugu" data-groups="poliklinik" data-rg-id="goz_kurulugu">
+    </details><details class="rg-card" id="recete-goz_kurulugu" data-rg-id="goz_kurulugu">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Göz kuruluğu (kuru göz)</span><span class="rg-sub">Göz · Acil s. 34</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Göz kuruluğu (kuru göz)</span><span class="rg-sub">Göz</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-gunes_yanigi" data-groups="poliklinik" data-rg-id="gunes_yanigi">
+    </details><details class="rg-card" id="recete-gunes_yanigi" data-rg-id="gunes_yanigi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Güneş yanığı</span><span class="rg-sub">Dermatoloji · Acil s. 34</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Güneş yanığı</span><span class="rg-sub">Dermatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-gebe_emziren_receteleri" data-groups="poliklinik" data-rg-id="gebe_emziren_receteleri">
+    </details><details class="rg-card" id="recete-gebe_emziren_receteleri" data-rg-id="gebe_emziren_receteleri">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Gebe / emziren reçeteleri</span><span class="rg-sub">Özel hasta grubu · Acil s. 35</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Gebe / emziren reçeteleri</span><span class="rg-sub">Özel hasta grubu</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-hemoroid" data-groups="poliklinik" data-rg-id="hemoroid">
+    </details><details class="rg-card" id="recete-hemoroid" data-rg-id="hemoroid">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Hemoroid (iç/ dış)</span><span class="rg-sub">Genel cerrahi · Acil s. 36</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Hemoroid (iç/ dış)</span><span class="rg-sub">Genel cerrahi</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-hibernasyon_saldirganlik" data-groups="poliklinik" data-rg-id="hibernasyon_saldirganlik">
+    </details><details class="rg-card" id="recete-hibernasyon_saldirganlik" data-rg-id="hibernasyon_saldirganlik">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Hibernasyon (aşırı uyku) / saldırganlık</span><span class="rg-sub">Psikiyatri / nöroloji · Acil s. 36</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Hibernasyon (aşırı uyku) / saldırganlık</span><span class="rg-sub">Psikiyatri / nöroloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-hiperhidroz" data-groups="poliklinik" data-rg-id="hiperhidroz">
+    </details><details class="rg-card" id="recete-hiperhidroz" data-rg-id="hiperhidroz">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Hiperhidroz (aşırı terleme)</span><span class="rg-sub">Dermatoloji · Acil s. 36</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Hiperhidroz (aşırı terleme)</span><span class="rg-sub">Dermatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-miksedem_komasi" data-groups="poliklinik" data-rg-id="miksedem_komasi">
+    </details><details class="rg-card" id="recete-miksedem_komasi" data-rg-id="miksedem_komasi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Hipotiroidi koması (miksödem koması)</span><span class="rg-sub">Endokrin · Acil s. 36</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Hipotiroidi koması (miksödem koması)</span><span class="rg-sub">Endokrin</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-impetigo" data-groups="poliklinik" data-rg-id="impetigo">
+    </details><details class="rg-card" id="recete-impetigo" data-rg-id="impetigo">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">İmpetigo</span><span class="rg-sub">Dermatoloji · Acil s. 36</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">İmpetigo</span><span class="rg-sub">Dermatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-istahsizlik" data-groups="poliklinik" data-rg-id="istahsizlik">
+    </details><details class="rg-card" id="recete-istahsizlik" data-rg-id="istahsizlik">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">İştahsızlık (anoreksiya semptomu)</span><span class="rg-sub">İç hastalıkları / pediatri · Acil s. 36</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">İştahsızlık (anoreksiya semptomu)</span><span class="rg-sub">İç hastalıkları / pediatri</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-akut_pyelonefrit" data-groups="poliklinik" data-rg-id="akut_pyelonefrit">
+    </details><details class="rg-card" id="recete-akut_pyelonefrit" data-rg-id="akut_pyelonefrit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">İdrar yolu enfeksiyonu (üst) / Akut pyelonefrit</span><span class="rg-sub">Nefroloji / üroloji · Acil s. 37</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">İdrar yolu enfeksiyonu (üst) / Akut pyelonefrit</span><span class="rg-sub">Nefroloji / üroloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-basit_sistit" data-groups="poliklinik" data-rg-id="basit_sistit">
+    </details><details class="rg-card" id="recete-basit_sistit" data-rg-id="basit_sistit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">İdrar yolu enfeksiyonu (alt) / Basit sistit</span><span class="rg-sub">Nefroloji / üroloji · Acil s. 37</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">İdrar yolu enfeksiyonu (alt) / Basit sistit</span><span class="rg-sub">Nefroloji / üroloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-idrar_inkontinansi" data-groups="poliklinik" data-rg-id="idrar_inkontinansi">
+    </details><details class="rg-card" id="recete-idrar_inkontinansi" data-rg-id="idrar_inkontinansi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">İdrar inkontinansı</span><span class="rg-sub">Üroloji / kadın doğum · Acil s. 37</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">İdrar inkontinansı</span><span class="rg-sub">Üroloji / kadın doğum</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-intertrigo" data-groups="poliklinik" data-rg-id="intertrigo">
+    </details><details class="rg-card" id="recete-intertrigo" data-rg-id="intertrigo">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">İntertrigo</span><span class="rg-sub">Dermatoloji · Acil s. 37</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">İntertrigo</span><span class="rg-sub">Dermatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-kesi" data-groups="poliklinik" data-rg-id="kesi">
+    </details><details class="rg-card" id="recete-kesi" data-rg-id="kesi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Kesi (en azör yara/laserasyon)</span><span class="rg-sub">Acil / minor cerrahi · Acil s. 38</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Kesi (en azör yara/laserasyon)</span><span class="rg-sub">Acil / minor cerrahi</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-konstipasyon" data-groups="poliklinik" data-rg-id="konstipasyon">
+    </details><details class="rg-card" id="recete-konstipasyon" data-rg-id="konstipasyon">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Konstipasyon (kabızlık)</span><span class="rg-sub">Gastroenteroloji · Acil s. 38</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Konstipasyon (kabızlık)</span><span class="rg-sub">Gastroenteroloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-konversiyon" data-groups="poliklinik" data-rg-id="konversiyon">
+    </details><details class="rg-card" id="recete-konversiyon" data-rg-id="konversiyon">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Konversiyon bozukluğu (fonksiyonel nörolojik belirti)</span><span class="rg-sub">Psikiyatri / nöroloji · Acil s. 38</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Konversiyon bozukluğu (fonksiyonel nörolojik belirti)</span><span class="rg-sub">Psikiyatri / nöroloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-korneal_yabanci_cisim_abrasyon" data-groups="poliklinik" data-rg-id="korneal_yabanci_cisim_abrasyon">
+    </details><details class="rg-card" id="recete-korneal_yabanci_cisim_abrasyon" data-rg-id="korneal_yabanci_cisim_abrasyon">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Kornea yaralanması / yabancı cisim</span><span class="rg-sub">Göz · Acil s. 38</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Kornea yaralanması / yabancı cisim</span><span class="rg-sub">Göz</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-kum_dusurme" data-groups="poliklinik" data-rg-id="kum_dusurme">
+    </details><details class="rg-card" id="recete-kum_dusurme" data-rg-id="kum_dusurme">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Kum düşürme (üreter taşı)</span><span class="rg-sub">Üroloji · Acil s. 38</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Kum düşürme (üreter taşı)</span><span class="rg-sub">Üroloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-kaynak_isigi" data-groups="poliklinik" data-rg-id="kaynak_isigi">
+    </details><details class="rg-card" id="recete-kaynak_isigi" data-rg-id="kaynak_isigi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Kaynak ışığına maruziyet (fotokeratit)</span><span class="rg-sub">Göz · Acil s. 39</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Kaynak ışığına maruziyet (fotokeratit)</span><span class="rg-sub">Göz</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-konjonktivit" data-groups="poliklinik" data-rg-id="konjonktivit">
+    </details><details class="rg-card" id="recete-konjonktivit" data-rg-id="konjonktivit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Konjonktivit (akut)</span><span class="rg-sub">Göz · Acil s. 39</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Konjonktivit (akut)</span><span class="rg-sub">Göz</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-kronik_bronşit" data-groups="poliklinik" data-rg-id="kronik_bronşit">
+    </details><details class="rg-card" id="recete-kronik_bronşit" data-rg-id="kronik_bronşit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Kronik bronşit alevlenmesi</span><span class="rg-sub">Solunum · Acil s. 39</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Kronik bronşit alevlenmesi</span><span class="rg-sub">Solunum</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-kronik_gut" data-groups="poliklinik" data-rg-id="kronik_gut">
+    </details><details class="rg-card" id="recete-kronik_gut" data-rg-id="kronik_gut">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Kronik gut / gut artriti</span><span class="rg-sub">Romatoloji · Acil s. 39</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Kronik gut / gut artriti</span><span class="rg-sub">Romatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-kizamik_kizamikcik_kabakulak" data-groups="poliklinik" data-rg-id="kizamik_kizamikcik_kabakulak">
+    </details><details class="rg-card" id="recete-kizamik_kizamikcik_kabakulak" data-rg-id="kizamik_kizamikcik_kabakulak">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Kızamık / kızamıkçık / kabakulak</span><span class="rg-sub">Pediatri / enfeksiyon · Acil s. 39</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Kızamık / kızamıkçık / kabakulak</span><span class="rg-sub">Pediatri / enfeksiyon</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-miyalji" data-groups="poliklinik" data-rg-id="miyalji">
+    </details><details class="rg-card" id="recete-miyalji" data-rg-id="miyalji">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Miyalji (kas ağrısı)</span><span class="rg-sub">Romatoloji / iç hastalıkları · Acil s. 40</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Miyalji (kas ağrısı)</span><span class="rg-sub">Romatoloji / iç hastalıkları</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-mantar_zehirlenmesi" data-groups="poliklinik" data-rg-id="mantar_zehirlenmesi">
+    </details><details class="rg-card" id="recete-mantar_zehirlenmesi" data-rg-id="mantar_zehirlenmesi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Mantar zehirlenmesi</span><span class="rg-sub">Toksikoloji · Acil s. 40</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Mantar zehirlenmesi</span><span class="rg-sub">Toksikoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-melazma" data-groups="poliklinik" data-rg-id="melazma">
+    </details><details class="rg-card" id="recete-melazma" data-rg-id="melazma">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Melazma (kloazma)</span><span class="rg-sub">Dermatoloji · Acil s. 40</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Melazma (kloazma)</span><span class="rg-sub">Dermatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-meme_basi_catlagi" data-groups="poliklinik" data-rg-id="meme_basi_catlagi">
+    </details><details class="rg-card" id="recete-meme_basi_catlagi" data-rg-id="meme_basi_catlagi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Meme başı çatlağı</span><span class="rg-sub">Kadın doğum / emzirme · Acil s. 40</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Meme başı çatlağı</span><span class="rg-sub">Kadın doğum / emzirme</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-akut_otitis_media" data-groups="poliklinik" data-rg-id="akut_otitis_media">
+    </details><details class="rg-card" id="recete-akut_otitis_media" data-rg-id="akut_otitis_media">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Otitis media (akut)</span><span class="rg-sub">KBB / pediatri · Acil s. 40</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Otitis media (akut)</span><span class="rg-sub">KBB / pediatri</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-otitis_interna" data-groups="poliklinik" data-rg-id="otitis_interna">
+    </details><details class="rg-card" id="recete-otitis_interna" data-rg-id="otitis_interna">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Otitis interna (labirentit)</span><span class="rg-sub">KBB / nöroloji · Acil s. 41</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Otitis interna (labirentit)</span><span class="rg-sub">KBB / nöroloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-otitis_eksterna" data-groups="poliklinik" data-rg-id="otitis_eksterna">
+    </details><details class="rg-card" id="recete-otitis_eksterna" data-rg-id="otitis_eksterna">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Otitis eksterna (akut dış kulak iltihabı)</span><span class="rg-sub">KBB · Acil s. 41</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Otitis eksterna (akut dış kulak iltihabı)</span><span class="rg-sub">KBB</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-oksiyur_askaris" data-groups="poliklinik" data-rg-id="oksiyur_askaris">
+    </details><details class="rg-card" id="recete-oksiyur_askaris" data-rg-id="oksiyur_askaris">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Oksiyur / askaris (barsak parazitleri)</span><span class="rg-sub">Enfeksiyon / parazitoloji · Acil s. 41</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Oksiyur / askaris (barsak parazitleri)</span><span class="rg-sub">Enfeksiyon / parazitoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-osteoporoz" data-groups="poliklinik" data-rg-id="osteoporoz">
+    </details><details class="rg-card" id="recete-osteoporoz" data-rg-id="osteoporoz">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Osteoporoz</span><span class="rg-sub">Endokrin / ortopedi · Acil s. 41</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Osteoporoz</span><span class="rg-sub">Endokrin / ortopedi</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-orbital_selulit" data-groups="poliklinik" data-rg-id="orbital_selulit">
+    </details><details class="rg-card" id="recete-orbital_selulit" data-rg-id="orbital_selulit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Orbital selülit</span><span class="rg-sub">Göz / KBB · Acil s. 41</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Orbital selülit</span><span class="rg-sub">Göz / KBB</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-pnomoni" data-groups="poliklinik" data-rg-id="pnomoni">
+    </details><details class="rg-card" id="recete-pnomoni" data-rg-id="pnomoni">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Pnömoni (toplum kökenli)</span><span class="rg-sub">Solunum / enfeksiyon · Acil s. 42</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Pnömoni (toplum kökenli)</span><span class="rg-sub">Solunum / enfeksiyon</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-pamukcuk" data-groups="poliklinik" data-rg-id="pamukcuk">
+    </details><details class="rg-card" id="recete-pamukcuk" data-rg-id="pamukcuk">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Pamukçuk (oral moniliazis)</span><span class="rg-sub">Ağız / pediatri / enfeksiyon · Acil s. 42</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Pamukçuk (oral moniliazis)</span><span class="rg-sub">Ağız / pediatri / enfeksiyon</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-paronisya" data-groups="poliklinik" data-rg-id="paronisya">
+    </details><details class="rg-card" id="recete-paronisya" data-rg-id="paronisya">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Paronişya (tırnak çevresi enfeksiyonu)</span><span class="rg-sub">Dermatoloji / el cerrahisi · Acil s. 42</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Paronişya (tırnak çevresi enfeksiyonu)</span><span class="rg-sub">Dermatoloji / el cerrahisi</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-puerperal_mastit" data-groups="poliklinik" data-rg-id="puerperal_mastit">
+    </details><details class="rg-card" id="recete-puerperal_mastit" data-rg-id="puerperal_mastit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Puerperal mastit</span><span class="rg-sub">Kadın doğum / emzirme · Acil s. 42</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Puerperal mastit</span><span class="rg-sub">Kadın doğum / emzirme</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-peptik_ulser" data-groups="poliklinik" data-rg-id="peptik_ulser">
+    </details><details class="rg-card" id="recete-peptik_ulser" data-rg-id="peptik_ulser">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Peptik ülser</span><span class="rg-sub">Gastrointestinal · Acil s. 43</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Peptik ülser</span><span class="rg-sub">Gastrointestinal</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-reflu" data-groups="poliklinik" data-rg-id="reflu">
+    </details><details class="rg-card" id="recete-reflu" data-rg-id="reflu">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Gastroözofageal reflü (GERD)</span><span class="rg-sub">Gastrointestinal · Acil s. 43</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Gastroözofageal reflü (GERD)</span><span class="rg-sub">Gastrointestinal</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-rasitizm" data-groups="poliklinik" data-rg-id="rasitizm">
+    </details><details class="rg-card" id="recete-rasitizm" data-rg-id="rasitizm">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Raşitizm</span><span class="rg-sub">Pediatri / endokrin · Acil s. 43</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Raşitizm</span><span class="rg-sub">Pediatri / endokrin</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-replantasyon" data-groups="poliklinik" data-rg-id="replantasyon">
+    </details><details class="rg-card" id="recete-replantasyon" data-rg-id="replantasyon">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Replantasyon (amputasyon sonrası)</span><span class="rg-sub">Ortopedi / plastik cerrahi · Acil s. 43</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Replantasyon (amputasyon sonrası)</span><span class="rg-sub">Ortopedi / plastik cerrahi</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-seboreik_dermatit" data-groups="poliklinik" data-rg-id="seboreik_dermatit">
+    </details><details class="rg-card" id="recete-seboreik_dermatit" data-rg-id="seboreik_dermatit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Seboreik dermatit</span><span class="rg-sub">Dermatoloji · Acil s. 43</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Seboreik dermatit</span><span class="rg-sub">Dermatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-uyuz" data-groups="poliklinik" data-rg-id="uyuz">
+    </details><details class="rg-card" id="recete-uyuz" data-rg-id="uyuz">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Uyuz (skabies)</span><span class="rg-sub">Dermatoloji / enfeksiyon · Acil s. 44</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Uyuz (skabies)</span><span class="rg-sub">Dermatoloji / enfeksiyon</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-vertigo" data-groups="poliklinik" data-rg-id="vertigo">
+    </details><details class="rg-card" id="recete-vertigo" data-rg-id="vertigo">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Vertigo (genel yaklaşım)</span><span class="rg-sub">Nöroloji / KBB · Acil s. 44</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Vertigo (genel yaklaşım)</span><span class="rg-sub">Nöroloji / KBB</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-verru" data-groups="poliklinik" data-rg-id="verru">
+    </details><details class="rg-card" id="recete-verru" data-rg-id="verru">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Verru (deri siğili / HPV)</span><span class="rg-sub">Dermatoloji · Acil s. 44</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Verru (deri siğili / HPV)</span><span class="rg-sub">Dermatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-varis" data-groups="poliklinik" data-rg-id="varis">
+    </details><details class="rg-card" id="recete-varis" data-rg-id="varis">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Varis (kronik venöz yetmezlik)</span><span class="rg-sub">Vasküler cerrahi / dermatoloji · Acil s. 44</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Varis (kronik venöz yetmezlik)</span><span class="rg-sub">Vasküler cerrahi / dermatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-yumusak_doku_travmasi" data-groups="poliklinik" data-rg-id="yumusak_doku_travmasi">
+    </details><details class="rg-card" id="recete-yumusak_doku_travmasi" data-rg-id="yumusak_doku_travmasi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Yumuşak doku travması (kontüzyon/ strain)</span><span class="rg-sub">Ortopedi / acil · Acil s. 44</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Yumuşak doku travması (kontüzyon/ strain)</span><span class="rg-sub">Ortopedi / acil</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-selulit" data-groups="poliklinik" data-rg-id="selulit">
+    </details><details class="rg-card" id="recete-selulit" data-rg-id="selulit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Yumuşak doku enfeksiyonu (selülit)</span><span class="rg-sub">Enfeksiyon / dermatoloji · Acil s. 44</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Yumuşak doku enfeksiyonu (selülit)</span><span class="rg-sub">Enfeksiyon / dermatoloji</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-yenidogan_konjunktivit" data-groups="poliklinik" data-rg-id="yenidogan_konjunktivit">
+    </details><details class="rg-card" id="recete-yenidogan_konjunktivit" data-rg-id="yenidogan_konjunktivit">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Yenidoğan konjunktiviti (oftalmia neonatorum)</span><span class="rg-sub">Pediatri / göz · Acil s. 45</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Yenidoğan konjunktiviti (oftalmia neonatorum)</span><span class="rg-sub">Pediatri / göz</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-yenidogan_sariligi" data-groups="poliklinik" data-rg-id="yenidogan_sariligi">
+    </details><details class="rg-card" id="recete-yenidogan_sariligi" data-rg-id="yenidogan_sariligi">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Yenidoğan sarılığı (hiperbilirubinemi)</span><span class="rg-sub">Pediatri / yenidoğan · Acil s. 45</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Yenidoğan sarılığı (hiperbilirubinemi)</span><span class="rg-sub">Pediatri / yenidoğan</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
-    </details><details class="rg-card" id="recete-zona_zoster" data-groups="poliklinik" data-rg-id="zona_zoster">
+    </details><details class="rg-card" id="recete-zona_zoster" data-rg-id="zona_zoster">
       <summary class="rg-head">
         <span class="rg-arrow" aria-hidden="true">▸</span>
-        <span class="rg-title-wrap"><span class="rg-title">Zona zoster (herpes zoster)</span><span class="rg-sub">Dermatoloji / enfeksiyon · Acil s. 45</span></span>
-        <span class="rg-chips"><span class="rg-chip rg-chip-poli">Poliklinik</span></span>
+        <span class="rg-title-wrap"><span class="rg-title">Zona zoster (herpes zoster)</span><span class="rg-sub">Dermatoloji / enfeksiyon</span></span>
       </summary>
       <div class="rg-body" data-rg-body></div>
     </details></div>
   <p class="rg-empty" id="rgEmpty" hidden>Aramanla eşleşen başlık bulunamadı; başka bir kelime dene (ör. ateş, kalp, antibiyotik).</p>
-  <p class="tool-note">Bu rehberdeki başlıklar fotoğraftaki içindekiler listesine göredir; ilaç bilgileri sitedeki ilaç güvenlik veritabanından (205 kayıt) otomatik birleştirilir. Dozlar ve endikasyonlar kılavuzlar arasında değişebilir; yerel protokol, hastane formüleri ve güncel SmPC esastır.</p>
+  <p class="tool-note">Başlıklar tek listede tutulur. <strong>Serum / acil uygulama</strong> anlık rahatlama, <strong>taburcu reçetesi</strong> ise ileride rahatlama ve tedavi içindir. Dozlar ve endikasyonlar kılavuzlar arasında değişebilir; yerel protokol, hastane formüleri ve güncel SmPC esastır.</p>
 </main>
 <footer class="site-foot">
   <p><strong>Acil Hekimliği</strong> • kişisel çalışma rehberi • tanı ve tedavide güncel kılavuz, kurum protokolü ve uzman konsültasyonu esastır.</p>
-  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="hizli-karar.html">Hızlı karar kartı</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="etkilesim.html">İlaç etkileşimi</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="order-recete.html">Order ve reçete</a> · <a href="recete-rehberi.html">Reçete rehberi</a> · <a href="terimler.html">Terim kartları</a> · <a href="gorsel-rehberler.html">Görsel rehberler</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
+  <p class="foot-links"><a href="hesaplamalar.html">Klinik hesaplamalar</a> · <a href="hizli-karar.html">Hızlı karar kartı</a> · <a href="doz-hesaplama.html">Doz hesaplama</a> · <a href="etkilesim.html">İlaç etkileşimi</a> · <a href="triyaj.html">Triyaj sihirbazı</a> · <a href="order-recete.html">Order, serum, reçete</a> · <a href="recete-rehberi.html">Reçete ve tedavi rehberi</a> · <a href="terimler.html">Terim kartları</a> · <a href="gorsel-rehberler.html">Görsel rehberler</a> · <button type="button" class="link-btn" id="shortcutHelpLink">Kısayollar (?)</button> · <button type="button" class="link-btn" id="offlineInfoBtn">Çevrimdışı kullanım</button></p>
   <p class="foot-updated">Son güncelleme: 2026-12-27</p>
 </footer>
 <script src="assets/acil-lazy.js" defer></script>

@@ -1180,8 +1180,8 @@
         "</span>" +
       "</div>" +
       '<div class="ip-body">' +
-        '<dl class="dp-list">' + content.rows + "</dl>" +
-        '<div class="dp-foot">' + escHtml(content.foot) + "</div>" +
+        (content.html ? content.html : '<dl class="dp-list">' + content.rows + "</dl>") +
+        (content.foot ? '<div class="dp-foot">' + escHtml(content.foot) + "</div>" : "") +
       "</div>" +
       '<div class="ip-bar">' +
         '<span class="ip-zoom" role="group" aria-label="Kart yakınlaştırma">' +
@@ -1280,7 +1280,30 @@
     Array.prototype.forEach.call(root.querySelectorAll(".hl-term[data-term], .hl-crit[data-term], .hl-route[data-term]"), function (el) { wireInfoTrigger(el, "term"); });
   }
 
+  function initKeyCards() {
+    document.addEventListener("click", function (e) {
+      var btn = e.target && e.target.closest ? e.target.closest("[data-key-card]") : null;
+      if (!btn) return;
+      e.preventDefault();
+      e.stopPropagation();
+      if (e.stopImmediatePropagation) e.stopImmediatePropagation();
+      var tpl = document.getElementById(btn.getAttribute("data-key-card"));
+      if (!tpl) return;
+      var html = tpl.innerHTML;
+      if (!html || !html.trim()) return;
+      openInfoCard(btn, {
+        title: "Hedefler / Kritik / Konsültasyon",
+        kind: "Tedavi",
+        tagClass: "",
+        html: '<div class="key-card-html">' + html + "</div>",
+        wide: true,
+        foot: "Başlıktan taşı, sağ alt köşeden büyüt/küçült; 📌 ile sabitle."
+      }, btn);
+    });
+  }
+
   function initInfoCards() {
+    initKeyCards();
     bindInfoTriggers(document);
     if (window.ACIL_LAZY) window.ACIL_LAZY.idle(function () {
       if ($(".hl-drug[data-drug]") && !window.ACIL_DRUGS) window.ACIL_LAZY.drugs();

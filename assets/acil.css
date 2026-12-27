@@ -3078,3 +3078,246 @@ html.acil-big .head-links a, html.acil-big .head-tools summary { padding-top: 8p
 [data-theme="dark"] .prio-legend .pl-essential { color: #6ee7b7; }
 [data-theme="dark"] .prio-legend .pl-alt { color: #fcd34d; }
 
+/* =====================================================================
+   Aralık 2026 arayüz düzenlemeleri: adım kutuları, anahtar kartı,
+   ayırıcı tanı vurgusu, sevk/taburculuk dilleri, serum-reçete akışı
+   ===================================================================== */
+
+/* Numaralı tedavi adımları: başında nokta yok; numara kutuda, başlık renkli, adım kendi kutusunda */
+ol.fl-steps { gap: 9px; }
+ol.fl-steps > li.fl-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 0;
+  padding: 10px 12px 9px;
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, var(--line));
+  border-left: 4px solid color-mix(in srgb, var(--accent) 72%, var(--line));
+  border-radius: 12px;
+  background: color-mix(in srgb, var(--accent) 4%, var(--card));
+}
+.fl-stepnum {
+  flex: none;
+  width: 27px;
+  height: 27px;
+  margin-top: 0;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #1d4ed8 0%, #0e7490 100%);
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 850;
+  line-height: 1;
+  display: inline-grid;
+  place-items: center;
+  box-shadow: 0 1px 0 color-mix(in srgb, #000000 24%, transparent);
+}
+.fl-steptitle {
+  margin: 0 0 4px;
+  font-size: 0.94rem;
+  font-weight: 800;
+  line-height: 1.35;
+  color: color-mix(in srgb, #1d4ed8 76%, var(--ink));
+}
+[data-theme="dark"] .fl-steptitle { color: #93c5fd; }
+.fl-stepbody .fl-row .fl-dot { color: color-mix(in srgb, var(--accent) 74%, var(--ink)); }
+.fl-stepbody .fl-steptext { margin: 0; }
+.fl-step.fl-prio-first { border-left-color: #15803d; background: color-mix(in srgb, #22c55e 5%, var(--card)); }
+.fl-step.fl-prio-essential { border-left-color: #1d4ed8; background: color-mix(in srgb, #3b82f6 6%, var(--card)); }
+.fl-step.fl-prio-alt { border-left-color: #b45309; background: color-mix(in srgb, #f59e0b 6%, var(--card)); }
+.dp-list dd .fl-steptitle { margin-bottom: 3px; font-size: 0.92em; }
+.dp-list dd ol.fl-steps > li.fl-step { padding: 7px 8px; gap: 7px; border-radius: 9px; }
+.dp-list dd .fl-stepnum { background: color-mix(in srgb, #1d4ed8 14%, transparent); color: color-mix(in srgb, #1d4ed8 85%, var(--ink)); box-shadow: none; }
+[data-theme="dark"] .dp-list dd .fl-stepnum { color: #bfdbfe; }
+
+/* Ana başlık sağındaki tek tuş: Hedefler / Kritik / Konsültasyon kartı */
+.fkey-btn {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  flex: none;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, #1d4ed8 36%, var(--line));
+  background: color-mix(in srgb, #1d4ed8 8%, var(--card));
+  color: color-mix(in srgb, #1d4ed8 78%, var(--ink));
+  font: inherit;
+  font-size: 0.76rem;
+  font-weight: 750;
+  line-height: 1.25;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 0.12s ease, background 0.12s ease;
+}
+.fkey-btn:hover, .fkey-btn:focus-visible { border-color: #1d4ed8; background: color-mix(in srgb, #1d4ed8 13%, var(--card)); }
+[data-theme="dark"] .fkey-btn { color: #bfdbfe; border-color: color-mix(in srgb, #60a5fa 42%, var(--line)); background: color-mix(in srgb, #3b82f6 12%, var(--card)); }
+.key-card-html { display: flex; flex-direction: column; gap: 8px; }
+.key-card-html ul.fl { margin: 0; padding: 0; gap: 8px; }
+.key-card-html ul.fl > li.fl-block + li.fl-block { margin-top: 0; padding-top: 0; border-top: 0; }
+.key-card-html .fl-callout { margin: 0; }
+.key-card-html .fl-callout-list { margin-top: 4px; }
+@media (max-width: 700px) {
+  .fsec h2 { flex-wrap: wrap; row-gap: 6px; }
+  .fkey-btn { margin-left: 31px; white-space: normal; text-align: left; }
+}
+
+/* Ayırıcı tanı: ana tanıdan ayrımı vurgulu kutu ve blok başlıkları */
+.dd-contrast {
+  margin: 0 0 10px;
+  padding: 9px 11px 9px;
+  border: 1px solid color-mix(in srgb, #1d4ed8 30%, var(--line));
+  border-left: 4px solid #1d4ed8;
+  border-radius: 0 10px 10px 0;
+  background: color-mix(in srgb, #3b82f6 5%, var(--card));
+}
+.dd-contrast-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-bottom: 6px; }
+.dd-contrast-tag { display: inline-block; padding: 2px 8px; border-radius: 999px; background: #1d4ed8; color: #ffffff; font-size: 0.62rem; font-weight: 850; letter-spacing: 0.045em; white-space: nowrap; }
+.dd-contrast-pair { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 5px; }
+.dd-cmp { display: inline-flex; align-items: baseline; gap: 4px; padding: 2px 7px; border-radius: 7px; font-size: 0.78rem; line-height: 1.35; }
+.dd-cmp small { font-size: 0.59rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; opacity: 0.82; }
+.dd-cmp-src { background: color-mix(in srgb, #0e7490 12%, var(--card)); color: color-mix(in srgb, #0e7490 80%, var(--ink)); }
+.dd-cmp-cand { background: color-mix(in srgb, #d97706 14%, var(--card)); color: #92400e; }
+.dd-cmp-neq { font-size: 1rem; font-weight: 900; color: #b45309; line-height: 1; }
+[data-theme="dark"] .dd-cmp-src { color: #7dd3fc; }
+[data-theme="dark"] .dd-cmp-cand { color: #fcd34d; }
+.dd-contrast-lead { margin: 0; font-size: 0.88rem; font-weight: 650; line-height: 1.5; color: var(--ink); }
+.dd-block-key { border-left: 3px solid #d97706; padding: 7px 9px 6px; border-radius: 0 8px 8px 0; background: color-mix(in srgb, #f59e0b 6%, transparent); }
+.dd-block-key h4 { color: #92400e; }
+[data-theme="dark"] .dd-block-key h4 { color: #fcd34d; }
+.dd-summary .dd-main strong { color: var(--ink); }
+.dd-summary .dd-sum-diff { color: var(--muted); }
+.dd-item[open] .dd-btn { background: #1d4ed8; border-color: #1d4ed8; color: #ffffff; }
+
+/* Öncelik/alternatif renkleri: yeşil tonları yerine belirgin ayrım */
+.rg-lg-first, .rx-cl-first { color: #15803d; }
+.rg-lg-essential, .rx-cl-essential { color: #1d4ed8; }
+.rg-lg-alt, .rx-cl-alt { color: #b45309; }
+.rg-lg-addon, .rx-cl-addon { color: #475569; }
+.rx-cl-ord { color: #6d28d9; }
+[data-theme="dark"] .rg-lg-first, [data-theme="dark"] .rx-cl-first { color: #86efac; }
+[data-theme="dark"] .rg-lg-essential, [data-theme="dark"] .rx-cl-essential { color: #93c5fd; }
+[data-theme="dark"] .rg-lg-alt, [data-theme="dark"] .rx-cl-alt { color: #fcd34d; }
+[data-theme="dark"] .rg-lg-addon, [data-theme="dark"] .rx-cl-addon { color: #cbd5e1; }
+[data-theme="dark"] .rx-cl-ord { color: #c4b5fd; }
+
+.rg-tier-badge.rg-tier-first, .rx-tier-badge-first {
+  color: #15803d;
+  background: color-mix(in srgb, #22c55e 13%, transparent);
+  border-color: color-mix(in srgb, #15803d 38%, transparent);
+}
+.rg-tier-badge.rg-tier-essential, .rx-tier-badge-essential {
+  color: #ffffff;
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+}
+.rg-tier-badge.rg-tier-alt, .rx-tier-badge-alt {
+  color: #92400e;
+  background: color-mix(in srgb, #f59e0b 16%, transparent);
+  border-color: color-mix(in srgb, #b45309 36%, transparent);
+}
+.rg-tier-badge.rg-tier-addon, .rx-tier-badge-addon {
+  color: #475569;
+  background: color-mix(in srgb, #64748b 12%, transparent);
+  border-color: color-mix(in srgb, #64748b 30%, transparent);
+}
+[data-theme="dark"] .rg-tier-badge.rg-tier-first, [data-theme="dark"] .rx-tier-badge-first { color: #86efac; }
+[data-theme="dark"] .rg-tier-badge.rg-tier-essential, [data-theme="dark"] .rx-tier-badge-essential { color: #eff6ff; background: #1e40af; border-color: #60a5fa; }
+[data-theme="dark"] .rg-tier-badge.rg-tier-alt, [data-theme="dark"] .rx-tier-badge-alt { color: #fcd34d; }
+[data-theme="dark"] .rg-tier-badge.rg-tier-addon, [data-theme="dark"] .rx-tier-badge-addon { color: #cbd5e1; }
+
+.rg-drug-btn.rg-tier-first { border-color: color-mix(in srgb, #15803d 50%, var(--line)); background: color-mix(in srgb, #22c55e 6%, var(--card)); }
+.rg-drug-btn.rg-tier-first:hover, .rg-drug-btn.rg-tier-first:focus-visible { border-color: #15803d; background: color-mix(in srgb, #22c55e 10%, var(--card)); }
+.rg-drug-btn.rg-tier-first .rg-drug-purpose { color: color-mix(in srgb, #15803d 78%, var(--ink)); }
+.rg-drug-btn.rg-tier-essential { border-color: color-mix(in srgb, #1d4ed8 58%, var(--line)); background: color-mix(in srgb, #3b82f6 7%, var(--card)); box-shadow: inset 4px 0 0 #1d4ed8; }
+.rg-drug-btn.rg-tier-essential:hover, .rg-drug-btn.rg-tier-essential:focus-visible { border-color: #1d4ed8; background: color-mix(in srgb, #3b82f6 11%, var(--card)); }
+.rg-drug-btn.rg-tier-essential .rg-drug-purpose { color: color-mix(in srgb, #1d4ed8 82%, var(--ink)); }
+[data-theme="dark"] .rg-drug-btn.rg-tier-first .rg-drug-purpose { color: #86efac; }
+[data-theme="dark"] .rg-drug-btn.rg-tier-essential .rg-drug-purpose { color: #bfdbfe; }
+
+.rx-drug-item.rx-tier-first { border-left-color: #15803d; }
+.rx-drug-item.rx-tier-essential { border-left-color: #1d4ed8; }
+.rx-drug-item.rx-tier-alt { border-left-color: #b45309; }
+.rx-order-list li.rx-ord-prio-first { border-left-color: #6d28d9; border-left-width: 3px; }
+.rx-prio-badge.rx-prio-first {
+  color: #6d28d9;
+  background: color-mix(in srgb, #8b5cf6 14%, transparent);
+  border-color: color-mix(in srgb, #6d28d9 34%, transparent);
+}
+[data-theme="dark"] .rx-prio-badge.rx-prio-first { color: #c4b5fd; }
+.fl-prio-first .hl-drug { color: #15803d; background: color-mix(in srgb, #22c55e 13%, transparent); }
+.fl-prio-essential .hl-drug { color: #1d4ed8; background: color-mix(in srgb, #3b82f6 13%, transparent); }
+.fl-prio-alt .hl-drug { color: #b45309; background: color-mix(in srgb, #f59e0b 16%, transparent); }
+[data-theme="dark"] .fl-prio-first .hl-drug { color: #86efac; }
+[data-theme="dark"] .fl-prio-essential .hl-drug { color: #93c5fd; }
+[data-theme="dark"] .fl-prio-alt .hl-drug { color: #fcd34d; }
+
+/* Reçete rehberi: faz ayrımı, serum/taburcu etiketleri ve iki dilli kopyalama */
+.rg-phase-flow { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
+.rg-phase-sec { margin-top: 0; }
+.rg-now-sec { border-left: 4px solid #1d4ed8; background: color-mix(in srgb, #3b82f6 5%, var(--card)); }
+.rg-take-sec { border-left: 4px solid #15803d; background: color-mix(in srgb, #22c55e 5%, var(--card)); }
+.rg-phase-sec h4 { flex-wrap: wrap; gap: 6px; }
+.rg-phase-sec h4 small { font-size: 0.68rem; font-weight: 650; color: var(--muted); }
+.rg-subsec { margin-top: 9px; }
+.rg-subsec:first-of-type { margin-top: 0; }
+.rg-subsec h5 { margin: 0 0 5px; font-size: 0.76rem; font-weight: 800; color: var(--ink); letter-spacing: 0.01em; }
+.rg-phase-pill, .rx-phase-chip {
+  display: inline-block;
+  flex: none;
+  font-size: 0.62rem;
+  font-weight: 800;
+  padding: 1px 6px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  line-height: 1.35;
+  white-space: nowrap;
+}
+.rg-phase-pill-serum, .rx-phase-serum { color: #1d4ed8; background: color-mix(in srgb, #3b82f6 14%, transparent); border-color: color-mix(in srgb, #1d4ed8 32%, transparent); }
+.rg-phase-pill-recete, .rx-phase-recete { color: #15803d; background: color-mix(in srgb, #22c55e 13%, transparent); border-color: color-mix(in srgb, #15803d 32%, transparent); }
+.rg-phase-pill-both, .rx-phase-both { color: #6d28d9; background: color-mix(in srgb, #8b5cf6 14%, transparent); border-color: color-mix(in srgb, #6d28d9 32%, transparent); }
+[data-theme="dark"] .rg-phase-pill-serum, [data-theme="dark"] .rx-phase-serum { color: #93c5fd; }
+[data-theme="dark"] .rg-phase-pill-recete, [data-theme="dark"] .rx-phase-recete { color: #86efac; }
+[data-theme="dark"] .rg-phase-pill-both, [data-theme="dark"] .rx-phase-both { color: #c4b5fd; }
+.rg-actions-main { margin-top: 12px; margin-bottom: 7px; }
+.rg-dil-copy {
+  display: grid;
+  gap: 6px;
+  margin: 0 0 4px;
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--soft) 55%, var(--card));
+}
+.rg-dil-group { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.rg-dil-group .btn-secondary { font-size: 0.78rem; padding: 5px 9px; }
+.rg-dil-label { min-width: 124px; font-size: 0.74rem; font-weight: 800; color: var(--muted); }
+.dp-phase-row dd { font-weight: 700; }
+
+/* Order / serum / taburcu reçetesi akışı */
+.rx-phase-flow { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); gap: 12px; margin-top: 10px; }
+.rx-phase-box { border: 1px solid var(--line); border-radius: 12px; padding: 10px 11px 10px; background: var(--card); min-width: 0; }
+.rx-now-box { border-left: 4px solid #1d4ed8; background: color-mix(in srgb, #3b82f6 4%, var(--card)); }
+.rx-take-box { border-left: 4px solid #15803d; background: color-mix(in srgb, #22c55e 4%, var(--card)); }
+.rx-phase-box > h4 { margin: 0 0 8px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px; font-size: 0.89rem; }
+.rx-phase-box > h4 small { font-size: 0.68rem; font-weight: 650; color: var(--muted); }
+.rx-subbox { margin-top: 8px; }
+.rx-subbox:first-of-type { margin-top: 0; }
+.rx-subbox h5 { margin: 0 0 4px; font-size: 0.76rem; font-weight: 800; color: var(--ink); }
+.rx-phase-empty { margin: 4px 0 0; font-size: 0.78rem; line-height: 1.45; color: var(--muted); }
+.rx-phase-chip { margin-left: 4px; }
+@media (max-width: 820px) {
+  .rx-phase-flow { grid-template-columns: 1fr; }
+}
+@media (max-width: 560px) {
+  .rg-dil-label { min-width: 0; flex-basis: 100%; }
+  .fkey-btn { font-size: 0.72rem; padding: 6px 9px; }
+  .dd-contrast { padding: 8px 9px; }
+  .dd-cmp { font-size: 0.74rem; }
+}
+.pref-ver[open] > .pref-ver-head { border-bottom: 1px dashed color-mix(in srgb, #2563eb 26%, var(--line)); margin-bottom: 8px; padding-bottom: 8px; border-radius: 0; }
+.pref-ver-content { padding-top: 0; }
+@media print {
+  .rg-dil-copy, .fkey-btn { display: none !important; }
+}
+
+
