@@ -2567,19 +2567,12 @@ ul.fl.fl-instep > li.fl-block { padding: 0; }
 
 
 
-/* ---- Lab "Beklenen" yön açıklaması ---- */
-.lab-arrow-key { display: block; margin: 8px 0 10px; padding: 8px 11px; border-radius: 9px; border: 1px solid color-mix(in srgb, #2563eb 26%, var(--line)); background: color-mix(in srgb, #2563eb 6%, var(--card)); color: var(--muted); font-size: 0.82rem; line-height: 1.55; }
-.lab-arrow-key .lak-up { color: #1d4ed8; font-weight: 900; font-size: 1.12em; line-height: 1; display: inline-block; }
-.lab-arrow-key .lak-down { color: #b45309; font-weight: 900; font-size: 1.12em; line-height: 1; display: inline-block; }
-.lab-arrow-key .lak-sep { opacity: 0.55; margin: 0 4px; }
 /* Laboratuvar yön okları: renkli, kalın ama abartısız (tüm sayfalarda) */
-.arw { display: inline-block; font-weight: 900; font-size: 1.1em; line-height: 1; vertical-align: -0.04em; padding: 0 0.5px; }
+.arw { display: inline-block; font-weight: 900; font-size: 1.18em; line-height: 1; vertical-align: -0.06em; padding: 0 1px; }
 .arw-up { color: #1d4ed8; }
 .arw-down { color: #b45309; }
 [data-theme="dark"] .arw-up { color: #93c5fd; }
 [data-theme="dark"] .arw-down { color: #fbbf24; }
-[data-theme="dark"] .lab-arrow-key .lak-up { color: #93c5fd; }
-[data-theme="dark"] .lab-arrow-key .lak-down { color: #fbbf24; }
 
 /* ---- Sevk / transfer öncesi koruyucu tedavi ---- */
 .pref-ver { margin: 16px 0 6px; padding: 14px 16px 8px; border: 1px solid color-mix(in srgb, #2563eb 32%, var(--line)); border-radius: 14px; background: color-mix(in srgb, #2563eb 6%, var(--card)); scroll-margin-top: 96px; }
