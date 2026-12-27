@@ -43,8 +43,7 @@ button, input { font: inherit; }
   position: sticky;
   top: 0;
   z-index: 50;
-  background: color-mix(in srgb, var(--bg) 88%, transparent);
-  backdrop-filter: blur(10px);
+  background: var(--bg);
   border-bottom: 1px solid var(--line);
 }
 .head-in {
@@ -1704,8 +1703,7 @@ mark { background: color-mix(in srgb, #e2a93b 42%, transparent); color: inherit;
   position: fixed;
   inset: 0;
   z-index: 700;
-  background: rgba(8, 15, 28, 0.48);
-  backdrop-filter: blur(3px);
+  background: rgba(8, 15, 28, 0.55);
   display: flex;
   align-items: flex-start;
   justify-content: center;
@@ -2562,7 +2560,7 @@ ul.fl.fl-instep > li.fl-block { padding: 0; }
 .rg-stats { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
 .rg-stat { display: inline-flex; align-items: baseline; gap: 5px; padding: 6px 11px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); color: var(--muted); font-size: 0.8rem; }
 .rg-stat b { color: var(--ink); font-size: 0.92rem; }
-.rg-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 14px 0 14px; position: sticky; top: 58px; z-index: 20; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(8px); padding: 8px 0 10px; border-bottom: 1px solid var(--line); }
+.rg-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin: 14px 0 14px; position: sticky; top: 58px; z-index: 20; background: var(--bg); padding: 8px 0 10px; border-bottom: 1px solid var(--line); }
 .rg-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
 .rg-tab { border: 1px solid var(--line); background: var(--card); color: var(--ink); border-radius: 999px; padding: 7px 13px; font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
 .rg-tab:hover { border-color: color-mix(in srgb, #2563eb 45%, var(--line)); }

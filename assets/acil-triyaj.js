@@ -43,7 +43,7 @@
   function buildIndex() {
     if (INDEX) return INDEX;
     var DATA = window.ACIL_DATA;
-    if (!DATA) return (INDEX = []);
+    if (!DATA) return [];
     var fieldWeights = {
       name: 14, aka: 11, red: 8, klinik: 10, tani: 7, anamnez: 5, fizik: 5, kriter: 3, lab: 1.8,
       ayirici: 1.2, detay: 0.6, lab_yorum: 0.5, tedavi: 0.3, komplikasyon: 0.3, izlem: 0.3,
@@ -528,9 +528,30 @@
         var i = Number(s.getAttribute("data-photo-type")); if (photos[i]) photos[i].type = s.value;
       });
     }
+    var dataWaiting = false;
+    // Arama korpusu (window.ACIL_DATA) ilk açılışta yüklenmez; değerlendirme anında gerekirse getirilir.
+    function ensureData(cb) {
+      if (window.ACIL_DATA) return cb();
+      if (!window.ACIL_LAZY) return cb();
+      if (!dataWaiting) {
+        dataWaiting = true;
+        if (resultEl) resultEl.innerHTML = '<div class="triage-empty">Hastalık verileri yükleniyor…</div>';
+      }
+      window.ACIL_LAZY.load("assets/acil-search.js").then(function () {
+        dataWaiting = false;
+        cb();
+      }, function () {
+        dataWaiting = false;
+        if (resultEl) resultEl.innerHTML = '<div class="triage-empty">Hastalık verileri yüklenemedi; bağlantını kontrol edip tekrar dene.</div>';
+      });
+    }
     function run() {
       var raw = (input.value || "").trim();
       if (!raw) { resultEl.innerHTML = '<div class="triage-empty">Hasta bilgisini yazın veya örneklerden birini seçin.</div>'; return; }
+      if (!window.ACIL_DATA) {
+        ensureData(function () { if ((input.value || "").trim()) run(); });
+        return;
+      }
       var res = analyze(raw);
       renderResult(raw, res);
     }
@@ -564,6 +585,9 @@
     if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
     renderPhotos();
     run();
+    if (window.ACIL_LAZY && !window.ACIL_DATA) window.ACIL_LAZY.idle(function () {
+      if (!window.ACIL_DATA) window.ACIL_LAZY.load("assets/acil-search.js").catch(function () {});
+    }, 1500);
   }
 
   window.ACIL_TRIAGE = { analyze: analyze, parseVitals: parseVitals, detectRedFlags: detectRedFlags };

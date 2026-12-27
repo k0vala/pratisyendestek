@@ -20,6 +20,19 @@
   function init() {
     var grid = $("#termGrid");
     if (!grid) return;
+    if (!window.ACIL_TERMS && window.ACIL_LAZY) {
+      grid.innerHTML = '<div class="term-empty">Terim kartları yükleniyor…</div>';
+      window.ACIL_LAZY.terms().then(initWithData, function () {
+        grid.innerHTML = '<div class="term-empty">Terim kartları yüklenemedi. Bağlantını kontrol edip sayfayı yenile.</div>';
+      });
+      return;
+    }
+    initWithData();
+  }
+
+  function initWithData() {
+    var grid = $("#termGrid");
+    if (!grid) return;
     var TERMS = window.ACIL_TERMS || {};
     var items = Object.keys(TERMS).map(function (key) {
       var t = TERMS[key] || {};

@@ -30,6 +30,21 @@
   ];
 
   var ITEMS = null;
+  var DATA_WAIT = null;
+  // Terim/ilaç dizini istek üzerine yüklenir (acil-lazy.js); palet açılınca arka planda getir, gelince sonuçları tazele.
+  function ensurePaletteData() {
+    var l = window.ACIL_LAZY;
+    if (!l) return;
+    var need = [];
+    if (!window.ACIL_TERMS && l.terms) need.push(l.terms());
+    if (!window.ACIL_DRUGS && l.drugs) need.push(l.drugs());
+    if (!need.length || DATA_WAIT) return;
+    DATA_WAIT = Promise.all(need).then(function () {
+      DATA_WAIT = null;
+      ITEMS = null;
+      if (palette && !palette.hidden) renderPalette();
+    }, function () { DATA_WAIT = null; });
+  }
   function buildItems() {
     if (ITEMS) return ITEMS;
     ITEMS = [];
@@ -92,6 +107,7 @@
   }
 
   function paletteMatch(query) {
+    ensurePaletteData();
     var all = buildItems();
     var fq = util.fold(query || "").trim();
     if (!fq) {
@@ -216,6 +232,7 @@
 
   function openPalette() {
     createPalette();
+    ensurePaletteData();
     lastFocus = document.activeElement;
     palette.hidden = false;
     document.body.classList.add("modal-open");

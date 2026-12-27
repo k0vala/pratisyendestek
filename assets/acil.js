@@ -203,6 +203,12 @@
     var form = $("#searchForm");
     var meta = $("#searchMeta");
     var results = $("#searchResults");
+    var revLoading = false;
+    function kickReverseData() {
+      if (!window.ACIL_LAZY) return;
+      if (!window.ACIL_TERMS) window.ACIL_LAZY.terms().catch(function () {});
+      if (!window.ACIL_DRUGS) window.ACIL_LAZY.drugs().catch(function () {});
+    }
 
     var catMap = {};
     DATA.categories.forEach(function (c) { catMap[c.slug] = c; });
@@ -489,6 +495,14 @@
       }
       var ds = searchDiseases(rawQ);
       var rev = reverseHits(rawQ, ds.tokens);
+      // ters arama verisi (terim/ilaç) henüz yüklenmediyse arka planda getir ve sonuçları tamamla
+      if (rawQ && window.ACIL_LAZY && (!window.ACIL_TERMS || !window.ACIL_DRUGS) && !revLoading) {
+        revLoading = true;
+        Promise.all([window.ACIL_LAZY.terms(), window.ACIL_LAZY.drugs()]).then(function () {
+          revLoading = false;
+          if ((input.value || "").trim()) render();
+        }, function () { revLoading = false; });
+      }
       // doz araması (ör. "0,5 mg adrenalin"): hastalık metinlerindeki sayı eşleşmelerini göstermeden yalnızca doz karşılığını ver
       var qf = fold(rawQ);
       var isDoseQuery = rev.doses.length > 0 && /\d/.test(qf) && /(^|\s)(mg|mcg|µg|ug|g|ml|iu|unite|meq)(\s|$)/.test(qf);
@@ -535,6 +549,7 @@
 
     var timer = null;
     input.addEventListener("input", function () {
+      if ((input.value || "").trim()) kickReverseData();
       clearTimeout(timer);
       timer = setTimeout(render, 90);
     });
@@ -566,6 +581,44 @@
   }
   function getTerms() { return window.ACIL_TERMS || {}; }
   function getDrugs() { return window.ACIL_DRUGS || {}; }
+  function drugCanonicalKey(key) {
+    var k = normKey(key);
+    var D = window.ACIL_DRUGS || {};
+    if (D[k]) return k;
+    var k2 = k.replace(/\s+/g, " ");
+    if (D[k2]) return k2;
+    for (var kk in D) {
+      if (Object.prototype.hasOwnProperty.call(D, kk) && D[kk] && normKey(D[kk].name || "") === k) return kk;
+    }
+    return null;
+  }
+  // terim/ilaç verisi artık istek üzerine (acil-lazy.js) yüklenir; kart açılmadan önce ilgili parçayı getir
+  function ensureTermData(key, cb) {
+    var k = normKey(key);
+    var lazy = window.ACIL_LAZY;
+    function richReady() {
+      if (!window.ACIL_TERMS || !window.ACIL_TERMS[k]) return cb();
+      if (window.ACIL_TERM_RICH && window.ACIL_TERM_RICH[k]) return cb();
+      if (lazy && lazy.termChunk) lazy.termChunk(k).then(cb, cb);
+      else cb();
+    }
+    if (window.ACIL_TERMS) { richReady(); return; }
+    if (lazy && lazy.terms) lazy.terms().then(richReady, cb);
+    else cb();
+  }
+  function ensureDrugData(key, cb) {
+    var lazy = window.ACIL_LAZY;
+    function richReady() {
+      var kk = drugCanonicalKey(key);
+      if (!kk) return cb();
+      if (window.ACIL_DRUG_RICH && window.ACIL_DRUG_RICH[kk]) return cb();
+      if (lazy && lazy.drugChunk) lazy.drugChunk(kk).then(cb, cb);
+      else cb();
+    }
+    if (window.ACIL_DRUGS) { richReady(); return; }
+    if (lazy && lazy.drugs) lazy.drugs().then(richReady, cb);
+    else cb();
+  }
   function rowHtml(label, value, cls) {
     if (!value) return "";
     var body = typeof value === "string" ? escHtml(value).replace(/\n/g, "<br>") : value;
@@ -622,7 +675,7 @@
     else if (kind === "EKG") tagClass = "ekg";
     else if (kind === "Kısaltma") tagClass = "abbr";
     else if (kind === "Klinik bulgu" || kind === "Semptom") tagClass = "finding";
-    var rich = info.html || {};
+    var rich = info.html || (window.ACIL_TERM_RICH && window.ACIL_TERM_RICH[normKey(key)]) || {};
     function richOf(field, label, cls, order) {
       var html = rich[field] || (info[field] ? escHtml(info[field]).replace(/\n/g, "<br>") : "");
       return html ? { order: order, html: rowHtmlRich(label, html, cls) } : null;
@@ -683,7 +736,8 @@
   function drugCardContentForKey(key, ctxEl) {
     var k = normKey(key);
     var DRUGS = getDrugs();
-    var info = DRUGS[k] || DRUGS[k.replace(/\s+/g, " ")] || {
+    var kk = drugCanonicalKey(key);
+    var info = (kk && DRUGS[kk]) || {
       name: k.charAt(0).toLocaleUpperCase("tr") + k.slice(1),
       brands: "Piyasa adları ve eşdeğer preparatlar ülkeye/formülere göre değişir.",
       routes: "—",
@@ -691,7 +745,7 @@
       note: "Bu etken madde için kayıtlı piyasa bilgisi yok; kullanım yolu ve dozu sayfadaki metne göre uygula."
     };
     var rows = "";
-    var rich = info.html || {};
+    var rich = info.html || (kk && window.ACIL_DRUG_RICH && window.ACIL_DRUG_RICH[kk]) || {};
     function drugRow(field, label, cls) {
       var html = rich[field] || (info[field] ? escHtml(info[field]).replace(/\n/g, "<br>") : "");
       return html ? rowHtmlRich(label, html, cls) : "";
@@ -927,12 +981,16 @@
       function act(e) {
         if (e) { e.preventDefault(); e.stopPropagation(); }
         if (ABBR_TIP) ABBR_TIP.hidden = true;
-        var content = kind === "drug" ? drugCardContent(el) : termCardContent(el);
-        if (!content) return;
-        // Kart içindeki bağlantılar yeni pencere açmaz; bulundukları kartın içinde iç kart (matruşka) açar.
-        if (!openNestedCard(el, content)) {
-          openInfoCard(null, content, document.querySelector("#cmdBtn") || document.querySelector(".brand"));
-        }
+        var go = function () {
+          var content = kind === "drug" ? drugCardContent(el) : termCardContent(el);
+          if (!content) return;
+          // Kart içindeki bağlantılar yeni pencere açmaz; bulundukları kartın içinde iç kart (matruşka) açar.
+          if (!openNestedCard(el, content)) {
+            openInfoCard(null, content, document.querySelector("#cmdBtn") || document.querySelector(".brand"));
+          }
+        };
+        if (kind === "drug") ensureDrugData(el.getAttribute("data-drug") || el.textContent.trim(), go);
+        else ensureTermData(el.getAttribute("data-term"), go);
       }
       el.addEventListener("click", act);
       el.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") act(e); });
@@ -1037,9 +1095,13 @@
       function activate(e) {
         if (e) { e.preventDefault(); e.stopPropagation(); }
         if (ABBR_TIP) ABBR_TIP.hidden = true;
-        var content = kind === "drug" ? drugCardContent(el) : termCardContent(el);
-        if (!content) return;
-        openInfoCard(el, content);
+        var go = function () {
+          var content = kind === "drug" ? drugCardContent(el) : termCardContent(el);
+          if (!content) return;
+          openInfoCard(el, content);
+        };
+        if (kind === "drug") ensureDrugData(el.getAttribute("data-drug") || el.textContent.trim(), go);
+        else ensureTermData(el.getAttribute("data-term"), go);
       }
       el.addEventListener("click", activate);
       el.addEventListener("keydown", function (e) {
@@ -1048,6 +1110,25 @@
     }
     $$(".hl-drug[data-drug]").forEach(function (el) { setupTrigger(el, "drug"); });
     $$(".hl-term[data-term], .hl-crit[data-term], .hl-route[data-term]").forEach(function (el) { setupTrigger(el, "term"); });
+
+    // Üzerine gelince / odaklanınca (veya dokununca) veriyi önden yüklemeye başla; tıklama beklemesin
+    function prefetchOnIntent(sel, loader) {
+      var els = $$(sel);
+      if (!els.length || !window.ACIL_LAZY) return;
+      var started = false;
+      function kick() { if (started) return; started = true; try { loader(); } catch (err) {} }
+      els.forEach(function (el) {
+        el.addEventListener("pointerenter", kick, { passive: true, once: true });
+        el.addEventListener("touchstart", kick, { passive: true, once: true });
+        el.addEventListener("focus", kick, { once: true });
+      });
+    }
+    prefetchOnIntent(".hl-drug[data-drug]", function () { window.ACIL_LAZY.drugs(); });
+    prefetchOnIntent(".hl-term[data-term], .hl-crit[data-term], .hl-route[data-term]", function () { window.ACIL_LAZY.terms(); });
+    if (window.ACIL_LAZY) window.ACIL_LAZY.idle(function () {
+      if ($(".hl-drug[data-drug]") && !window.ACIL_DRUGS) window.ACIL_LAZY.drugs();
+      if ($(".hl-term[data-term], .hl-crit[data-term], .hl-route[data-term]") && !window.ACIL_TERMS) window.ACIL_LAZY.terms();
+    }, 2000);
 
     document.addEventListener("click", function (e) {
       if (e.target.closest && (e.target.closest(".info-pop") || e.target.closest("[data-term]") || e.target.closest("[data-drug]") || e.target.closest("[data-term-key]"))) return;
@@ -1112,15 +1193,21 @@
 
   window.ACIL_UI = {
     openTermKey: function (key, anchor) {
-      var content = termCardContentForKey(key);
-      if (!content) return false;
-      openInfoCard(null, content, anchor || document.querySelector("#cmdBtn") || document.querySelector(".brand"));
+      var anchorEl = anchor || document.querySelector("#cmdBtn") || document.querySelector(".brand");
+      ensureTermData(key, function () {
+        var content = termCardContentForKey(key);
+        if (!content) return;
+        openInfoCard(null, content, anchorEl);
+      });
       return true;
     },
     openDrugKey: function (key, anchor) {
-      var content = drugCardContentForKey(key, null);
-      if (!content) return false;
-      openInfoCard(null, content, anchor || document.querySelector("#cmdBtn") || document.querySelector(".brand"));
+      var anchorEl = anchor || document.querySelector("#cmdBtn") || document.querySelector(".brand");
+      ensureDrugData(key, function () {
+        var content = drugCardContentForKey(key, null);
+        if (!content) return;
+        openInfoCard(null, content, anchorEl);
+      });
       return true;
     }
   };
@@ -1128,9 +1215,9 @@
   initInfoCards();
   initAbbrTips();
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", initSearch);
-  } else {
+  if (document.readyState === "complete") {
     initSearch();
+  } else {
+    document.addEventListener("DOMContentLoaded", initSearch);
   }
 })();
