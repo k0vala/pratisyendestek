@@ -25,6 +25,8 @@
     if (!l) return Promise.reject(new Error("yardımcı yükleyici yok"));
     var chain = Promise.resolve();
     if (!window.ACIL_DATA) chain = chain.then(function () { return l.load("assets/acil-search.js"); });
+    if (!window.ACIL_TRIAGE_RULES) chain = chain.then(function () { return l.load("assets/acil-triage-rules.js"); }).catch(function () {});
+    if (!window.ACIL_TRIAGE_CASES) chain = chain.then(function () { return l.load("assets/acil-triage-cases.js"); }).catch(function () {});
     if (!window.ACIL_TRIAGE) chain = chain.then(function () { return l.load("assets/acil-triyaj.js"); });
     return chain;
   }

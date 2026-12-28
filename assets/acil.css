@@ -1693,6 +1693,10 @@ mark { background: color-mix(in srgb, #e2a93b 42%, transparent); color: inherit;
 .triage-note { font-size: 0.67rem; line-height: 1.45; padding: 2px 6px; border-radius: 6px; border: 1px dashed var(--line); background: var(--soft); color: var(--muted); }
 .triage-note.is-warn { border-color: color-mix(in srgb, #d97706 42%, var(--line)); color: #92400e; background: color-mix(in srgb, #d97706 8%, transparent); }
 [data-theme="dark"] .triage-note.is-warn { color: #fcd34d; }
+.triage-case-evidence { margin-top: 6px; padding: 6px 8px; border-radius: 7px; background: color-mix(in srgb, #2563eb 6%, transparent); border: 1px solid color-mix(in srgb, #2563eb 26%, var(--line)); font-size: 0.74rem; line-height: 1.5; color: var(--ink); }
+.triage-case-evidence strong { color: color-mix(in srgb, #1d4ed8 80%, var(--ink)); }
+.triage-case-evidence a { font-weight: 700; margin-left: 4px; }
+[data-theme="dark"] .triage-case-evidence strong { color: #93c5fd; }
 .triage-redflag { margin-top: 6px; padding: 6px 8px; border-radius: 7px; background: color-mix(in srgb, #dc2626 6%, transparent); border: 1px solid color-mix(in srgb, #dc2626 25%, var(--line)); font-size: 0.74rem; line-height: 1.5; }
 .triage-redflag a, .triage-open a { font-weight: 700; }
 .triage-open { margin-top: 5px; font-size: 0.75rem; }

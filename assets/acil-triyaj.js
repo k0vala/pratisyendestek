@@ -25,7 +25,14 @@
     zzfontanelcokuk: "fontanel çöküklüğü", zzsirtagrisi: "sırt ağrısı / sırta yayılım", zzgozyasiyok: "göz yaşı yokluğu",
     zzagizkurulugu: "ağız kuruluğu", zzidraraz: "az idrar / oligüri", zzantikoagulan: "antikoagülan kullanımı", zzantiplatelet: "antiplatelet kullanımı",
     zzkafatravmasi: "kafa travması", zzkolkbfarki: "iki kol arası tansiyon/nabız farkı", zztoksik: "toksik görünüm",
-    zznabizyok: "nabız yok / kardiyak arrest", zzsolunumyok: "solunum yok / apne", "kalp": "kalp"
+    zznabizyok: "nabız yok / kardiyak arrest", zzsolunumyok: "solunum yok / apne",
+    zzhematuri: "idrarda kan / hematüri", zzkasagrisi: "kas ağrısı / miyalji", zzeklemagrisi: "eklem ağrısı / artralji",
+    zzbelagrisi: "bel ağrısı / lumbago", zzboyunagrisi: "boyun ağrısı", zzdisagrisi: "diş ağrısı",
+    zzkulakagrisi: "kulak ağrısı / otalji", zzishitmekaybi: "işitme kaybı", zzkasinti: "kaşıntı / pruritus",
+    zzkilokaybi: "kilo kaybı", zzgozagrisi: "göz ağrısı", zzkirmizigoz: "kırmızı göz",
+    zzyutmaguclugu: "yutma güçlüğü / disfaji", zzseskisikligi: "ses kısıklığı / disfoni",
+    zzburunakmasi: "burun akıntısı / rinore", zzpelvikagri: "pelvik ağrı", zzhalusinasyon: "halüsinasyon",
+    "kalp": "kalp"
   };
 
   // Sohbet/bağlam dışı kelimeler
@@ -511,7 +518,7 @@
     var words = n.replace(/[^a-z0-9.\s]/g, " ").split(/\s+/).filter(Boolean);
     var tokens = [];
     var seen = {};
-    var ignore = /^(?:\d+(?:[.,]\d+)?|\d+x\d+|[a-z]|ta|tansiyon|kb|sbp|dbp|skb|dkb|spo2|sat|o2|hr|kp|pulse|nabiz|nabzi|rr|ss|solunum|ates|isi|temp|gks|gcs|seker|glukoz|glu|laktat|lac|kg|cm|mmhg|mg|mcg|dl|ml|dk|saat|saattir|sattir|dakika|dakikadir|gun|gundur|hafta|haftadir|haftalik|ay|aydir|yil|yildir|yas|yasinda|aylik|erkek|kadin|bayan|kiz|gebe|hamile|gebelik|hasta|ve|ile|veya|ama|fakat|ancak|yok|var|bir|bu|su|o|icin|gibi|kadar|sonra|once|beri|sure|suresi|suredir|cok|az|hafif|orta|siddetli|acil|servis|acile|geldi|getirildi|basvurdu|bilinc|uyanik|oryante|koopere|acik|normal|stabil|sinirlarda|olculdu|bulundu|iyi|kotu|birkac|yaklasik|baskaca|diger|ayrica|ani|gecirdi|geciriyor|oldu|olmus|goruldu|gorulmus|saptandi|saptanmis|mevcut|yasadigi|uykuya|egilimli|sag|sol|sagda|solda|rontgen|rontgende|grafide|grafisinde|grafisi|bt|crp|tomografi|usg|akciger|alt|zonlarda|ince|temiz|artmis|artar|fizik|farenks|hiperemik|hiperemi|sesleri|ses|lobda|lob|lobunda|kasik|idrara|cikma|sik|sikayet\w*|varmis|varmi|serumla|serum|rahatladi|rahatlama|alanlar|alan|kirginlik|kirgin)$/i;
+    var ignore = /^(?:\d+(?:[.,]\d+)?|\d+x\d+|[a-z]|ta|tansiyon|kb|sbp|dbp|skb|dkb|spo2|sat|o2|hr|kp|pulse|nabiz|nabzi|rr|ss|solunum|ates|isi|temp|gks|gcs|seker|glukoz|glu|laktat|lac|kg|cm|mmhg|mg|mcg|dl|ml|dk|saat|saattir|sattir|dakika|dakikadir|gun|gundur|hafta|haftadir|haftalik|ay|aydir|yil|yildir|yas|yasinda|aylik|erkek|kadin|bayan|kiz|gebe|hamile|gebelik|hasta|ve|ile|veya|ama|fakat|ancak|yok|var|bir|bu|su|o|icin|gibi|kadar|sonra|once|beri|sure|suresi|suredir|cok|az|hafif|orta|siddetli|acil|servis|acile|geldi|getirildi|basvurdu|bilinc|uyanik|oryante|koopere|acik|normal|stabil|sinirlarda|olculdu|bulundu|iyi|kotu|birkac|yaklasik|baskaca|diger|ayrica|ani|gecirdi|geciriyor|oldu|olmus|goruldu|gorulmus|saptandi|saptanmis|mevcut|yasadigi|uykuya|egilimli|sag|sol|sagda|solda|rontgen|rontgende|grafide|grafisinde|grafisi|bt|crp|tomografi|usg|akciger|alt|zonlarda|ince|temiz|artmis|artar|fizik|farenks|hiperemik|hiperemi|sesleri|ses|lobda|lob|lobunda|kasik|idrara|cikma|sik|sikayet\w*|varmis|varmi|serumla|serum|rahatladi|rahatlama|alanlar|alan|kirginlik|kirgin|baslayan|baslayarak|baslayip|basladi|basladı|baslayan|baslamis|baslar|baslangic|baslangicli|gelisen|gelismis|seyreden|surebilen|birlikte|beraber|karsin|nedeni|nedeniyle|sebebi|sebebiyle|bagli|olarak|olan|yapilan|yapilmis|gorulen|izlenen|saptanan|tarif|etmiyor|etmedi|olabilecegi|olabilecek|olasi|oldugu|oldugundan|gelmis|gelen|giden|yatan|yatmakta|takip|takibi|edilen|edilmis|ediyor)$/i;
     words.forEach(function (raw) {
       var w = raw.replace(/^\.+|\.+$/g, "");
       if (w.indexOf("zz") !== 0 && w.length < 3) return;
@@ -577,9 +584,11 @@
     if (q >= 2) f.vital_qsofa_yuksek = 1;
     if (v.pregnant) f.gebe = 1;
     if (v.age != null) {
-      if (v.age < 18) f.cocuk = 1;
+      if (v.age < 18) f.cocuk = 1; else f.eriskin = 1;
       if (v.age < 1) f.bebek = 1;
-      if (v.age >= 65) f.yasli = 1;
+      if (v.age >= 65) { f.yasli = 1; f.yas_65_plus = 1; }
+      else if (v.age >= 40) f.yas_40_64 = 1;
+      else if (v.age >= 18) f.yas_18_39 = 1;
       if (v.age >= 12 && v.age <= 55) f.ureme_cagi = 1;
     }
     if (v.sex === "female") f.kadin = 1;
@@ -625,7 +634,7 @@
     if (has(/yan\s*agri|bobrek\s*agrisi|kostovertebral|\bcva\b|flank/)) f.yan_agri = 1;
     if (has(/ortopne|paroksismal\s*nokturnal|gece\s*nefes|yastik\s*sayis/)) f.ortopne = 1;
     if (has(/\bjvd\b|juguler\s*ven|boyun\s*damar/)) f.jvd = 1;
-    if (has(/dudak\s*(?:sism|odem)|dil\s*(?:sism|odem)|larinks|anjiyoodem|anjiyo\s*odem|hava\s*yolu\s*odem/)) f.hava_yolu_odem = 1;
+    if (has(/(?:dudak|dil|bogaz|larinks|uvula)[^.;]{0,30}(?:sism|odem)|anjiyoodem|anjiyo\s*odem|hava\s*yolu\s*odem/)) f.hava_yolu_odem = 1;
     if (has(/urtiker|kurdesen/)) f.urtiker = 1;
     if (has(/alerjen|ari\s*sok|besin\s*alerji|penisilin|ilac\s*alerji|alerji\s*oyku/)) f.alerji_oykusu = 1;
     if (has(/kanli\s*kusma|hematemez|melena|siyah\s*gayta|rektal\s*kanama|kanama/)) f.kanama_bulgusu = 1;
@@ -638,6 +647,38 @@
     if (has(/ani\s*gelis|ani\s*basla/)) f.ani_baslangic = 1;
     if (has(/beta\s*-?hcg.{0,18}(pozitif|\+|yuksek)|gebelik testi.{0,15}pozitif/)) f.beta_hcg_pozitif = 1;
     if (has(/stridor|havlar\s*gibi|havlama/)) f.stridor = 1;
+    // Görüntüleme / yatak başı tetkik bulguları (vaka profili eşleştirmesi ve yapısal kurallar için)
+    var modals = "bt|tomografi|ct|usg|ultrason|sonografi|mr|mrg|emar|graf|rontgen|goruntuleme";
+    function nearAny(a, b, maxGap) {
+      var gap = "(?:(?![.;]).){0," + (maxGap || 65) + "}";
+      try {
+        return new RegExp("(?:" + a + ")" + gap + "(?:" + b + ")").test(raw) || new RegExp("(?:" + b + ")" + gap + "(?:" + a + ")").test(raw);
+      } catch (e) { return false; }
+    }
+    if (nearAny(modals, "apandisit|appendiks|appendiceal", 75)) f.gor_apandisit = 1;
+    if (nearAny(modals, "kolesistit|safra\s+kesesi\s+duvar", 65)) f.gor_kolesistit = 1;
+    if (nearAny(modals, "pankreatit|pankreas\s+odemi|pankreas\s+nekroz", 65)) f.gor_pankreatit = 1;
+    if (nearAny(modals + "|safra|kolelitiazis", "safra\s+tas\w*|kolelitiazis|kolelityazis|gallstone|safra\s+kesesinde\s+tas", 65)) f.gor_safra_tasi = 1;
+    if (nearAny(modals + "|bobrek|ureter|renal", "ureter\s+tas\w*|bobrek\s+tas\w*|nefrolitiazis|urolitiazis|ureterolitiazis|stone", 65)) f.gor_ureter_tasi = 1;
+    if (has(/hidronefroz|hydronephrosis/)) f.gor_hidronefroz = 1;
+    if (nearAny(modals, "obstruksiyon|tikaniklik|dilate\s+barsak|genislemis\s+barsak|hava\s+sivi\s+seviyesi|transition\s+point", 75)) f.gor_obstruksiyon = 1;
+    if (nearAny(modals, "perforasyon|serbest\s+hava|pnoperitoneum|pneumoperitoneum", 75)) f.gor_perforasyon = 1;
+    if (nearAny(modals, "apse|abse|intraabdominal\s+koleksiyon", 60)) f.gor_apse = 1;
+    if (nearAny(modals + "|aort|torasik", "diseksiyon|intramural\s+hematom|aort\s+flap", 65)) f.gor_diseksiyon = 1;
+    if (nearAny(modals + "|aort|koroner|serebral", "anevrizma|aneurysm", 65)) f.gor_anevrizma = 1;
+    if (nearAny(modals + "|anjiyo|ctpa|btpa", "pulmoner\s+emboli|pulmonary\s+embolism|embolism|emboli", 65)) f.gor_pe = 1;
+    if (nearAny(modals + "|doppler|venoz", "dvt|derin\s+ven\s+trombozu|tromboz|trombus|thrombosis", 65)) f.gor_dvt = 1;
+    if (nearAny("bt|tomografi|ct|mr|mrg|emar", "intrakraniyal\s+kanama|beyin\s+kanamasi|intraserebral\s+hemoraji|intracerebral\s+hemorrhage", 80)) f.gor_bt_kanama = 1;
+    if (nearAny(modals, "subaraknoid\s+kanama|subarachnoid\s+hemorrhage", 65)) f.gor_bt_sah = 1;
+    if (nearAny("bt|tomografi|ct|mr|mrg|emar|difuzyon|dwi", "iskemik\s+inme|serebral\s+infarkt|akut\s+infarkt|iskemi|stroke", 70)) f.gor_bt_iskemi = 1;
+    if (nearAny(modals, "kitle|tumor|tumoral|lezyon|mass", 60)) f.gor_bt_kitle = 1;
+    if (nearAny("graf|rontgen|bt|tomografi|ct|usg", "pnomotoraks|pneumothorax", 60)) f.gor_pnomotoraks = 1;
+    if (nearAny(modals, "efuzyon|plevral\s+mayi|perikardiyal\s+mayi|effusion", 65)) f.gor_efuzyon = 1;
+    if (nearAny("usg|ultrason|sonografi|bt", "gebelik|intrauterin\s+gebelik|intrauterine\s+pregnancy", 65)) f.gor_gebelik = 1;
+    if (nearAny("usg|ultrason|sonografi", "ektopik\s+gebelik|ectopic\s+pregnancy", 65)) f.gor_ektopik = 1;
+    if (nearAny("ekokardiyografi|ekokardiyo|\\bek\\b|echo", "duvar\s+hareket|hipokinezi|akinezi|diskinezi|wall\s+motion", 80)) f.gor_eko_duvar_hareket = 1;
+    if (nearAny("ekokardiyografi|ejeksiyon\s+fraksiyonu|\\bef\\b|echo", "dusuk|azalmis|reduced|%?\s*(?:[1-3][0-9])\b", 45)) f.gor_eko_ef_dusuk = 1;
+    if (has(/kardiyak\s+tamponad|perikardiyal\s+tamponad|tamponad/)) f.gor_eko_tamponad = 1;
     return f;
   }
 
@@ -742,6 +783,143 @@
     return qs.slice(0, 4);
   }
 
+  var CASE_INDEX = null;
+  var CASE_DEMO = { eriskin: 1, cocuk: 1, bebek: 1, yasli: 1, ureme_cagi: 1, kadin: 1, erkek: 1, gebe: 1, yas_18_39: 1, yas_40_64: 1, yas_65_plus: 1 };
+  function getCaseIndex() {
+    var C = window.ACIL_TRIAGE_CASES;
+    if (!C || !Array.isArray(C.cases) || !C.cases.length) return null;
+    if (CASE_INDEX && CASE_INDEX.ref === C) return CASE_INDEX;
+    var postings = {}, df = {}, n = C.cases.length;
+    for (var i = 0; i < n; i++) {
+      var c = C.cases[i];
+      if (!c || c.length < 4) continue;
+      var fs = String(c[3] || "").split(/\s+/).filter(function (x) { return x && !CASE_DEMO[x]; });
+      var seen = {};
+      for (var j = 0; j < fs.length; j++) {
+        var f = fs[j];
+        if (seen[f]) continue;
+        seen[f] = 1;
+        (postings[f] || (postings[f] = [])).push(i);
+        df[f] = (df[f] || 0) + 1;
+      }
+    }
+    var idf = {};
+    Object.keys(df).forEach(function (f) { idf[f] = Math.log(1 + n / (df[f] + 0.5)); });
+    var norms = new Float32Array(n);
+    for (var k = 0; k < n; k++) {
+      var cc = C.cases[k];
+      var fstr = cc && cc[3] ? String(cc[3]).split(/\s+/) : [];
+      var sn = {}, sum = 0;
+      for (var q = 0; q < fstr.length; q++) {
+        var ff = fstr[q];
+        if (!ff || sn[ff] || CASE_DEMO[ff]) continue;
+        sn[ff] = 1;
+        var w = idf[ff] || 0;
+        sum += w * w;
+      }
+      norms[k] = Math.sqrt(sum) || 1;
+    }
+    CASE_INDEX = { ref: C, C: C, cases: C.cases, postings: postings, idf: idf, n: n, norms: norms, recMap: null };
+    return CASE_INDEX;
+  }
+
+  // Vaka tabanlı akıl yürütme: yayınlanmış güncel hasta profillerine benzerlik ile aday hastalıkları destekler.
+  function applyCaseLayer(results, features, v, triageIdx) {
+    var cidx = getCaseIndex();
+    if (!cidx || !results) return;
+    var qKeys = Object.keys(features || {}).filter(function (k) { return !!features[k] && !CASE_DEMO[k]; });
+    if (!qKeys.length) return;
+    var qWeights = {}, qNormSq = 0;
+    qKeys.forEach(function (f) {
+      var w = cidx.idf[f];
+      if (!w) return;
+      qWeights[f] = w;
+      qNormSq += w * w;
+    });
+    if (qNormSq <= 0) return;
+    var qNorm = Math.sqrt(qNormSq);
+    var cand = {};
+    Object.keys(qWeights).forEach(function (f) {
+      var list = cidx.postings[f];
+      if (!list) return;
+      var w = qWeights[f];
+      for (var i = 0; i < list.length; i++) {
+        var ci = list[i];
+        var o = cand[ci] || (cand[ci] = { m: 0, shared: 0, weight: 0 });
+        o.m += w; o.shared += 1; o.weight += w;
+      }
+    });
+    var qAge = v && v.age != null ? v.age : null;
+    var qSex = v && v.sex === "male" ? 1 : v && v.sex === "female" ? 2 : 0;
+    var bestByDisease = {};
+    Object.keys(cand).forEach(function (ciStr) {
+      var ci = +ciStr;
+      var o = cand[ci];
+      if (o.shared < 2 && o.weight < 3.0) return;
+      if (o.weight < 2.2) return;
+      var c = cidx.cases[ci];
+      if (!c) return;
+      var inter = o.m;
+      var sim = 0.40 * (inter / qNorm) + 0.60 * (inter / (qNorm * cidx.norms[ci]));
+      var cAge = c[1];
+      if (qAge != null && cAge != null) {
+        var ageDiff = Math.abs(qAge - cAge);
+        if (ageDiff <= 8) sim += 0.05;
+        else if (ageDiff <= 18) sim += 0.02;
+        else if (ageDiff >= 45) sim -= 0.05;
+      }
+      var cSex = c[2] || 0;
+      if (qSex && cSex && qSex !== cSex) sim *= 0.70;
+      if (sim > 1.12) sim = 1.12;
+      if (sim < 0.34) return;
+      var didx = c[0];
+      var arr = bestByDisease[didx] || (bestByDisease[didx] = []);
+      arr.push({ ci: ci, sim: sim, shared: o.shared, weight: o.weight });
+    });
+    if (!Object.keys(bestByDisease).length) return;
+    var resById = {};
+    results.forEach(function (r) { resById[r.rec.d.id] = r; });
+    if (!cidx.recMap && triageIdx) {
+      cidx.recMap = {};
+      triageIdx.forEach(function (rec) { cidx.recMap[rec.d.id] = rec; });
+    }
+    var C = cidx.C;
+    Object.keys(bestByDisease).forEach(function (didxStr) {
+      var didx = +didxStr;
+      var did = C.diseaseIds[didx];
+      if (!did) return;
+      var r = resById[did];
+      if (!r) {
+        var rec = cidx.recMap && cidx.recMap[did];
+        if (!rec) return;
+        r = { rec: rec, score: 1, rawScore: 0, matched: [], matchedRatio: 0, all: false, notes: [] };
+        results.push(r);
+        resById[did] = r;
+      }
+      var arr = bestByDisease[didxStr];
+      arr.sort(function (a, b) { return b.sim - a.sim || b.weight - a.weight; });
+      var top3 = arr.slice(0, 3);
+      var wsum = 1 + (top3[1] ? 0.5 : 0) + (top3[2] ? 0.25 : 0);
+      var agg = 0;
+      top3.forEach(function (x, i) { agg += x.sim * (i === 0 ? 1 : i === 1 ? 0.5 : 0.25); });
+      agg /= wsum;
+      var support = arr.filter(function (x) { return x.sim >= 0.48; }).length;
+      if (!support && arr[0].sim >= 0.60) support = 1;
+      if (!support) return;
+      var boost = Math.round(Math.max(0, Math.min(1, (agg - 0.42) / 0.45)) * 12 + Math.min(4, Math.log(1 + support) * 2));
+      if (boost <= 0) return;
+      r.rawScore += boost;
+      r.score = Math.max(1, Math.min(99, Math.round(r.rawScore)));
+      var best = top3[0];
+      var bc = cidx.cases[best.ci];
+      var src = C.sources && C.sources[bc[4]] ? C.sources[bc[4]] : {};
+      var summary = bc[5] ? String(bc[5]).slice(0, 150) : "";
+      var note = "Vaka profili: " + support + " benzer yayınlanmış vaka" + (src.y ? " (ör. " + src.y + (src.p ? ", PMID " + src.p : "") + ")" : "") + " (+" + boost + ")";
+      r.notes.push(note);
+      r.caseEvidence = { count: support, bestSim: Math.round(top3[0].sim * 100) / 100, boost: boost, source: src, summary: summary };
+    });
+  }
+
   function analyze(rawText) {
     var v = parseVitals(rawText);
     var foldedRaw = fold(rawText);
@@ -838,6 +1016,7 @@
         else score += tier === 0 ? 18 : tier === 1 ? 10 : tier === 2 ? 0 : -40;
         // yaş / cinsiyet / gebelik bağlamı
         var ruleCap = 99;
+        var notes = [];
         var nameFold = fold(d.name);
         var pedDisease = d.cat === "pediatri" || /(cocuk|yenidogan|bebek|sut cocugu|krup|bronsiyolit|atesli nobet|invajinasyon|intususepsiyon|pilor stenozu|pediatrik)/.test(nameFold);
         if (v.age != null && v.age < 18 && pedDisease) score += 6;
@@ -845,6 +1024,13 @@
         if (v.pregnant && d.cat === "kadin_dogum") score += 6;
         if (d.cat === "kadin_dogum" && !v.pregnant && !tokens.some(function (t) { return /^zz(gebelik|dogum|dusuk)$/.test(t); })) score -= 18;
         if (v.sex === "male" && d.cat === "kadin_dogum") score -= 6;
+        // Cinsiyete özgü hastalıklarda uyumsuz cinsiyet güçlü şekilde geri plana atılır
+        if (v.sex === "male" && /^(over_torsiyonu|dismenore|ektopik_gebelik|dusuk_abortus|septik_abortus|preeklampsi|eklampsi|hellp|plasenta_previa|plasenta_ablasyonu|preterm_eylem|pprom|kord_prolapsusu|omuz_distosisi|postpartum_kanama|hiperemezis_grav|gebelikte_travma)$/.test(d.id)) {
+          score -= 32; ruleCap = Math.min(ruleCap, 22); notes.push("Erkek hastada bu üreme/gebelik hastalığı beklenmez (−32)");
+        }
+        if (v.sex === "female" && /^(testis_torsiyonu|priapizm|epididimit|prostatit)$/.test(d.id)) {
+          score -= 32; ruleCap = Math.min(ruleCap, 22); notes.push("Kadın hastada bu erkek ürogenital hastalığı beklenmez (−32)");
+        }
         // triyaj önceliği
         if (d.urgent === "kirmizi") score += 4;
         else if (d.urgent === "sari") score += 1;
@@ -854,7 +1040,6 @@
           if (/^(Panik Atak|Yaygın Anksiyete|Somatoform|Hiperventilasyon)/i.test(d.name)) score -= 10;
         }
         // ---- klinik uyumluluk kuralları: süre, zorunlu/çekirdek bulgular, tipik olmayan bulgular ----
-        var notes = [];
         var tset = {};
         tokens.forEach(function (t) { tset[t] = 1; });
         function has(t) { return !!tset[t]; }
@@ -920,6 +1105,9 @@
         if (d.id === "aort_diseksiyonu" && has("zzgogusagrisi") && (has("zzsirtagrisi") || has("zzkolkbfarki"))) {
           score += 34; notes.push("Göğüs ağrısı + sırta yayılım / iki kol farkı aort diseksiyonunu destekliyor (+34)");
         }
+        if (d.id === "svt" && !has("zztasikardi") && !features.vital_tasikardi && !/(svt|avnrt|avrt|supraventrikuler|supraventricular)/.test(f)) {
+          score -= 20; ruleCap = Math.min(ruleCap, 60); notes.push("SVT için çarpıntı/taşikardi veya ritim kanıtı yok (−20)");
+        }
         if (/menenjit|ensefalit/.test(d.id) && (has("zzensesertligi") || has("zzfotofobi")) && (has("zzates") || has("zzbasagrisi") || has("zzbilinc"))) {
           score += 30; notes.push("Ateş/baş ağrısı + ense sertliği / ışık hassasiyeti meningeal tutulumu destekliyor (+30)");
         }
@@ -946,6 +1134,7 @@
         results.push({ rec: rec, score: displayScore, rawScore: rawScore, matched: matched, matchedRatio: matchedRatio, all: matched.length === tokens.length, notes: notes });
       });
     }
+    applyCaseLayer(results, features, v, idx);
     results.sort(function (a, b) { return b.rawScore - a.rawScore || b.score - a.score || (b.matched.length - a.matched.length) || a.rec.d.name.localeCompare(b.rec.d.name, "tr"); });
     var top = results.slice(0, 8);
     var danger = flags.flags.filter(function (x) { return x.level === "danger"; });
@@ -1050,6 +1239,7 @@
           '<div class="triage-bar"><span style="width:' + item.score + '%"></span></div>' +
           '<div class="triage-matchline"><strong>Eşleşen:</strong> ' + ((mainMatched.length || softMatched.length) ? mainMatched.concat(softMatched).map(function (x) { return '<span class="t-chip ok">' + esc(x) + "</span>"; }).join("") : "—") + "</div>" +
           (item.notes && item.notes.length ? '<div class="triage-notes">' + item.notes.map(function (n) { return '<span class="triage-note' + (/uyumsuz|−\d/.test(n) ? " is-warn" : "") + '">' + esc(n) + "</span>"; }).join("") + "</div>" : "") +
+          (item.caseEvidence ? '<div class="triage-case-evidence"><strong>Vaka profili eşleşmesi:</strong> ' + item.caseEvidence.count + ' benzer yayınlanmış vaka' + (item.caseEvidence.summary ? ' · örnek: ' + esc(item.caseEvidence.summary) : "") + (item.caseEvidence.source && item.caseEvidence.source.u ? ' <a href="' + esc(item.caseEvidence.source.u) + '" target="_blank" rel="noopener">Kaynak' + (item.caseEvidence.source.p ? " (PMID " + esc(item.caseEvidence.source.p) + ")" : "") + "</a>" : "") + "</div>" : "") +
           (d.redflag ? '<div class="triage-redflag"><strong>Kırmızı bayrak:</strong> ' + esc(String(d.redflag).replace(/\*\*/g, "")) + " <a href=\"" + esc(d.href) + "\">Sayfayı aç →</a></div>" : '<div class="triage-open"><a href="' + esc(d.href) + '">Hastalık sayfasını aç →</a></div>') +
           "</li>";
       });
@@ -1090,6 +1280,7 @@
         var fl = FREQ_LABEL[x.rec.d.freq] || "";
         lines.push((i + 1) + ". " + x.rec.d.name + " (" + x.score + "% uyum" + (fl ? "; " + fl : "") + "; " + badgename(x.rec.d.urgent) + ")");
         if (x.matched.length) lines.push("   Eşleşen: " + x.matched.map(tokenLabel).join(", "));
+        if (x.caseEvidence) lines.push("   Vaka profili: " + x.caseEvidence.count + " benzer yayınlanmış vaka" + (x.caseEvidence.summary ? " — " + x.caseEvidence.summary : "") + (x.caseEvidence.source && x.caseEvidence.source.u ? " (" + x.caseEvidence.source.u + ")" : ""));
       });
     }
     if (res.followups && res.followups.length) {
@@ -1268,7 +1459,7 @@
           lokalBayraklar: (lr.flags.flags || []).concat(lr.flags.warnings || []).map(function (f) { return f.level + ": " + f.title + " — " + cropTxt(f.detail, 160); }),
           lokalAdaylar: (lr.results || []).slice(0, 4).map(function (item) {
             var rr = item.rec || {}, dd = rr.d || {}, ff = rr.fields || {};
-            return { id: dd.id, name: dd.name, skor: item.score, eslesen: (item.matched || []).slice(0, 8).map(tokenLabel), aciliyet: dd.urgent, redflag: cropTxt(dd.redflag, 180), klinik: cropTxt(ff.klinik, 200), lab: cropTxt(ff.lab, 140), kriter: cropTxt(ff.kriter, 140) };
+            return { id: dd.id, name: dd.name, skor: item.score, eslesen: (item.matched || []).slice(0, 8).map(tokenLabel), aciliyet: dd.urgent, redflag: cropTxt(dd.redflag, 180), klinik: cropTxt(ff.klinik, 200), lab: cropTxt(ff.lab, 140), kriter: cropTxt(ff.kriter, 140), vakaProfili: item.caseEvidence ? { adet: item.caseEvidence.count, ornek: cropTxt(item.caseEvidence.summary, 150), kaynak: (item.caseEvidence.source && (item.caseEvidence.source.p || item.caseEvidence.source.u)) || "" } : null };
           })
         };
       } catch (e) {}
