@@ -144,6 +144,7 @@
       addList("Şimdi yapılacaklar / hekim order'ları", r.plan);
       addList("Hemşireye order / takip", r.hemsire);
       addList("Tetkik ve konsültasyon order'ları", r.tetkik);
+      addList("Acilde beklerken / köprü planı", r.beklerken);
       addList("Devam eden takip", r.devam);
       addList("Sonraki adım", r.sonrakiAdim);
       addList("Uyarılar", r.uyarilar);
@@ -179,13 +180,14 @@
       body += block("🛠️ Şimdi yapılacaklar / hekim order'ları", r.plan, "pai-block-main");
       body += block("💉 Hemşireye order / takip", r.hemsire, "pai-block-nurse");
       body += block("🧪 Tetkik ve konsültasyon order'ları", r.tetkik, "pai-block-tests");
+      body += block("🛏️ Acilde beklerken / köprü planı", r.beklerken, "pai-block-bridge");
       body += block("🧾 Bu aşamada yapılanlar", r.yapilanlar, "pai-block-done");
       body += block("⏳ Devam eden takip", r.devam, "pai-block-follow");
       body += block("⏭️ Sonraki adım", r.sonrakiAdim, "pai-block-next");
       body += block("🚩 Yeni uyarılar", r.uyarilar, "pai-block-warn");
       body += block("📌 Hatırlatma / eksik", r.hatirlatma, "pai-block-remind");
       if (r.literatur) body += '<div class="pai-block pai-block-lit"><h4>📚 Literatür notu</h4><p>' + esc(r.literatur) + '</p></div>';
-      var hasCore = r.ozet || [r.yeni, r.plan, r.hemsire, r.tetkik, r.yapilanlar, r.devam, r.sonrakiAdim, r.uyarilar, r.hatirlatma].some(function (a) { return a && a.length; }) || r.literatur;
+      var hasCore = r.ozet || [r.yeni, r.plan, r.hemsire, r.tetkik, r.beklerken, r.yapilanlar, r.devam, r.sonrakiAdim, r.uyarilar, r.hatirlatma].some(function (a) { return a && a.length; }) || r.literatur;
       if (!hasCore) body += '<div class="pai-block"><p>AI bu aşama için anlamlı bir öneri döndürmedi; yeni veriyi daha açık yazıp tekrar dene.</p></div>';
       return '<details class="pai-stage ' + (isCurrent ? "is-current " : "is-old ") + decisionInfo(r.karar).cls + '" data-entry-index="' + idx + '"' + (isCurrent ? " open" : "") + '>' + head + '<div class="pai-stage-body">' + body + '</div></details>';
     }
@@ -234,6 +236,7 @@
         plan: asList(j.plan || j.uyarlamalar, 6),
         hemsire: asList(j.hemsire || j.hemsireOrder, 6),
         tetkik: asList(j.tetkik || j.tetkikler || j.order, 6),
+        beklerken: asList(j.beklerken || j.acildeBeklerken || j.acilde, 6),
         devam: asList(j.devam || j.devamEdilecekler || j.izlem, 6),
         sonrakiAdim: asList(j.sonrakiAdim || j.sonrakiAsamayaGecis, 6),
         uyarilar: asList(j.uyarilar || j.kirmiziUyarilar || j.guvenlik, 6),
@@ -262,6 +265,7 @@
             plan: r.plan || [],
             hemsire: r.hemsire || [],
             tetkik: r.tetkik || [],
+            beklerken: r.beklerken || [],
             devam: r.devam || [],
             sonrakiAdim: r.sonrakiAdim || [],
             uyarilar: r.uyarilar || [],
