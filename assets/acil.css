@@ -3689,6 +3689,10 @@ ol.fl-steps > li.fl-step {
 .pai-stage-data-lbl { font-weight: 800; color: var(--muted); font-size: 0.67rem; margin-right: 4px; }
 .pai-block-done { border-left-color: #0f766e; background: color-mix(in srgb, #14b8a6 4%, var(--card)); }
 .pai-block-done h4 { color: color-mix(in srgb, #0f766e 72%, var(--ink)); }
+.pai-block-nurse { border-left-color: #0e7490; background: color-mix(in srgb, #06b6d4 4%, var(--card)); }
+.pai-block-nurse h4 { color: color-mix(in srgb, #0e7490 72%, var(--ink)); }
+.pai-block-tests { border-left-color: #4f46e5; background: color-mix(in srgb, #6366f1 4%, var(--card)); }
+.pai-block-tests h4 { color: color-mix(in srgb, #4338ca 72%, var(--ink)); }
 .pai-block-trend { border-left-color: #0369a1; background: color-mix(in srgb, #0ea5e9 4%, var(--card)); }
 .pai-block-trend h4 { color: color-mix(in srgb, #0369a1 72%, var(--ink)); }
 .pai-block-follow { border-left-color: #2563eb; background: color-mix(in srgb, #3b82f6 4%, var(--card)); }
@@ -3704,6 +3708,8 @@ ol.fl-steps > li.fl-step {
 [data-theme="dark"] .pai-stage-no { color: #93c5fd; border-color: color-mix(in srgb, #60a5fa 32%, var(--line)); }
 [data-theme="dark"] .pai-flow-step b { color: #93c5fd; }
 [data-theme="dark"] .pai-block-done h4 { color: #99f6e4; }
+[data-theme="dark"] .pai-block-nurse h4 { color: #67e8f9; }
+[data-theme="dark"] .pai-block-tests h4 { color: #a5b4fc; }
 [data-theme="dark"] .pai-block-trend h4 { color: #7dd3fc; }
 [data-theme="dark"] .pai-block-next h4 { color: #c4b5fd; }
 [data-theme="dark"] .pai-stage-data { background: color-mix(in srgb, #172538 80%, var(--card)); }
