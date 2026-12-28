@@ -3713,6 +3713,14 @@ ol.fl-steps > li.fl-step {
 [data-theme="dark"] .pai-block-nurse h4 { color: #67e8f9; }
 [data-theme="dark"] .pai-block-tests h4 { color: #a5b4fc; }
 [data-theme="dark"] .pai-block-bridge h4 { color: #fcd34d; }
+
+/* Triyaj AI bütüncül değerlendirme */
+.ai-structured { margin-top: 8px; font-size: 0.78rem; }
+.ai-structured summary { cursor: pointer; color: var(--muted); font-weight: 600; }
+.ai-structured .ai-block { margin-top: 6px; }
+.ai-holistic-summary { border-left: 3px solid #2563eb; border-radius: 7px; padding: 6px 9px; background: color-mix(in srgb, #2563eb 6%, var(--card)); }
+.ai-holistic-diff ul { padding-left: 18px; margin: 4px 0 0; }
+.ai-holistic-diff li { margin: 3px 0; }
 [data-theme="dark"] .pai-block-trend h4 { color: #7dd3fc; }
 [data-theme="dark"] .pai-block-next h4 { color: #c4b5fd; }
 [data-theme="dark"] .pai-stage-data { background: color-mix(in srgb, #172538 80%, var(--card)); }

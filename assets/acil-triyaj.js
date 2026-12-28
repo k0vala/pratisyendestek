@@ -107,6 +107,63 @@
       v.durationLabel = dur.label;
       if (dur.hours != null) v.durationHours = dur.hours;
     }
+    v = enrichClinicalContext(f, v);
+    return v;
+  }
+
+  // Yapılandırılmış klinik bağlam: lab, EKG, gebelik haftası, bilinen hastalık/ilaçlar
+  function enrichClinicalContext(f, v) {
+    var labs = {}, ecg = {};
+    function num(re) { var m = f.match(re); return m ? parseFloat(String(m[1]).replace(",", ".")) : null; }
+    var wbc = num(/(?:wbc|lokosit|beyaz\s*kan(?:\s*hucresi)?)\s*[:\-]?\s*(\d{1,3}(?:[.,]\d+)?)/);
+    if (wbc != null) { if (wbc > 100) wbc = Math.round(wbc / 100) / 10; labs.wbc = wbc; }
+    var crp = num(/(?:crp|c-?reaktif\s*protein)\s*[:\-]?\s*(\d+(?:[.,]\d+)?)/);
+    if (crp != null) labs.crp = crp;
+    else if (/(?:crp|c-?reaktif\s*protein).{0,20}(yuksek|artmis|pozitif|\+)/.test(f)) labs.crpYuksek = true;
+    var cr = num(/(?:kreatinin|creatinin)\s*[:\-]?\s*(\d+(?:[.,]\d+)?)/); if (cr != null) labs.kreatinin = cr;
+    var gfr = num(/(?:egfr|gfr|crcl|kreatinin\s*klirensi)\s*[:\-]?\s*(\d+(?:[.,]\d+)?)/); if (gfr != null) labs.gfr = gfr;
+    var k = num(/(?:\bpotasyum\b|\bk\b)\s*[:\-]?\s*(\d(?:[.,]\d+)?)/); if (k != null && k >= 1.5 && k <= 9) labs.potasyum = k;
+    var na = num(/(?:\bsodyum\b|\bna\b)\s*[:\-]?\s*(\d{2,3})/); if (na != null && na >= 90 && na <= 190) labs.sodyum = na;
+    var plt = num(/(?:trombosit|plt)\s*[:\-]?\s*(\d{1,3}(?:[.,]\d+)?)/); if (plt != null) { if (plt > 1000) plt = Math.round(plt / 100) / 10; labs.trombosit = plt; }
+    var hb = num(/(?:hb|hemoglobin)\s*[:\-]?\s*(\d{1,2}(?:[.,]\d+)?)/); if (hb != null) labs.hb = hb;
+    var ph = num(/(?:\bph\b)\s*[:\-]?\s*(\d(?:[.,]\d+)?)/); if (ph != null && ph >= 6.5 && ph <= 7.8) labs.ph = ph;
+    var pco2 = num(/(?:paco2|pco2)\s*[:\-]?\s*(\d{2,3})/); if (pco2 != null) labs.paco2 = pco2;
+    var hco3 = num(/(?:hco3|bikarbonat)\s*[:\-]?\s*(\d{1,2})/); if (hco3 != null) labs.hco3 = hco3;
+    var lac = v.lactate != null ? v.lactate : num(/(?:laktat|lactate|\blac\b)\s*[:\-]?\s*(\d+(?:[.,]\d+)?)/); if (lac != null) labs.laktat = lac;
+    if (v.glucose != null) labs.glukoz = v.glucose;
+    if (/(?:troponin|hs-?troponin).{0,32}(yuksek|artmis|yukselmis|yukseliyor|pozitif|\+|saptandi)/.test(f)) labs.troponinYuksek = true;
+    else { var trop = num(/(?:troponin|hs-?troponin)\s*[:\-]?\s*(\d+(?:[.,]\d+)?)/); if (trop != null && trop > 0.04) labs.troponinYuksek = true; }
+    var dd = num(/(?:d-?dimer|ddimer)\s*[:\-]?\s*(\d+(?:[.,]\d+)?)/); if (dd != null) labs.dDimer = dd;
+    else if (/(?:d-?dimer|ddimer).{0,20}(yuksek|pozitif|artmis)/.test(f)) labs.dDimerYuksek = true;
+    var lip = num(/(?:lipaz|amilaz)\s*[:\-]?\s*(\d+(?:[.,]\d+)?)/); if (lip != null) labs.lipazAmilaz = lip;
+    if (/(?:keton).{0,18}(yuksek|pozitif|var|\+)|ketonuri|ketonemi/.test(f)) labs.keton = true;
+    if (/(?:st\s*(?:segment\s*)?(?:elevasyon|yuksel|yuksek)|st\s*elevasyon|st\s*yuksel|st\s*↑)/.test(f)) ecg.stElev = true;
+    if (/(?:st\s*(?:segment\s*)?(?:depresyon|dusuk|cokme|deprese)|st\s*depresyon|st\s*dusuk)/.test(f)) ecg.stDep = true;
+    if (/(?:atriyal\s*fibrilasyon|\baf\b|duzensiz\s*(?:rr|ritim|nabiz))/i.test(f)) ecg.af = true;
+    if (/(?:qrs\s*(?:genis|> ?120|>= ?120)|genis\s*qrs)/.test(f)) ecg.wideQRS = true;
+    if (/(?:uzamis\s*qt|qt\s*(?:uzun|> ?500|>= ?500)|qtc\s*(?:uzun|> ?500|>= ?500))/.test(f)) ecg.uzunQT = true;
+    var pw = f.match(/(\d{1,2})\s*(?:haftalik|hafta)\s*(?:gebe|hamile)/) || f.match(/gebelik\s*[:\-]?\s*(\d{1,2})\s*hafta/) || f.match(/(\d{1,2})\s*hafta\s*gebe/);
+    if (pw) { v.pregnancyWeeks = parseInt(pw[1], 10); v.pregnant = true; }
+    var ctx = [];
+    [
+      [/antikoagulan|varfarin|warfarin|noak|doak|apiksaban|rivaroksaban|dabigatran|edoksaban|enoksaparin|heparin|lmwh|clexane/, "antikoagulan"],
+      [/antiplatelet|aspirin|asetilsalisilik|\basa\b|klopidogrel|tikagrelor|prasugrel/, "antiplatelet"],
+      [/immunsupres|immunosupres|bagisiklik\s*baski|kemoterapi|transplant|prednizolon|metotreksat|biyolojik\s*ajan|steroid/, "immunsupresyon"],
+      [/kbh|kronik\s*bobrek|diyaliz|hemodiyaliz/, "kbh"],
+      [/kalp\s*yetmezligi|sol\s*ventrikul\s*ejeksiyon|\bef\s*<?\s*%?35/, "kalp_yetmezligi"],
+      [/koah|kronik\s*obstruktif/, "koah"],
+      [/\bastim\b/, "astim"],
+      [/diyabet|\bdm\b|seker\s*hastaligi/, "diyabet"],
+      [/hipertansiyon|\bht\b|tansiyon\s*hastaligi/, "hipertansiyon"],
+      [/notropeni|notropenik|mutlak\s*notrofil|lokopeni/, "notropeni"],
+      [/gebelik|gebe|hamile/, "gebe"],
+      [/kanser|malignite|tumor|metastaz/, "malignite"],
+      [/sigara|sigara\s*iciyor/, "sigara"],
+      [/alkol|alkolik/, "alkol"],
+      [/travma|kaza|darp|dusme|fall/, "travma"]
+    ].forEach(function (r) { if (r[0].test(f) && ctx.indexOf(r[1]) === -1) ctx.push(r[1]); });
+    Object.keys(labs).forEach(function (key) { if (labs[key] == null) delete labs[key]; });
+    v.labs = labs; v.ecg = ecg; v.context = ctx;
     return v;
   }
 
@@ -483,6 +540,138 @@
     return out;
   }
 
+  function buildFeatures(v, tokens, foldedRaw) {
+    var f = {};
+    tokens.forEach(function (t) { f[t] = 1; });
+    var labs = v.labs || {}, ecg = v.ecg || {};
+    if (v.sbp != null) {
+      if (v.sbp < 90) f.vital_hipotansiyon = 1;
+      if (v.sbp >= 180) f.vital_hipertansiyon_ciddi = 1;
+      else if (v.sbp >= 140) f.vital_hipertansiyon = 1;
+    }
+    if (v.dbp != null && v.dbp >= 90) f.vital_hipertansiyon = 1;
+    if (v.spo2 != null) { if (v.spo2 < 94) f.vital_hipoksemi = 1; if (v.spo2 < 90) f.vital_hipoksemi_ciddi = 1; }
+    var child = v.age != null && v.age < 18;
+    if (v.hr != null) {
+      if (!child) { if (v.hr > 100) f.vital_tasikardi = 1; if (v.hr < 50) f.vital_bradikardi = 1; }
+      else {
+        var brady = v.age < 1 ? 100 : v.age < 6 ? 90 : v.age < 13 ? 80 : 60;
+        var tachy = v.age < 1 ? 160 : v.age < 6 ? 140 : v.age < 13 ? 120 : 100;
+        if (v.hr > tachy) f.vital_tasikardi = 1;
+        if (v.hr < brady) f.vital_bradikardi = 1;
+      }
+    }
+    if (v.rr != null) {
+      var rrHi = !child ? 20 : (v.age < 1 ? 60 : v.age < 6 ? 40 : v.age < 13 ? 30 : 20);
+      var rrLo = !child ? 10 : (v.age < 1 ? 30 : v.age < 6 ? 20 : v.age < 13 ? 14 : 12);
+      if (v.rr > rrHi) f.vital_takipne = 1;
+      if (v.rr < rrLo) f.vital_bradipne = 1;
+    }
+    if (v.temp != null) { if (v.temp >= 38) f.vital_ates = 1; if (v.temp >= 39) f.vital_yuksek_ates = 1; if (v.temp <= 35) f.vital_hipotermi = 1; }
+    if (v.gks != null) { if (v.gks < 15) f.vital_bilinc_bozuk = 1; if (v.gks <= 8) f.vital_gks_dusuk = 1; }
+    if (v.hr != null && v.sbp) { if (v.hr / v.sbp > 1) f.vital_sok_indeksi = 1; }
+    var q = 0;
+    if (v.rr != null && v.rr >= 22) q++;
+    if (v.sbp != null && v.sbp <= 100) q++;
+    if ((v.gks != null && v.gks < 15) || f.zzbilinc || f.zzkonfuzyon) q++;
+    if (q >= 2) f.vital_qsofa_yuksek = 1;
+    if (v.pregnant) f.gebe = 1;
+    if (v.age != null) {
+      if (v.age < 18) f.cocuk = 1;
+      if (v.age < 1) f.bebek = 1;
+      if (v.age >= 65) f.yasli = 1;
+      if (v.age >= 12 && v.age <= 55) f.ureme_cagi = 1;
+    }
+    if (v.sex === "female") f.kadin = 1;
+    if (v.sex === "male") f.erkek = 1;
+    (v.context || []).forEach(function (c) { f[c] = 1; });
+    if (labs.wbc != null) { if (labs.wbc > 11) f.lab_lokositoz = 1; if (labs.wbc < 4) f.lab_lokopeni = 1; }
+    if ((labs.crp != null && labs.crp > 5) || labs.crpYuksek) f.lab_crp_yuksek = 1;
+    if (labs.kreatinin != null && labs.kreatinin > 1.3) f.lab_kreatinin_yuksek = 1;
+    if (labs.gfr != null && labs.gfr < 45) f.lab_gfr_dusuk = 1;
+    if (labs.potasyum != null) {
+      if (labs.potasyum > 5.2) f.lab_hiperkalemi = 1;
+      if (labs.potasyum < 3.5) f.lab_hipokalemi = 1;
+      if (labs.potasyum > 6) f.lab_hiperkalemi_ciddi = 1;
+    }
+    if (labs.sodyum != null) {
+      if (labs.sodyum < 135) f.lab_hiponatremi = 1;
+      if (labs.sodyum < 125) f.lab_hiponatremi_ciddi = 1;
+      if (labs.sodyum > 145) f.lab_hipernatremi = 1;
+    }
+    if (labs.trombosit != null) { if (labs.trombosit < 150) f.lab_trombositopeni = 1; if (labs.trombosit < 100) f.lab_trombositopeni_ciddi = 1; }
+    if (labs.hb != null) { if (labs.hb < 10) f.lab_anemi = 1; if (labs.hb < 7) f.lab_anemi_ciddi = 1; }
+    if (labs.glukoz != null) { if (labs.glukoz < 70) f.lab_hipoglisemi = 1; if (labs.glukoz > 250) f.lab_hiperglisemi = 1; if (labs.glukoz > 400) f.lab_hiperglisemi_ciddi = 1; }
+    if (labs.laktat != null) { if (labs.laktat >= 2) f.lab_laktat_yuksek = 1; if (labs.laktat >= 4) f.lab_laktat_ciddi = 1; }
+    if (labs.ph != null) { if (labs.ph < 7.35) f.lab_asidoz = 1; if (labs.ph < 7.25) f.lab_asidoz_ciddi = 1; }
+    if (labs.paco2 != null && labs.paco2 > 45) f.lab_hiperkapni = 1;
+    if (labs.hco3 != null && labs.hco3 < 18) f.lab_hco3_dusuk = 1;
+    if (labs.troponinYuksek) f.lab_troponin_yuksek = 1;
+    if ((labs.dDimer != null && labs.dDimer > 500) || labs.dDimerYuksek) f.lab_ddimer_yuksek = 1;
+    if (labs.lipazAmilaz != null && labs.lipazAmilaz > 120) f.lab_pankreas_enzim_yuksek = 1;
+    if (labs.keton) f.lab_keton = 1;
+    if (ecg.stElev) f.ekg_st_elevasyonu = 1;
+    if (ecg.stDep) f.ekg_st_depresyonu = 1;
+    if (ecg.af) f.ekg_af = 1;
+    if (ecg.wideQRS) f.ekg_genis_qrs = 1;
+    if (ecg.uzunQT) f.ekg_uzun_qt = 1;
+    var raw = foldedRaw || "";
+    function has(re) { return re.test(raw); }
+    if (has(/konusma\s*(?:bozuk|guc)|afazi|disfazi|yuzde\s*kay|yuz\s*kaymasi|kol(?:da)?\s*gucsuz|bacak(?:ta)?\s*gucsuz|hemiparez|hemipleji|tek\s*tarafli\s*gucsuz|uyusma|felc/)) f.inme_bulgu = 1;
+    if (has(/ani\s*(?:baslayan)?\s*.*bas\s*agri|simsek|thunderclap|hayatim\s*.*siddetli\s*bas\s*agri/)) f.ani_siddetli_basagrisi = 1;
+    if (has(/sag\s*alt\s*(?:karin|kadran)|mcburney|\brla\b/)) f.sag_alt_karin = 1;
+    if (has(/sag\s*ust\s*(?:karin|kadran)|murphy|\bruq\b/)) f.sag_ust_karin = 1;
+    if (has(/epigastrik|mide\s*agrisi|karin\s*ust|sirta\s*yayil/)) f.epigastrik_agri = 1;
+    if (has(/yan\s*agri|bobrek\s*agrisi|kostovertebral|\bcva\b|flank/)) f.yan_agri = 1;
+    if (has(/ortopne|paroksismal\s*nokturnal|gece\s*nefes|yastik\s*sayis/)) f.ortopne = 1;
+    if (has(/\bjvd\b|juguler\s*ven|boyun\s*damar/)) f.jvd = 1;
+    if (has(/dudak\s*(?:sism|odem)|dil\s*(?:sism|odem)|larinks|anjiyoodem|anjiyo\s*odem|hava\s*yolu\s*odem/)) f.hava_yolu_odem = 1;
+    if (has(/urtiker|kurdesen/)) f.urtiker = 1;
+    if (has(/alerjen|ari\s*sok|besin\s*alerji|penisilin|ilac\s*alerji|alerji\s*oyku/)) f.alerji_oykusu = 1;
+    if (has(/kanli\s*kusma|hematemez|melena|siyah\s*gayta|rektal\s*kanama|kanama/)) f.kanama_bulgusu = 1;
+    if (has(/kasilma|kas\s*spazm|tonik\s*klonik/)) f.kasilma = 1;
+    if (has(/bilinc\s*(?:bozuk|bulan|kapali|degis)|konfu|deliry|letarj|uyukla|oryantasyon\s*bozuk/)) f.bilinc_bozuk = 1;
+    if (has(/solunum\s*sikinti|nefes\s*darligi|dispne|hava\s*acligi/)) f.dispne = 1;
+    if (has(/gogus\s*(?:agri|sikis)|prekordiyal/)) f.gogus_agrisi = 1;
+    if (has(/idrar\s*yaparken\s*yanma|dizuri|idrar\s*yanma/)) f.dizuri = 1;
+    if (has(/intihar|kendine zarar|yasamak istemiyorum/)) f.intihar_riski = 1;
+    if (has(/ani\s*gelis|ani\s*basla/)) f.ani_baslangic = 1;
+    if (has(/beta\s*-?hcg.{0,18}(pozitif|\+|yuksek)|gebelik testi.{0,15}pozitif/)) f.beta_hcg_pozitif = 1;
+    if (has(/stridor|havlar\s*gibi|havlama/)) f.stridor = 1;
+    return f;
+  }
+
+  var RULES_INDEX = null;
+  function rulesIndex() {
+    if (RULES_INDEX) return RULES_INDEX;
+    var out = {};
+    var rules = (window.ACIL_TRIAGE_RULES && window.ACIL_TRIAGE_RULES.rules) || [];
+    rules.forEach(function (r) { if (!r || !r.disease) return; (out[r.disease] = out[r.disease] || []).push(r); });
+    RULES_INDEX = out;
+    return out;
+  }
+  function applyStructuredRules(id, F) {
+    var rules = rulesIndex()[id];
+    var res = { delta: 0, notes: [], cap: 99 };
+    if (!rules) return res;
+    rules.forEach(function (r) {
+      var allOk = !r.needAll || r.needAll.every(function (x) { return !!F[x]; });
+      var anyOk = !r.needAny || r.needAny.some(function (x) { return !!F[x]; });
+      var forbidHit = r.forbid && r.forbid.some(function (x) { return !!F[x]; });
+      var matched = allOk && anyOk && !forbidHit;
+      if (matched) {
+        if (r.boost) res.delta += r.boost;
+        if (r.note) res.notes.push(r.note);
+        if (r.cap != null) res.cap = Math.min(res.cap, r.cap);
+      } else if (r.missPenalty) {
+        res.delta -= r.missPenalty;
+        if (r.missNote) res.notes.push(r.missNote);
+        if (r.missCap != null) res.cap = Math.min(res.cap, r.missCap);
+      }
+    });
+    return res;
+  }
+
   function tokenLabel(t) {
     return TOKEN_LABELS[t] || t.replace(/^zz/, "");
   }
@@ -588,6 +777,7 @@
     if (!mainTokens.length && softTokens.length) { mainTokens = softTokens.slice(); softTokens = []; }
     mainTokens = mainTokens.slice(0, 24);
     var tokens = mainTokens.concat(softTokens).slice(0, 32);
+    var features = buildFeatures(v, tokens, neg.positive || foldedRaw);
     var idx = buildIndex();
     var results = [];
     if (tokens.length && idx.length) {
@@ -736,6 +926,10 @@
         if (d.id === "notropenik_ates" && !/(notropeni|kemoterapi|immunsupres|immunsupres|bagisiklik|mutlak notrofil|wbc|beyaz kan|kanser|transplant)/.test(f)) {
           score -= 28; ruleCap = Math.min(ruleCap, 60); notes.push("Nötropeni/immünsüpresyon bağlamı yok (−28)");
         }
+        var sr = applyStructuredRules(d.id, features, v);
+        if (sr.delta) score += sr.delta;
+        if (sr.cap != null) ruleCap = Math.min(ruleCap, sr.cap);
+        if (sr.notes.length) sr.notes.forEach(function (n) { notes.push(n); });
         if (d.id === "akut_pyelonefrit" && has("zzates") && (has("zzdizuri") || has("zzidrarsikligi") || has("zzkarinagrisi"))) {
           score += 18; notes.push("Ateş + üriner semptomlar pyelonefriti destekliyor (+18)");
         }
@@ -760,7 +954,7 @@
     var missing = getMissingInfo(v);
     var confidence = computeConfidence(top, tokens, flags);
     var followups = buildFollowups(tokens, v, flags, top);
-    return { vitals: v, flags: flags, tokens: tokens, mainTokens: mainTokens, softTokens: softTokens, results: top, allCount: results.length, tone: tone, activeFlagTitles: activeFlagTitles, missing: missing, negatives: negativeLabels, confidence: confidence, followups: followups };
+    return { vitals: v, features: features, flags: flags, tokens: tokens, mainTokens: mainTokens, softTokens: softTokens, results: top, allCount: results.length, tone: tone, activeFlagTitles: activeFlagTitles, missing: missing, negatives: negativeLabels, confidence: confidence, followups: followups };
   }
 
   var FREQ_LABEL = { 0: "Çok sık", 1: "Sık", 2: "Orta", 3: "Az görülen" };
@@ -780,7 +974,33 @@
     if (v.gks != null) out.push("GKS: " + v.gks);
     if (v.glucose != null) out.push("Glukoz: " + v.glucose + " mg/dL");
     if (v.lactate != null) out.push("Laktat: " + String(v.lactate).replace(".", ",") + " mmol/L");
+    if (v.pregnancyWeeks != null) out.push("Gebelik: " + v.pregnancyWeeks + ". hafta");
     if (v.durationLabel) out.push("Süre: " + v.durationLabel + (v.durationDays <= 7 ? " (akut)" : v.durationDays >= 30 ? " (kronik)" : ""));
+    var labs = v.labs || {};
+    if (labs.wbc != null) out.push("WBC: " + String(labs.wbc).replace(".", ",") + " bin/µL");
+    if (labs.crp != null) out.push("CRP: " + String(labs.crp).replace(".", ",") + " mg/L");
+    else if (labs.crpYuksek) out.push("CRP: yüksek");
+    if (labs.kreatinin != null) out.push("Kreatinin: " + String(labs.kreatinin).replace(".", ",") + " mg/dL");
+    if (labs.gfr != null) out.push("eGFR/CrCl: " + labs.gfr);
+    if (labs.potasyum != null) out.push("K: " + String(labs.potasyum).replace(".", ",") + " mEq/L");
+    if (labs.sodyum != null) out.push("Na: " + labs.sodyum + " mEq/L");
+    if (labs.trombosit != null) out.push("Trombosit: " + labs.trombosit + " bin/µL");
+    if (labs.hb != null) out.push("Hb: " + String(labs.hb).replace(".", ",") + " g/dL");
+    if (labs.ph != null) out.push("pH: " + String(labs.ph).replace(".", ","));
+    if (labs.paco2 != null) out.push("PaCO₂: " + labs.paco2 + " mmHg");
+    if (labs.troponinYuksek) out.push("Troponin: yüksek");
+    if (labs.dDimer != null) out.push("D-dimer: " + labs.dDimer);
+    else if (labs.dDimerYuksek) out.push("D-dimer: yüksek");
+    if (labs.lipazAmilaz != null) out.push("Lipaz/Amilaz: " + labs.lipazAmilaz);
+    if (labs.keton) out.push("Keton: pozitif");
+    var ecg = v.ecg || {};
+    if (ecg.stElev) out.push("EKG: ST elevasyonu");
+    if (ecg.stDep) out.push("EKG: ST depresyonu");
+    if (ecg.af) out.push("EKG: AF / düzensiz ritim");
+    if (ecg.wideQRS) out.push("EKG: geniş QRS");
+    if (ecg.uzunQT) out.push("EKG: uzun QT");
+    var ctxLabels = { antikoagulan: "Antikoagülan kullanımı", antiplatelet: "Antiplatelet kullanımı", immunsupresyon: "İmmünsüpresyon", kbh: "KBH / diyaliz", kalp_yetmezligi: "Kalp yetmezliği", koah: "KOAH", astim: "Astım", diyabet: "Diyabet", hipertansiyon: "Hipertansiyon", notropeni: "Nötropeni", malignite: "Malignite", sigara: "Sigara", alkol: "Alkol", travma: "Travma" };
+    (v.context || []).forEach(function (c) { if (ctxLabels[c]) out.push(ctxLabels[c]); });
     return out;
   }
 
@@ -1036,12 +1256,28 @@
       if (!aiConsent || !aiConsent.checked) return setAiStatus('<div class="ai-error">AI kullanmak için önce onay kutusunu işaretle. Onay vermeden hasta bilgisi cihazdan çıkmaz.</div>', "is-warn");
       var raw = (input.value || "").trim();
       if (!raw) return setAiStatus('<div class="ai-error">Önce hasta bilgisini yaz.</div>', "is-warn");
+      function cropTxt(s, n) { s = String(s == null ? "" : s).replace(/\*\*/g, "").replace(/\s+/g, " ").trim(); return s.length > n ? s.slice(0, n - 1) + "…" : s; }
+      var localCtx = null;
+      try {
+        var lr = analyze(raw);
+        localCtx = {
+          yasCinsiyetGebelik: renderVitalChips(lr.vitals),
+          belirtiler: (lr.tokens || []).map(tokenLabel),
+          olumsuzBelirtiler: lr.negatives || [],
+          eksikBilgiler: lr.missing || [],
+          lokalBayraklar: (lr.flags.flags || []).concat(lr.flags.warnings || []).map(function (f) { return f.level + ": " + f.title + " — " + cropTxt(f.detail, 160); }),
+          lokalAdaylar: (lr.results || []).slice(0, 4).map(function (item) {
+            var rr = item.rec || {}, dd = rr.d || {}, ff = rr.fields || {};
+            return { id: dd.id, name: dd.name, skor: item.score, eslesen: (item.matched || []).slice(0, 8).map(tokenLabel), aciliyet: dd.urgent, redflag: cropTxt(dd.redflag, 180), klinik: cropTxt(ff.klinik, 200), lab: cropTxt(ff.lab, 140), kriter: cropTxt(ff.kriter, 140) };
+          })
+        };
+      } catch (e) {}
       var original = aiBtn.textContent;
       aiBtn.disabled = true;
       aiBtn.textContent = "AI düşünüyor…";
-      setAiStatus('<div class="ai-loading">AI serbest metni yapılandırıyor ve yerel sıralamayı yeniden değerlendiriyor… (5-15 sn)</div>', "");
+      setAiStatus('<div class="ai-loading">AI; yaş, vital bulgular, belirtiler, olumsuzlar ve aday hastalıkları birlikte değerlendiriyor… (10–25 sn)</div>', "");
       fetch(aiUrl + "/triage-ai", {
-        method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ text: raw })
+        method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify({ text: raw, context: localCtx ? JSON.stringify(localCtx) : "" })
       }).then(function (r) {
         return r.json().then(function (j) { return { ok: r.ok, status: r.status, json: j || {} }; }, function () { return { ok: false, status: r.status, json: {} }; });
       }).then(function (out) {
@@ -1053,13 +1289,26 @@
           else if (j.error === "ai_disabled") msg = "AI şu an kapalı; yerel değerlendirme geçerli.";
           return setAiStatus('<div class="ai-error">' + msg + '</div>', "is-warn");
         }
-        var html = '<div class="ai-panel-head"><strong>🤖 AI destekli yeniden değerlendirme</strong><span class="ai-cache">' + (j.cached ? "önbellekten" : "yeni yanıt") + (j.model ? " · " + esc(j.model) : "") + '</span></div>';
-        html += '<p class="ai-note">AI yalnızca serbest metni yapılandırdı; aşağıdaki sıralama yerel kural motoruyla yeniden hesaplandı. Tanı/tedavi dozu kaynağı değildir.</p>';
-        html += '<div class="ai-block"><strong>Yapılandırılmış metin:</strong> ' + renderAiHtml(j.normalizedText || "") + '</div>';
-        if (j.negatives && j.negatives.length) html += '<div class="ai-block"><strong>Olumsuz belirtiler:</strong> ' + j.negatives.map(function (x) { return '<span class="t-chip neg">' + esc(x) + '</span>'; }).join(" ") + '</div>';
-        if (j.redFlags && j.redFlags.length) html += '<div class="ai-block ai-redflags"><strong>AI ek uyarıları:</strong><ul>' + j.redFlags.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul></div>';
-        if (j.missingInfo && j.missingInfo.length) html += '<div class="ai-block"><strong>Eksik bilgiler:</strong> ' + j.missingInfo.map(function (x) { return '<span class="t-chip warn">' + esc(x) + '</span>'; }).join(" ") + '</div>';
-        if (j.questions && j.questions.length) html += '<div class="ai-block"><strong>Netleştirici sorular:</strong><ul>' + j.questions.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul></div>';
+        var aiList = function (title, items, cls) {
+          if (!items || !items.length) return "";
+          return '<div class="ai-block' + (cls ? " " + cls : "") + '"><strong>' + title + '</strong><ul>' + items.map(function (x) { return '<li>' + esc(x) + '</li>'; }).join("") + '</ul></div>';
+        };
+        var html = '<div class="ai-panel-head"><strong>🧠 AI bütüncül klinik değerlendirme</strong><span class="ai-cache">' + (j.cached ? "önbellekten" : "yeni yanıt") + (j.model ? " · " + esc(j.model) : "") + '</span></div>';
+        html += '<p class="ai-note">AI; yaş, cinsiyet, gebelik, vital bulgular, belirti kombinasyonları, tetkikler ve yerel aday hastalık verilerini birlikte değerlendirir. Tanı koymaz, doz/tedavi talimatı vermez; hekim değerlendirmesinin yerine geçmez.</p>';
+        if (j.aiOzet) html += '<div class="ai-block ai-holistic-summary"><strong>Klinik özet:</strong> ' + esc(j.aiOzet) + '</div>';
+        html += aiList("📋 Olası ön tanılar ve gerekçeler", j.aiAyirici, "ai-holistic-diff");
+        html += aiList("🚨 Acil eylem / yönlendirme", j.aiAcilEylemler, "ai-redflags");
+        html += aiList("🧪 Önerilen tetkik / order", j.aiEkTetkikler);
+        var mergedRed = [];
+        (j.aiKirmiziBayraklar || []).concat(j.redFlags || []).forEach(function (x) { if (x && mergedRed.indexOf(x) === -1) mergedRed.push(x); });
+        html += aiList("🚩 Kırmızı uyarılar", mergedRed, "ai-redflags");
+        var mergedMiss = [];
+        (j.aiEksikler || []).concat(j.missingInfo || []).forEach(function (x) { if (x && mergedMiss.indexOf(x) === -1) mergedMiss.push(x); });
+        if (mergedMiss.length) html += '<div class="ai-block"><strong>Eksik bilgiler:</strong> ' + mergedMiss.map(function (x) { return '<span class="t-chip warn">' + esc(x) + '</span>'; }).join(" ") + '</div>';
+        var mergedQ = [];
+        (j.aiSorular || []).concat(j.questions || []).forEach(function (x) { if (x && mergedQ.indexOf(x) === -1) mergedQ.push(x); });
+        html += aiList("❓ Netleştirici sorular", mergedQ.slice(0, 8));
+        if (j.normalizedText) html += '<details class="ai-structured"><summary>AI’nın yapılandırdığı hasta metni</summary><div class="ai-block"><p>' + renderAiHtml(j.normalizedText) + '</p>' + (j.negatives && j.negatives.length ? '<div><strong>Olumsuz belirtiler:</strong> ' + j.negatives.map(function (x) { return '<span class="t-chip neg">' + esc(x) + '</span>'; }).join(" ") + '</div>' : '') + '</div></details>';
         setAiStatus(html, "is-ok");
         var combined = raw + (j.normalizedText ? " " + j.normalizedText : "");
         try { renderResult(raw, analyze(combined)); } catch (e) {}
