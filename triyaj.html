@@ -56,7 +56,7 @@
   <header class="tools-head">
     <span class="freq-kicker">Araçlar • ön değerlendirme</span>
     <h1>Semptom triyaj sihirbazı</h1>
-    <p>Aklında ne varsa tek kutuya yaz: yaş, cinsiyet, şikâyetler, süre, vital bulgular (TA, ateş, SpO₂, nabız, solunum, GKS) ve laboratuvar/görüntüleme bulguları. Sihirbaz yalnızca açıkça yazdığın olumlu bulguları kullanır; yazmadığın belirti olumlu sayılmaz. Ayrıca “göğüs ağrısı yok” gibi özellikle vurguladığın olumsuz ifadeleri de tanır, bunları olumlu bulgulara katmaz. Kırmızı bayrakları gösterir, olası ön tanıları belirti uyumu + acilde görülme sıklığı + tipik semptom süresiyle sıralar, eksik bilgi ve netleştirici soruları listeler. Fotoğraf ekleyebilir; istersen onay vererek AI ile metni yapılandırabilir veya EKG/görsel ön değerlendirmesi alabilirsin. Onay vermezsen veriler cihazdan çıkmaz.</p>
+    <p>Aklında ne varsa tek kutuya yaz: yaş, cinsiyet, şikâyetler, süre, vital bulgular (TA, ateş, SpO₂, nabız, solunum, GKS) ve laboratuvar/görüntüleme bulguları. Sihirbaz yalnızca açıkça yazdığın olumlu bulguları kullanır; yazmadığın belirti olumlu sayılmaz. Ayrıca “göğüs ağrısı yok” gibi özellikle vurguladığın olumsuz ifadeleri de tanır, bunları olumlu bulgulara katmaz. Kırmızı bayrakları gösterir, olası ön tanıları belirti uyumu + acilde görülme sıklığı + tipik semptom süresiyle sıralar, eksik bilgi ve netleştirici soruları listeler. Fotoğraf ekleyebilir veya fotoğrafı kopyalayıp Ctrl+V ile yapıştırabilirsin; istersen onay vererek AI ile metni yapılandırabilir veya EKG/görsel ön değerlendirmesi alabilirsin. Onay vermezsen veriler cihazdan çıkmaz.</p>
   </header>
   <section class="triage-layout">
     <div class="triage-form-card">
@@ -72,6 +72,7 @@
       </div>
       <div class="triage-photo-row">
         <button type="button" class="btn-secondary" id="triagePhotoBtn">📷 Fotoğraf ekle</button>
+        <span class="photo-paste-hint">veya fotoğrafı kopyalayıp buraya yapıştır (Ctrl+V)</span>
         <input type="file" id="triagePhotos" accept="image/*" multiple hidden>
         <span id="triagePhotoNote" class="photo-note" hidden>Fotoğraflar yalnızca bu oturumda cihazda tutulur. AI görsel ön değerlendirmesi isteğe bağlıdır; onay kutusunu işaretleyip düğmeye basmadan görsel sunucuya gönderilmez.</span>
       </div>

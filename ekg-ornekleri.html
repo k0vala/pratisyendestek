@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ST Elevasyonu ve MI — EKG Örnekleri</title>
+<style>
+  :root { --bg:#f5f7fb; --ink:#10233b; --muted:#52627a; --line:#d7deea; --card:#fff; --accent:#b45309; --blue:#1d4ed8; --soft:#eef4ff; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:24px; background:var(--bg); color:var(--ink); font-family:'Segoe UI', Arial, sans-serif; line-height:1.55; }
+  .wrap { max-width: 1180px; margin: 0 auto; }
+  header { background: linear-gradient(135deg,#0f1c2e,#18324f); color:#fff; border-radius:16px; padding:22px 26px; margin-bottom:20px; }
+  header h1 { margin:0 0 6px; font-size:1.5rem; }
+  header p { margin:0; color:#d6e2f3; font-size:.95rem; }
+  .criteria { display:grid; grid-template-columns: 1.15fr .85fr; gap:14px; margin-bottom:20px; }
+  .box { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; }
+  .box h2 { margin:0 0 8px; font-size:1.02rem; color:var(--blue); }
+  .box ul { margin:6px 0 0 18px; padding:0; }
+  .box li { margin:3px 0; font-size:.9rem; }
+  .warn { background:#fff8ec; border-color:#f1d39a; }
+  .warn h2 { color:#92400e; }
+  .grid { display:grid; grid-template-columns: 1fr; gap:18px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:14px; overflow:hidden; box-shadow:0 2px 10px rgba(15,28,46,.04); }
+  .card-head { display:flex; align-items:baseline; gap:10px; padding:12px 16px; background:var(--soft); border-bottom:1px solid var(--line); }
+  .card-head .tag { font-size:.72rem; font-weight:700; color:#fff; background:var(--blue); padding:2px 8px; border-radius:999px; white-space:nowrap; }
+  .card-head h3 { margin:0; font-size:1rem; }
+  .card img { display:block; width:100%; height:auto; background:#fff; }
+  .card .note { padding:12px 16px; border-top:1px solid var(--line); font-size:.91rem; color:var(--muted); }
+  .card .note strong { color:var(--ink); }
+  .two { display:grid; grid-template-columns: 1fr 1fr; gap:18px; }
+  @media (max-width: 860px){ .criteria,.two { grid-template-columns:1fr; } }
+  footer { margin-top:18px; font-size:.82rem; color:var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>ST Elevasyonu ve Miyokard İnfarktüsü — EKG Örnekleri</h1>
+    <p>Şematik 12 derivasyon örnekleri: normal EKG, anterior/inferior/lateral/posterior STEMI ve sağ ventrikül tutulumu. Her örnekte ST elevasyonunun hangi derivasyonlarda ve hangi morfolojide görüldüğü işaretlenmiştir.</p>
+  </header>
+
+  <section class="criteria">
+    <div class="box warn">
+      <h2>STEMI EKG kriteri (özet)</h2>
+      <ul>
+        <li><strong>Komşu iki derivasyonda yeni ST elevasyonu.</strong> Ölçüm J noktasından, PR segmenti baz alınarak yapılır.</li>
+        <li><strong>V2–V3:</strong> kadınlarda ≥1,5 mm; 40 yaş üstü erkeklerde ≥2 mm; 40 yaş altı erkeklerde ≥2,5 mm.</li>
+        <li><strong>Diğer derivasyonlar:</strong> ≥1 mm (I, aVL, II, III, aVF, V5–V6).</li>
+        <li>Karşıt derivasyonlarda <strong>resiprokal ST depresyonu</strong> iskemi lehine güçlü destektir.</li>
+        <li>Posterior MI: V1–V3 depresyonu + V7–V9 elevasyonu. Sağ ventrikül MI: V4R elevasyonu.</li>
+        <li>Tanısal EKG yoksa ve şüphe yüksekse 15–30 dakikada tekrar et; hs-troponin seri al.</li>
+      </ul>
+    </div>
+    <div class="box">
+      <h2>ST elevasyonu taklitçileri</h2>
+      <ul>
+        <li><strong>Perikardit:</strong> yaygın konkav ST elevasyonu + PR depresyonu; resiprokal ST depresyonu genelde yok.</li>
+        <li><strong>Erken repolarizasyon:</strong> genç/atletikte V2–V5’te J çentikli, konkav elevasyon.</li>
+        <li><strong>Brugada:</strong> V1–V2’de coved tip ST elevasyonu + negatif T.</li>
+        <li><strong>LBBB / pili ritim:</strong> diskordan ST elevasyonu beklenir; Sgarbossa kullanılır.</li>
+        <li><strong>LVH, LV anevrizması, Takotsubo, koroner spazm, hiperkalemi</strong> de taklit edebilir.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="grid">
+    <article class="card">
+      <div class="card-head"><span class="tag">Karşılaştırma</span><h3>Normal sinüs ritmi</h3></div>
+      <img src="assets/gorsel/ekg-sinus.svg" alt="Normal sinüs ritmi EKG örneği">
+      <div class="note">ST segmenti izoelektrik çizgide (PR/TP düzeyinde); J noktası belirgin yükselmemiş, T dalgaları normal yönlü. Diğer örneklerdeki elevasyonu ayırt etmek için temel referans.</div>
+    </article>
+
+    <article class="card">
+      <div class="card-head"><span class="tag">STEMI — anterior</span><h3>Anterior STEMI: V1–V4 ST elevasyonu</h3></div>
+      <img src="assets/gorsel/ekg-stemi-anterior.svg" alt="Anterior STEMI EKG örneği: V1-V4 ST elevasyonu">
+      <div class="note"><strong>Görülen:</strong> V1–V4’te J noktasından başlayan belirgin ST elevasyonu; anterior bölgede konveks/eğimli ST-T birleşmesi. Karşıt inferior derivasyonlarda resiprokal depresyon görülebilir. Sorumlu damak çoğunlukla <strong>LAD</strong>.</div>
+    </article>
+
+    <div class="two">
+      <article class="card">
+        <div class="card-head"><span class="tag">STEMI — inferior</span><h3>İnferior STEMI: II, III, aVF</h3></div>
+        <img src="assets/gorsel/ekg-stemi-inferior.svg" alt="İnferior STEMI EKG örneği: II, III, aVF ST elevasyonu">
+        <div class="note"><strong>Görülen:</strong> II, III ve aVF’de ST elevasyonu; sıklıkla III > II. I ve aVL’de resiprokal ST depresyonu. Sağ ventrikül tutulumu için mutlaka <strong>V4R</strong> çek. Sorumlu damar sıklıkla <strong>RCA</strong> (veya LCx).</div>
+      </article>
+      <article class="card">
+        <div class="card-head"><span class="tag">STEMI — lateral</span><h3>Lateral STEMI: I, aVL, V5–V6</h3></div>
+        <img src="assets/gorsel/ekg-stemi-lateral.svg" alt="Lateral STEMI EKG örneği: I, aVL, V5-V6 ST elevasyonu">
+        <div class="note"><strong>Görülen:</strong> I, aVL ve V5–V6’da ST elevasyonu; inferior derivasyonlarda resiprokal değişiklikler görülebilir. Sorumlu damar <strong>LCx</strong> veya diyagonal/intermediate dal olabilir.</div>
+      </article>
+    </div>
+
+    <div class="two">
+      <article class="card">
+        <div class="card-head"><span class="tag">STEMI eşdeğeri</span><h3>Posterior STEMI: V1–V3 depresyonu</h3></div>
+        <img src="assets/gorsel/ekg-stemi-posterior.svg" alt="Posterior STEMI EKG örneği: V1-V3 ST depresyonu">
+        <div class="note"><strong>Görülen:</strong> V1–V3’te yatay/inişli ST depresyonu, belirgin R dalgası ve pozitif T ve/veya T dalga değişiklikleri. Tanı için <strong>V7–V9</strong> derivasyonlarında ≥1 mm ST elevasyonu aranır. Posterolateral duvar tutulumu sıklıkla LCx/RCA.</div>
+      </article>
+      <article class="card">
+        <div class="card-head"><span class="tag">Sağ ventrikül</span><h3>İnferior STEMI + sağ ventrikül tutulumu (V4R)</h3></div>
+        <img src="assets/gorsel/ekg-stemi-sag-ventrikul.svg" alt="Sağ ventrikül STEMI EKG örneği: V4R elevasyonu">
+        <div class="note"><strong>Görülen:</strong> İnferior STEMI zemininde <strong>V4R’de ≥1 mm ST elevasyonu</strong>. Hipotansiyon, JVD ve akciğerlerin temiz olması sağ ventrikül infarktını düşündürür. Nitrat, diüretik ve morfinden kaçın; sıvı yüküne dikkat et.</div>
+      </article>
+    </div>
+
+    <article class="card">
+      <div class="card-head"><span class="tag">Mekanizma</span><h3>Tek derivasyonda ST elevasyonu nasıl görünür?</h3></div>
+      <img src="assets/gorsel/ekg-stemi.svg" alt="ST elevasyonu tek derivasyon şeması">
+      <div class="note"><strong>Görülen:</strong> QRS’ten hemen sonra J noktası yükselir, ST segmenti yukarı doğru kubbelenir/konveksleşir (tombstone görünümü olabilir) ve T dalgası ile birleşir. Erken dönemde <strong>hiperakut T</strong> ve R dalgası kaybı, geç dönemde Q dalgası ve T inversiyonu görülebilir.</div>
+    </article>
+  </section>
+
+  <footer>
+    Kaynakça: 2023 ESC Akut Koroner Sendrom Kılavuzu; 2025 ACC/AHA/ACEP/NAEMSP/SCAI Akut Koroner Sendrom Kılavuzu; Dördüncü Evrensel Miyokard İnfarktüsü Tanımı (2018); Acil-Kitabi EKG şemaları ve kardiyovasküler acil verileri. Bu sayfa eğitim amaçlıdır; tanı hekim değerlendirmesi, klinik ve seri tetkiklerle konur.
+  </footer>
+</div>
+</body>
+</html>

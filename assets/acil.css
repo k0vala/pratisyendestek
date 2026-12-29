@@ -1635,6 +1635,7 @@ mark { background: color-mix(in srgb, #e2a93b 42%, transparent); color: inherit;
 }
 .triage-example:hover { border-color: var(--accent); }
 .triage-photo-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 6px; }
+.photo-paste-hint { font-size: 0.7rem; color: var(--muted); line-height: 1.4; }
 .photo-note { font-size: 0.7rem; color: var(--muted); line-height: 1.4; max-width: 430px; }
 .photo-list { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
 .photo-list:empty { display: none; }

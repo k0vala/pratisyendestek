@@ -1368,14 +1368,49 @@
         return '<div class="photo-item" data-i="' + i + '"><img src="' + esc(p.url) + '" alt="Eklenen fotoğraf ' + (i + 1) + '"><div class="photo-meta"><select data-photo-type="' + i + '"><option value="other">Tür seç…</option>' + ["EKG", "Döküntü / yara", "Röntgen / USG / BT", "Lab / reçete", "Diğer"].map(function (t) { return '<option value="' + t + '"' + (p.type === t ? " selected" : "") + ">" + t + "</option>"; }).join("") + '</select><button type="button" class="photo-remove" data-remove="' + i + '" aria-label="Fotoğrafı kaldır">×</button></div></div>';
       }).join("");
     }
+    var pasteSeq = 0;
+    function addPhotoFiles(files, source) {
+      var added = 0;
+      Array.prototype.forEach.call(files || [], function (file) {
+        if (!file || !/^image\//.test(file.type || "")) return;
+        var ext = String(file.type || "image/png").split("/")[1] || "png";
+        ext = ext.replace("jpeg", "jpg").replace(/[^a-z0-9]/gi, "") || "png";
+        var name = (source === "yapistirilan" || !file.name)
+          ? ((source || "foto") + "-" + (++pasteSeq) + "." + ext)
+          : file.name;
+        photos.push({ name: name, url: URL.createObjectURL(file), file: file, type: "other" });
+        added++;
+      });
+      if (added) renderPhotos();
+    }
     if (photoBtn && fileInput) photoBtn.addEventListener("click", function () { fileInput.click(); });
     if (fileInput) fileInput.addEventListener("change", function () {
-      Array.prototype.forEach.call(fileInput.files || [], function (file) {
-        if (!/^image\//.test(file.type)) return;
-        photos.push({ name: file.name, url: URL.createObjectURL(file), file: file, type: "other" });
-      });
+      addPhotoFiles(fileInput.files, "foto");
       fileInput.value = "";
-      renderPhotos();
+    });
+    // Panodan (Ctrl+V / sağ tık → Yapıştır) görsel ekleme
+    document.addEventListener("paste", function (e) {
+      var cd = e.clipboardData || window.clipboardData;
+      if (!cd) return;
+      var files = [];
+      if (cd.items && cd.items.length) {
+        for (var i = 0; i < cd.items.length; i++) {
+          var it = cd.items[i];
+          if (!it || it.kind !== "file" || !/^image\//.test(it.type || "")) continue;
+          var f = null;
+          try { f = it.getAsFile(); } catch (err) { f = null; }
+          if (f) files.push(f);
+        }
+      }
+      if (!files.length && cd.files && cd.files.length) {
+        for (var j = 0; j < cd.files.length; j++) {
+          var f2 = cd.files[j];
+          if (f2 && /^image\//.test(f2.type || "")) files.push(f2);
+        }
+      }
+      if (!files.length) return;
+      e.preventDefault();
+      addPhotoFiles(files, "yapistirilan");
     });
     if (photoList) {
       photoList.addEventListener("click", function (e) {
