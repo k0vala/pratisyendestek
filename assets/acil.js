@@ -872,8 +872,27 @@
       add(richOf("stages", "Evre / sınıflama", "dp-stages-row", 55));
       add(richOf("note", "Tuzak / dikkat", "dp-note-row", 70));
     } else {
-      add(richOf("values", kind === "Kısaltma" ? "Ne ölçer / normal değerler" : "Değerler / eşikler", "dp-values-row", 30));
-      add(richOf("stages", "Evre / sınıflama", "dp-stages-row", 38));
+      var st = info.scaleType || "";
+      var valuesLabel = kind === "Kısaltma" ? "Ne ölçer / normal değerler" : "Değerler / eşikler";
+      var stagesLabel = "Evre / sınıflama";
+      if (st === "score") {
+        valuesLabel = "Nasıl puanlanır? (maddeler ve puanlar)";
+        stagesLabel = "Sınıflar / kesme değerleri";
+      } else if (st === "classification") {
+        valuesLabel = "Nasıl sınıflanır? (ölçütler)";
+        stagesLabel = "Sınıflar / evreler";
+      } else if (st === "formula") {
+        valuesLabel = "Formül / hesaplama";
+        stagesLabel = "Uygulama ve hedefler";
+      } else if (st === "rule") {
+        valuesLabel = "Karar kriterleri";
+        stagesLabel = "Karar kuralı";
+      } else if (st === "scale") {
+        valuesLabel = "Ölçek maddeleri / puanlama";
+        stagesLabel = "Değerlendirme / kesme değerleri";
+      }
+      add(richOf("values", valuesLabel, "dp-values-row", 30));
+      add(richOf("stages", stagesLabel, "dp-stages-row", 38));
       add(richOf("howto", kind === "Kısaltma" ? "Ne işe yarar?" : "Nasıl bakılır / değerlendirilir?", "dp-howto-row", 45));
       add(richOf("interpret", kind === "Kısaltma" ? "Nasıl yorumlanır / kullanılır" : "Nasıl yorumlanır", "dp-interp-row", 55));
       add(richOf("note", "Tuzak / dikkat", "dp-note-row", 70));
