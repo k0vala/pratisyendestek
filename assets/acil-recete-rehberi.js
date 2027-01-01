@@ -127,6 +127,14 @@
         lines.push("", "Uyarılar:");
         e.flags.forEach(function (f) { lines.push("- " + f.title + ": " + (f.detail || "")); });
       }
+      if (e.semptom && e.semptom.length) {
+        lines.push("", "Semptoma göre yan tedavi (şikâyet varsa ekle):");
+        e.semptom.forEach(function (s) {
+          lines.push("- " + plain(s.semptom) + ": " + plain(s.oneriler) +
+            (s.yanEtki ? " | Yan etki/kaçın: " + plain(s.yanEtki) : "") +
+            (s.denge ? " | Denge: " + plain(s.denge) : ""));
+        });
+      }
       lines.push("", "Not: Dozlar örnektir; hasta özellikleri (yaş, kilo, gebelik, renal/karaciğer fonksiyonu, alerji, etkileşim) ve güncel kılavuz/kurum protokolüne göre doğrulanmalıdır.");
     } else if (kind === "sevk-hasta") {
       lines.push("SEVK NOTU — HASTAYA ANLATIM (SADE DİL) — " + e.name, "", String(dil.sevkHasta || "").trim());
@@ -176,6 +184,18 @@
     if (nowInner) h += '<section class="rg-sec rg-phase-sec rg-now-sec"><h4><span aria-hidden="true">🩺</span> Şimdi / acil: order ve serum uygulaması <small>anlık rahatlama</small></h4>' + nowInner + "</section>";
     if (receteHtml) h += '<section class="rg-sec rg-phase-sec rg-take-sec"><h4><span aria-hidden="true">🏠</span> Taburcu reçetesi <small>ileride rahatlama ve tedavi</small></h4><div class="rg-drug-list">' + receteHtml + "</div></section>";
     h += "</div>";
+    if (e.semptom && e.semptom.length) {
+      h += '<section class="rg-sec rg-sem"><h4><span aria-hidden="true">🧩</span> Semptoma göre yan tedavi <small>şikâyet varsa ekle</small></h4>' +
+        '<div class="rg-sem-list">' +
+        e.semptom.map(function (s) {
+          return '<div class="rg-sem-item"><h5>' + (s.semptom || "") + "</h5>" +
+            '<div class="rg-sem-row rg-sem-do"><b>Öneri:</b> ' + (s.oneriler || "") + "</div>" +
+            (s.yanEtki ? '<div class="rg-sem-row rg-sem-side"><b>Yan etki / kaçın:</b> ' + s.yanEtki + "</div>" : "") +
+            (s.denge ? '<div class="rg-sem-row rg-sem-bal"><b>Denge:</b> ' + s.denge + "</div>" : "") +
+            "</div>";
+        }).join("") +
+        "</div></section>";
+    }
     if (e.flags && e.flags.length) {
       h += '<div class="rg-flags"><strong>⚠️ Bu reçetede birlikte kullanımda dikkat:</strong><ul>' +
         e.flags.map(function (f) { return '<li class="rg-flag rg-flag-' + esc(f.severity || "mid") + '"><strong>' + esc(f.title) + ":</strong> " + esc(f.detail || "") + "</li>"; }).join("") +

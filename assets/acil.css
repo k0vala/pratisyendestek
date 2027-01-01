@@ -3250,6 +3250,20 @@ ol.fl-steps > li.fl-step {
 [data-theme="dark"] .fl-prio-alt .hl-drug { color: #fcd34d; }
 
 /* Reçete rehberi: faz ayrımı, serum/taburcu etiketleri ve iki dilli kopyalama */
+.rg-sem h4 small { font-size: 0.68rem; font-weight: 650; color: var(--muted); }
+.rg-sem-list { display: grid; gap: 8px; }
+.rg-sem-item { padding: 9px 10px 8px; border: 1px solid color-mix(in srgb, var(--accent, #0f766e) 26%, var(--line)); border-radius: 9px; background: color-mix(in srgb, var(--card) 82%, var(--soft)); }
+.rg-sem-item h5 { margin: 0 0 5px; font-size: 0.82rem; font-weight: 800; color: var(--ink); }
+.rg-sem-row { font-size: 0.8rem; line-height: 1.45; color: var(--ink); margin-top: 4px; }
+.rg-sem-row b { font-weight: 800; }
+.rg-sem-do b { color: #0f766e; }
+.rg-sem-side { color: color-mix(in srgb, #b45309 78%, var(--ink)); }
+.rg-sem-side b { color: #b45309; }
+.rg-sem-bal { color: color-mix(in srgb, #1d4ed8 72%, var(--ink)); }
+.rg-sem-bal b { color: #1d4ed8; }
+[data-theme="dark"] .rg-sem-do b { color: #5eead4; }
+[data-theme="dark"] .rg-sem-side, [data-theme="dark"] .rg-sem-side b { color: #fbbf24; }
+[data-theme="dark"] .rg-sem-bal, [data-theme="dark"] .rg-sem-bal b { color: #93c5fd; }
 .rg-phase-flow { display: flex; flex-direction: column; gap: 10px; margin-top: 10px; }
 .rg-phase-sec { margin-top: 0; }
 .rg-now-sec { border-left: 4px solid #1d4ed8; background: color-mix(in srgb, #3b82f6 5%, var(--card)); }
